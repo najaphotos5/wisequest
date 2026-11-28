@@ -6,6 +6,9 @@
     },
     "105": {
       "\ud83d\udc4d": 1
+    },
+    "131": {
+      "\ud83d\udc4d": 1
     }
   },
   "adoptions": [
@@ -31,6 +34,12 @@
       "suggestion_message_id": 105,
       "request_id": 18,
       "date": "2026-11-27",
+      "via": "reaction"
+    },
+    {
+      "suggestion_message_id": 131,
+      "request_id": 20,
+      "date": "2026-11-28",
       "via": "reaction"
     }
   ],
@@ -131,6 +140,13 @@
       "date": "2026-11-28",
       "theme": "content",
       "page": "/stories",
+      "reverted": false
+    },
+    {
+      "request_id": 20,
+      "date": "2026-11-28",
+      "theme": "photos",
+      "page": "/",
       "reverted": false
     }
   ]
