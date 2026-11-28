@@ -2,13 +2,13 @@
   "reactions": {
     "58": {},
     "60": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "105": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "131": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     }
   },
   "adoptions": [
@@ -147,6 +147,13 @@
       "date": "2026-11-28",
       "theme": "photos",
       "page": "/",
+      "reverted": true
+    },
+    {
+      "request_id": 21,
+      "date": "2026-11-28",
+      "theme": "content",
+      "page": "/new-muslims",
       "reverted": false
     }
   ]
