@@ -1,5 +1,5 @@
 {
-  "offset": 109084519,
+  "offset": 109084520,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 21,
@@ -360,9 +360,10 @@
     {
       "id": 20,
       "message_id": 131,
-      "status": "queued",
+      "status": "done",
       "bot_message_ids": [
-        133
+        133,
+        136
       ],
       "branch": "claude/todo-20-1",
       "pr": 21,
@@ -373,12 +374,15 @@
         {
           "n": 1,
           "title": "Add sunrise and calligraphy photos to the homepage slideshow",
-          "status": "preview",
+          "status": "done",
           "pr": 21,
           "preview_message_id": 133,
-          "preview_at": 1795896256
+          "preview_at": 1795896256,
+          "merge_sha": "6eb6961cdeb6e87b7167dc74a4dbc93a5c9c4daa",
+          "version": "v01.26.06"
         }
-      ]
+      ],
+      "merge_sha": "6eb6961cdeb6e87b7167dc74a4dbc93a5c9c4daa"
     }
   ],
   "awaiting": [
@@ -529,13 +533,17 @@
       "sent_at": 1795896256,
       "reminders": 0,
       "closed": false
+    },
+    {
+      "key": "d20.1",
+      "kind": "done",
+      "message_id": 136,
+      "request_id": 20,
+      "sent_at": 1795903489
     }
   ],
   "queue": [],
   "recent_phrases": [
-    "مساكم الله بالخير، تذكير بسيط",
-    "أكرمكم الله وبارك فيكم",
-    "جزاكم الله خيراً، آخر تذكير لطيف",
     "وفقكم الله لكل خير",
     "جزاكم الله خيرًا على التزكية",
     "فكرة مباركة",
@@ -552,7 +560,10 @@
     "حياكم الله",
     "أحسن الله إليكم على الموافقة",
     "على بركة الله نبدأ",
-    "نسأل الله القبول"
+    "نسأل الله القبول",
+    "بفضل الله وتوفيقه، تم المطلوب",
+    "جزاكم الله خيرا على الموافقة",
+    "جعله الله في ميزان حسناتكم"
   ],
   "last_checkin_date": "2026-11-25",
   "checkins": [
@@ -565,11 +576,8 @@
     "date": "2026-11-28",
     "human_events": 1
   },
-  "lock": {
-    "started_at": 1795903298,
-    "run": "2026-11-28 22:01Z"
-  },
-  "last_run_at": 1795899710,
+  "lock": null,
+  "last_run_at": 1795903489,
   "health": {
     "failures": 0
   },
