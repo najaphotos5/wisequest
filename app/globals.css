@@ -85,16 +85,16 @@ body {
   @apply btn bg-white text-ink shadow hover:bg-white/90;
 }
 
-/* Homepage hero slideshow: extra photos cross-fade over the first one (30s loop, 6s each, 5 photos). */
+/* Homepage hero slideshow: extra photos cross-fade over the first one (18s loop, 6s each). */
 .hero-slide {
   opacity: 0;
-  animation: hero-fade 30s infinite;
+  animation: hero-fade 18s infinite;
 }
 @keyframes hero-fade {
   0% { opacity: 0; }
-  4.8% { opacity: 1; }
-  19.8% { opacity: 1; }
-  24.6% { opacity: 0; }
+  8% { opacity: 1; }
+  33% { opacity: 1; }
+  41% { opacity: 0; }
   100% { opacity: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
