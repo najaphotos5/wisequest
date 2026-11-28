@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.06 — 2026-11-28 (patch)
+
+- Homepage slideshow now has 5 photos (added sunrise and calligraphy)
+
 ## v01.26.05 — 2026-11-28 (patch)
 
 - Stories page: removed the AllAmericanMuslim link and title from the bottom
