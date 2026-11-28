@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.07 — 2026-11-28 (patch)
+
+- Reverted request #20: homepage slideshow back to 3 photos
+
 ## v01.26.06 — 2026-11-28 (patch)
 
 - Homepage slideshow now has 5 photos (added sunrise and calligraphy)
