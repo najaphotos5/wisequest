@@ -1,8 +1,8 @@
 {
-  "offset": 109084523,
+  "offset": 109084524,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 22,
+  "next_id": 23,
   "requests": [
     {
       "id": 1,
@@ -398,6 +398,30 @@
       "answered_message_ids": [
         141
       ]
+    },
+    {
+      "id": 22,
+      "message_id": 143,
+      "status": "done",
+      "bot_message_ids": [
+        145
+      ],
+      "branch": "claude/todo-22-1",
+      "pr": 23,
+      "merge_sha": "8a7c74e9cd10af528080f138e9c35a3beeaf5202",
+      "summary": "Clear link names on the Muhammad page (v01.26.08)",
+      "from_suggestion": 143,
+      "theme": "accessibility",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Clear link names on the Prophet Muhammad page",
+          "status": "done",
+          "pr": 23,
+          "merge_sha": "8a7c74e9cd10af528080f138e9c35a3beeaf5202",
+          "version": "v01.26.08"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -571,14 +595,19 @@
       "message_id": 143,
       "sent_at": 1795968815,
       "reminders": 1,
-      "reminded_at": 1795982536
+      "reminded_at": 1795982536,
+      "closed": true
+    },
+    {
+      "key": "d22.1",
+      "kind": "done",
+      "message_id": 145,
+      "request_id": 22,
+      "sent_at": 1795986411
     }
   ],
   "queue": [],
   "recent_phrases": [
-    "\u0627\u0644\u0644\u0647\u0645 \u0627\u062c\u0639\u0644 \u0647\u0630\u0627 \u0627\u0644\u0639\u0645\u0644 \u062e\u0627\u0644\u0635\u0627 \u0644\u0648\u062c\u0647\u0643 \u0627\u0644\u0643\u0631\u064a\u0645",
-    "\u062c\u0632\u0627\u0643 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627",
-    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645 \u0648\u062c\u0632\u0627\u0643\u0645 \u062e\u064a\u0631\u0627",
     "\u0633\u062f\u0651\u062f\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0631\u0639\u0627\u0643\u0645",
     "\u0635\u062d\u0651\u064a\u062a \u0627\u0644\u0641\u0643\u0631\u0629 \u0645\u0646 \u0627\u0644\u0646\u0648\u0645",
     "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
@@ -595,7 +624,10 @@
     "\u0644\u0627 \u062d\u0631\u062c \u0639\u0644\u064a\u0643\u060c \u0648\u0643\u0644 \u0627\u0644\u0634\u0643\u0631 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d",
     "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0644\u0643\u0644 \u062e\u064a\u0631",
     "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
-    "\u062f\u0645\u062a\u0645 \u0641\u064a \u062d\u0641\u0638 \u0627\u0644\u0644\u0647"
+    "\u062f\u0645\u062a\u0645 \u0641\u064a \u062d\u0641\u0638 \u0627\u0644\u0644\u0647",
+    "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647 \u0648\u0645\u0646\u0651\u0647",
+    "\u0634\u0643\u0631 \u0627\u0644\u0644\u0647 \u0633\u0639\u064a\u0643\u0645 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0627\u0641\u0642\u0629",
+    "\u062c\u0639\u0644\u0647 \u0627\u0644\u0644\u0647 \u0639\u0644\u0645\u0627 \u064a\u0646\u062a\u0641\u0639 \u0628\u0647"
   ],
   "last_checkin_date": "2026-11-25",
   "checkins": [
@@ -606,13 +638,10 @@
   ],
   "activity": {
     "date": "2026-11-29",
-    "human_events": 0
+    "human_events": 1
   },
-  "lock": {
-    "started_at": 1795986115,
-    "run": "2026-11-29T21:01Z"
-  },
-  "last_run_at": 1795982536,
+  "lock": null,
+  "last_run_at": 1795986422,
   "health": {
     "failures": 0
   },

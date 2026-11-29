@@ -9,6 +9,9 @@
     },
     "131": {
       "\ud83d\udc4d": 1
+    },
+    "143": {
+      "\ud83d\udc4d": 1
     }
   },
   "adoptions": [
@@ -40,6 +43,12 @@
       "suggestion_message_id": 131,
       "request_id": 20,
       "date": "2026-11-28",
+      "via": "reaction"
+    },
+    {
+      "suggestion_message_id": 143,
+      "request_id": 22,
+      "date": "2026-11-29",
       "via": "reaction"
     }
   ],
@@ -154,6 +163,13 @@
       "date": "2026-11-28",
       "theme": "content",
       "page": "/new-muslims",
+      "reverted": false
+    },
+    {
+      "request_id": 22,
+      "date": "2026-11-29",
+      "theme": "accessibility",
+      "page": "/learn/muhammad/",
       "reverted": false
     }
   ]
