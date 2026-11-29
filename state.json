@@ -565,6 +565,12 @@
       "request_id": 21,
       "reminders": 0,
       "closed": true
+    },
+    {
+      "key": "m143",
+      "message_id": 143,
+      "sent_at": 1795968815,
+      "reminders": 0
     }
   ],
   "queue": [],
@@ -601,11 +607,8 @@
     "date": "2026-11-29",
     "human_events": 0
   },
-  "lock": {
-    "started_at": 1795978900,
-    "run": "2026-11-29 19:01Z"
-  },
-  "last_run_at": 1795975317,
+  "lock": null,
+  "last_run_at": 1795978913,
   "health": {
     "failures": 0
   },
