@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.08 — 2026-11-29 (patch)
+
+- Clear link names on the Prophet Muhammad page
+
 ## v01.26.07 — 2026-11-28 (patch)
 
 - Reverted request #20: homepage slideshow back to 3 photos
