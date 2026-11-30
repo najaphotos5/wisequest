@@ -1,8 +1,8 @@
 {
-  "offset": 109084529,
+  "offset": 109084531,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 26,
+  "next_id": 27,
   "requests": [
     {
       "id": 1,
@@ -458,10 +458,26 @@
       "message_id": 156,
       "status": "needs-info",
       "bot_message_ids": [
-        160
+        160,
+        166
       ],
-      "summary": "99 names email-gated PDF: asked about email service",
+      "summary": "99 names email-gated PDF: option 2 chosen; asked about private storage service (static site cannot store emails privately)",
       "theme": "engagement"
+    },
+    {
+      "id": 26,
+      "message_id": 161,
+      "status": "done",
+      "bot_message_ids": [
+        163,
+        164,
+        165
+      ],
+      "branch": "claude/todo-26-1",
+      "pr": 26,
+      "merge_sha": "69d14641c0e1ae4d409c013d6258d55777bf8894",
+      "summary": "Quran 101 handouts: descriptive titles (v01.26.12)",
+      "theme": "clarity"
     }
   ],
   "awaiting": [
@@ -667,6 +683,21 @@
       "message_id": 160,
       "sent_at": 1796076487,
       "request_id": 25,
+      "reminders": 0,
+      "closed": true
+    },
+    {
+      "key": "d26.1",
+      "kind": "done",
+      "message_id": 163,
+      "request_id": 26,
+      "sent_at": 1796080071
+    },
+    {
+      "key": "m166",
+      "message_id": 166,
+      "sent_at": 1796080071,
+      "request_id": 25,
       "reminders": 0
     }
   ],
@@ -708,11 +739,8 @@
     "date": "2026-11-30",
     "human_events": 2
   },
-  "lock": {
-    "started_at": 1796079690,
-    "run": "2026-11-30T23:01Z"
-  },
-  "last_run_at": 1796076487,
+  "lock": null,
+  "last_run_at": 1796080071,
   "health": {
     "failures": 0
   },

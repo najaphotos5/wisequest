@@ -2,16 +2,16 @@
   "reactions": {
     "58": {},
     "60": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "105": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "131": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "143": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     }
   },
   "adoptions": [
@@ -197,6 +197,13 @@
       "date": "2026-11-30",
       "theme": "engagement",
       "page": "/",
+      "reverted": false
+    },
+    {
+      "request_id": 26,
+      "date": "2026-11-30",
+      "theme": "clarity",
+      "page": "/local/quran-101/handouts/",
       "reverted": false
     }
   ]
