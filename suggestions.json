@@ -77,5 +77,14 @@
   "message_id": 143,
   "sent_at": "2026-11-29T16:13:35Z",
   "todo": "On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx): (1) replace each pasted raw web address shown as link text with a short descriptive title keeping the same URL: under \"Biography by Martin Lings\" -> \"Read: Muhammad: His Life Based on the Earliest Sources (Martin Lings)\"; under \"More resources\" the gainpeace.com link -> \"Read: About Muhammad (GainPeace)\"; under \"His forgiveness toward non-Muslims\" -> \"Read: The forgiveness of Muhammad shown to non-Muslims\". (2) Replace \"Click [here](...) to listen to the book:\" and the raw address line under it with a single link \"Listen to the audiobook of this biography\" to the same URL. (3) Rename the Download title \"farwell sermon prophet eng\" to \"The Farewell Sermon of the Prophet (English, PDF)\". Do not remove any link, and do not change any Quran, hadith or other quoted text."
+ },
+ {
+  "date": "2026-11-30",
+  "theme": "clarity",
+  "page": "/local/quran-101/handouts/",
+  "title": "Give the Quran 101 handouts readable names",
+  "message_id": 154,
+  "sent_at": "2026-11-30T16:12:40Z",
+  "todo": "On https://wisequest.org/local/quran-101/handouts/ (content/pages/local/quran-101/handouts.mdx): add a 2-3 sentence introduction at the top (e.g. 'Each week our Quran 101 gathering studies a part of the Quran together. Here are the handouts from each session. Everyone is welcome to download and share them.'). Change each Download title from the file-name style to its date, e.g. 'Quran 101 02 19 2025' -> 'Quran 101: February 19, 2025' (keep '(short)' for the 04-16 one), and add a one-line description under each, e.g. 'Handout from the April 9 session (PDF)'. List newest first. Do not change any file path or href."
  }
 ]

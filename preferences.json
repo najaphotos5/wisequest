@@ -8,13 +8,14 @@
   "accessibility": 2.0,
   "trust": 1.0
  },
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "notes": [
   "trust picked 2026-11-26: clarity, content, accessibility, engagement all used in the last 7 days; trust never suggested yet",
   "Thursday sweep: video/external checkers could not reach the internet (all unknown), results ignored; 10 pages proofread, no typos found",
   "navigation picked 2026-11-27: unused in last 7 days; Stories page is a 39-video wall with no grouping; Thursday sweep not run (Friday)",
   "photos picked 2026-11-28: only theme unused in last 7 days; homepage slideshow has just 3 photos; Saturday so no sweep",
-  "accessibility picked 2026-11-29: /learn/muhammad/ is the lowest-scoring page (57/100), never suggested; all themes used within 7 days so took highest-weighted theme with an old use date; navigation adopted (+1), photos adopted then reverted (+1 -0.7); Sunday so no sweep"
+  "accessibility picked 2026-11-29: /learn/muhammad/ is the lowest-scoring page (57/100), never suggested; all themes used within 7 days so took highest-weighted theme with an old use date; navigation adopted (+1), photos adopted then reverted (+1 -0.7); Sunday so no sweep",
+  "clarity picked 2026-11-30: /local/quran-101/handouts/ is the lowest-scoring page (74/100), never suggested; 9 downloads named like file names; Monday so no sweep; Lessons update skipped (little feedback pattern yet beyond adoptions)"
  ],
  "proofread_cursor": 10
 }
