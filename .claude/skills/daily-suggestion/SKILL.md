@@ -125,4 +125,6 @@ Writing tips:
 ## Lessons
 
 <!-- Owners or the daily routine (on Mondays) add short lessons here. Newest first. -->
-- (none yet)
+- Every idea so far was adopted with a 👍 or a short reply, so small, concrete ideas with a before → after example work well.
+- Ideas on the Jesus page led to many follow-up requests: people like content that explains core topics.
+- A photo idea was reverted after adoption, so keep photo ideas to a few clearly good pictures.

@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.10 — 2026-11-30 (patch)
+
+- Daily suggestion: weekly lessons
+
 ## v01.26.09 — 2026-11-30 (patch)
 
 - Contact form now fills in the two ministry email addresses when it opens the email app
