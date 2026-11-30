@@ -1,8 +1,8 @@
 {
-  "offset": 109084525,
+  "offset": 109084526,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 23,
+  "next_id": 24,
   "requests": [
     {
       "id": 1,
@@ -423,6 +423,19 @@
           "version": "v01.26.08"
         }
       ]
+    },
+    {
+      "id": 23,
+      "message_id": 152,
+      "status": "done",
+      "bot_message_ids": [
+        153
+      ],
+      "branch": "claude/todo-23-1",
+      "pr": 24,
+      "merge_sha": "54204226150c0e067a491bfafe24be034b2ab205",
+      "summary": "Contact form mailto now addresses the two ministry emails (v01.26.09)",
+      "theme": "engagement"
     }
   ],
   "awaiting": [
@@ -607,14 +620,18 @@
       "sent_at": 1795986411,
       "followed_up": true,
       "closed": true
+    },
+    {
+      "key": "d23.1",
+      "kind": "done",
+      "message_id": 153,
+      "request_id": 23,
+      "sent_at": 1796022481,
+      "closed": false
     }
   ],
   "queue": [],
   "recent_phrases": [
-    "أحسن الله إليكم على الموافقة",
-    "على بركة الله نبدأ",
-    "نسأل الله القبول",
-    "بفضل الله وتوفيقه، تم المطلوب",
     "جزاكم الله خيرا على الموافقة",
     "جعله الله في ميزان حسناتكم",
     "لا بأس، خيرا إن شاء الله",
@@ -631,7 +648,10 @@
     "حياك الله",
     "جزاك الله خيرا على التنبيه",
     "نسأل الله أن ييسر الأمر",
-    "بارك الله فيكم"
+    "بارك الله فيكم",
+    "أبشر، تم بحمد الله ولله الفضل",
+    "جزاك الله خيرا",
+    "جعله الله في ميزان حسناتكم"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -645,14 +665,11 @@
     }
   ],
   "activity": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "human_events": 1
   },
-  "lock": {
-    "started_at": 1796022126,
-    "run": "2026-11-30T05h"
-  },
-  "last_run_at": 1796018512,
+  "lock": null,
+  "last_run_at": 1796022481,
   "health": {
     "failures": 0
   },

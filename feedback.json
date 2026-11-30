@@ -2,16 +2,16 @@
   "reactions": {
     "58": {},
     "60": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "105": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "131": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "143": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     }
   },
   "adoptions": [
@@ -170,6 +170,13 @@
       "date": "2026-11-29",
       "theme": "accessibility",
       "page": "/learn/muhammad/",
+      "reverted": false
+    },
+    {
+      "request_id": 23,
+      "date": "2026-11-30",
+      "theme": "engagement",
+      "page": "/contact",
       "reverted": false
     }
   ]
