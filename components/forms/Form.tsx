@@ -20,7 +20,7 @@ export function Form({ subject, children, submitLabel = "Send" }: { subject: str
 
     if (!site.formEndpoint) {
       const body = Object.entries(data).map(([k, v]) => `${k}: ${v}`).join("\n");
-      window.location.href = `mailto:${site.contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:${(site.formRecipients.length ? site.formRecipients : [site.contact.email]).join(",")}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       return;
     }
 

@@ -16,6 +16,8 @@ export const site = {
     whatsapp: "", // TODO: digits only, e.g. 19165550100
     hours: "We usually reply within 24 hours.",
   },
+  /** Addresses the visitor's email app fills in as "To" when a form is sent (no endpoint configured). */
+  formRecipients: ["sacdawah@gmail.com", "dawahwhyislam@gmail.com"],
   /** Form endpoint (e.g. https://formspree.io/f/xxxx). Empty → forms fall back to email. */
   formEndpoint: process.env.NEXT_PUBLIC_FORM_ENDPOINT ?? "",
   /** Google Analytics 4 measurement ID (G-XXXXXXXXXX). Empty → no analytics. */

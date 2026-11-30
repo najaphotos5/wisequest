@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.09 — 2026-11-30 (patch)
+
+- Contact form now fills in the two ministry email addresses when it opens the email app
+
 ## v01.26.08 — 2026-11-29 (patch)
 
 - Clear link names on the Prophet Muhammad page
