@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.11 — 2026-11-30 (patch)
+
+- Quran 101 sample handouts: readable titles, dates and introduction
+
 ## v01.26.10 — 2026-11-30 (patch)
 
 - Daily suggestion: weekly lessons
