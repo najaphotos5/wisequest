@@ -1,8 +1,8 @@
 {
-  "offset": 109084527,
+  "offset": 109084529,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 24,
+  "next_id": 26,
   "requests": [
     {
       "id": 1,
@@ -436,6 +436,32 @@
       "merge_sha": "54204226150c0e067a491bfafe24be034b2ab205",
       "summary": "Contact form mailto now addresses the two ministry emails (v01.26.09)",
       "theme": "engagement"
+    },
+    {
+      "id": 24,
+      "message_id": 154,
+      "status": "done",
+      "bot_message_ids": [
+        157,
+        158,
+        159
+      ],
+      "branch": "claude/todo-24-1",
+      "pr": 25,
+      "merge_sha": "794290bd2de382774e9d30fe1aa7ffaadba04ea3",
+      "summary": "Quran 101 sample handouts page: title, intro, readable dated downloads (v01.26.11)",
+      "from_suggestion": 154,
+      "theme": "clarity"
+    },
+    {
+      "id": 25,
+      "message_id": 156,
+      "status": "needs-info",
+      "bot_message_ids": [
+        160
+      ],
+      "summary": "99 names email-gated PDF: asked about email service",
+      "theme": "engagement"
     }
   ],
   "awaiting": [
@@ -628,15 +654,24 @@
       "request_id": 23,
       "sent_at": 1796022481,
       "closed": true
+    },
+    {
+      "key": "d24.1",
+      "kind": "done",
+      "message_id": 157,
+      "request_id": 24,
+      "sent_at": 1796076487
+    },
+    {
+      "key": "m160",
+      "message_id": 160,
+      "sent_at": 1796076487,
+      "request_id": 25,
+      "reminders": 0
     }
   ],
   "queue": [],
   "recent_phrases": [
-    "جزاكم الله خيرا على الموافقة",
-    "جعله الله في ميزان حسناتكم",
-    "لا بأس، خيرا إن شاء الله",
-    "أحسن الله إليكم، وفي حفظ الله",
-    "جزاك الله خيرا على الحرص والمتابعة",
     "يسر الله أمرك",
     "لا حرج عليك، وكل الشكر على التوضيح",
     "وفقكم الله لكل خير",
@@ -651,7 +686,12 @@
     "بارك الله فيكم",
     "أبشر، تم بحمد الله ولله الفضل",
     "جزاك الله خيرا",
-    "جعله الله في ميزان حسناتكم"
+    "جعله الله في ميزان حسناتكم",
+    "الحمد لله على التمام",
+    "بارك الله في جهودكم",
+    "يسر الله أمركم",
+    "أبشر",
+    "شكر الله سعيكم"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -668,11 +708,8 @@
     "date": "2026-11-30",
     "human_events": 2
   },
-  "lock": {
-    "started_at": 1796076114,
-    "run": "2026-11-30T22:01"
-  },
-  "last_run_at": 1796072510,
+  "lock": null,
+  "last_run_at": 1796076487,
   "health": {
     "failures": 0
   },
