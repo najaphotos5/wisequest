@@ -1,8 +1,8 @@
 {
-  "offset": 109084534,
+  "offset": 109084535,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 27,
+  "next_id": 28,
   "requests": [
     {
       "id": 1,
@@ -482,6 +482,30 @@
       "merge_sha": "69d14641c0e1ae4d409c013d6258d55777bf8894",
       "summary": "Quran 101 handouts: descriptive titles (v01.26.12)",
       "theme": "clarity"
+    },
+    {
+      "id": 27,
+      "message_id": 172,
+      "status": "done",
+      "bot_message_ids": [
+        173,
+        174
+      ],
+      "branch": "claude/todo-27-1",
+      "pr": 27,
+      "merge_sha": "ffea2cfff57eef7a745f534aa280d398debdf757",
+      "summary": "Free Quran page: clearer title on the download link (v01.26.13)",
+      "theme": "clarity",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Retitle PDF download link on Free Quran page",
+          "status": "done",
+          "pr": 27,
+          "merge_sha": "ffea2cfff57eef7a745f534aa280d398debdf757",
+          "version": "v01.26.13"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -715,6 +739,13 @@
       "request_id": 25,
       "reminders": 1,
       "reminded_at": 1796094128
+    },
+    {
+      "key": "d27.1",
+      "kind": "done",
+      "message_id": 173,
+      "request_id": 27,
+      "sent_at": 1796141357
     }
   ],
   "queue": [],
@@ -756,13 +787,10 @@
   ],
   "activity": {
     "date": "2026-12-01",
-    "human_events": 0
+    "human_events": 1
   },
-  "lock": {
-    "started_at": 1796140925,
-    "run": "2026-12-01T16:02Z"
-  },
-  "last_run_at": 1796137357,
+  "lock": null,
+  "last_run_at": 1796141357,
   "health": {
     "failures": 0
   },

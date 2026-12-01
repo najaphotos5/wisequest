@@ -205,6 +205,13 @@
       "theme": "clarity",
       "page": "/local/quran-101/handouts/",
       "reverted": false
+    },
+    {
+      "request_id": 27,
+      "date": "2026-12-01",
+      "theme": "clarity",
+      "page": "/resources/free-quran",
+      "reverted": false
     }
   ]
 }
