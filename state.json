@@ -1,5 +1,5 @@
 {
-  "offset": 109084535,
+  "offset": 109084536,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 28,
@@ -722,7 +722,8 @@
       "message_id": 163,
       "request_id": 26,
       "sent_at": 1796080071,
-      "followed_up": true
+      "followed_up": true,
+      "closed": true
     },
     {
       "key": "m166",
@@ -738,14 +739,16 @@
       "sent_at": 1796083320,
       "request_id": 25,
       "reminders": 1,
-      "reminded_at": 1796094128
+      "reminded_at": 1796094128,
+      "closed": true
     },
     {
       "key": "d27.1",
       "kind": "done",
       "message_id": 173,
       "request_id": 27,
-      "sent_at": 1796141357
+      "sent_at": 1796141357,
+      "closed": true
     }
   ],
   "queue": [],
@@ -787,13 +790,10 @@
   ],
   "activity": {
     "date": "2026-12-01",
-    "human_events": 1
+    "human_events": 2
   },
-  "lock": {
-    "started_at": 1796144522,
-    "run": "2026-12-01T17:02Z"
-  },
-  "last_run_at": 1796141357,
+  "lock": null,
+  "last_run_at": 1796144539,
   "health": {
     "failures": 0
   },
