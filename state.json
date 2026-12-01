@@ -1,5 +1,5 @@
 {
-  "offset": 109084531,
+  "offset": 109084532,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 27,
@@ -459,9 +459,10 @@
       "status": "needs-info",
       "bot_message_ids": [
         160,
-        166
+        166,
+        168
       ],
-      "summary": "99 names email-gated PDF: option 2 chosen; asked about private storage service (static site cannot store emails privately)",
+      "summary": "99 names email-gated PDF: owner said leave page as is until an email service is selected; free options recommended",
       "theme": "engagement"
     },
     {
@@ -698,13 +699,19 @@
       "message_id": 166,
       "sent_at": 1796080071,
       "request_id": 25,
+      "reminders": 0,
+      "closed": true
+    },
+    {
+      "key": "m168",
+      "message_id": 168,
+      "sent_at": 1796083320,
+      "request_id": 25,
       "reminders": 0
     }
   ],
   "queue": [],
   "recent_phrases": [
-    "\u064a\u0633\u0631 \u0627\u0644\u0644\u0647 \u0623\u0645\u0631\u0643",
-    "\u0644\u0627 \u062d\u0631\u062c \u0639\u0644\u064a\u0643\u060c \u0648\u0643\u0644 \u0627\u0644\u0634\u0643\u0631 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d",
     "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0644\u0643\u0644 \u062e\u064a\u0631",
     "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
     "\u062f\u0645\u062a\u0645 \u0641\u064a \u062d\u0641\u0638 \u0627\u0644\u0644\u0647",
@@ -722,7 +729,9 @@
     "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u062c\u0647\u0648\u062f\u0643\u0645",
     "\u064a\u0633\u0631 \u0627\u0644\u0644\u0647 \u0623\u0645\u0631\u0643\u0645",
     "\u0623\u0628\u0634\u0631",
-    "\u0634\u0643\u0631 \u0627\u0644\u0644\u0647 \u0633\u0639\u064a\u0643\u0645"
+    "\u0634\u0643\u0631 \u0627\u0644\u0644\u0647 \u0633\u0639\u064a\u0643\u0645",
+    "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d",
+    "\u062f\u0645\u062a\u0645 \u0641\u064a \u062d\u0641\u0638 \u0627\u0644\u0644\u0647"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -736,14 +745,11 @@
     }
   ],
   "activity": {
-    "date": "2026-11-30",
-    "human_events": 2
+    "date": "2026-12-01",
+    "human_events": 1
   },
-  "lock": {
-    "started_at": 1796083293,
-    "run": "2026-12-01T00:01Z"
-  },
-  "last_run_at": 1796080071,
+  "lock": null,
+  "last_run_at": 1796083320,
   "health": {
     "failures": 0
   },
