@@ -461,7 +461,8 @@
       "bot_message_ids": [
         160,
         166,
-        168
+        168,
+        170
       ],
       "summary": "99 names email-gated PDF: owner said leave page as is until an email service is selected; free options recommended",
       "theme": "engagement"
@@ -473,7 +474,8 @@
       "bot_message_ids": [
         163,
         164,
-        165
+        165,
+        171
       ],
       "branch": "claude/todo-26-1",
       "pr": 26,
@@ -695,7 +697,8 @@
       "kind": "done",
       "message_id": 163,
       "request_id": 26,
-      "sent_at": 1796080071
+      "sent_at": 1796080071,
+      "followed_up": true
     },
     {
       "key": "m166",
@@ -710,7 +713,8 @@
       "message_id": 168,
       "sent_at": 1796083320,
       "request_id": 25,
-      "reminders": 0
+      "reminders": 1,
+      "reminded_at": 1796094128
     }
   ],
   "queue": [],
@@ -734,7 +738,10 @@
     "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d",
     "\u062f\u0645\u062a\u0645 \u0641\u064a \u062d\u0641\u0638 \u0627\u0644\u0644\u0647",
     "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
-    "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0633\u062f\u062f \u062e\u0637\u0627\u0643\u0645"
+    "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0633\u062f\u062f \u062e\u0637\u0627\u0643\u0645",
+    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627",
+    "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643",
+    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -751,11 +758,8 @@
     "date": "2026-11-30",
     "human_events": 2
   },
-  "lock": {
-    "started_at": 1796094105,
-    "run": "2026-12-01T03:01Z"
-  },
-  "last_run_at": 1796090533,
+  "lock": null,
+  "last_run_at": 1796094132,
   "health": {
     "failures": 0
   },
