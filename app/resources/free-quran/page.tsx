@@ -19,7 +19,7 @@ export default function FreeQuranPage() {
         </section>
         <aside>
           <h2 className="font-serif text-xl font-semibold">Can’t wait? Read it now</h2>
-          <Download href="/wp/2024-01-translation_of_the_quran.pdf" title="The Holy Quran: English translation" note="Full translation (PDF)" />
+          <Download href="/wp/2024-01-translation_of_the_quran.pdf" title="Download and listen to the Holy Quran in your preferred language" note="Full translation (PDF)" />
           <a href="https://www.tvquran.com/en/scholar/332/profile/quran-with-translation-english" className="mt-3 block font-semibold text-brand" target="_blank" rel="noopener noreferrer">Listen with English translation ↗</a>
           <a href="https://gtaf.org/apps/quran" className="mt-2 block font-semibold text-brand" target="_blank" rel="noopener noreferrer">Quran app for Android & iPhone ↗</a>
         </aside>

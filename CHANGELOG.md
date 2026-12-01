@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.13 — 2026-12-01 (patch)
+
+- Free Quran page: clearer title on the download link
+
 ## v01.26.12 — 2026-11-30 (patch)
 
 - Quran 101 handouts: descriptive titles showing what each session covered
