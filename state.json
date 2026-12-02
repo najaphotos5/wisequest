@@ -1,8 +1,8 @@
 {
-  "offset": 109084537,
+  "offset": 109084538,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 28,
+  "next_id": 29,
   "requests": [
     {
       "id": 1,
@@ -506,6 +506,32 @@
           "version": "v01.26.13"
         }
       ]
+    },
+    {
+      "id": 28,
+      "message_id": 177,
+      "status": "done",
+      "bot_message_ids": [
+        178,
+        179,
+        180
+      ],
+      "branch": "claude/todo-28-1",
+      "pr": 28,
+      "merge_sha": "f3e222d6fc4bc9aaba0a48d19f1842b109189192",
+      "summary": "Dawah Toolkit: intro, clearer download titles (v01.26.14)",
+      "theme": "engagement",
+      "from_suggestion": 177,
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Dawah Toolkit intro, titles, descriptions, headings",
+          "status": "done",
+          "pr": 28,
+          "merge_sha": "f3e222d6fc4bc9aaba0a48d19f1842b109189192",
+          "version": "v01.26.14"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -749,16 +775,18 @@
       "request_id": 27,
       "sent_at": 1796141357,
       "closed": true
+    },
+    {
+      "key": "d28.1",
+      "kind": "done",
+      "message_id": 178,
+      "request_id": 28,
+      "sent_at": 1796232124,
+      "closed": false
     }
   ],
   "queue": [],
   "recent_phrases": [
-    "دمتم في حفظ الله",
-    "تم بفضل الله ومنّه",
-    "شكر الله سعيكم على الموافقة",
-    "جعله الله علما ينتفع به",
-    "حياك الله",
-    "جزاك الله خيرا على التنبيه",
     "نسأل الله أن ييسر الأمر",
     "بارك الله فيكم",
     "أبشر، تم بحمد الله ولله الفضل",
@@ -775,7 +803,10 @@
     "وفقكم الله وسدد خطاكم",
     "جزاكم الله خيرا",
     "أحسن الله إليك",
-    "بارك الله فيك"
+    "بارك الله فيك",
+    "تم بحمد الله",
+    "جزاكم الله خيرا",
+    "جعله الله في ميزان حسناتكم"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -790,13 +821,10 @@
   ],
   "activity": {
     "date": "2026-12-02",
-    "human_events": 0
+    "human_events": 1
   },
-  "lock": {
-    "started_at": 1796230927,
-    "run": "2026-12-02T17:02"
-  },
-  "last_run_at": 1796227362,
+  "lock": null,
+  "last_run_at": 1796232124,
   "health": {
     "failures": 0
   },
