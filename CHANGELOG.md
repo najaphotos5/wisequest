@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.14 — 2026-12-02 (patch)
+
+- Dawah Toolkit: introduction, clearer download titles and descriptions, proper section headings
+
 ## v01.26.13 — 2026-12-01 (patch)
 
 - Free Quran page: clearer title on the download link
