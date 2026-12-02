@@ -789,14 +789,11 @@
     }
   ],
   "activity": {
-    "date": "2026-12-01",
-    "human_events": 3
+    "date": "2026-12-02",
+    "human_events": 0
   },
-  "lock": {
-    "started_at": 1796205733,
-    "run": "2026-12-02 10:02Z"
-  },
-  "last_run_at": 1796202148,
+  "lock": null,
+  "last_run_at": 1796205743,
   "health": {
     "failures": 0
   },
