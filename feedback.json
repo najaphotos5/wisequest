@@ -247,6 +247,13 @@
       "theme": "content",
       "page": "/learn/quran/",
       "reverted": false
+    },
+    {
+      "request_id": 30,
+      "date": "2026-12-03",
+      "theme": "content",
+      "page": "/qa/is-life-a-punishment-for-original-sin/",
+      "reverted": false
     }
   ]
 }
