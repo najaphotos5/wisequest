@@ -2,25 +2,25 @@
   "reactions": {
     "58": {},
     "60": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "105": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "131": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "143": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "176": {
-      "\ud83d\udc4e": 1
+      "👎": 1
     },
     "177": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "181": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     }
   },
   "adoptions": [
@@ -259,7 +259,7 @@
       "request_id": 31,
       "date": "2026-12-03",
       "theme": "other",
-      "page": "",
+      "page": "/qa/is-life-a-punishment-for-original-sin/",
       "reverted": false
     }
   ]
