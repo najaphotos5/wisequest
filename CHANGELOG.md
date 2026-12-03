@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.17 — 2026-12-03 (patch)
+
+- Removed stray leftover line and divider at the bottom of the original-sin Q&A page
+
 ## v01.26.16 — 2026-12-03 (patch)
 
 - Removed a leftover line at the start of the original-sin Q&A answer
