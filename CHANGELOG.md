@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.18 — 2026-12-03 (patch)
+
+- Removed the credits line at the bottom of the original-sin Q&A page
+
 ## v01.26.17 — 2026-12-03 (patch)
 
 - Removed stray leftover line and divider at the bottom of the original-sin Q&A page
