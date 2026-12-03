@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.16 — 2026-12-03 (patch)
+
+- Removed a leftover line at the start of the original-sin Q&A answer
+
 ## v01.26.15 — 2026-12-03 (patch)
 
 - Fixed four spelling mistakes (Quran, Muhammad, AI insights and Stories pages)
