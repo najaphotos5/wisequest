@@ -1,8 +1,8 @@
 {
-  "offset": 109084538,
+  "offset": 109084539,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 29,
+  "next_id": 30,
   "requests": [
     {
       "id": 1,
@@ -532,6 +532,34 @@
           "version": "v01.26.14"
         }
       ]
+    },
+    {
+      "id": 29,
+      "message_id": 181,
+      "status": "queued",
+      "bot_message_ids": [
+        182
+      ],
+      "branch": "claude/todo-29-1",
+      "pr": 29,
+      "summary": "Weekly check spelling fixes: 4 of 5 published (v01.26.15), Q&A leftover line queued",
+      "from_suggestion": 181,
+      "theme": "content",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Fix four spelling mistakes (Quran, Muhammad, AI insights, Stories)",
+          "status": "done",
+          "pr": 29,
+          "merge_sha": "03fc226539bd2b313218916589072198f7459219",
+          "version": "v01.26.15"
+        },
+        {
+          "n": 2,
+          "title": "Remove leftover first line on the original-sin Q&A page",
+          "status": "queued"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -783,12 +811,20 @@
       "request_id": 28,
       "sent_at": 1796232124,
       "closed": false
+    },
+    {
+      "key": "d29.1",
+      "kind": "done",
+      "message_id": 182,
+      "request_id": 29,
+      "sent_at": 1796317609,
+      "closed": false
     }
   ],
-  "queue": [],
+  "queue": [
+    "29.2"
+  ],
   "recent_phrases": [
-    "\u0646\u0633\u0623\u0644 \u0627\u0644\u0644\u0647 \u0623\u0646 \u064a\u064a\u0633\u0631 \u0627\u0644\u0623\u0645\u0631",
-    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
     "\u0623\u0628\u0634\u0631\u060c \u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647 \u0648\u0644\u0644\u0647 \u0627\u0644\u0641\u0636\u0644",
     "\u062c\u0632\u0627\u0643 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627",
     "\u062c\u0639\u0644\u0647 \u0627\u0644\u0644\u0647 \u0641\u064a \u0645\u064a\u0632\u0627\u0646 \u062d\u0633\u0646\u0627\u062a\u0643\u0645",
@@ -806,7 +842,9 @@
     "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643",
     "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647",
     "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627",
-    "\u062c\u0639\u0644\u0647 \u0627\u0644\u0644\u0647 \u0641\u064a \u0645\u064a\u0632\u0627\u0646 \u062d\u0633\u0646\u0627\u062a\u0643\u0645"
+    "\u062c\u0639\u0644\u0647 \u0627\u0644\u0644\u0647 \u0641\u064a \u0645\u064a\u0632\u0627\u0646 \u062d\u0633\u0646\u0627\u062a\u0643\u0645",
+    "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647",
+    "\u0646\u0641\u0639 \u0627\u0644\u0644\u0647 \u0628\u0643\u0645 \u0627\u0644\u0625\u0633\u0644\u0627\u0645 \u0648\u0627\u0644\u0645\u0633\u0644\u0645\u064a\u0646"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -823,11 +861,8 @@
     "date": "2026-12-03",
     "human_events": 0
   },
-  "lock": {
-    "started_at": 1796317336,
-    "run": "2026-12-03T17:02Z"
-  },
-  "last_run_at": 1796313755,
+  "lock": null,
+  "last_run_at": 1796317609,
   "health": {
     "failures": 0
   },
