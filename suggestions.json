@@ -104,5 +104,14 @@
   "message_id": 177,
   "sent_at": "2026-12-02T16:12:17+00:00",
   "todo": "On https://wisequest.org/get-involved/dawah-toolkit/ (content/pages/get-involved/dawah-toolkit.mdx): add a short introduction at the top, e.g. \"This toolkit gathers handbooks, Free Quran signs and welcome notes for volunteers who share the message of Islam. Each item below opens or downloads on its own.\" Rename unclear download titles (keep the files and links unchanged): \"2025 06 wp 1749543139159\" -> \"Detailed Dawah Guide (PDF)\", \"Copy of Free Quran sign WhyIslam\" -> \"Free Quran Sign: Why Islam (PDF)\", \"Free Quran sign Creator msg 2\" -> \"Free Quran Sign: Creator Message (PDF)\", and similar readable titles for the other downloads, based on what each file is. Add a one-line description under each download saying what it is. Change the ### headings to ## so the page has proper section headings. Do not alter any quoted Quran or hadith text."
+ },
+ {
+  "date": "2026-12-03",
+  "theme": "content",
+  "page": "/learn/quran/",
+  "title": "Weekly site check: spelling fixes",
+  "message_id": 181,
+  "sent_at": "2026-12-03T16:12:20Z",
+  "todo": "Fix these spelling mistakes (do not touch any Quran or hadith text): (1) On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx line 54) change 'gramatic styles' to 'grammatical styles'. (2) On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx line 62) in the YouTube title attribute change 'Ortodox' to 'Orthodox'. (3) On https://wisequest.org/learn/ai-insights/ (content/pages/learn/ai-insights.mdx line 16) in the YouTube title change 'Devine design' to 'Divine design'. (4) On https://wisequest.org/stories/ (content/pages/stories.mdx line 28) in the YouTube title change 'Saudia Arabia' to 'Saudi Arabia'. (5) On https://wisequest.org/qa/is-life-a-punishment-for-original-sin/ (content/qa/is-life-a-punishment-for-original-sin.mdx) remove the leftover first line 'for the sin of our father?' under the front matter."
  }
 ]
