@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.15 — 2026-12-03 (patch)
+
+- Fixed four spelling mistakes (Quran, Muhammad, AI insights and Stories pages)
+
 ## v01.26.14 — 2026-12-02 (patch)
 
 - Dawah Toolkit: introduction, clearer download titles and descriptions, proper section headings
