@@ -118,7 +118,7 @@ It has been a quiet day. Is there anything I can help with? You can send /todo w
 دمتم في حفظ الله
 ```
 
-**Arabic lines** (plural; rotate, never one that is in `recent_phrases` or was used in the last 5 check-ins):
+**Arabic lines** (plural; rotate, never one that is in `recent_phrases` or was used in the last 5 check-ins; new lines in the same spirit are welcome, as often as `ARABIC_VARIETY` in telegram-voice allows):
 - شبيك لبيك، كلود بين إيديكم 🧞
 - وينكم يا جماعة؟ اشتقنالكم 😄
 - الهدوء هاد بخوّف 😅

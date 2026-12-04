@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.25 — 2026-12-04 (patch)
+
+- Telegram bot: new ARABIC_VARIETY setting (0–5, now 3) lets the bot write fresh Arabic greetings, closings and duʿāʾ instead of repeating the bank
+
 ## v01.26.24 — 2026-12-04 (patch)
 
 - Telegram bot: humour level 3 is the approved mix per message type; levels 0–5 scale every type proportionally
