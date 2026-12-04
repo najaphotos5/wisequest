@@ -1,8 +1,8 @@
 {
-  "offset": 109084546,
+  "offset": 109084548,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 35,
+  "next_id": 37,
   "requests": [
     {
       "id": 1,
@@ -672,6 +672,45 @@
         }
       ],
       "merge_sha": "b57707596944085f8e7f1a2430850462cfaad4f3"
+    },
+    {
+      "id": 35,
+      "message_id": 210,
+      "status": "done",
+      "bot_message_ids": [
+        212,
+        214
+      ],
+      "branch": "claude/todo-35-1",
+      "pr": 35,
+      "merge_sha": "262f4f63166ee5c905e9ab1bf3ee83d40d16d02a",
+      "summary": "Jesus page: new titles for the two Instagram videos (v01.28.01)",
+      "theme": "clarity"
+    },
+    {
+      "id": 36,
+      "message_id": 211,
+      "status": "queued",
+      "bot_message_ids": [
+        213
+      ],
+      "branch": null,
+      "pr": null,
+      "summary": "Add Instagram reel DfNm8irTxBT to Quran and History pages",
+      "theme": "content",
+      "todo": "Add the Instagram reel with id DfNm8irTxBT (<InstagramReel id=\"DfNm8irTxBT\" title=\"...\" />) to content/pages/learn/quran.mdx (task 1) and content/pages/learn/history.mdx (task 2), near the existing videos.",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Add the Instagram video to the Quran page",
+          "status": "queued"
+        },
+        {
+          "n": 2,
+          "title": "Add the Instagram video to the History page",
+          "status": "queued"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -979,9 +1018,20 @@
       "request_id": 34,
       "sent_at": 1796422095,
       "closed": false
+    },
+    {
+      "key": "d35.1",
+      "kind": "done",
+      "message_id": 212,
+      "request_id": 35,
+      "sent_at": 1796425681,
+      "closed": false
     }
   ],
-  "queue": [],
+  "queue": [
+    "36.1",
+    "36.2"
+  ],
   "recent_phrases": [
     "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d",
     "\u062f\u0645\u062a\u0645 \u0641\u064a \u062d\u0641\u0638 \u0627\u0644\u0644\u0647",
@@ -1027,11 +1077,8 @@
     "date": "2026-12-04",
     "human_events": 3
   },
-  "lock": {
-    "started_at": 1796425300,
-    "run": "2026-12-04T23:01Z"
-  },
-  "last_run_at": 1796422095,
+  "lock": null,
+  "last_run_at": 1796425681,
   "health": {
     "failures": 0
   },

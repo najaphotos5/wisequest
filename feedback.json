@@ -291,6 +291,20 @@
       "theme": "content",
       "page": "/learn/jesus/",
       "reverted": false
+    },
+    {
+      "request_id": 35,
+      "date": "2026-12-04",
+      "theme": "clarity",
+      "page": "/learn/jesus",
+      "reverted": false
+    },
+    {
+      "request_id": 36,
+      "date": "2026-12-04",
+      "theme": "content",
+      "page": "/learn/quran",
+      "reverted": false
     }
   ]
 }
