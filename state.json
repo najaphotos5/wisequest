@@ -937,14 +937,11 @@
     }
   ],
   "activity": {
-    "date": "2026-12-03",
-    "human_events": 4
+    "date": "2026-12-04",
+    "human_events": 0
   },
-  "lock": {
-    "started_at": 1796407303,
-    "run": "2026-12-04T18:01Z"
-  },
-  "last_run_at": 1796403719,
+  "lock": null,
+  "last_run_at": 1796407313,
   "health": {
     "failures": 0
   },
