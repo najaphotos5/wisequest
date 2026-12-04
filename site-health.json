@@ -1,0 +1,24 @@
+{
+  "checked_at": 1796348932,
+  "checked_at_iso": "2026-12-04T01:48:52.685Z",
+  "commit": "a36b8d42ec72ea5b9eefe19fc98751d1d32bed2e",
+  "run_url": "https://github.com/najaphotos5/wisequest/actions/runs/47246398536",
+  "videos": {
+    "checked": 113,
+    "unknown": 0,
+    "dead": []
+  },
+  "external": {
+    "checked": 104,
+    "unknown": 13,
+    "dead": [
+      {
+        "page": "/learn/quran/",
+        "file": "content/pages/learn/quran.mdx",
+        "line": 106,
+        "url": "https://thedeenshow.com/product/free-quran-english-translation/",
+        "status": 404
+      }
+    ]
+  }
+}
