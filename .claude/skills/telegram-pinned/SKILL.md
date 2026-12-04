@@ -50,7 +50,7 @@ Example: /todo Add a page about Ramadan with fasting times for Sacramento
 You may ask for several things in one message; the bot divides them into tasks. If you write a request without /todo, the bot will ask whether to add it to the queue (👍 = yes).
 
 2️⃣ Daily ideas and the weekly report
-Every morning (8 AM Pacific) the bot suggests one improvement. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays it posts a weekly report with one suggested action.
+Every morning at 6 AM Pacific the bot suggests one improvement. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it, with one suggested action.
 👍 or reply "approve" = please do it
 👎 or reply "no" = skip it
 To adjust an idea, reply with the change.

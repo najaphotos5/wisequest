@@ -28,8 +28,8 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 **Automations** (Claude cloud routines; their prompts defer to the skills above):
 - hourly Telegram assistant (every hour, around the clock): requests, queue, publishing, reminders, quiet-day check-in
 - health check: every 3 hours, alerts the owners if the hourly assistant stops
-- daily suggestion: 8 AM Pacific (Thursdays: site-health sweep)
-- weekly report: Fridays
+- daily suggestion: 6 AM Pacific, Saturday–Thursday (Thursdays: site-health sweep)
+- weekly report: Fridays at 6 AM Pacific (replaces the daily suggestion)
 
 Their state is on the `claude/telegram-state` branch. Never merge it into `main`.
 

@@ -1,13 +1,13 @@
 ---
 name: weekly-report
-description: Build and post the weekly wisequest.org report in the WiseQuest Telegram group. It covers visitors and engagement vs last week (Google Analytics), progress and regressions per page, quality-score changes, what was published, and ONE action. Used by the "WiseQuest weekly report" cloud routine every Friday (9 AM Pacific). Edit the Lessons section to steer it.
+description: Build and post the weekly wisequest.org report in the WiseQuest Telegram group. It covers visitors and engagement vs last week (Google Analytics), progress and regressions per page, quality-score changes, what was published, and ONE action. Used by the "WiseQuest weekly report" cloud routine every Friday (6 AM Pacific; there is no daily idea on Fridays). Edit the Lessons section to steer it.
 ---
 
 # Weekly report: simple, actionable, progress vs regression
 
 Every Friday, post **one** short report about the previous 7 days (last Friday – Thursday) in the WiseQuest Telegram group (chat_id `-1004488348585`). A busy volunteer should understand it in 30 seconds and know the one thing to do next.
 
-**Time guard (daylight saving):** this routine is scheduled at two UTC times on Fridays. First check the time: if it is not between 9:00 and 9:59 AM in America/Los_Angeles, stop immediately and do nothing (see `bot-operations` section 5). Also stop if `reports.json` already has an entry for this week.
+**Time guard (daylight saving):** this routine is scheduled at two UTC times on Fridays. First check the time: if it is not between 6:00 and 6:59 AM in America/Los_Angeles, stop immediately and do nothing (see `bot-operations` section 5). Also stop if `reports.json` already has an entry for this week.
 
 **You only report. Never edit the website in this run**, except the monthly Lessons update below.
 

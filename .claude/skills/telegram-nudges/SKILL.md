@@ -37,7 +37,7 @@ While paused, send **no reminders and no check-ins**.
 **Add an entry** whenever a bot message is waiting for people's answer:
 - **A needs-info question you send:** key `"r<id>"`, using the newest question message. `sent_at` is the sendMessage response's `date`. If the request already has an entry, update `message_id`/`sent_at`, reset `reminders` to 0 and clear `reminded_at`.
 - **An idea message** in `suggestions.json` or `reports.json` (with an action) that has no entry yet:
-  - `sent_at` is its `sent_at` if stored, otherwise 16:00 UTC on its date.
+  - `sent_at` is its `sent_at` if stored, otherwise 14:00 UTC on its date.
   - Ideas that share a `request_id` share the key `"r<request_id>"`, using the newest of those messages.
   - Skip ideas older than 3 days.
 

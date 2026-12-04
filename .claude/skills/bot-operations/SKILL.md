@@ -75,9 +75,10 @@ A small separate routine, "WiseQuest health check", runs every 3 hours. It **nev
 ## 5. Daylight-saving-proof schedules
 
 Cron times are in UTC, and Pacific time shifts on the second Sunday of March and the first Sunday of November.
-- **Daily idea (8 AM Pacific) and weekly report (Friday 9 AM Pacific):** each routine is scheduled at **both** possible UTC hours, and its skill starts with a guard: "If the current hour in America/Los_Angeles is not <the target hour>, stop immediately without doing anything."
-  - daily: crons at 15:00 and 16:00 UTC
-  - weekly: Fridays at 16:00 and 17:00 UTC
+- **Daily idea (6 AM Pacific, every day except Friday) and weekly report (Friday 6 AM Pacific):** each routine is scheduled at **both** possible UTC hours, and its skill starts with a guard: "If the current hour in America/Los_Angeles is not <the target hour>, stop immediately without doing anything."
+  - daily: crons at 13:00 and 14:00 UTC, Saturday–Thursday (`0 13,14 * * 0-4,6`); its skill also stops on Fridays
+  - weekly: Fridays at 13:00 and 14:00 UTC (`0 13,14 * * 5`)
+  - 6 AM Pacific is 14:00 UTC in winter (PST) and 13:00 UTC in summer (PDT).
 - **The hourly assistant** runs every hour, so it needs no change. Its time-of-day rules (reminders, the check-in) always use America/Los_Angeles time.
 
 ## 6. Pause

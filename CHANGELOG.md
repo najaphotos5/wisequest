@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.19 — 2026-12-04 (patch)
+
+- Telegram bot: daily idea at 6 AM Pacific (none on Fridays); weekly report moved to Friday 6 AM
+
 ## v01.26.18 — 2026-12-03 (patch)
 
 - Removed the credits line at the bottom of the original-sin Q&A page
