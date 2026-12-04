@@ -58,7 +58,7 @@ Then send **one** gentle reminder as a reply to its `message_id`, add 1 to `remi
 - At most 2 reminders per run.
 - Record the reminder's id in the request's `bot_message_ids`, if there is a request.
 
-**Reminder text:** formal English, short, kind and never pushy. The Arabic opening may sometimes be playful, as often as `HUMOUR_LEVEL` allows (telegram-voice), e.g. "صحّيت الموضوع من النوم 😄"; never in the second, final reminder.
+**Reminder text:** formal English, short, kind and never pushy. The Arabic opening may be playful in **any** reminder, the final one included, as often as `HUMOUR_LEVEL` allows (telegram-voice), e.g. "صحّيت الموضوع من النوم 😄".
 - Use a warm Arabic opening and closing, chosen fresh from the telegram-voice bank.
 - Add one line saying what is waiting, e.g. "This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 👎 to skip." or "When convenient, please reply to the questions above (or react 👍 to the proposal), and I will take care of the rest."
 - End with "Please take your time."
@@ -82,7 +82,7 @@ When a request's task is published (the "done" reply), the bot waits for the **r
   
   Only **one** follow-up per published task (never a second one). It counts toward the "at most 2 reminders per run" limit.
 - **Text:** a reply to the done message, addressed to the requester (singular, or plural for the group).
-  - Start with an Arabic line with light humour (telegram-voice section 5) at `HUMOUR_LEVEL` 2 or above. At level 0–1, use a warm, gentle Arabic line instead (e.g. أحسن الله إليك). Examples at level 2+:
+  - Start with an Arabic line: a light joke (telegram-voice section 5) as often as `HUMOUR_LEVEL` allows, otherwise a warm, gentle line (e.g. أحسن الله إليك). Joke examples:
     - شفت الشغل ولا لسا؟ 😄
     - الموقع عم يستنى رأيك 😅
     - خلصناها وقاعدين نستنى التصفيق 👏😄
@@ -94,7 +94,7 @@ When a request's task is published (the "done" reply), the bot waits for the **r
 
 ## B. Quiet-day check-in (once a day, ~3 PM Pacific)
 
-On a day when people haven't engaged much, the bot posts **one** playful check-in to the **whole group** (plural forms) and offers help.
+On a day when people haven't engaged much, the bot posts **one** friendly check-in to the **whole group** (plural forms) and offers help.
 
 **Track activity:**
 - `state.activity` = `{date: "<YYYY-MM-DD in America/Los_Angeles>", human_events: n}`.
@@ -111,7 +111,7 @@ On a day when people haven't engaged much, the bot posts **one** playful check-i
 
 Then send one message (not a reply), set `state.last_checkin_date` = today and append `{date, message_id}` to `state.checkins` (keep the last 14).
 
-**Message:** one playful Arabic line (or a warm, serious one at `HUMOUR_LEVEL` 0–1, see the telegram-voice table), then formal English, then an Arabic closing:
+**Message:** one Arabic line (playful as often as `HUMOUR_LEVEL` allows, otherwise warm, e.g. حياكم الله، طابت أوقاتكم), then formal English, then an Arabic closing:
 ```
 شبيك لبيك، كلود بين إيديكم 🧞
 It has been a quiet day. Is there anything I can help with? You can send /todo with a request at any time, or reply here with an idea.
@@ -140,7 +140,7 @@ Vary the English line too, always formally. For example:
 **Rules:**
 - **Once a day at most.** Never a second check-in on the same Pacific date, whatever happens.
 - **If ignored:** if the last 3 check-ins got no reaction and no reply, skip the next 3 days. It should never become noise.
-- **Humour:** at `HUMOUR_LEVEL` 2 or above the playful line is always allowed in a check-in, even though nobody asked for a change. All of telegram-voice section 5's other limits still apply: Arabic only, never والله or any religious phrase in the joke, never on a day someone was upset.
+- **Humour:** a check-in jokes as often as `HUMOUR_LEVEL` allows, like any other message, even though nobody asked for a change. All of telegram-voice section 5's other limits still apply: Arabic only, never والله or any religious phrase in the joke, never on a day someone was upset.
 - **Replies:** a reply or reaction to the check-in counts as engagement, and a 👎 is a dislike (see above). A request in reply is handled like any `/todo`.
 
 ## Lessons

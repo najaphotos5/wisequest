@@ -73,7 +73,7 @@ The Arabic greeting and closing lines in the templates here are only examples: p
 
 Rules for the text:
 - Summarise **everything** in the PDF: visitors, improvements, quality ratings, top pages, pages needing attention, sources, and the action. Keep each point to one line; the PDF has the details. Take the numbers from the `report:pdf` JSON output.
-- Follow `.claude/skills/telegram-voice/SKILL.md` for greetings and phrases: e.g. ما شاء الله / الحمد لله for progress, لا بأس for regressions. All English in the report is formal. An Arabic joke is welcome when it fits and `HUMOUR_LEVEL` allows it (telegram-voice section 5), e.g. on a record week.
+- Follow `.claude/skills/telegram-voice/SKILL.md` for greetings and phrases: e.g. ما شاء الله / الحمد لله for progress, لا بأس for regressions. All English in the report is formal. Include an Arabic joke as often as `HUMOUR_LEVEL` allows, like any other bot message (telegram-voice).
 - Use plain words: "visitors", "time spent reading". Not "sessions", "engagement rate".
 - Round numbers. Show ▲ for better and ▼ for worse.
 - For the first report, or when there's no baseline, say "first week, no comparison yet" instead of inventing changes.

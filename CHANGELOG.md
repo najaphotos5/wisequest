@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.23 — 2026-12-04 (patch)
+
+- Telegram bot: humour level applies equally to every message, including all reminders, check-ins, the daily idea and the weekly report
+
 ## v01.26.22 — 2026-12-04 (patch)
 
 - Telegram bot: fixed wording of the humour rule in the daily idea and weekly report
