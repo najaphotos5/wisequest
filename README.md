@@ -90,6 +90,7 @@ GitHub Actions:
 - **Deploy to GitHub Pages** builds and publishes every push to `main`.
 - **Tag release** tags each version.
 - **Version check** blocks pull requests that don't bump the version or don't build.
+- **Site health** checks every Thursday (about 2 AM Pacific) for embedded videos that no longer exist and links to other websites that are gone, and saves the results to `site-health.json` on `claude/telegram-state` for the bot's Thursday site check and `/check`. Run it any time from the Actions tab ("Run workflow").
 
 ## Where things live
 

@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.20 — 2026-12-04 (patch)
+
+- Site health: weekly GitHub check for dead videos and outside links, used by Thursday's site check and /check
+
 ## v01.26.19 — 2026-12-04 (patch)
 
 - Telegram bot: daily idea at 6 AM Pacific (none on Fridays); weekly report moved to Friday 6 AM

@@ -1,0 +1,77 @@
+# Weekly check for embedded videos that no longer exist and links to other websites that are gone.
+# These checks need the open internet, which the bot's cloud sandbox doesn't have, so they run here.
+# Results go to site-health.json on the claude/telegram-state branch, where Thursday's 6 AM site
+# check (daily-suggestion skill, section 1b) and /check (telegram-commands) read them.
+name: Site health
+
+on:
+  schedule:
+    - cron: "0 10 * * 4" # Thursdays 10:00 UTC = 2 AM Pacific (3 AM in summer), before the 6 AM post
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-health
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Check videos and outside links
+        run: |
+          npm run -s check-videos -- --json > videos.json || echo '{"error":"the video check failed to run"}' > videos.json
+          npm run -s check-external -- --json > external.json || echo '{"error":"the outside-link check failed to run"}' > external.json
+          node -e '
+            const fs = require("fs");
+            const read = (f) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return { error: `${f} was not valid JSON` }; } };
+            const now = new Date();
+            const out = {
+              checked_at: Math.floor(now.getTime() / 1000),
+              checked_at_iso: now.toISOString(),
+              commit: process.env.GITHUB_SHA,
+              run_url: `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}`,
+              videos: read("videos.json"),
+              external: read("external.json"),
+            };
+            fs.writeFileSync("site-health.json", JSON.stringify(out, null, 2) + "\n");
+            const n = (r) => (r.error ? r.error : `${r.dead.length} dead, ${r.unknown} unknown of ${r.checked}`);
+            console.log(`Videos: ${n(out.videos)}\nOutside links: ${n(out.external)}`);
+            const lines = ["## Site health", "", `- Videos: ${n(out.videos)}`, `- Outside links: ${n(out.external)}`, ""];
+            for (const d of out.videos.dead ?? []) lines.push(`- ✖ ${d.page} ${d.kind} ${d.id}: ${d.reason} (${d.file}:${d.line})`);
+            for (const d of out.external.dead ?? []) lines.push(`- ✖ ${d.page} ${d.url}: ${d.status} (${d.file}:${d.line})`);
+            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
+          '
+
+      - name: Save results to the claude/telegram-state branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin claude/telegram-state
+          git worktree add ../state origin/claude/telegram-state
+          cd ../state
+          git switch -c state-update
+          for attempt in 1 2 3 4 5; do
+            cp "$GITHUB_WORKSPACE/site-health.json" site-health.json
+            git add site-health.json
+            git commit -q -m "state: site health $(date -u +%Y-%m-%dT%H:%MZ)" || { echo "No change"; exit 0; }
+            if git push origin HEAD:claude/telegram-state; then echo "Saved"; exit 0; fi
+            echo "Push rejected (the bot saved state at the same time); retrying"
+            sleep $((attempt * 5))
+            git fetch origin claude/telegram-state
+            git reset -q --hard origin/claude/telegram-state
+          done
+          echo "Could not save site-health.json after 5 attempts" >&2
+          exit 1
