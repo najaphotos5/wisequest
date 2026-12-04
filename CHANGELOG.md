@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.27.00 — 2026-12-04 (minor)
+
+- Jesus page: Instagram video player and first reel (request #33)
+
 ## v01.26.25 — 2026-12-04 (patch)
 
 - Telegram bot: new ARABIC_VARIETY setting (0–5, now 3) lets the bot write fresh Arabic greetings, closings and duʿāʾ instead of repeating the bank

@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ComponentProps, ReactNode } from "react";
 import credits from "@/data/image-credits.json";
 import { YouTube } from "./YouTube";
+import { InstagramReel } from "./InstagramReel";
 import { asset } from "@/lib/asset";
 
 function VideoEmbed({ src, title = "Embedded video" }: { src: string; title?: string }) {
@@ -168,4 +169,4 @@ function PhotoCredits() {
   );
 }
 
-export const mdxComponents = { PhotoCredits, Figure, YouTube, VideoEmbed, VideoGrid, Download, Verse, Callout, Steps, Step, ButtonLink, CompareChart, CompareTopic, CompareView, a: A, img: Img };
+export const mdxComponents = { PhotoCredits, Figure, YouTube, InstagramReel, VideoEmbed, VideoGrid, Download, Verse, Callout, Steps, Step, ButtonLink, CompareChart, CompareTopic, CompareView, a: A, img: Img };
