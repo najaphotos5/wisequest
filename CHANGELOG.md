@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.28.01 — 2026-12-04 (patch)
+
+- Jesus page: new titles for the two Instagram videos (request #35)
+
 ## v01.28.00 — 2026-12-04 (minor)
 
 - Jesus page: second Instagram reel (request #34)
