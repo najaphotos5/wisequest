@@ -58,7 +58,7 @@ The hourly run keeps `state.health = {failures, last_error_kind, alerted_at}`.
 
 When a run can't finish because of usage or rate limits, there is usually nothing it can post at that moment.
 - Before stopping, if possible, record `last_error_kind: "quota"` and `quota_hit_at` in state, and release the lock.
-- **The next run that works** should mention the delay in its first message to the group, or in its first reply to whoever was waiting, with Arabic humour from the telegram-voice "Out of quota" row, e.g. "كلود خلّص بطاريته اليوم 🪫😅". Then explain in formal English: "Some requests were delayed because the assistant reached its usage limit. Everything is back to normal, and I am working through the queue now."
+- **The next run that works** should mention the delay in its first message to the group, or in its first reply to whoever was waiting, with Arabic humour from the telegram-voice "Out of quota" row (if `HUMOUR_LEVEL` is 1 or more; at 0, an apology phrase such as نعتذر منكم), e.g. "كلود خلّص بطاريته اليوم 🪫😅". Then explain in formal English: "Some requests were delayed because the assistant reached its usage limit. Everything is back to normal, and I am working through the queue now."
 - Do this once per incident, then clear `quota_hit_at`.
 - The same applies when a run notices it is starting much later than expected (more than 2 hours since `last_run_at`).
 

@@ -46,7 +46,7 @@ These are heavier, so answer at most 3 of them per run. Reply "I will answer thi
 All of these are read-only. Use `npm run ga -- <report> <days> --json` and follow the `analytics` skill. Use plain numbers, round them, and say when a sample is small ("only a handful of visits": below ~30 views, never give percentages without saying so). Never mention or guess at individual people.
 - **Period argument:** where shown as `[days]`, accept 7, 28 or 90 (also "week", "month", "3 months"). Default is 7.
 - **Format:** an Arabic opening, then a compact list (• lines, no tables), then **one** short "What this means" line in formal English, and an Arabic closing.
-- **Humour:** on a record day or a big jump, a light Arabic line is welcome (telegram-voice section 5).
+- **Humour:** on a record day or a big jump, a light Arabic line is welcome, as `HUMOUR_LEVEL` allows (telegram-voice).
 - **If credentials are missing or Google fails:** say that statistics are unavailable right now.
 - **Limit:** at most 5 statistics commands per run. Answer extra ones in the next run, and say so.
 

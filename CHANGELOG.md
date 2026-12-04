@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.21 — 2026-12-04 (patch)
+
+- Telegram bot: one HUMOUR_LEVEL setting (0–5, now 4) controls how much Arabic humour the bot uses
+
 ## v01.26.20 — 2026-12-04 (patch)
 
 - Site health: weekly GitHub check for dead videos and outside links, used by Thursday's site check and /check
