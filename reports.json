@@ -29,5 +29,36 @@
     },
     "action": "Shorten long sentences on the Prophet Muhammad page",
     "action_todo": "Page /learn/muhammad/: split each sentence over 35 words into two or three (text score 3.8/10, visitors leave after 13s)."
+  },
+  {
+    "week_end": "2026-12-03",
+    "message_id": 198,
+    "pdf_sent": true,
+    "totals": {
+      "visitors": 65,
+      "pageViews": 129,
+      "engagedSecPerVisitor": 33
+    },
+    "pages": {
+      "/": {
+        "views": 48,
+        "engagedSec": 10
+      },
+      "/resources/free-quran/": {
+        "views": 23,
+        "engagedSec": 58
+      },
+      "/learn/muhammad/": {
+        "views": 12,
+        "engagedSec": 15
+      }
+    },
+    "quality": {
+      "averageText": 9,
+      "averagePage": 91.3,
+      "pages": {}
+    },
+    "action": "Shorten long sentences on the Home page",
+    "action_todo": "Page /: split each sentence over 35 words into two or three (visitors leave after about 10s, 15% engaged)."
   }
 ]
