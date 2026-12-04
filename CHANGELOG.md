@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.22 — 2026-12-04 (patch)
+
+- Telegram bot: fixed wording of the humour rule in the daily idea and weekly report
+
 ## v01.26.21 — 2026-12-04 (patch)
 
 - Telegram bot: one HUMOUR_LEVEL setting (0–5, now 4) controls how much Arabic humour the bot uses
