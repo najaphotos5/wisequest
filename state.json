@@ -1,8 +1,8 @@
 {
-  "offset": 109084544,
+  "offset": 109084546,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 33,
+  "next_id": 35,
   "requests": [
     {
       "id": 1,
@@ -623,6 +623,50 @@
       "theme": "clarity",
       "summary": "Home page long sentences: nothing to split (only Quran 2:136 exceeds 35 words); closed without change",
       "todo": "Page /: split each sentence over 35 words into two or three"
+    },
+    {
+      "id": 33,
+      "message_id": 201,
+      "status": "done",
+      "bot_message_ids": [
+        203,
+        204,
+        205
+      ],
+      "branch": "claude/todo-33-1",
+      "pr": 33,
+      "merge_sha": "10592dbf78d8a502f57b0a34e84186761626fbad",
+      "summary": "Jesus page: Instagram player + first reel (v01.27.00)",
+      "theme": "content",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Add Instagram player and first reel to the Jesus page",
+          "status": "done",
+          "pr": 33,
+          "merge_sha": "10592dbf78d8a502f57b0a34e84186761626fbad",
+          "version": "v01.27.00"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "message_id": 202,
+      "status": "queued",
+      "bot_message_ids": [
+        203
+      ],
+      "branch": null,
+      "pr": null,
+      "summary": "Jesus page: second Instagram reel",
+      "theme": "content",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Add second Instagram reel (Df0jeSXA0OY) to the Jesus page",
+          "status": "queued"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -914,9 +958,19 @@
       "request_id": 31,
       "sent_at": 1796332118,
       "closed": false
+    },
+    {
+      "key": "d33.1",
+      "kind": "done",
+      "message_id": 204,
+      "request_id": 33,
+      "sent_at": 1796418511,
+      "closed": false
     }
   ],
-  "queue": [],
+  "queue": [
+    "34.1"
+  ],
   "recent_phrases": [
     "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d",
     "\u062f\u0645\u062a\u0645 \u0641\u064a \u062d\u0641\u0638 \u0627\u0644\u0644\u0647",
@@ -940,7 +994,10 @@
     "\u062a\u0642\u0628\u0644 \u0627\u0644\u0644\u0647 \u0645\u0646\u0643\u0645 \u0635\u0627\u0644\u062d \u0627\u0644\u0623\u0639\u0645\u0627\u0644",
     "\u0634\u0643\u0631 \u0627\u0644\u0644\u0647 \u0633\u0639\u064a\u0643\u0645",
     "\u0646\u0639\u062a\u0630\u0631 \u0645\u0646\u0643\u0645",
-    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627 \u0639\u0644\u0649 \u0627\u0647\u062a\u0645\u0627\u0645\u0643\u0645"
+    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627 \u0639\u0644\u0649 \u0627\u0647\u062a\u0645\u0627\u0645\u0643\u0645",
+    "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
+    "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647",
+    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627\u064b \u0648\u0646\u0641\u0639 \u0628\u0643\u0645"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -955,13 +1012,10 @@
   ],
   "activity": {
     "date": "2026-12-04",
-    "human_events": 1
+    "human_events": 3
   },
-  "lock": {
-    "started_at": 1796418114,
-    "run": "2026-12-04T21:00Z"
-  },
-  "last_run_at": 1796414510,
+  "lock": null,
+  "last_run_at": 1796418511,
   "health": {
     "failures": 0
   },

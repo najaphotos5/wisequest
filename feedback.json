@@ -277,6 +277,20 @@
       "theme": "clarity",
       "page": "/",
       "reverted": false
+    },
+    {
+      "request_id": 33,
+      "date": "2026-12-04",
+      "theme": "content",
+      "page": "/learn/jesus/",
+      "reverted": false
+    },
+    {
+      "request_id": 34,
+      "date": "2026-12-04",
+      "theme": "content",
+      "page": "/learn/jesus/",
+      "reverted": false
     }
   ]
 }
