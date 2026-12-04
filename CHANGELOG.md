@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.26.24 — 2026-12-04 (patch)
+
+- Telegram bot: humour level 3 is the approved mix per message type; levels 0–5 scale every type proportionally
+
 ## v01.26.23 — 2026-12-04 (patch)
 
 - Telegram bot: humour level applies equally to every message, including all reminders, check-ins, the daily idea and the weekly report

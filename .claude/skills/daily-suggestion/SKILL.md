@@ -107,7 +107,7 @@ The Arabic greeting and closing lines in the templates here are only examples: p
 Never put a `/todo` line in the message. People accept with 👍 or a short reply; the full change description lives only in `suggestions.json` (`todo` field), where the hourly assistant reads it.
 
 Writing tips:
-- Follow `.claude/skills/telegram-voice/SKILL.md` for everything about wording: Arabic greetings and Islamic phrases (e.g. جمعة مباركة on Fridays), and **formal English** for all the information. Include an Arabic joke as often as `HUMOUR_LEVEL` allows, like any other bot message (telegram-voice).
+- Follow `.claude/skills/telegram-voice/SKILL.md` for everything about wording: Arabic greetings and Islamic phrases (e.g. جمعة مباركة on Fridays), and **formal English** for all the information. Include an Arabic joke only as often as the `HUMOUR_LEVEL` table in telegram-voice gives for the daily idea.
 - Write for a friendly volunteer, not a developer. No jargon (no "component", "MDX", "PR").
 - Be concrete. Instead of "improve readability", say: "Split the 3 longest sentences in 'Why is there suffering?'. For example: '…' → '…'".
 - Base before/after examples on real text from the page. Never alter a Quran or hadith quote in an example.

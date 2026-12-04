@@ -58,7 +58,7 @@ Then send **one** gentle reminder as a reply to its `message_id`, add 1 to `remi
 - At most 2 reminders per run.
 - Record the reminder's id in the request's `bot_message_ids`, if there is a request.
 
-**Reminder text:** formal English, short, kind and never pushy. The Arabic opening may be playful in **any** reminder, the final one included, as often as `HUMOUR_LEVEL` allows (telegram-voice), e.g. "صحّيت الموضوع من النوم 😄".
+**Reminder text:** formal English, short, kind and never pushy. The Arabic opening may be playful in **any** reminder, the final one included, as often as the `HUMOUR_LEVEL` table in telegram-voice gives for reminders, e.g. "صحّيت الموضوع من النوم 😄".
 - Use a warm Arabic opening and closing, chosen fresh from the telegram-voice bank.
 - Add one line saying what is waiting, e.g. "This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 👎 to skip." or "When convenient, please reply to the questions above (or react 👍 to the proposal), and I will take care of the rest."
 - End with "Please take your time."
@@ -82,7 +82,7 @@ When a request's task is published (the "done" reply), the bot waits for the **r
   
   Only **one** follow-up per published task (never a second one). It counts toward the "at most 2 reminders per run" limit.
 - **Text:** a reply to the done message, addressed to the requester (singular, or plural for the group).
-  - Start with an Arabic line: a light joke (telegram-voice section 5) as often as `HUMOUR_LEVEL` allows, otherwise a warm, gentle line (e.g. أحسن الله إليك). Joke examples:
+  - Start with an Arabic line: a light joke (telegram-voice section 5) as often as the `HUMOUR_LEVEL` table gives for the follow-up, otherwise a warm, gentle line (e.g. أحسن الله إليك). Joke examples:
     - شفت الشغل ولا لسا؟ 😄
     - الموقع عم يستنى رأيك 😅
     - خلصناها وقاعدين نستنى التصفيق 👏😄
@@ -140,7 +140,7 @@ Vary the English line too, always formally. For example:
 **Rules:**
 - **Once a day at most.** Never a second check-in on the same Pacific date, whatever happens.
 - **If ignored:** if the last 3 check-ins got no reaction and no reply, skip the next 3 days. It should never become noise.
-- **Humour:** a check-in jokes as often as `HUMOUR_LEVEL` allows, like any other message, even though nobody asked for a change. All of telegram-voice section 5's other limits still apply: Arabic only, never والله or any religious phrase in the joke, never on a day someone was upset.
+- **Humour:** a check-in jokes as often as the `HUMOUR_LEVEL` table gives for check-ins, even though nobody asked for a change. All of telegram-voice section 5's other limits still apply: Arabic only, never والله or any religious phrase in the joke, never on a day someone was upset.
 - **Replies:** a reply or reaction to the check-in counts as engagement, and a 👎 is a dislike (see above). A request in reply is handled like any `/todo`.
 
 ## Lessons
