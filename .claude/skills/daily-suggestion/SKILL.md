@@ -17,8 +17,9 @@ Each run posts **exactly one** improvement idea for https://wisequest.org in the
    - `suggestions.json`: past suggestions `[{date, theme, page, title, message_id, todo, adopted?, request_id?}]`
    - `feedback.json`: written by the hourly assistant: `{reactions: {<message_id>: {"👍": n, …}}, adoptions: [{suggestion_message_id, request_id, date}], requests: [{date, theme, page, reverted?}]}`
    - `preferences.json`: your own running weights per theme (see step 2)
+   - `backlog.json`: the prioritized improvement list from the weekly big-picture review (`.claude/skills/site-review/SKILL.md`, every Friday). **Your main source of ideas.** Ignore it if `generated_at` is more than 10 days old, and note that in your final summary.
 2. Build the site and its quality data: `npm ci && npm run build`. Then read `out/dev-data/scores.json` (per-page `textScore`, `pageScore`, `issues`, `fixes`) and `out/dev-data/history.json` (recent changes).
-3. Skim `docs/UX-IMPROVEMENTS.md` (older review), `app/page.tsx` (homepage, including the photo carousel: `image` + `slides`), `lib/visuals.ts` (page photos), `public/img/`, and `git log --oneline -30` (what changed recently).
+3. Skim `docs/UX-IMPROVEMENTS.md` (older review; the backlog already includes its open items), `app/page.tsx` (homepage, including the photo carousel: `image` + `slides`), `lib/visuals.ts` (page photos), `public/img/`, and `git log --oneline -30` (what changed recently).
 
 ## 1b. Weekly site-health sweep (Thursdays)
 
@@ -71,15 +72,25 @@ Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes:
 
 ## 3. Pick ONE idea
 
-1. Make a short candidate list (3–6) from the inputs (include visitor feedback: `npm run ga -- feedback 28 --json`; a page where 👎 outweighs 👍 is a strong candidate, and its top reason hints at the fix): lowest-scoring pages and their `issues`/`fixes`, homepage and carousel ideas, gaps from `docs/UX-IMPROVEMENTS.md`, and themes people request.
+1. **Start from the backlog:** the open items (`status` open or suggested more than 7 days ago, not past `snooze_until`) in priority order, P1 first. For an item with `steps`, the candidate is its next step (`steps[next_step]`). Then add other candidates only if the backlog is missing, stale or has nothing suitable left. Never repeat an item suggested in the last 7 days.
+   Other candidates (3–6 in all) come from the inputs (include visitor feedback: `npm run ga -- feedback 28 --json`; a page where 👎 outweighs 👍 is a strong candidate, and its top reason hints at the fix): lowest-scoring pages and their `issues`/`fixes`, homepage and carousel ideas, gaps from `docs/UX-IMPROVEMENTS.md`, and themes people request.
 2. Drop candidates that:
    - repeat a **page** or **theme** suggested in the last 7 days
    - are already done (check git log and history) or already requested
    - need new Quran or hadith wording (never suggest inventing religious text)
    - are political or controversial
    - touch site settings, scripts or deployment
-3. Usually pick the best candidate in the highest-weighted theme, i.e. best impact for little effort. About **1 day in 5**, pick from a lower-weighted, less-used theme instead ("exploring"), so the ideas stay varied.
+3. Usually pick the highest-priority backlog candidate; when two are close, prefer the higher-weighted theme. Without a backlog, pick the best candidate in the highest-weighted theme, i.e. best impact for little effort. About **1 day in 5**, pick from a lower-weighted, less-used theme instead ("exploring"), so the ideas stay varied.
 4. It must be doable as **one** request, and finishable in one focused change.
+
+**Kinds of ideas.** Not only wording fixes. Use the whole range, as the backlog suggests:
+- **Add a photo** to a page that looks dull or is all text: say which kind of photo and where it goes.
+- **Replace a photo** that doesn't fit the topic or looks poor: say which photo, why, and what kind should replace it.
+- **Split a long page** into separate pages: the new page titles, what goes on each, and the hub page. Offer one step per day.
+- **A new page** for a missing topic: the title, a 4–6 point outline and where it is linked from. Never draft Quran or hadith wording; say an owner will choose them with sources.
+- **A UX or UI change:** the homepage, menu, phone layout, next-step links, buttons. Describe it as before → after.
+- **Clearer wording, accessibility, trust, and growth** ideas, as before.
+- A large backlog item is offered **one step at a time**, saying which step it is (e.g. "Step 1 of 3: …").
 
 ## 4. Write the message (plain text, ~120–180 words, no markdown tables)
 
@@ -118,7 +129,7 @@ Writing tips:
 ## 5. Post and log
 
 1. Send it: `sendMessage` to chat `-1004488348585` with `link_preview_options={"is_disabled": true}`. Send exactly **one** message per run. No pinning, no extra messages.
-2. Append `{date, theme, page, title, message_id, sent_at, todo}` to `suggestions.json` (`sent_at` = the `date` field of the sendMessage response, so the hourly assistant can send one gentle reminder if nobody answers within 3 hours) (`todo` = the full change description, starting with the page link, without names). The hourly assistant uses it when someone reacts 👍 or replies to approve, and write `preferences.json`. Commit both to `claude/telegram-state` (use a separate worktree) and push. Don't touch the other files there; `state.json` and `feedback.json` belong to the hourly assistant.
+2. Append `{date, theme, page, title, message_id, sent_at, todo, backlog_id?}` to `suggestions.json` (`backlog_id` = the backlog item's id, when the idea came from the backlog) (`sent_at` = the `date` field of the sendMessage response, so the hourly assistant can send one gentle reminder if nobody answers within 3 hours) (`todo` = the full change description, starting with the page link, without names). The hourly assistant uses it when someone reacts 👍 or replies to approve, and write `preferences.json`. If the idea came from the backlog, also update that item in `backlog.json`: `status: "suggested"`, `last_suggested: <date>`. Commit these files to `claude/telegram-state` (use a separate worktree) and push. Don't touch the other files there; `state.json` and `feedback.json` belong to the hourly assistant.
 3. **Mondays only:** add 2–3 short plain-English lessons to the **Lessons** section below, based on the last 2–4 weeks of feedback, e.g. "Photo ideas get adopted most". Then publish via the normal flow: `npm run release -- patch "Daily suggestion: weekly lessons"`. Don't change any other file in that release.
 
 ## Rules

@@ -50,7 +50,7 @@ Example: /todo Add a page about Ramadan with fasting times for Sacramento
 You may ask for several things in one message; the bot divides them into tasks. If you write a request without /todo, the bot will ask whether to add it to the queue (👍 = yes).
 
 2️⃣ Daily ideas and the weekly report
-Every morning at 6 AM Pacific the bot suggests one improvement. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it, with one suggested action.
+Every morning at 6 AM Pacific the bot suggests one improvement from its weekly plan. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it, with one suggested action.
 👍 or reply "approve" = please do it
 👎 or reply "no" = skip it
 To adjust an idea, reply with the change.
@@ -70,9 +70,10 @@ Reply "move 3 to 1" = change the order (your own tasks; owners can move any task
 /undo = undo the last published change
 /revert 7 = undo request 7 · /revert 7.2 = undo only task 2 of request 7
 /idea = suggest an improvement now
-/report = a weekly summary of website statistics
+/report = website statistics
 /page jesus = statistics and ideas for one page
-/check = check the site for broken links, missing videos and heavy pages
+/plan = the improvement plan
+/check = check for broken links, missing videos and heavy pages
 /mute = no reminders about your requests until tomorrow morning
 /help = a short version of this message
 Owners only: /pause and /resume publishing · /priority 12 = move request 12 to the front
@@ -98,7 +99,7 @@ The bot checks the group every hour, day and night, and answers commands at the 
 If a question or idea receives no answer, the bot sends a gentle reminder after 3 hours, at most two per message, between 8 AM and 9 PM Pacific. After publishing your change, if you have not responded within 3 hours, the bot sends one friendly note asking you to have a look. On quiet days, the bot may post one friendly check-in in the afternoon. A 👎 on any bot message, or a reply of "stop", pauses reminders and check-ins for 7 days.
 
 7️⃣ If something goes wrong
-The owners are alerted automatically if the bot stops working. If you sent a request and received no reply within two hours, please send it again.
+The owners are alerted automatically if the bot stops working. If a request gets no reply within two hours, please send it again.
 
 Changes are published automatically; the bot asks only when a request is unclear.
 📖 For Quran verses or hadith, please include the source (e.g. Quran 2:255, Sahih Muslim 26). The bot never invents or rewords religious text.
@@ -115,7 +116,7 @@ For questions not about the website, please use wisequest.org/contact
 👍 on an idea = do it · 👎 = skip
 /status · /queue · /history
 /undo = undo the last change · /revert 7 = undo request 7
-/idea · /report · /page <name> · /check
+/idea · /plan · /report · /page <name> · /check
 📊 /stats · /top · /live · /sources · /where · /devices · /downloads · /trend · /compare · /journey · /feedback
 /mute = no reminders until tomorrow morning
 The full guide is in the pinned message.

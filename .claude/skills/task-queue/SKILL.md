@@ -180,4 +180,5 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
 - Only one task is published per run. Reverts are extra, and needs-info questions are free.
 - The queue is first come, first served unless people reorder it.
 - Ideas from the daily suggestion join the queue like any request when accepted.
+- **Backlog items:** when an accepted idea (or weekly-report action) with a `backlog_id` is published, update that item in `backlog.json` on `claude/telegram-state`: if it has more `steps`, add 1 to `next_step` and set `status: "open"`; otherwise set `status: "done"`. If its idea got 👎, set `snooze_until` to 4 weeks from today. Change only that item.
 - Never drop a task silently: every task ends as done, declined or reverted, with a message.

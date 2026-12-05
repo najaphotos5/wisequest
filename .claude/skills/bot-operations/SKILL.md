@@ -78,6 +78,7 @@ Cron times are in UTC, and Pacific time shifts on the second Sunday of March and
 - **Daily idea (6 AM Pacific, every day except Friday) and weekly report (Friday 6 AM Pacific):** each routine is scheduled at **both** possible UTC hours, and its skill starts with a guard: "If the current hour in America/Los_Angeles is not <the target hour>, stop immediately without doing anything."
   - daily: crons at 13:00 and 14:00 UTC, Saturday–Thursday (`0 13,14 * * 0-4,6`); its skill also stops on Fridays
   - weekly: Fridays at 13:00 and 14:00 UTC (`0 13,14 * * 5`)
+  - site review (`site-review` skill, Friday 4 AM Pacific, before the report): Fridays at 11:00 and 12:00 UTC (`0 11,12 * * 5`), guard 4:00–4:59 AM
   - 6 AM Pacific is 14:00 UTC in winter (PST) and 13:00 UTC in summer (PDT).
 - **The hourly assistant** runs every hour, so it needs no change. Its time-of-day rules (reminders, the check-in) always use America/Los_Angeles time.
 

@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.29.00 — 2026-12-05 (minor)
+
+- Weekly site review: big-picture improvement backlog from visitors, feedback and the whole site, which steers the daily idea, the weekly report and /plan
+
 ## v01.28.03 — 2026-12-05 (patch)
 
 - Added an Instagram video to the History page (request #36)

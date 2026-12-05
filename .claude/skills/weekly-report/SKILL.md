@@ -63,6 +63,8 @@ The Arabic greeting and closing lines in the templates here are only examples: p
 • <page>: <reason> → <fix in a few words>
 • <page>: <reason> → <fix>
 
+🧭 Big picture: <backlog.json summary, one sentence>. Next: <top 3 backlog titles>
+
 👉 Suggested action: <one plain sentence naming the page and the change>
 👍 = yes, please proceed (or reply "approve") · 👎 = skip
 
@@ -72,6 +74,7 @@ The Arabic greeting and closing lines in the templates here are only examples: p
 ```
 
 Rules for the text:
+- **Big picture and action come from the backlog.** The Friday site review (`.claude/skills/site-review/SKILL.md`) runs at 4 AM and writes `backlog.json` on `claude/telegram-state`. Use its `summary` for the 🧭 line, and make the 👉 action its top open P1 item (or that item's next step), saving its id as `backlog_id` in `reports.json`. If `backlog.json` is missing or more than 2 days old, leave out the 🧭 line and choose the action as before.
 - Summarise **everything** in the PDF: visitors, improvements, quality ratings, top pages, pages needing attention, sources, and the action. Keep each point to one line; the PDF has the details. Take the numbers from the `report:pdf` JSON output.
 - Follow `.claude/skills/telegram-voice/SKILL.md` for greetings and phrases: e.g. ما شاء الله / الحمد لله for progress, لا بأس for regressions. All English in the report is formal. Include an Arabic joke only as often as the `HUMOUR_LEVEL` table in telegram-voice gives for the weekly report.
 - Use plain words: "visitors", "time spent reading". Not "sessions", "engagement rate".
