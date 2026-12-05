@@ -113,5 +113,14 @@
   "message_id": 181,
   "sent_at": "2026-12-03T16:12:20Z",
   "todo": "Fix these spelling mistakes (do not touch any Quran or hadith text): (1) On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx line 54) change 'gramatic styles' to 'grammatical styles'. (2) On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx line 62) in the YouTube title attribute change 'Ortodox' to 'Orthodox'. (3) On https://wisequest.org/learn/ai-insights/ (content/pages/learn/ai-insights.mdx line 16) in the YouTube title change 'Devine design' to 'Divine design'. (4) On https://wisequest.org/stories/ (content/pages/stories.mdx line 28) in the YouTube title change 'Saudia Arabia' to 'Saudi Arabia'. (5) On https://wisequest.org/qa/is-life-a-punishment-for-original-sin/ (content/qa/is-life-a-punishment-for-original-sin.mdx) remove the leftover first line 'for the sin of our father?' under the front matter."
+ },
+ {
+  "date": "2026-12-05",
+  "theme": "accessibility",
+  "page": "/qa/how-to-find-inner-peace/",
+  "title": "Tidy up the 'How do we find inner peace?' page",
+  "message_id": 222,
+  "sent_at": "2026-12-05T14:11:02Z",
+  "todo": "On https://wisequest.org/qa/how-to-find-inner-peace/ (content/qa/how-to-find-inner-peace.mdx): (1) remove the leftover first line 'and tranquility?' under the front matter; (2) turn the line starting '### It is a process, and a process requires steps…' into a normal paragraph (remove the ###); (3) change the five step headings ('### 1- Understand the Majesty of Allah' through '### 5- Be Content with Allah’s Decree') from ### to ##; (4) give the final image (/wp/2022-11-491994_0c5bab8a.jpg) a short alt text that truthfully describes the picture (look at it first; if unclear use a neutral description). Do not touch any Quran or hadith text."
  }
 ]

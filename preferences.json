@@ -1,14 +1,14 @@
 {
  "weights": {
-  "clarity": 2.0,
+  "clarity": 3.0,
   "photos": 1.3,
-  "engagement": 2.0,
+  "engagement": 3.0,
   "content": 2.0,
-  "navigation": 2.0,
-  "accessibility": 2.0,
+  "navigation": 3.0,
+  "accessibility": 3.0,
   "trust": 1.0
  },
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "notes": [
   "trust picked 2026-11-26: clarity, content, accessibility, engagement all used in the last 7 days; trust never suggested yet",
   "Thursday sweep: video/external checkers could not reach the internet (all unknown), results ignored; 10 pages proofread, no typos found",
@@ -17,8 +17,9 @@
   "accessibility picked 2026-11-29: /learn/muhammad/ is the lowest-scoring page (57/100), never suggested; all themes used within 7 days so took highest-weighted theme with an old use date; navigation adopted (+1), photos adopted then reverted (+1 -0.7); Sunday so no sweep",
   "clarity picked 2026-11-30: /local/quran-101/handouts/ is the lowest-scoring page (74/100), never suggested; 9 downloads named like file names; Monday so no sweep; Lessons update skipped (little feedback pattern yet beyond adoptions)",
   "content picked 2026-12-01: all themes used within 7 days, content oldest (11-24); /learn/history/ has only 58 words and no introduction; Tuesday so no sweep or Lessons update",
-  "engagement picked 2026-12-02: oldest theme use (11-25); /get-involved/dawah-toolkit/ has file-name download titles, little text, H3 without H2; Wednesday so no sweep or Lessons update; 👎 on msg 176 (History intro) noted, no weight change beyond adoption",
-  "Thursday sweep 2026-12-03: video/external checkers unreachable (all unknown), ignored; proofread 10 pages, found 5 typos/leftovers, posted as weekly check (content); msg 176 got 👎, msg 177 adopted"
+  "engagement picked 2026-12-02: oldest theme use (11-25); /get-involved/dawah-toolkit/ has file-name download titles, little text, H3 without H2; Wednesday so no sweep or Lessons update; \ud83d\udc4e on msg 176 (History intro) noted, no weight change beyond adoption",
+  "Thursday sweep 2026-12-03: video/external checkers unreachable (all unknown), ignored; proofread 10 pages, found 5 typos/leftovers, posted as weekly check (content); msg 176 got \ud83d\udc4e, msg 177 adopted",
+  "accessibility picked 2026-12-05: /qa/how-to-find-inner-peace/ leftover fragment, H3 without H2, empty alt; content/engagement/clarity used within 7 days; Saturday so no sweep; msg 198 adopted"
  ],
  "proofread_cursor": 20
 }
