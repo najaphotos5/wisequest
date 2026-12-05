@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.28.03 — 2026-12-05 (patch)
+
+- Added an Instagram video to the History page (request #36)
+
 ## v01.28.02 — 2026-12-05 (patch)
 
 - Added an Instagram video to the Quran page
