@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.30.00 — 2026-12-05 (minor)
+
+- Friday report: facts only (going well vs not, compared with last week) in one message with the PDF; daily idea greets with an Arabic Islamic reminder (dhikr or a verified Quran verse); site review moved to 12:30 AM
+
 ## v01.29.00 — 2026-12-05 (minor)
 
 - Weekly site review: big-picture improvement backlog from visitors, feedback and the whole site, which steers the daily idea, the weekly report and /plan

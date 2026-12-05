@@ -97,6 +97,7 @@ Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes:
 ```
 السلام عليكم ورحمة الله
 أسعد الله صباحكم 🌅
+<one Islamic reminder: a dhikr reminder, or about 2 days in 7 a verified verse (telegram-voice section 3b)>
 
 💡 Today's idea: <short title>
 
@@ -115,6 +116,8 @@ Effort: small | medium
 
 The Arabic greeting and closing lines in the templates here are only examples: pick fresh ones from the phrase bank in `.claude/skills/telegram-voice/SKILL.md` each time (rotate; don't repeat yesterday's or last week's).
 
+**Every daily idea includes one Islamic reminder in its greeting** (telegram-voice section 3b): mostly dhikr reminders, about 2 days in 7 a Quran verse from the verified list only, copied exactly. Log it as `reminder` in the `suggestions.json` entry so it isn't repeated too soon. A message with a verse gets no joke. The Thursday site-check message gets one too.
+
 Never put a `/todo` line in the message. People accept with 👍 or a short reply; the full change description lives only in `suggestions.json` (`todo` field), where the hourly assistant reads it.
 
 Writing tips:
@@ -129,7 +132,7 @@ Writing tips:
 ## 5. Post and log
 
 1. Send it: `sendMessage` to chat `-1004488348585` with `link_preview_options={"is_disabled": true}`. Send exactly **one** message per run. No pinning, no extra messages.
-2. Append `{date, theme, page, title, message_id, sent_at, todo, backlog_id?}` to `suggestions.json` (`backlog_id` = the backlog item's id, when the idea came from the backlog) (`sent_at` = the `date` field of the sendMessage response, so the hourly assistant can send one gentle reminder if nobody answers within 3 hours) (`todo` = the full change description, starting with the page link, without names). The hourly assistant uses it when someone reacts 👍 or replies to approve, and write `preferences.json`. If the idea came from the backlog, also update that item in `backlog.json`: `status: "suggested"`, `last_suggested: <date>`. Commit these files to `claude/telegram-state` (use a separate worktree) and push. Don't touch the other files there; `state.json` and `feedback.json` belong to the hourly assistant.
+2. Append `{date, theme, page, title, message_id, sent_at, todo, reminder, backlog_id?}` to `suggestions.json` (`backlog_id` = the backlog item's id, when the idea came from the backlog) (`sent_at` = the `date` field of the sendMessage response, so the hourly assistant can send one gentle reminder if nobody answers within 3 hours) (`todo` = the full change description, starting with the page link, without names). The hourly assistant uses it when someone reacts 👍 or replies to approve, and write `preferences.json`. If the idea came from the backlog, also update that item in `backlog.json`: `status: "suggested"`, `last_suggested: <date>`. Commit these files to `claude/telegram-state` (use a separate worktree) and push. Don't touch the other files there; `state.json` and `feedback.json` belong to the hourly assistant.
 3. **Mondays only:** add 2–3 short plain-English lessons to the **Lessons** section below, based on the last 2–4 weeks of feedback, e.g. "Photo ideas get adopted most". Then publish via the normal flow: `npm run release -- patch "Daily suggestion: weekly lessons"`. Don't change any other file in that release.
 
 ## Rules

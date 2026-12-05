@@ -54,21 +54,10 @@ The script does this automatically, and prints `visitors28: null` and `daysOfDat
 
 ## 3. Share it (Friday weekly report and /report)
 
-1. Send the **summary message** first. It follows `weekly-report`, written in the `telegram-voice` style, and includes:
-   - **Visitors:** last week and last 28 days (once available), with ▲/▼, page views, and average engaged time per visitor
-   - **Improvements:** how many visitor-facing updates were published, and the top 2–3 grouped by page (e.g. "Jesus page (10 updates): new 'Jesus in Islam' section, videos, comparison table")
-   - **Quality:** average text and page ratings with ▲/▼ vs last week, and how many pages are rated 85+
-   - **Top 3 pages:** with views and engaged time
-   - **Visitor feedback:** 👍 N · 👎 N (N% helpful), and any page where 👎 outweighs 👍 (only once there are votes)
-   - **Needs attention:** the top 2–3 pages, each with its reason and the fix in a few words
-   - **Visitors come from:** the top source and the local share
-   - **The week's one action**
-   - a final line: "📄 The full report is attached below."
-2. Then send the **PDF** as a reply to that message:
-   - use `sendDocument` (multipart/form-data, `document=@/tmp/wisequest-report-<date>.pdf`, `reply_parameters` to the summary message)
-   - the file name is `WiseQuest-report-<YYYY-MM-DD>.pdf`
-   - the caption is "WiseQuest website report, <period>"
-3. If the PDF fails to generate or send, keep the summary message and note it in the run summary. Never block the report on the PDF.
+Send **one message: the PDF with the summary as its caption**, so the numbers and the full analysis arrive together.
+1. Write the summary following `weekly-report` section 3 (✅ going well, ⚠️ not going well, each compared with the previous period; **no suggestions or actions**), in the `telegram-voice` style, under 1,000 characters (Telegram's caption limit is 1,024).
+2. Send it with `sendDocument` (multipart/form-data, `document=@/tmp/wisequest-report-<date>.pdf`, `caption=<summary>`). The file name is `WiseQuest-report-<YYYY-MM-DD>.pdf`. For `/report`, add `reply_parameters` to the command message.
+3. If the PDF fails to generate or send, send the summary alone with `sendMessage`, say the PDF could not be created, and note it in the run summary. Never block the report on the PDF.
 4. Log in `reports.json` (weekly routine) or in the run summary (/report): `pdf_sent: true/false`.
 
 ## 4. Improving the report

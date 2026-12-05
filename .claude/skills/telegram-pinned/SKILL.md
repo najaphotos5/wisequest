@@ -50,13 +50,13 @@ Example: /todo Add a page about Ramadan with fasting times for Sacramento
 You may ask for several things in one message; the bot divides them into tasks. If you write a request without /todo, the bot will ask whether to add it to the queue (👍 = yes).
 
 2️⃣ Daily ideas and the weekly report
-Every morning at 6 AM Pacific the bot suggests one improvement from its weekly plan. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it, with one suggested action.
+Every morning at 6 AM Pacific the bot suggests one improvement from its weekly plan. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it: what went well and what did not vs last week, with the PDF.
 👍 or reply "approve" = please do it
 👎 or reply "no" = skip it
 To adjust an idea, reply with the change.
 
 3️⃣ The queue: one task per hour
-Large requests are divided into small tasks. If you number your steps (1) … 2) …) or send several messages with different asks, each one becomes its own task, in your order. The bot completes one task each hour, checks it on computer and phone, and replies with before and after screenshots.
+Large requests are divided into small tasks. Numbered steps (1) … 2) …) or separate messages each become their own task, in your order. The bot completes one task each hour, checks it on computer and phone, and replies with before/after screenshots.
 Big changes (homepage, menu, Palestine page, removing pages, long religious texts) get a preview first: 👍 publishes it at once; otherwise it is published after 2 hours unless someone asks for changes.
 New requests join the end of the queue.
 Reply "move 3 to 1" = change the order (your own tasks; owners can move any task)

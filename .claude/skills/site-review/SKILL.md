@@ -1,13 +1,13 @@
 ---
 name: site-review
-description: The weekly big-picture review of wisequest.org. It looks at the whole site through every available signal (visitor analytics, visitors' "Was this page helpful?" answers, what the Telegram group asks for, likes and rejects, quality scores, site-health results, screenshots of every page, and what was improved in recent weeks) and writes a prioritized improvement backlog (backlog.json) that the daily idea, the weekly report and /plan draw from. It covers photos, page structure (splitting or merging pages), missing pages, UX/UI, content quality and growth. Used by the "WiseQuest site review" cloud routine every Friday at 4 AM Pacific. Edit the Lessons section to steer it.
+description: The weekly big-picture review of wisequest.org. It looks at the whole site through every available signal (visitor analytics, visitors' "Was this page helpful?" answers, what the Telegram group asks for, likes and rejects, quality scores, site-health results, screenshots of every page, and what was improved in recent weeks) and writes a prioritized improvement backlog (backlog.json) that the daily idea and /plan draw from. It covers photos, page structure (splitting or merging pages), missing pages, UX/UI, content quality and growth. Used by the "WiseQuest site review" cloud routine every Friday at 12:30 AM Pacific (around midnight, when the other routines are idle). Edit the Lessons section to steer it.
 ---
 
 # Site review: the weekly big picture
 
-The daily idea looks at one small thing each morning. This review steps back once a week, looks at the **whole site and everything we know about how people use it**, and keeps a single prioritized list of improvements: **the backlog**. The daily idea picks from it, the Friday report shows its direction, and `/plan` shows its top items.
+The daily idea looks at one small thing each morning. This review steps back once a week, looks at the **whole site and everything we know about how people use it**, and keeps a single prioritized list of improvements: **the backlog**. The daily idea picks from it, and `/plan` shows its top items. (The Friday report gives no suggestions, so it doesn't use the backlog.)
 
-**Time guard (daylight saving):** this routine is scheduled at two UTC times (see `bot-operations` section 5). If the current time in America/Los_Angeles is not between 4:00 and 4:59 AM on a Friday, stop immediately and do nothing, **unless** the routine prompt says this is a manual run. Also stop if `backlog.json` already has `generated_at` within the last 20 hours, unless the run is manual.
+**Time guard (daylight saving):** this routine is scheduled at two UTC times (see `bot-operations` section 5). If the current time in America/Los_Angeles is not between 12:00 and 12:59 AM (just after midnight) on a Friday, stop immediately and do nothing, **unless** the routine prompt says this is a manual run. Also stop if `backlog.json` already has `generated_at` within the last 20 hours, unless the run is manual.
 
 **You only plan. Never edit the website and never post to Telegram in this run.** Your only output is `backlog.json` on `claude/telegram-state`.
 

@@ -30,8 +30,8 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 - hourly Telegram assistant (every hour, around the clock): requests, queue, publishing, reminders, quiet-day check-in
 - health check: every 3 hours, alerts the owners if the hourly assistant stops
 - daily suggestion: 6 AM Pacific, Saturday–Thursday (Thursdays: site-health sweep)
-- site review: Fridays at 4 AM Pacific, writes the improvement backlog (no message)
-- weekly report: Fridays at 6 AM Pacific (replaces the daily suggestion)
+- site review: Fridays at 12:30 AM Pacific, writes the improvement backlog used by the daily idea (no message)
+- weekly report: Fridays at 6 AM Pacific (replaces the daily suggestion): what went well and what didn't vs last week, with the PDF in the same message, no suggestions
 
 Their state is on the `claude/telegram-state` branch. Never merge it into `main`.
 
