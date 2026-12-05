@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.31.01 — 2026-12-05 (patch)
+
+- Telegram bot: a dislike on a message (or its reminder) stops all reminders about that message only
+
 ## v01.31.00 — 2026-12-05 (minor)
 
 - Telegram bot: only /mute pauses reminders (a 👎 just skips that message; the old 7-day pause is lifted); ideas can add a video or ask the group to suggest one for a page; islamic-reminders skill (hadith awaiting owner review)

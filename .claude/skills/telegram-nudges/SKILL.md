@@ -29,6 +29,8 @@ The same applies to a reply rejecting an idea ("no", "skip", "لا"): it answers
 
 ## A. Reminders (no answer after 3 hours)
 
+**Never remind about a disliked message.** If anyone reacts 👎 (or 💩 🤮 😡 🤬 😢 🥱 🙄), or replies "no" / "skip" / "لا", to a message **or to a reminder about it**, close that message's entry at once: no further reminders or follow-ups about it. Other messages' reminders continue as normal.
+
 `state.awaiting` = `[{key, message_id, sent_at, request_id?, reminders?, reminded_at?, closed?}]`
 - `sent_at` and `reminded_at` are unix seconds, taken from Telegram's `date` field.
 - `key` is `"r<request_id>"` or `"m<message_id>"`.
