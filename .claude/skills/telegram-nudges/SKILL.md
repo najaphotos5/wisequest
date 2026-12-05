@@ -1,6 +1,6 @@
 ---
 name: telegram-nudges
-description: When and how the WiseQuest bot sends unprompted messages in the Telegram group. (A) gentle reminders when a question or idea gets no answer for 3 hours (at most two per message). (A2) one friendly "did you see it?" follow-up 3 hours after a change is published, if the requester has not responded. (A3) one "you may have missed it" reminder about the Friday report if nobody has reacted. (B) one playful Arabic check-in in the afternoon on quiet days. Only /mute pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4).
+description: When and how the WiseQuest bot sends unprompted messages in the Telegram group. (A) gentle reminders when a question or idea gets no answer for 3 hours (at most two per message). (A2) one friendly "did you see it?" follow-up 3 hours after a change is published, if the requester has not responded. (A3) one "you may have missed it" reminder about the Friday report until each owner has liked it. (B) one playful Arabic check-in in the afternoon on quiet days. Only /mute pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4).
 ---
 
 # Nudges: reminders and the quiet-day check-in
@@ -97,12 +97,12 @@ When a request's task is published (the "done" reply), the bot waits for the **r
 
 The weekly report (with the PDF analysis) is posted on Fridays at 6 AM Pacific and asks for nothing, so people can easily scroll past it. Send **one** friendly reminder about it.
 - **Find it:** the latest entry in `reports.json` (branch `claude/telegram-state`, written by the weekly report; read it, never write it) whose `message_id` was posted today (Pacific). Track it in `state.awaiting` as `{key: "w<message_id>", kind: "report", message_id, sent_at}` the first time you see it.
-- **Close** it when anyone (other than a bot) reacts to the report or replies to it, or opens a thread about it, or on a 👎 (see "Never remind about a disliked message").
+- **Read = a like:** the report counts as read by an owner when that owner reacts to it (👍 or any reaction) or replies to it. Record it as `read_by` on the awaiting entry, using the owners' Telegram ids (telegram-commands: 5763295123 and 5186537636; ids only, no names). **Close** the entry once every owner has read it, or on a 👎 (see "Never remind about a disliked message"). Reactions from other members are welcome but don't close it.
 - **Send** it when all of these hold: not muted (`/mute`), 8:00–21:00 America/Los_Angeles, and the 3-hour timer since the report is due (rounded down, so around 8:30–9:00 AM). If that time passes on Friday with the bot unable to send, send it on the first run up to 21:00 the same day; never on another day.
 - Only **one** reminder per report, never a second one. It counts toward the "at most 2 reminders per run" limit.
 - **Text:** a reply to the report message, to the group (plural), short:
   - an Arabic opening (a light joke only as often as the `HUMOUR_LEVEL` table gives for reminders; Friday touch, e.g. جمعة مباركة)
-  - formal English: "In case you missed it, this week's website report is above, with the full analysis attached as a PDF. It shows what went well and what did not compared with last week, and takes about a minute to read."
+  - formal English: "In case you missed it, this week's website report is above, with the full analysis attached as a PDF. It shows what went well and what did not compared with last week, and takes about a minute to read. Once you have read it, please react 👍 to the report so we know it has been seen."
   - an Arabic closing.
 
 ## B. Quiet-day check-in (once a day, ~3 PM Pacific)
