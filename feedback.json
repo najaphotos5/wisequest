@@ -24,6 +24,9 @@
     },
     "198": {
       "\ud83d\udc4d": 1
+    },
+    "222": {
+      "\ud83d\udc4d": 1
     }
   },
   "adoptions": [
@@ -85,6 +88,12 @@
       "suggestion_message_id": 198,
       "request_id": 32,
       "date": "2026-12-04",
+      "via": "reaction"
+    },
+    {
+      "suggestion_message_id": 222,
+      "request_id": 37,
+      "date": "2026-12-05",
       "via": "reaction"
     }
   ],
@@ -304,6 +313,13 @@
       "date": "2026-12-04",
       "theme": "content",
       "page": "/learn/quran",
+      "reverted": false
+    },
+    {
+      "request_id": 37,
+      "date": "2026-12-05",
+      "theme": "accessibility",
+      "page": "/qa/how-to-find-inner-peace/",
       "reverted": false
     }
   ]
