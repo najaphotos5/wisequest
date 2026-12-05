@@ -25,6 +25,7 @@ Every person and agent working on this repo, Claude or not, must follow these fi
 | [`telegram-commands`](.claude/skills/telegram-commands/SKILL.md) | handle any command members send the bot (/status, /undo, /idea, /check…), requests without /todo, and Arabic requests. |
 | [`bot-operations`](.claude/skills/bot-operations/SKILL.md) | run or change the Telegram routines: run lock, missed-message gaps, health alerts, the health-check routine, daylight-saving-proof schedules, pause. |
 | [`telegram-nudges`](.claude/skills/telegram-nudges/SKILL.md) | send unprompted bot messages: reminders when nobody answers, and the quiet-day check-in. |
+| [`islamic-reminders`](.claude/skills/islamic-reminders/SKILL.md) | quote a Quran verse, hadith or dhikr reminder in a bot message (only from its verified lists), or change those lists. |
 | [`daily-suggestion`](.claude/skills/daily-suggestion/SKILL.md) | post the daily improvement idea. |
 | [`weekly-report`](.claude/skills/weekly-report/SKILL.md) | post the Friday weekly report. |
 | [`site-review`](.claude/skills/site-review/SKILL.md) | run the weekly big-picture review and update the improvement backlog the daily idea draws from. |

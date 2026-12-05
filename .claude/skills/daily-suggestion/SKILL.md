@@ -88,16 +88,34 @@ Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes:
 - **Replace a photo** that doesn't fit the topic or looks poor: say which photo, why, and what kind should replace it.
 - **Split a long page** into separate pages: the new page titles, what goes on each, and the hub page. Offer one step per day.
 - **A new page** for a missing topic: the title, a 4–6 point outline and where it is linked from. Never draft Quran or hadith wording; say an owner will choose them with sources.
+- **Add a video** to a page where one would help (an abstract topic, a page that is all text, a page visitors leave quickly): only a video that is **already on the site** elsewhere (e.g. on Stories) or one a member suggested. You can't search YouTube from the sandbox, so never pick a new video yourself.
+- **Ask the group for a video** for a specific page (see "Video requests" below).
 - **A UX or UI change:** the homepage, menu, phone layout, next-step links, buttons. Describe it as before → after.
 - **Clearer wording, accessibility, trust, and growth** ideas, as before.
 - A large backlog item is offered **one step at a time**, saying which step it is (e.g. "Step 1 of 3: …").
+
+**Video requests.** About once a week at most (and never on the Thursday site check), the idea may ask the group to suggest a video for one page instead of proposing a change:
+- Choose a page that would clearly benefit: a topic that is easier to understand by watching (e.g. how to pray, what Muslims believe about Jesus عليه السلام, the Quran's preservation), with no video or only weak ones, ideally with visitors. Avoid pages that already have many videos (the site has video clutter, `docs/UX-IMPROVEMENTS.md`): at most about 3 videos per page, so for a full page ask for a **better replacement** for its weakest video and name it.
+- Say exactly what kind of video helps: the topic, the audience (non-Muslims curious about Islam, or new Muslims), short (ideally under 10 minutes), calm and respectful, from a trusted teacher or channel, English (or with English subtitles), and no clickbait.
+- Use this message instead of the "What exactly" bullets:
+  ```
+  🎬 Today's idea: a video for <page title>
+  Why: <one sentence on what a video would add for visitors>
+  What would help: <topic>, <audience>, ideally under 10 minutes
+  wisequest.org/<path>
+
+  If you know a good video, please reply to this message with its YouTube link (and, if you like, where on the page it should go).
+  👎 = skip
+  ```
+- Log it in `suggestions.json` with `"kind": "video-request"`, the page, and `todo` = "Add the video from the reply to <page link>, <section>, with a clear plain title". Don't ask again for the same page while a request for it is open (14 days).
+- Reminders for it follow telegram-nudges like any idea.
 
 ## 4. Write the message (plain text, ~120–180 words, no markdown tables)
 
 ```
 السلام عليكم ورحمة الله
 أسعد الله صباحكم 🌅
-<one Islamic reminder: a dhikr reminder, or about 2 days in 7 a verified verse (telegram-voice section 3b)>
+<one Islamic reminder: a verse, hadith or dhikr from the islamic-reminders skill>
 
 💡 Today's idea: <short title>
 
@@ -116,7 +134,7 @@ Effort: small | medium
 
 The Arabic greeting and closing lines in the templates here are only examples: pick fresh ones from the phrase bank in `.claude/skills/telegram-voice/SKILL.md` each time (rotate; don't repeat yesterday's or last week's).
 
-**Every daily idea includes one Islamic reminder in its greeting** (telegram-voice section 3b): mostly dhikr reminders, about 2 days in 7 a Quran verse from the verified list only, copied exactly. Log it as `reminder` in the `suggestions.json` entry so it isn't repeated too soon. A message with a verse gets no joke. The Thursday site-check message gets one too.
+**Every daily idea includes one Islamic reminder in its greeting:** a verse, hadith or dhikr reminder, following `.claude/skills/islamic-reminders/SKILL.md` (verses and hadith only from its verified lists, copied exactly). Log its id as `reminder` in the `suggestions.json` entry so it isn't repeated too soon. A message with a verse or hadith gets no joke. The Thursday site-check message gets one too.
 
 Never put a `/todo` line in the message. People accept with 👍 or a short reply; the full change description lives only in `suggestions.json` (`todo` field), where the hourly assistant reads it.
 

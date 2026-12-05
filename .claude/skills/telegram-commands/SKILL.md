@@ -78,7 +78,7 @@ All of these are read-only. Use `npm run ga -- <report> <days> --json` and follo
 
 | Command | What to do |
 |---|---|
-| `/mute` | Until **8:00 AM tomorrow (America/Los_Angeles)**, no reminders or follow-ups about **this person's** requests or questions. Store `state.muted[<key>] = until` (unix seconds of tomorrow 8:00 AM Pacific), where `<key>` is the first 12 hex characters of sha256("wq:" + user id). Never store the raw id. Reply, e.g.: "Understood. You will not receive reminders until tomorrow morning." (an Arabic touch such as نوم العوافي 😴 fits here when it is late). The group check-in is unaffected (it is addressed to everyone), and nudges are not paused for others. `/mute off` ends it early. |
+| `/mute` | Until **8:00 AM tomorrow (America/Los_Angeles)**, no reminders or follow-ups about **this person's** requests or questions, **and** no idea reminders, follow-ups or quiet-day check-ins to the group (`state.muted_all_until` = the same time). This is the **only** way to pause reminders; a 👎 never pauses them (telegram-nudges). Store `state.muted[<key>] = until` (unix seconds of tomorrow 8:00 AM Pacific), where `<key>` is the first 12 hex characters of sha256("wq:" + user id). Never store the raw id. Reply, e.g.: "Understood. You will not receive reminders until tomorrow morning." (an Arabic touch such as نوم العوافي 😴 fits here when it is late). The group check-in is unaffected (it is addressed to everyone), and nudges are not paused for others. `/mute off` ends it early. |
 
 ## Owners only
 
@@ -89,6 +89,14 @@ If anyone else sends these, reply kindly that only the site owners can use the c
 | `/pause` | Set `state.paused = {since: now}`. Reply: "Publishing is paused. Requests will still be recorded and queued." While paused, follow `bot-operations` section 6. |
 | `/resume` | Clear `state.paused`. Reply with the queue order and "Publishing has resumed." |
 | `/priority <N>` | Move all waiting tasks of request N to the front of the queue, keeping their order. A task already in progress stays first. Reply with the new queue order. |
+
+## Video suggestions (replies to a video-request idea)
+
+When a member replies to a daily idea logged as `"kind": "video-request"` with a YouTube (or Vimeo) link, that **is** a request: queue it straight away like a `/todo` ("Add this video to <page>"), with no "shall I add it?" question, and react 👀. Thank them warmly.
+- Several links in one reply, or replies from several people: one task per video, in the order sent. If the page already has about 3 videos, the task replaces the weakest one named in the idea, or asks the owners which to replace.
+- The task embeds it with `<YouTube id title>` (update-site), with a clear, plain English title written by you (never the channel's clickbait title, no ALL CAPS), placed where the person said or in the most relevant section.
+- **Always preview first** (task-queue section 2b), with a screenshot showing the video's title and thumbnail area, because videos speak about religion and you cannot watch them: "Please watch the video before it goes live; 👍 publishes it." Publish only on a 👍 from the person who suggested it or an owner (not automatically after 2 hours).
+- A link that is not a video, or a playlist/channel link: ask kindly for a single video link.
 
 ## Requests without /todo
 

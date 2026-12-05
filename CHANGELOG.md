@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.31.00 — 2026-12-05 (minor)
+
+- Telegram bot: only /mute pauses reminders (a 👎 just skips that message; the old 7-day pause is lifted); ideas can add a video or ask the group to suggest one for a page; islamic-reminders skill (hadith awaiting owner review)
+
 ## v01.30.00 — 2026-12-05 (minor)
 
 - Friday report: facts only (going well vs not, compared with last week) in one message with the PDF; daily idea greets with an Arabic Islamic reminder (dhikr or a verified Quran verse); site review moved to 12:30 AM

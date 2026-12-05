@@ -88,6 +88,7 @@ Most tasks publish straight away. These need a **preview first**:
 - deleting, renaming or moving a page (anything that changes a URL)
 - adding or replacing more than ~300 words of religious content
 - a change that touches 5 or more pages
+- adding a video a member suggested (telegram-commands "Video suggestions"): publish only on a 👍 from the suggester or an owner, never automatically after 2 hours
 
 How it works:
 1. Do the work on the task's branch and open the PR as usual, meeting the Quality bar, but **don't merge**.

@@ -66,6 +66,10 @@ For each lens, write candidate items with: the page(s), the **evidence** (which 
    - Pages with no photo, or a first screen that is only text and looks dull: add a relevant photo, and say which kind and where.
    - Photos that don't fit the topic, look low quality, are stretched or blurry, or are reused on many pages: replace them.
    - Photo sources and rules follow the update-site skill. Never suggest photos of people's faces in religious contexts that could offend, or images of prophets.
+3b. **Videos.**
+   - Pages that would clearly benefit from a video (a topic easier to understand by watching, a page that is all text, a page visitors leave quickly) and have none or only weak ones: add a `video-request` item ("ask the group to suggest a video for <page>: <topic, audience>"). You cannot search YouTube, so the group supplies the video.
+   - A good video already on the site that fits another page better: suggest adding or moving it.
+   - Pages with more than about 3 videos, clickbait titles or dead videos (`site-health.json`): trim, retitle or replace.
 4. **Page structure.**
    - Long pages that cover several separate topics: split them into separate pages with a short hub page (say which pages, their titles, and the redirect from the old address).
    - Very thin pages, or several pages that say the same thing: merge them.
@@ -123,7 +127,7 @@ Write `backlog.json` to `claude/telegram-state`:
   "items": [
     {
       "id": "B21",
-      "lens": "photos | structure | missing-content | ux | content | visitors | feedback | growth",
+      "lens": "photos | videos | structure | missing-content | ux | content | visitors | feedback | growth",
       "theme": "clarity | photos | engagement | content | navigation | accessibility | trust",
       "title": "Short plain title",
       "pages": ["/learn/women/"],

@@ -74,7 +74,7 @@ Reply "move 3 to 1" = change the order (your own tasks; owners can move any task
 /page jesus = statistics and ideas for one page
 /plan = the improvement plan
 /check = check for broken links, missing videos and heavy pages
-/mute = no reminders about your requests until tomorrow morning
+/mute = no reminders until tomorrow morning
 /help = a short version of this message
 Owners only: /pause and /resume publishing · /priority 12 = move request 12 to the front
 
@@ -96,7 +96,7 @@ The bot checks the group every hour, day and night, and answers commands at the 
 👀 Seen · ✍ Working on it · 💯 Done and live (the reply starts with ✅) · 🤔 More information needed (please reply) · 🙏 Cannot be done (with the reason)
 
 6️⃣ Reminders and check-ins
-If a question or idea receives no answer, the bot sends a gentle reminder after 3 hours, at most two per message, between 8 AM and 9 PM Pacific. After publishing your change, if you have not responded within 3 hours, the bot sends one friendly note asking you to have a look. On quiet days, the bot may post one friendly check-in in the afternoon. A 👎 on any bot message, or a reply of "stop", pauses reminders and check-ins for 7 days.
+If a question or idea receives no answer, the bot sends a gentle reminder after 3 hours, at most two per message, between 8 AM and 9 PM Pacific. After publishing your change, if you have not responded within 3 hours, the bot sends one friendly note asking you to have a look. On quiet days, the bot may post one friendly check-in in the afternoon. To pause all reminders and check-ins until the next morning, send /mute; a 👎 only skips that one message.
 
 7️⃣ If something goes wrong
 The owners are alerted automatically if the bot stops working. If a request gets no reply within two hours, please send it again.

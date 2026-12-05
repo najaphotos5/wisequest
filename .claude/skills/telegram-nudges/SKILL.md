@@ -1,6 +1,6 @@
 ---
 name: telegram-nudges
-description: When and how the WiseQuest bot sends unprompted messages in the Telegram group. (A) gentle reminders when a question or idea gets no answer for 3 hours (at most two per message). (A2) one friendly "did you see it?" follow-up 3 hours after a change is published, if the requester has not responded. (B) one playful Arabic check-in in the afternoon on quiet days. Includes dislike/pause rules. Used every run by the hourly assistant (its Step 4).
+description: When and how the WiseQuest bot sends unprompted messages in the Telegram group. (A) gentle reminders when a question or idea gets no answer for 3 hours (at most two per message). (A2) one friendly "did you see it?" follow-up 3 hours after a change is published, if the requester has not responded. (B) one playful Arabic check-in in the afternoon on quiet days. Only /mute pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4).
 ---
 
 # Nudges: reminders and the quiet-day check-in
@@ -15,18 +15,17 @@ The bot only runs once an hour, so "after 3 hours" means **the run closest to th
 
 For example, a message sent at 3:11 PM is due at the run around 5:50 PM, not the one around 6:50 PM. The same applies to every 3-hour timer in this file: the first and second reminders, and the follow-up after publishing.
 
-## Shared: dislikes pause all nudges
+## Shared: only /mute pauses nudges
 
-A **dislike** is any of these:
-- a reaction 👎 💩 🤮 😡 🤬 😢 🥱 🙄 on **any** bot message (an idea, reply, report, reminder or check-in)
-- a reply rejecting an idea ("no", "skip", "لا")
-- a message asking the bot to stop or not to remind ("stop", "no reminders", "كفى" …)
+**A 👎 never pauses reminders.** 👎 on an idea, report or other bot message just means "skip this one" (as every idea says: "👎 = skip"). It answers that message, so:
+- close that message's reminder entry (no more reminders about it), and record the 👎 as feedback as usual
+- keep sending every other reminder, follow-up and check-in normally
 
-On a dislike:
-- close that message's reminder entry (if it has one)
-- set `state.reminders_paused_until` = now + 7 days (unix seconds)
+The same applies to a reply rejecting an idea ("no", "skip", "لا"): it answers and closes that one message.
 
-While paused, send **no reminders and no check-ins**.
+**Only `/mute` pauses nudges** (`telegram-commands`): until 8:00 AM Pacific the next morning, no reminders or follow-ups about that person's requests, **and** no idea reminders, follow-ups or check-ins to the group (`state.muted_all_until` = that time). If someone writes "stop", "no reminders", "كفى" or similar instead, close that message's reminders and reply kindly in one line: "If you would prefer no reminders until tomorrow morning, please send /mute."
+
+**Old pauses:** if `state.reminders_paused_until` exists, delete it at the start of the run (it came from the old rule that a 👎 paused everything for 7 days). In that same run, close (without sending) any reminder or follow-up whose message is more than 24 hours old, so the group doesn't get a burst of stale reminders. Today's items continue normally.
 
 ## A. Reminders (no answer after 3 hours)
 
@@ -104,7 +103,7 @@ On a day when people haven't engaged much, the bot posts **one** friendly check-
 **Send** on the first run at or after **15:00 America/Los_Angeles** (or later the same day, up to 21:00, if that run was missed), when all of these hold:
 - `state.activity.human_events` today is **≤ 1**
 - `state.last_checkin_date` is not today
-- nudges are not paused (`reminders_paused_until`)
+- nudges are not muted (`muted_all_until` is in the past or missing)
 - the bot sent fewer than 2 reminders today
 - nobody was frustrated or upset in the group today
 - the "ignored" rule below doesn't apply
@@ -141,7 +140,7 @@ Vary the English line too, always formally. For example:
 - **Once a day at most.** Never a second check-in on the same Pacific date, whatever happens.
 - **If ignored:** if the last 3 check-ins got no reaction and no reply, skip the next 3 days. It should never become noise.
 - **Humour:** a check-in jokes as often as the `HUMOUR_LEVEL` table gives for check-ins, even though nobody asked for a change. All of telegram-voice section 5's other limits still apply: Arabic only, never والله or any religious phrase in the joke, never on a day someone was upset.
-- **Replies:** a reply or reaction to the check-in counts as engagement, and a 👎 is a dislike (see above). A request in reply is handled like any `/todo`.
+- **Replies:** a reply or reaction to the check-in counts as engagement; a 👎 only means they didn't like that check-in (vary the next one), it pauses nothing. A request in reply is handled like any `/todo`.
 
 ## Lessons
 

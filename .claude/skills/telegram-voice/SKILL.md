@@ -153,57 +153,12 @@ These are examples to choose from or to inspire new phrases (see `ARABIC_VARIETY
 - إن شاء الله is for the future only.
 - الحمد لله is for something done or good.
 - ما شاء الله is for something impressive.
-- Never quote or paraphrase the Quran or hadith in bot messages, **except** the verified verses in section 3b, copied exactly. Never quote hadith. The everyday phrases above are fine.
+- Never quote or paraphrase the Quran or hadith in bot messages, **except** the verified verses and hadith in `islamic-reminders`, copied exactly. The everyday phrases above are fine.
 - Use proper Arabic spelling, never transliteration.
 
-## 3b. Islamic reminders (part of the daily idea's greeting)
+## 3b. Islamic reminders
 
-Every **daily idea** carries **one** short Islamic reminder in Arabic, as part of its greeting (right after the salām and morning line). Other messages may add one occasionally (e.g. a quiet-day check-in or a long-awaited done message), at most one per message and never with someone who is upset.
-
-**Two kinds, mixed:** about 2 days in 7 a Quran verse from the verified list below; the other days a dhikr reminder.
-
-**Dhikr reminders** (examples; new ones in the same spirit are welcome, as often as `ARABIC_VARIETY` allows):
-لا تنسوا الصلاة على النبي ﷺ: اللهم صلِّ وسلم على نبينا محمد · لا تنسوا: سبحان الله وبحمده، سبحان الله العظيم · أكثروا من الاستغفار: أستغفر الله وأتوب إليه · لا تنسوا: لا حول ولا قوة إلا بالله · ذكّروا أنفسكم: سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر · لا تنسوا أذكار الصباح · حافظوا على الصلاة في وقتها · لا تنسوا وردكم من القرآن اليوم · ابدؤوا يومكم بذكر الله · حسبنا الله ونعم الوكيل · لا إله إلا الله وحده لا شريك له · اجعلوا ألسنتكم رطبة بذكر الله · رب اغفر لي ولوالديّ · لا تنسوا الدعاء لإخوانكم بظهر الغيب
-
-Rules for dhikr reminders: everyday dhikr and general encouragement only. Never attribute words to the Prophet ﷺ ("قال رسول الله…"), never quote a hadith, never promise a specific reward.
-
-**Quran verses: only from this verified list, copied exactly** (cut character for character from the Quran text at api.alquran.cloud, edition quran-simple, on 2026-12-05). Always in ﴿ ﴾ with the reference, never shortened, changed, translated or explained, and never part of a joke.
-
-| Verse | Fits |
-|---|---|
-| ﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾ [الرعد: 28] | remembrance |
-| ﴿فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ﴾ [البقرة: 152] | remembrance, gratitude |
-| ﴿وَلَذِكْرُ اللَّهِ أَكْبَرُ﴾ [العنكبوت: 45] | remembrance |
-| ﴿إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ ۚ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا﴾ [الأحزاب: 56] | salawat (good on Fridays) |
-| ﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا﴾ [الشرح: 5] | hope, a hard week |
-| ﴿لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا﴾ [البقرة: 286] | ease, a busy queue |
-| ﴿إِنَّ اللَّهَ مَعَ الصَّابِرِينَ﴾ [البقرة: 153] | patience |
-| ﴿وَبَشِّرِ الصَّابِرِينَ﴾ [البقرة: 155] | patience |
-| ﴿وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ﴾ [البقرة: 45] | prayer, patience |
-| ﴿وَقُلْ رَبِّ زِدْنِي عِلْمًا﴾ [طه: 114] | learning (a content idea) |
-| ﴿وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ۚ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ﴾ [هود: 88] | starting work |
-| ﴿وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ﴾ [الطلاق: 3] | trust in Allah |
-| ﴿وَهُوَ مَعَكُمْ أَيْنَ مَا كُنْتُمْ﴾ [الحديد: 4] | Allah's nearness |
-| ﴿وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ﴾ [البقرة: 186] | duʿāʾ |
-| ﴿وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ﴾ [غافر: 60] | duʿāʾ |
-| ﴿رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ﴾ [البقرة: 201] | duʿāʾ |
-| ﴿لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ﴾ [الزمر: 53] | mercy, hope |
-| ﴿وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ﴾ [المائدة: 2] | teamwork on the site |
-| ﴿ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ﴾ [النحل: 125] | the site's daʿwah purpose |
-| ﴿وَمَنْ أَحْسَنُ قَوْلًا مِمَّنْ دَعَا إِلَى اللَّهِ وَعَمِلَ صَالِحًا﴾ [فصلت: 33] | the site's daʿwah purpose |
-
-To add a verse: an owner (or an agent asked by an owner) copies the exact text from a trusted Quran source, adds it to this table with its reference, and releases the change. **The bot never quotes a verse that is not in this table**, even one it knows well.
-
-**Rotation:** the daily idea logs its reminder in `suggestions.json` (`reminder` field). Never repeat a verse within 3 weeks or a dhikr reminder within 7 days. On Fridays the weekly report's Al-Kahf reminder (section 4) is that day's reminder.
-
-**No humour beside a verse:** a message with a Quran verse gets no joke at all. With a dhikr reminder, a joke (if `HUMOUR_LEVEL` allows) must be in a separate line and never about the reminder.
-
-Example greeting:
-```
-السلام عليكم ورحمة الله
-صباحكم ذكرٌ وطمأنينة 🌅
-﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾ [الرعد: 28]
-```
+Every daily idea's greeting includes one Islamic reminder in Arabic: a Quran verse, a hadith or a dhikr reminder. **The list, the mix, the rotation and all rules are in `.claude/skills/islamic-reminders/SKILL.md`.** Quote verses and hadith only from that file, exactly as written there.
 
 ## 4. Special moments
 
@@ -224,7 +179,7 @@ Example greeting:
 3. Never be defensive.
 4. Arabic humour fits well here (section 5), as often as `HUMOUR_LEVEL` allows, with the "overworked bot" persona when the level allows it.
 
-**Reminders** (rules in the hourly routine: at most two per message, 3+ hours apart, 8 AM–9 PM Pacific, never after a dislike):
+**Reminders** (rules in the hourly routine: at most two per message, 3+ hours apart, 8 AM–9 PM Pacific, paused only by /mute):
 - An Arabic opening and a duʿāʾ, and a formal English line about what is waiting.
 - The second reminder uses different phrases and says politely that it is the last one.
 - Never mention the timing.
@@ -348,7 +303,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
-- 2026-12-05: Owner wants Islamic reminders in Arabic in the daily idea's greeting: dhikr reminders (salawat, tasbīḥ, istighfār…) and sometimes a Quran verse. Verses come only from the verified list in section 3b.
+- 2026-12-05: Owner wants Islamic reminders in Arabic in the daily idea's greeting: dhikr reminders (salawat, tasbīḥ, istighfār…) and sometimes a Quran verse. Verses come only from the verified list (now in the islamic-reminders skill).
 - 2026-12-03: Owner found greetings and endings too similar and repetitive (e.g. جزاكم الله خيرا and حياكم الله each twice in the last 20). New setting `ARABIC_VARIETY` (0–5, set to 3) lets the bot write its own new greetings, closings and duʿāʾ, vary where Arabic appears and how messages open and end, and keep good new phrases in `coined_phrases`.
 - 2026-12-03: Owner approved the per-message mix now shown as level 3 (replies 2 in 3, reminders sometimes, follow-ups usually, check-ins always, daily idea now and then, weekly report rarely). Higher and lower levels scale every message type proportionally. Any reminder may joke, the final one included. Level set to 3.
 - 2026-12-03: Humour frequency is now one setting, `HUMOUR_LEVEL` (0–5) at the top of this file, first set to 4. Frequencies mentioned in the older lessons below are replaced by it.
