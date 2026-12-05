@@ -89,25 +89,33 @@ Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes:
 - **Split a long page** into separate pages: the new page titles, what goes on each, and the hub page. Offer one step per day.
 - **A new page** for a missing topic: the title, a 4–6 point outline and where it is linked from. Never draft Quran or hadith wording; say an owner will choose them with sources.
 - **Add a video** to a page where one would help (an abstract topic, a page that is all text, a page visitors leave quickly): only a video that is **already on the site** elsewhere (e.g. on Stories) or one a member suggested. You can't search YouTube from the sandbox, so never pick a new video yourself.
-- **Ask the group for a video** for a specific page (see "Video requests" below).
+- **Ask the group for something only they can give** (a video, a decision, a photo, a fact): an input request, at most once a week (see "Ideas that need your input" below).
 - **A UX or UI change:** the homepage, menu, phone layout, next-step links, buttons. Describe it as before → after.
 - **Clearer wording, accessibility, trust, and growth** ideas, as before.
 - A large backlog item is offered **one step at a time**, saying which step it is (e.g. "Step 1 of 3: …").
 
-**Video requests.** About once a week at most (and never on the Thursday site check), the idea may ask the group to suggest a video for one page instead of proposing a change:
-- Choose a page that would clearly benefit: a topic that is easier to understand by watching (e.g. how to pray, what Muslims believe about Jesus عليه السلام, the Quran's preservation), with no video or only weak ones, ideally with visitors. Avoid pages that already have many videos (the site has video clutter, `docs/UX-IMPROVEMENTS.md`): at most about 3 videos per page, so for a full page ask for a **better replacement** for its weakest video and name it.
-- Say exactly what kind of video helps: the topic, the audience (non-Muslims curious about Islam, or new Muslims), short (ideally under 10 minutes), calm and respectful, from a trusted teacher or channel, English (or with English subtitles), and no clickbait.
-- Use this message instead of the "What exactly" bullets:
+**Ideas that need your input (at most once a week).** Some ideas can't be done without something only people can give: a video link, a decision only an owner can make (e.g. keep or remove a page, the Palestine page, which form service), a photo, or a fact (an address, a time, the verses an owner wants on a new page). These are **input requests**, not normal ideas.
+- **At most one input request per week:** don't post one if `suggestions.json` has an entry with `"kind": "input"` in the last 7 days (Pacific dates). Never on the Thursday site check. On other days, post a normal idea.
+- **They must look clearly different** from a normal idea, so nobody mistakes them for "👍 = do it". Use 🙋 instead of 💡, say plainly that the bot needs their input, and say exactly what to send. There is no 👍 line:
   ```
-  🎬 Today's idea: a video for <page title>
-  Why: <one sentence on what a video would add for visitors>
-  What would help: <topic>, <audience>, ideally under 10 minutes
-  wisequest.org/<path>
+  <salām, morning line and Islamic reminder, as usual>
 
-  If you know a good video, please reply to this message with its YouTube link (and, if you like, where on the page it should go).
-  👎 = skip
+  🙋 We need your input: <short title>
+
+  To continue with <page or topic>, the bot needs something only you can provide.
+
+  What we need: <exactly what to reply with, e.g. "a YouTube link to a short video about …", "a decision: keep, merge or remove the AI Insights page", "a photo of …">
+  Why: <one sentence on the benefit for visitors>
+  Page: wisequest.org/<path>
+
+  ✍️ Please reply to this message with <the input>. A reply is all that is needed; there is nothing to approve yet.
+  👎 = skip this for now
   ```
-- Log it in `suggestions.json` with `"kind": "video-request"`, the page, and `todo` = "Add the video from the reply to <page link>, <section>, with a clear plain title". Don't ask again for the same page while a request for it is open (14 days).
+- Ask for **one** thing per request, as a clear question. If it is a choice, list the options (A, B, C) so a one-letter reply works.
+- **Decisions** that only owners can make say so: "This is a decision for the owners."
+- **Video requests** are one kind of input request: choose a page that would clearly benefit (a topic easier to understand by watching, e.g. how to pray, what Muslims believe about Jesus عليه السلام, the Quran's preservation), with no video or only weak ones, ideally with visitors. At most about 3 videos per page (the site has video clutter), so for a full page ask for a **better replacement** for its weakest video and name it. Say what helps: the topic, the audience (non-Muslims curious about Islam, or new Muslims), short (ideally under 10 minutes), calm and respectful, from a trusted teacher or channel, in English or with English subtitles, no clickbait.
+- Log it in `suggestions.json` with `"kind": "input"`, `"input_type": "video" | "decision" | "photo" | "content"`, the page, the question, and `todo` = what to do with the answer (e.g. "Add the video from the reply to <page link>, <section>, with a clear plain title"). Don't ask the same thing again for 14 days.
+- Backlog items with `needs_owner: true` are a good source; when one is answered, update the item.
 - Reminders for it follow telegram-nudges like any idea.
 
 ## 4. Write the message (plain text, ~120–180 words, no markdown tables)

@@ -90,13 +90,13 @@ If anyone else sends these, reply kindly that only the site owners can use the c
 | `/resume` | Clear `state.paused`. Reply with the queue order and "Publishing has resumed." |
 | `/priority <N>` | Move all waiting tasks of request N to the front of the queue, keeping their order. A task already in progress stays first. Reply with the new queue order. |
 
-## Video suggestions (replies to a video-request idea)
+## Replies to an input request (🙋 ideas)
 
-When a member replies to a daily idea logged as `"kind": "video-request"` with a YouTube (or Vimeo) link, that **is** a request: queue it straight away like a `/todo` ("Add this video to <page>"), with no "shall I add it?" question, and react 👀. Thank them warmly.
-- Several links in one reply, or replies from several people: one task per video, in the order sent. If the page already has about 3 videos, the task replaces the weakest one named in the idea, or asks the owners which to replace.
-- The task embeds it with `<YouTube id title>` (update-site), with a clear, plain English title written by you (never the channel's clickbait title, no ALL CAPS), placed where the person said or in the most relevant section.
-- **Always preview first** (task-queue section 2b), with a screenshot showing the video's title and thumbnail area, because videos speak about religion and you cannot watch them: "Please watch the video before it goes live; 👍 publishes it." Publish only on a 👍 from the person who suggested it or an owner (not automatically after 2 hours).
-- A link that is not a video, or a playlist/channel link: ask kindly for a single video link.
+A daily idea logged as `"kind": "input"` asks the group for something (a video, a decision, a photo or a fact). A reply to it **is** the answer: react 👀, thank them warmly, and act on it without asking "shall I add it?":
+- **A clear answer:** queue it straight away like a `/todo`, using the idea's `todo` with the answer filled in. Decisions marked as owner decisions count only from an owner; if someone else answers, thank them and wait for an owner.
+- **An unclear or partial answer:** ask **one** short follow-up question.
+- **Video links** (`input_type: "video"`): one task per video, in the order sent. If the page already has about 3 videos, the task replaces the weakest one named in the idea, or asks the owners which to replace. Embed it with `<YouTube id title>` (update-site), with a clear, plain English title written by you (never the channel's clickbait title, no ALL CAPS), placed where the person said or in the most relevant section. **Always preview first** (task-queue section 2b), with a screenshot showing the video, because videos speak about religion and you cannot watch them: "Please watch the video before it goes live; 👍 publishes it." Publish only on a 👍 from the person who suggested it or an owner (never automatically after 2 hours). A playlist or channel link: ask kindly for a single video link.
+- If the idea came from the backlog, update that item (`needs_owner` answered, next step, or done).
 
 ## Requests without /todo
 

@@ -53,7 +53,7 @@ You may ask for several things in one message; the bot divides them into tasks. 
 Every morning at 6 AM Pacific the bot suggests one improvement from its weekly plan. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it: what went well and what did not vs last week, with the PDF.
 👍 or reply "approve" = please do it
 👎 or reply "no" = skip it
-To adjust an idea, reply with the change.
+To adjust an idea, reply with the change. 🙋 ideas need your input: just reply.
 
 3️⃣ The queue: one task per hour
 Large requests are divided into small tasks. Numbered steps (1) … 2) …) or separate messages each become their own task, in your order. The bot completes one task each hour, checks it on computer and phone, and replies with before/after screenshots.
@@ -96,7 +96,7 @@ The bot checks the group every hour, day and night, and answers commands at the 
 👀 Seen · ✍ Working on it · 💯 Done and live (the reply starts with ✅) · 🤔 More information needed (please reply) · 🙏 Cannot be done (with the reason)
 
 6️⃣ Reminders and check-ins
-If a question or idea receives no answer, the bot sends a gentle reminder after 3 hours, at most two per message, between 8 AM and 9 PM Pacific. After publishing your change, if you have not responded within 3 hours, the bot sends one friendly note asking you to have a look. On quiet days, the bot may post one friendly check-in in the afternoon. To pause all reminders and check-ins until the next morning, send /mute; a 👎 only skips that one message.
+If a question or idea receives no answer, the bot sends a gentle reminder after 3 hours, at most two per message, between 8 AM and 9 PM Pacific. If you have not looked at your published change within 3 hours, the bot sends one friendly note. On quiet days, the bot may post one friendly check-in in the afternoon. To pause all reminders and check-ins until the next morning, send /mute; a 👎 only skips that one message.
 
 7️⃣ If something goes wrong
 The owners are alerted automatically if the bot stops working. If a request gets no reply within two hours, please send it again.

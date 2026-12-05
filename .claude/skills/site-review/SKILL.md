@@ -67,7 +67,7 @@ For each lens, write candidate items with: the page(s), the **evidence** (which 
    - Photos that don't fit the topic, look low quality, are stretched or blurry, or are reused on many pages: replace them.
    - Photo sources and rules follow the update-site skill. Never suggest photos of people's faces in religious contexts that could offend, or images of prophets.
 3b. **Videos.**
-   - Pages that would clearly benefit from a video (a topic easier to understand by watching, a page that is all text, a page visitors leave quickly) and have none or only weak ones: add a `video-request` item ("ask the group to suggest a video for <page>: <topic, audience>"). You cannot search YouTube, so the group supplies the video.
+   - Pages that would clearly benefit from a video (a topic easier to understand by watching, a page that is all text, a page visitors leave quickly) and have none or only weak ones: add an item marked `needs_input: "video"` ("ask the group to suggest a video for <page>: <topic, audience>"); the daily idea turns these into input requests, at most once a week. You cannot search YouTube, so the group supplies the video.
    - A good video already on the site that fits another page better: suggest adding or moving it.
    - Pages with more than about 3 videos, clickbait titles or dead videos (`site-health.json`): trim, retitle or replace.
 4. **Page structure.**

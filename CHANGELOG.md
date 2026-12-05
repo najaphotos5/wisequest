@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.32.00 — 2026-12-05 (minor)
+
+- Telegram bot: friendly 'you may have missed it' reminder for the Friday report; ideas that need people's input look different (🙋, clear ask, reply only) and come at most once a week
+
 ## v01.31.01 — 2026-12-05 (patch)
 
 - Telegram bot: a dislike on a message (or its reminder) stops all reminders about that message only
