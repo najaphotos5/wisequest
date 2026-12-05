@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.32.03 — 2026-12-05 (patch)
+
+- Tidied the inner peace Q&A: removed stray line, fixed headings, added photo description
+
 ## v01.32.02 — 2026-12-05 (patch)
 
 - Telegram bot: the Friday report reminder re-attaches the report PDF
