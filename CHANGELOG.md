@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.32.02 — 2026-12-05 (patch)
+
+- Telegram bot: the Friday report reminder re-attaches the report PDF
+
 ## v01.32.01 — 2026-12-05 (patch)
 
 - Telegram bot: the Friday report reminder asks owners to like the report; it counts as read once each owner has reacted

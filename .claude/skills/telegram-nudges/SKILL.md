@@ -100,9 +100,10 @@ The weekly report (with the PDF analysis) is posted on Fridays at 6 AM Pacific a
 - **Read = a like:** the report counts as read by an owner when that owner reacts to it (👍 or any reaction) or replies to it. Record it as `read_by` on the awaiting entry, using the owners' Telegram ids (telegram-commands: 5763295123 and 5186537636; ids only, no names). **Close** the entry once every owner has read it, or on a 👎 (see "Never remind about a disliked message"). Reactions from other members are welcome but don't close it.
 - **Send** it when all of these hold: not muted (`/mute`), 8:00–21:00 America/Los_Angeles, and the 3-hour timer since the report is due (rounded down, so around 8:30–9:00 AM). If that time passes on Friday with the bot unable to send, send it on the first run up to 21:00 the same day; never on another day.
 - Only **one** reminder per report, never a second one. It counts toward the "at most 2 reminders per run" limit.
-- **Text:** a reply to the report message, to the group (plural), short:
+- **Attach the PDF again:** send the reminder with `sendDocument` (`document` = the report's `pdf_file_id` from `reports.json`, `caption` = the text below, `reply_parameters` to the report), so the analysis is right there. If there is no `pdf_file_id`, send the text alone with `sendMessage`.
+- **Text** (the caption), to the group (plural), short:
   - an Arabic opening (a light joke only as often as the `HUMOUR_LEVEL` table gives for reminders; Friday touch, e.g. جمعة مباركة)
-  - formal English: "In case you missed it, this week's website report is above, with the full analysis attached as a PDF. It shows what went well and what did not compared with last week, and takes about a minute to read. Once you have read it, please react 👍 to the report so we know it has been seen."
+  - formal English: "In case you missed it, this week's website report is above, with the full analysis attached here as well. It shows what went well and what did not compared with last week, and takes about a minute to read. Once you have read it, please react 👍 to the report so we know it has been seen."
   - an Arabic closing.
 
 ## B. Quiet-day check-in (once a day, ~3 PM Pacific)

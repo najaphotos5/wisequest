@@ -86,7 +86,7 @@ Rules for the text:
 2. **Send one message: the PDF with the report as its caption.** `sendDocument` to `-1004488348585` (multipart/form-data, `document=@<pdf>` named `WiseQuest-report-<YYYY-MM-DD>.pdf`, `caption=<the message>`). Count the caption first: if it is over 1,000 characters, shorten it (fewer ✅/⚠️ lines) rather than splitting it.
    - If the PDF failed to generate, send the same text with `sendMessage` instead (with `link_preview_options={"is_disabled":true}`) and add "The PDF could not be created this week." Note it in the run summary.
    - Exactly **one** message, not pinned. **Never call getUpdates.** The hourly assistant is the only reader.
-3. Append this week's entry to `reports.json` on `claude/telegram-state` (separate worktree): `{week_end, message_id, pdf_sent, totals, pages:{path:{views, engagedSec}}, quality:{averageText, averagePage, pages}, going_well:[…], not_going_well:[…]}`. If the push is rejected because the branch moved, fetch, re-apply and push again. Write **only** `reports.json`.
+3. Append this week's entry to `reports.json` on `claude/telegram-state` (separate worktree): `{week_end, message_id, pdf_sent, pdf_file_id (the `document.file_id` from the sendDocument response, so reminders can re-attach the PDF), totals, pages:{path:{views, engagedSec}}, quality:{averageText, averagePage, pages}, going_well:[…], not_going_well:[…]}`. If the push is rejected because the branch moved, fetch, re-apply and push again. Write **only** `reports.json`.
 
 ## 5. Keep improving (monthly)
 
