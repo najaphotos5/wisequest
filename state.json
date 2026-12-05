@@ -690,11 +690,14 @@
     {
       "id": 36,
       "message_id": 211,
-      "status": "queued",
+      "status": "done",
       "bot_message_ids": [
         213,
         216,
-        217
+        217,
+        219,
+        220,
+        221
       ],
       "branch": null,
       "pr": null,
@@ -713,7 +716,10 @@
         {
           "n": 2,
           "title": "Add the Instagram video to the History page",
-          "status": "queued"
+          "status": "done",
+          "pr": 37,
+          "merge_sha": "b935aabae3d0cad7351c2c4e2529dc2e29a1010c",
+          "version": "v01.28.03"
         }
       ]
     }
@@ -1039,11 +1045,17 @@
       "request_id": 36,
       "sent_at": 1796429253,
       "closed": false
+    },
+    {
+      "key": "d36.2",
+      "kind": "done",
+      "message_id": 219,
+      "request_id": 36,
+      "sent_at": 1796432862,
+      "closed": false
     }
   ],
-  "queue": [
-    "36.2"
-  ],
+  "queue": [],
   "recent_phrases": [
     "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d",
     "\u062f\u0645\u062a\u0645 \u0641\u064a \u062d\u0641\u0638 \u0627\u0644\u0644\u0647",
@@ -1091,11 +1103,8 @@
     "date": "2026-12-04",
     "human_events": 3
   },
-  "lock": {
-    "started_at": 1796432498,
-    "run": "2026-12-05 01:01Z"
-  },
-  "last_run_at": 1796429253,
+  "lock": null,
+  "last_run_at": 1796432862,
   "health": {
     "failures": 0
   },
