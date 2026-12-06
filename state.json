@@ -1,1294 +1,1297 @@
 {
-  "offset": 109084555,
-  "chat_id": -1004488348585,
-  "owner_telegram_id": 5763295123,
-  "next_id": 41,
-  "requests": [
-    {
-      "id": 1,
-      "message_id": 8,
-      "status": "ignored",
-      "bot_message_ids": [],
-      "branch": null,
-      "pr": null,
-      "summary": ""
-    },
-    {
-      "id": 2,
-      "message_id": 9,
-      "status": "done",
-      "bot_message_ids": [
-        10,
-        12,
-        14,
-        18
-      ],
-      "branch": null,
-      "pr": null,
-      "summary": "Logo changed to The Emblem (v01.08.000)"
-    },
-    {
-      "id": 3,
-      "message_id": 16,
-      "status": "ignored",
-      "bot_message_ids": [],
-      "branch": null,
-      "pr": null,
-      "summary": ""
-    },
-    {
-      "id": 4,
-      "message_id": 20,
-      "status": "answered",
-      "bot_message_ids": [
-        22
-      ],
-      "branch": null,
-      "pr": null,
-      "summary": "Suggestions for promo card posted; waiting for requester's reply"
-    },
-    {
-      "id": 5,
-      "message_id": 23,
-      "status": "done",
-      "bot_message_ids": [
-        24,
-        26,
-        33
-      ],
-      "branch": "claude/todo-5",
-      "pr": 2,
-      "summary": "Palestine page fixes published (PR 2, v01.14.001); approved by owner in Claude Code",
-      "issue": 1,
-      "merge_sha": "941e9b86048c58f9129005695532e235ccaa53f7"
-    },
-    {
-      "id": 6,
-      "message_id": 38,
-      "status": "done",
-      "bot_message_ids": [
-        39,
-        41
-      ],
-      "branch": "claude/todo-6",
-      "pr": 3,
-      "summary": "How to Pray page improved (v01.16.004)",
-      "theme": "accessibility",
-      "from_suggestion": 36,
-      "merge_sha": "9947824470458b0db046a6c744ea7a70a0e33990"
-    },
-    {
-      "id": 7,
-      "message_id": 42,
-      "status": "done",
-      "bot_message_ids": [
-        44
-      ],
-      "branch": "claude/todo-7",
-      "pr": 4,
-      "merge_sha": "d5aae8b5a1085ee6ea490fa946daddb9f7444334",
-      "summary": "Jesus page chart image + text blocks (v01.18.003)",
-      "from_suggestion": 42,
-      "theme": "clarity"
-    },
-    {
-      "id": 8,
-      "message_id": 45,
-      "status": "done",
-      "bot_message_ids": [
-        46
-      ],
-      "branch": "claude/todo-8",
-      "pr": 5,
-      "merge_sha": "0ab4057be9b55d3a973c69122efc7c15e8439991",
-      "summary": "Jesus page chart rebuilt as styled comparison (v01.19.000)",
-      "theme": "clarity"
-    },
-    {
-      "id": 9,
-      "message_id": 51,
-      "status": "done",
-      "bot_message_ids": [
-        52,
-        54,
-        56,
-        58,
-        59
-      ],
-      "branch": "claude/todo-9b",
-      "pr": 8,
-      "summary": "Jesus page: video button + both videos + Jesus in Islam section published (v01.20.000)",
-      "theme": "content",
-      "merge_sha": "21b39346d64214aeae37c79a01a6218e957caa4c",
-      "answered_message_ids": [
-        53
-      ],
-      "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): directly under the two embedded videos (the video grid; do NOT add or change the videos) and before the comparison table, add this section exactly (Markdown; keep every Quran/hadith quote word for word):\n\n## Jesus in Islam (peace be upon him)\n\nMuslims love and honour Jesus, known in Arabic as \u02bf\u012as\u0101 ibn Maryam (\"Jesus, son of Mary\"). He is one of the greatest messengers God ever sent, and believing in him is part of the Islamic faith itself: a person cannot be a Muslim while rejecting Jesus. The Quran mentions him by name 25 times and gives him special titles found for no other prophet. It calls him the Messiah (al-Mas\u012b\u1e25), \"a word from Him\" and \"a soul [created at a command] from Him\" (Quran 3:45, 4:171). Muslims count him among the five greatest messengers, the prophets of \"firm resolve\": Noah, Abraham, Moses, Jesus and Muhammad.\n\n### His mother, Mary\n\nMary holds a place of honour in Islam that few people realise. She is the only woman mentioned by name in the Quran, and she is mentioned more often there than in the entire New Testament. The angels told her: \"Indeed Allah has chosen you and purified you and chosen you above the women of the worlds\" (Quran 3:42).\n\nThe Quran tells her story from before her birth. Her mother, from the family of \u02bfImr\u0101n, dedicated her unborn child to God's service. Mary grew up devoted to worship in the temple in Jerusalem, under the care of the prophet Zechariah. A whole chapter of the Quran, Surah Maryam, is named after her, and another, \u0100l \u02bfImr\u0101n, is named after her family. Muslims see her as a model of faith, purity and patience for all believers, men and women.\n\n### A miraculous birth\n\nThe angels brought Mary the good news of \"a word from Him, whose name will be the Messiah, Jesus, the son of Mary \u2013 distinguished in this world and the Hereafter\" (Quran 3:45). Jesus was born to her without a father, and Muslims believe this completely. Yet a miraculous birth does not make him divine. The Quran explains: \"The example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, 'Be,' and he was\" (Quran 3:59). Adam had neither father nor mother, and no one considers him God.\n\nWhen Mary brought the baby to her people, they accused her. She pointed to the child, and the newborn Jesus spoke from the cradle to defend her: \"Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet\" (Quran 19:30). His very first words were that he is God's servant. He also said: \"Peace is on me the day I was born and the day I will die and the day I am raised alive\" (Quran 19:33).\n\n### His message\n\nJesus was sent as a messenger to the Children of Israel. He confirmed the Torah that Moses had brought before him, and God gave him a scripture of his own, the Gospel (Inj\u012bl), \"in which was guidance and light\" (Quran 3:49, 5:46). Muslims believe in the original Gospel revealed to Jesus as the word of God.\n\nHis message was the same one every prophet brought, from Adam to Muhammad: worship the One God alone. In the Quran he tells his people to \"worship Allah, my Lord and your Lord\" (Quran 5:117). He called them back to sincere faith, obedience to God's law and good character. When most of his people turned away, a small group of disciples (al-\u1e24aw\u0101riyy\u016bn) stood with him: \"We have believed in Allah and testify that we are Muslims [submitting to Him]\" (Quran 3:52). In Islam, a \"Muslim\" is anyone who submits to God, so Jesus and his true followers were Muslims in this original sense.\n\n### His miracles, by God's permission\n\nGod supported Jesus with clear miracles, so that people would know he was truly His messenger. The Quran lists them:\n\n- He formed the shape of a bird from clay, breathed into it, and it became a living bird.\n- He healed people born blind and people with leprosy.\n- He brought the dead back to life.\n- He told people what they had eaten and what they had stored in their homes.\n\nEach time, the Quran adds that it happened \"by permission of Allah\" (Quran 3:49, 5:110). Jesus never claimed this power as his own. Moses parting the sea and Muhammad receiving the Quran were also miracles from God, and none of them made a prophet divine.\n\n### A human messenger, not God\n\nThe Quran is clear that Jesus was a human being and a servant of God: \"The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food\" (Quran 5:75). Someone who needs food to live depends on God, just like every other human being.\n\nThe Quran also describes a conversation on the Day of Judgment. God will ask Jesus whether he told people to worship him and his mother. Jesus will answer: \"It was not for me to say that to which I have no right\u2026 I said not to them except what You commanded me \u2013 to worship Allah, my Lord and your Lord\" (Quran 5:116\u2013117). Muslims therefore see the belief in Jesus as God, or as the Son of God, as a later addition that Jesus himself never taught. Honouring him truly means following what he actually taught.\n\n### The cross\n\nMuslims believe Jesus was not killed and not crucified. The Quran says: \"They did not kill him, nor did they crucify him; but [another] was made to resemble him to them\u2026 Rather, Allah raised him to Himself\" (Quran 4:157\u2013158). God had promised him: \"I will take you and raise you to Myself\" (Quran 3:55).\n\nSo in Islam, the story of Jesus does not end in defeat. God saved His messenger from his enemies and raised him up alive. Muslims also do not believe that anyone needs to die to pay for the sins of others. Each person is responsible for their own deeds, and God forgives whoever sincerely turns back to Him.\n\n### His return\n\nMuslims believe Jesus is alive with God and will return to earth before the Day of Judgment. According to authentic reports from Prophet Muhammad, recorded in Sahih al-Bukhari and Sahih Muslim, he will come back as a just ruler. He will defeat the False Messiah (al-Dajj\u0101l), end oppression and fill the earth with justice and peace. He will live a full life, and then die like every other human being.\n\n### Jesus and Muhammad\n\nJesus and Muhammad, peace be upon them both, are closely linked in Islam. Jesus gave good news of the prophet who would come after him: \"a messenger to come after me, whose name is A\u1e25mad\" (Quran 61:6), and A\u1e25mad is another name of Muhammad. Prophet Muhammad in turn said: \"I am the closest of people to Jesus, son of Mary\u2026 The prophets are brothers; their mothers are different, but their religion is one\" (Sahih al-Bukhari 3442\u20133443).\n\nThis is why Muslims always say \"peace be upon him\" after the name of Jesus. To follow Islam is to follow the same message Jesus brought: believe in the One God, worship Him alone, and live a life of faith and good deeds.",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Add 'Jesus in Islam' section under the videos",
-          "status": "done",
-          "version": "01.20.000"
-        }
-      ]
-    },
-    {
-      "id": 10,
-      "message_id": 55,
-      "status": "done",
-      "bot_message_ids": [
-        57
-      ],
-      "branch": "claude/todo-10",
-      "pr": 7,
-      "merge_sha": "795b9623c4d693c4e2a9610e9ec9db4615756a27",
-      "summary": "Jesus page: second video added (v01.19.005)",
-      "theme": "content"
-    },
-    {
-      "id": 11,
-      "message_id": 60,
-      "status": "done",
-      "bot_message_ids": [
-        61
-      ],
-      "branch": "claude/todo-11",
-      "pr": 9,
-      "merge_sha": "f1840d3bb989798b56e08d8cce722a4e4d251ef4",
-      "summary": "Get Involved: welcome, jump links, contact button (v01.20.001)",
-      "from_suggestion": 60,
-      "theme": "engagement"
-    },
-    {
-      "id": 12,
-      "message_id": 63,
-      "status": "done",
-      "bot_message_ids": [
-        64
-      ],
-      "branch": "claude/todo-12-1",
-      "pr": 10,
-      "merge_sha": "8cc9a6ab4c18d2f20758852efbbdfc628d9b293a",
-      "summary": "Jesus chart: Islamic View column separates summary from Quran reference (v01.20.009)",
-      "theme": "clarity"
-    },
-    {
-      "id": 13,
-      "message_id": 65,
-      "status": "done",
-      "bot_message_ids": [
-        66,
-        68
-      ],
-      "branch": "claude/todo-13-1",
-      "pr": 11,
-      "merge_sha": "ccc7c9353cc43d8f70195ad7d3d9392ae1c2f483",
-      "summary": "Verify Jesus chart Quran references; remove reference on row 14",
-      "theme": "content"
-    },
-    {
-      "id": 14,
-      "message_id": 67,
-      "status": "done",
-      "bot_message_ids": [
-        69,
-        70,
-        71,
-        76
-      ],
-      "branch": "claude/todo-14-1",
-      "pr": 12,
-      "merge_sha": "29d65494029d82c5e2567dd9e3f1b5691a00f7c1",
-      "summary": "Jesus page closing remarks rephrased (v01.24.01), then rewritten as 'Finding Jesus through Islam' (v01.24.06); screenshots 70/71 and done message 69 updated",
-      "theme": "clarity",
-      "version": "v01.24.01",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Rephrase the Yusuf Estes and Sin\u00e9ad O\u2019Connor remarks",
-          "status": "done",
-          "merge_sha": "29d65494029d82c5e2567dd9e3f1b5691a00f7c1",
-          "version": "01.24.01",
-          "pr": 12
-        },
-        {
-          "n": 2,
-          "title": "Owner follow-up: section 'Finding Jesus through Islam' with clearer wording",
-          "status": "done",
-          "merge_sha": "c523e80013a679606f99450b61983e4a00e66f07",
-          "version": "01.24.06",
-          "note": "published directly to main by the owner's session (no PR)"
-        }
-      ]
-    },
-    {
-      "id": 15,
-      "message_id": 85,
-      "status": "done",
-      "bot_message_ids": [
-        86,
-        87,
-        88,
-        89,
-        109
-      ],
-      "branch": "claude/todo-15-1",
-      "pr": 13,
-      "merge_sha": "07e88dfe2a1a8a80f96fd6355f95aece7b1d09cd",
-      "summary": "God page: 99 names section moved up with button (v01.24.12)",
-      "theme": "navigation"
-    },
-    {
-      "id": 16,
-      "message_id": 91,
-      "status": "done",
-      "bot_message_ids": [
-        92,
-        93,
-        94,
-        95,
-        96,
-        98,
-        99,
-        100,
-        101,
-        102,
-        110
-      ],
-      "branch": "claude/todo-16-1",
-      "pr": 14,
-      "summary": "Homepage: 99 Names guide section (preview) + 7 missing old-homepage videos",
-      "theme": "content",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Feature the 99 Beautiful Names guide on the homepage",
-          "status": "done",
-          "pr": 14,
-          "version": "01.25.00",
-          "merge_sha": "1b0b6d64a0d6bcccc8b900eabb489ed434925666"
-        },
-        {
-          "n": 2,
-          "title": "Add the 7 old-homepage videos missing from the site (3 Quran, 4 stories)",
-          "status": "done",
-          "pr": 15,
-          "version": "01.26.00",
-          "merge_sha": "541123d7d4bdbb307c75983e72350a9df4e21767"
-        }
-      ]
-    },
-    {
-      "id": 17,
-      "message_id": 97,
-      "status": "done",
-      "bot_message_ids": [
-        103,
-        106,
-        107,
-        113
-      ],
-      "branch": "claude/todo-17-1",
-      "pr": 16,
-      "summary": "Quran page: QR-code translations chart preview above PDF (v01.26.01)",
-      "theme": "content",
-      "merge_sha": "4d0e52a1948d2edfdd13f9ad3fec0aad4715f730",
-      "answered_message_ids": [
-        104
-      ]
-    },
-    {
-      "id": 18,
-      "message_id": 105,
-      "status": "done",
-      "bot_message_ids": [
-        116,
-        118,
-        119,
-        117,
-        120,
-        121,
-        123,
-        124
-      ],
-      "from_suggestion": 105,
-      "theme": "navigation",
-      "summary": "Stories page: intro, grouped videos with jump links, closing link",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Add warm introduction at top of Stories page",
-          "status": "done",
-          "pr": 17,
-          "merge_sha": "497211a9a0dea38e9d8274a35893e692b2abf6d2",
-          "version": "v01.26.02"
-        },
-        {
-          "n": 2,
-          "title": "Group videos under four headings with jump links",
-          "status": "done",
-          "pr": 18,
-          "merge_sha": "f955fb6f2e290e38e6b9df0b66f25f7a4a5f7c60",
-          "version": "v01.26.03"
-        },
-        {
-          "n": 3,
-          "title": "Replace closing heading with AllAmericanMuslim.com link, remove raw address",
-          "status": "done",
-          "pr": 19,
-          "merge_sha": "b41eaf5a3f1bdf0ab9d43df70aa4b5347866d07f",
-          "version": "v01.26.04"
-        }
-      ]
-    },
-    {
-      "id": 19,
-      "message_id": 126,
-      "status": "done",
-      "bot_message_ids": [
-        127,
-        128,
-        130
-      ],
-      "branch": "claude/todo-19-1",
-      "pr": 20,
-      "merge_sha": "adb852ad517b2c17c51a81b9afc7e61c02008810",
-      "summary": "Stories page: removed AllAmericanMuslim link (v01.26.05)",
-      "theme": "content"
-    },
-    {
-      "id": 20,
-      "message_id": 131,
-      "status": "reverted",
-      "bot_message_ids": [
-        133,
-        136,
-        139
-      ],
-      "branch": "claude/todo-20-1",
-      "pr": 21,
-      "summary": "Homepage slideshow 5 photos (preview posted)",
-      "from_suggestion": 131,
-      "theme": "photos",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Add sunrise and calligraphy photos to the homepage slideshow",
-          "status": "reverted",
-          "pr": 21,
-          "preview_message_id": 133,
-          "preview_at": 1795896256,
-          "merge_sha": "6eb6961cdeb6e87b7167dc74a4dbc93a5c9c4daa",
-          "version": "v01.26.06"
-        }
-      ],
-      "merge_sha": "6eb6961cdeb6e87b7167dc74a4dbc93a5c9c4daa"
-    },
-    {
-      "id": 21,
-      "message_id": 138,
-      "status": "answered",
-      "bot_message_ids": [
-        140,
-        142
-      ],
-      "summary": "Welcome New Muslim PDF: current version already downloadable; no change needed",
-      "theme": "content",
-      "answered_message_ids": [
-        141
-      ]
-    },
-    {
-      "id": 22,
-      "message_id": 143,
-      "status": "done",
-      "bot_message_ids": [
-        145,
-        151
-      ],
-      "branch": "claude/todo-22-1",
-      "pr": 23,
-      "merge_sha": "8a7c74e9cd10af528080f138e9c35a3beeaf5202",
-      "summary": "Clear link names on the Muhammad page (v01.26.08)",
-      "from_suggestion": 143,
-      "theme": "accessibility",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Clear link names on the Prophet Muhammad page",
-          "status": "done",
-          "pr": 23,
-          "merge_sha": "8a7c74e9cd10af528080f138e9c35a3beeaf5202",
-          "version": "v01.26.08"
-        }
-      ]
-    },
-    {
-      "id": 23,
-      "message_id": 152,
-      "status": "done",
-      "bot_message_ids": [
-        153
-      ],
-      "branch": "claude/todo-23-1",
-      "pr": 24,
-      "merge_sha": "54204226150c0e067a491bfafe24be034b2ab205",
-      "summary": "Contact form mailto now addresses the two ministry emails (v01.26.09)",
-      "theme": "engagement"
-    },
-    {
-      "id": 24,
-      "message_id": 154,
-      "status": "done",
-      "bot_message_ids": [
-        157,
-        158,
-        159,
-        169
-      ],
-      "branch": "claude/todo-24-1",
-      "pr": 25,
-      "merge_sha": "794290bd2de382774e9d30fe1aa7ffaadba04ea3",
-      "summary": "Quran 101 sample handouts page: title, intro, readable dated downloads (v01.26.11)",
-      "from_suggestion": 154,
-      "theme": "clarity"
-    },
-    {
-      "id": 25,
-      "message_id": 156,
-      "status": "needs-info",
-      "bot_message_ids": [
-        160,
-        166,
-        168,
-        170
-      ],
-      "summary": "99 names email-gated PDF: owner said leave page as is until an email service is selected; free options recommended",
-      "theme": "engagement"
-    },
-    {
-      "id": 26,
-      "message_id": 161,
-      "status": "done",
-      "bot_message_ids": [
-        163,
-        164,
-        165,
-        171
-      ],
-      "branch": "claude/todo-26-1",
-      "pr": 26,
-      "merge_sha": "69d14641c0e1ae4d409c013d6258d55777bf8894",
-      "summary": "Quran 101 handouts: descriptive titles (v01.26.12)",
-      "theme": "clarity"
-    },
-    {
-      "id": 27,
-      "message_id": 172,
-      "status": "done",
-      "bot_message_ids": [
-        173,
-        174
-      ],
-      "branch": "claude/todo-27-1",
-      "pr": 27,
-      "merge_sha": "ffea2cfff57eef7a745f534aa280d398debdf757",
-      "summary": "Free Quran page: clearer title on the download link (v01.26.13)",
-      "theme": "clarity",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Retitle PDF download link on Free Quran page",
-          "status": "done",
-          "pr": 27,
-          "merge_sha": "ffea2cfff57eef7a745f534aa280d398debdf757",
-          "version": "v01.26.13"
-        }
-      ]
-    },
-    {
-      "id": 28,
-      "message_id": 177,
-      "status": "done",
-      "bot_message_ids": [
-        178,
-        179,
-        180
-      ],
-      "branch": "claude/todo-28-1",
-      "pr": 28,
-      "merge_sha": "f3e222d6fc4bc9aaba0a48d19f1842b109189192",
-      "summary": "Dawah Toolkit: intro, clearer download titles (v01.26.14)",
-      "theme": "engagement",
-      "from_suggestion": 177,
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Dawah Toolkit intro, titles, descriptions, headings",
-          "status": "done",
-          "pr": 28,
-          "merge_sha": "f3e222d6fc4bc9aaba0a48d19f1842b109189192",
-          "version": "v01.26.14"
-        }
-      ]
-    },
-    {
-      "id": 29,
-      "message_id": 181,
-      "status": "done",
-      "bot_message_ids": [
-        182,
-        185,
-        186
-      ],
-      "branch": "claude/todo-29-1",
-      "pr": 29,
-      "summary": "Weekly check spelling fixes: all 5 published (v01.26.16)",
-      "from_suggestion": 181,
-      "theme": "content",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Fix four spelling mistakes (Quran, Muhammad, AI insights, Stories)",
-          "status": "done",
-          "pr": 29,
-          "merge_sha": "03fc226539bd2b313218916589072198f7459219",
-          "version": "v01.26.15"
-        },
-        {
-          "n": 2,
-          "title": "Remove leftover first line on the original-sin Q&A page",
-          "status": "done",
-          "pr": 30,
-          "merge_sha": "2e6f1951a3700b10d964d07b1d6974abf9c22d0b",
-          "version": "v01.26.16"
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "message_id": 188,
-      "status": "done",
-      "bot_message_ids": [
-        189,
-        190,
-        191
-      ],
-      "branch": "claude/todo-30-1",
-      "pr": 31,
-      "merge_sha": "fcbc0135742ae0e1da3ffc9f2d976054e0b8b387",
-      "summary": "Removed stray leftover line and divider at bottom of original-sin Q&A page (v01.26.17)",
-      "theme": "content",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Remove stray line at bottom of original-sin Q&A page",
-          "status": "done",
-          "pr": 31,
-          "merge_sha": "fcbc0135742ae0e1da3ffc9f2d976054e0b8b387",
-          "version": "v01.26.17"
-        }
-      ]
-    },
-    {
-      "id": 31,
-      "message_id": 192,
-      "status": "done",
-      "bot_message_ids": [
-        193,
-        195,
-        196
-      ],
-      "summary": "Removed credits line at bottom of original-sin Q&A page (v01.26.18)",
-      "theme": "other",
-      "branch": "claude/todo-31-1",
-      "pr": 32,
-      "merge_sha": "3f29bdcd3ff728f3b3b6d9d1807bd1d079956488",
-      "page": "/qa/is-life-a-punishment-for-original-sin/",
-      "answered_message_ids": [
-        194
-      ]
-    },
-    {
-      "id": 32,
-      "message_id": 198,
-      "status": "declined",
-      "bot_message_ids": [
-        200
-      ],
-      "branch": null,
-      "pr": null,
-      "from_report": 198,
-      "theme": "clarity",
-      "summary": "Home page long sentences: nothing to split (only Quran 2:136 exceeds 35 words); closed without change",
-      "todo": "Page /: split each sentence over 35 words into two or three"
-    },
-    {
-      "id": 33,
-      "message_id": 201,
-      "status": "done",
-      "bot_message_ids": [
-        203,
-        204,
-        205
-      ],
-      "branch": "claude/todo-33-1",
-      "pr": 33,
-      "merge_sha": "10592dbf78d8a502f57b0a34e84186761626fbad",
-      "summary": "Jesus page: Instagram player + first reel (v01.27.00)",
-      "theme": "content",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Add Instagram player and first reel to the Jesus page",
-          "status": "done",
-          "pr": 33,
-          "merge_sha": "10592dbf78d8a502f57b0a34e84186761626fbad",
-          "version": "v01.27.00"
-        }
-      ]
-    },
-    {
-      "id": 34,
-      "message_id": 202,
-      "status": "done",
-      "bot_message_ids": [
-        203,
-        207,
-        227
-      ],
-      "branch": "claude/todo-34-1",
-      "pr": 34,
-      "summary": "Jesus page: second Instagram reel",
-      "theme": "content",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Add second Instagram reel (Df0jeSXA0OY) to the Jesus page",
-          "status": "done",
-          "pr": 34,
-          "merge_sha": "b57707596944085f8e7f1a2430850462cfaad4f3",
-          "version": "v01.28.00"
-        }
-      ],
-      "merge_sha": "b57707596944085f8e7f1a2430850462cfaad4f3"
-    },
-    {
-      "id": 35,
-      "message_id": 210,
-      "status": "done",
-      "bot_message_ids": [
-        212,
-        214,
-        228
-      ],
-      "branch": "claude/todo-35-1",
-      "pr": 35,
-      "merge_sha": "262f4f63166ee5c905e9ab1bf3ee83d40d16d02a",
-      "summary": "Jesus page: new titles for the two Instagram videos (v01.28.01)",
-      "theme": "clarity"
-    },
-    {
-      "id": 36,
-      "message_id": 211,
-      "status": "done",
-      "bot_message_ids": [
-        213,
-        216,
-        217,
-        219,
-        220,
-        221,
-        229,
-        230
-      ],
-      "branch": null,
-      "pr": null,
-      "summary": "Add Instagram reel DfNm8irTxBT to Quran and History pages",
-      "theme": "content",
-      "todo": "Add the Instagram reel with id DfNm8irTxBT (<InstagramReel id=\"DfNm8irTxBT\" title=\"...\" />) to content/pages/learn/quran.mdx (task 1) and content/pages/learn/history.mdx (task 2), near the existing videos.",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Add the Instagram video to the Quran page",
-          "status": "done",
-          "pr": 36,
-          "merge_sha": "718dc94772f4e00befd844d0af73ade7977e7588",
-          "version": "v01.28.02"
-        },
-        {
-          "n": 2,
-          "title": "Add the Instagram video to the History page",
-          "status": "done",
-          "pr": 37,
-          "merge_sha": "b935aabae3d0cad7351c2c4e2529dc2e29a1010c",
-          "version": "v01.28.03"
-        }
-      ]
-    },
-    {
-      "id": 37,
-      "message_id": 222,
-      "status": "done",
-      "bot_message_ids": [
-        224,
-        225,
-        226
-      ],
-      "branch": "claude/todo-37-1",
-      "pr": 38,
-      "merge_sha": "3548949517aa83c403012847f3a7d0602815defa",
-      "summary": "Tidied inner peace Q&A page (v01.32.03)",
-      "theme": "accessibility",
-      "from_suggestion": 222
-    },
-    {
-      "id": 38,
-      "message_id": 231,
-      "status": "queued",
-      "bot_message_ids": [
-        234,
-        237,
-        239,
-        240,
-        241,
-        247,
-        253
-      ],
-      "branch": null,
-      "pr": null,
-      "summary": "Stories page: remove 2 videos, rename section, add featured video",
-      "theme": "content",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Remove two videos from the Stories page",
-          "status": "done",
-          "pr": 39,
-          "merge_sha": "d6bf7ccccdfb7e6841eaa9cfc9099861c014d746",
-          "version": "v01.32.04"
-        },
-        {
-          "n": 2,
-          "title": "Rename the 'Journeys of young people and families' section",
-          "status": "declined"
-        },
-        {
-          "n": 3,
-          "title": "Add featured video Aj-o0eGj920 at the top of the Stories page",
-          "status": "done",
-          "pr": 40,
-          "merge_sha": "b494b52d136af1d3135f9afe5648171cd57dd289",
-          "version": "v01.32.05"
-        },
-        {
-          "n": 4,
-          "title": "Change the featured video title on the Stories page to the exact YouTube title",
-          "status": "queued"
-        }
-      ]
-    },
-    {
-      "id": 39,
-      "message_id": 232,
-      "status": "done",
-      "bot_message_ids": [
-        235,
-        245,
-        250,
-        251,
-        252
-      ],
-      "branch": null,
-      "pr": null,
-      "summary": "History page: new Instagram video title",
-      "theme": "content",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Change the History page Instagram video title",
-          "status": "done",
-          "pr": 41,
-          "merge_sha": "fd59e9b86946e7aa4ea9ca84e17cc21f526ef2ab",
-          "version": "v01.32.06"
-        }
-      ]
-    },
-    {
-      "id": 40,
-      "message_id": 233,
-      "status": "needs-info",
-      "bot_message_ids": [
-        236,
-        246,
-        254
-      ],
-      "branch": null,
-      "pr": null,
-      "summary": "Quran page: new Instagram video title",
-      "theme": "content",
-      "tasks": [
-        {
-          "n": 1,
-          "title": "Change the Quran page Instagram video title",
-          "status": "needs-info"
-        }
-      ]
-    }
-  ],
-  "awaiting": [
-    {
-      "key": "m60",
-      "message_id": 60,
-      "sent_at": 1795616006,
-      "reminders": 0,
-      "closed": true
-    },
-    {
-      "key": "d14.1",
-      "kind": "done",
-      "message_id": 69,
-      "request_id": 14,
-      "sent_at": 1795661671,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "m79",
-      "message_id": 79,
-      "sent_at": 1795719733,
-      "reminders": 0,
-      "closed": true
-    },
-    {
-      "key": "m83",
-      "message_id": 83,
-      "sent_at": 1795730531,
-      "reminders": 2,
-      "closed": true,
-      "reminded_at": 1795752110
-    },
-    {
-      "key": "o86",
-      "message_id": 86,
-      "sent_at": 1795744958,
-      "reminders": 0,
-      "closed": true
-    },
-    {
-      "key": "d15.1",
-      "kind": "done",
-      "message_id": 87,
-      "request_id": 15,
-      "sent_at": 1795748870,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "p16.1",
-      "kind": "preview",
-      "message_id": 92,
-      "request_id": 16,
-      "sent_at": 1795763092,
-      "reminders": 0,
-      "closed": true
-    },
-    {
-      "key": "d16.1",
-      "kind": "done",
-      "message_id": 94,
-      "request_id": 16,
-      "sent_at": 1795766681,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "d16.2",
-      "kind": "done",
-      "message_id": 98,
-      "request_id": 16,
-      "sent_at": 1795770524,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "r17",
-      "message_id": 103,
-      "sent_at": 1795770584,
-      "request_id": 17,
-      "reminders": 0,
-      "closed": true
-    },
-    {
-      "key": "d17.1",
-      "kind": "done",
-      "message_id": 106,
-      "request_id": 17,
-      "sent_at": 1795796005,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "m105",
-      "message_id": 105,
-      "sent_at": 1795716716,
-      "reminders": 2,
-      "reminded_at": 1795827719,
-      "closed": true
-    },
-    {
-      "key": "d18.1",
-      "kind": "done",
-      "message_id": 117,
-      "request_id": 18,
-      "sent_at": 1795835306,
-      "closed": true
-    },
-    {
-      "key": "d18.2",
-      "kind": "done",
-      "message_id": 120,
-      "request_id": 18,
-      "sent_at": 1795838912,
-      "closed": true
-    },
-    {
-      "key": "d18.3",
-      "kind": "done",
-      "message_id": 123,
-      "request_id": 18,
-      "sent_at": 1795842486,
-      "closed": true
-    },
-    {
-      "key": "d19.1",
-      "kind": "done",
-      "message_id": 127,
-      "request_id": 19,
-      "sent_at": 1795857807,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "m131",
-      "message_id": 131,
-      "sent_at": 1795885864,
-      "reminders": 1,
-      "reminded_at": 1795892533,
-      "closed": true
-    },
-    {
-      "key": "p20.1",
-      "kind": "preview",
-      "message_id": 133,
-      "request_id": 20,
-      "sent_at": 1795896256,
-      "reminders": 0,
-      "closed": true
-    },
-    {
-      "key": "d20.1",
-      "kind": "done",
-      "message_id": 136,
-      "request_id": 20,
-      "sent_at": 1795903489,
-      "closed": true
-    },
-    {
-      "key": "m138",
-      "message_id": 138,
-      "sent_at": 1795907277,
-      "request_id": 21,
-      "reminders": 0,
-      "closed": true
-    },
-    {
-      "key": "m143",
-      "message_id": 143,
-      "sent_at": 1795968815,
-      "reminders": 1,
-      "reminded_at": 1795982536,
-      "closed": true
-    },
-    {
-      "key": "d22.1",
-      "kind": "done",
-      "message_id": 145,
-      "request_id": 22,
-      "sent_at": 1795986411,
-      "followed_up": true,
-      "closed": true
-    },
-    {
-      "key": "d23.1",
-      "kind": "done",
-      "message_id": 153,
-      "request_id": 23,
-      "sent_at": 1796022481,
-      "closed": true
-    },
-    {
-      "key": "d24.1",
-      "kind": "done",
-      "message_id": 157,
-      "request_id": 24,
-      "sent_at": 1796076487,
-      "followed_up": true,
-      "closed": true
-    },
-    {
-      "key": "m160",
-      "message_id": 160,
-      "sent_at": 1796076487,
-      "request_id": 25,
-      "reminders": 0,
-      "closed": true
-    },
-    {
-      "key": "d26.1",
-      "kind": "done",
-      "message_id": 163,
-      "request_id": 26,
-      "sent_at": 1796080071,
-      "followed_up": true,
-      "closed": true
-    },
-    {
-      "key": "m166",
-      "message_id": 166,
-      "sent_at": 1796080071,
-      "request_id": 25,
-      "reminders": 0,
-      "closed": true
-    },
-    {
-      "key": "m168",
-      "message_id": 168,
-      "sent_at": 1796083320,
-      "request_id": 25,
-      "reminders": 1,
-      "reminded_at": 1796094128,
-      "closed": true
-    },
-    {
-      "key": "d27.1",
-      "kind": "done",
-      "message_id": 173,
-      "request_id": 27,
-      "sent_at": 1796141357,
-      "closed": true
-    },
-    {
-      "key": "d28.1",
-      "kind": "done",
-      "message_id": 178,
-      "request_id": 28,
-      "sent_at": 1796232124,
-      "closed": true
-    },
-    {
-      "key": "d29.1",
-      "kind": "done",
-      "message_id": 182,
-      "request_id": 29,
-      "sent_at": 1796317609,
-      "closed": true
-    },
-    {
-      "key": "d29.2",
-      "kind": "done",
-      "message_id": 185,
-      "request_id": 29,
-      "sent_at": 1796321351,
-      "closed": true
-    },
-    {
-      "key": "d30.1",
-      "kind": "done",
-      "message_id": 189,
-      "request_id": 30,
-      "sent_at": 1796325035,
-      "closed": true
-    },
-    {
-      "key": "m193",
-      "message_id": 193,
-      "sent_at": 1796328161,
-      "request_id": 31,
-      "reminders": 0,
-      "closed": true
-    },
-    {
-      "key": "d31.1",
-      "kind": "done",
-      "message_id": 195,
-      "request_id": 31,
-      "sent_at": 1796332118,
-      "closed": true
-    },
-    {
-      "key": "d33.1",
-      "kind": "done",
-      "message_id": 204,
-      "request_id": 33,
-      "sent_at": 1796418511,
-      "closed": true
-    },
-    {
-      "key": "d34.1",
-      "kind": "done",
-      "message_id": 207,
-      "request_id": 34,
-      "sent_at": 1796422095,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "d35.1",
-      "kind": "done",
-      "message_id": 212,
-      "request_id": 35,
-      "sent_at": 1796425681,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "d36.1",
-      "kind": "done",
-      "message_id": 216,
-      "request_id": 36,
-      "sent_at": 1796429253,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "d36.2",
-      "kind": "done",
-      "message_id": 219,
-      "request_id": 36,
-      "sent_at": 1796432862,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "d37.1",
-      "kind": "done",
-      "message_id": 224,
-      "request_id": 37,
-      "sent_at": 1796504926,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "d38.1",
-      "kind": "done",
-      "message_id": 237,
-      "request_id": 38,
-      "sent_at": 1796515646,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "d38.3",
-      "kind": "done",
-      "message_id": 240,
-      "request_id": 38,
-      "sent_at": 1796519813,
-      "closed": true,
-      "followed_up": true
-    },
-    {
-      "key": "n39",
-      "message_id": 245,
-      "sent_at": 1796522537,
-      "request_id": 39,
-      "reminders": 0,
-      "closed": true
-    },
-    {
-      "key": "n40",
-      "message_id": 246,
-      "sent_at": 1796522537,
-      "request_id": 40,
-      "reminders": 1,
-      "closed": false,
-      "reminded_at": 1796537374
-    },
-    {
-      "key": "d39.1",
-      "kind": "done",
-      "message_id": 250,
-      "request_id": 39,
-      "sent_at": 1796537374,
-      "closed": false
-    },
-    {
-      "key": "d38.4q",
-      "message_id": 253,
-      "request_id": 38,
-      "sent_at": 1796537374,
-      "reminders": 0,
-      "closed": true
-    }
-  ],
-  "queue": [
-    "38.4",
-    "40.1"
-  ],
-  "recent_phrases": [
-    "\u0627\u0644\u062d\u0645\u062f \u0644\u0644\u0647\u060c \u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647",
-    "\u0633\u062f\u062f \u0627\u0644\u0644\u0647 \u062e\u0637\u0627\u0643\u0645 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u062c\u0647\u0648\u062f\u0643\u0645",
-    "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647",
-    "\u062c\u0639\u0644\u0647 \u0627\u0644\u0644\u0647 \u0641\u064a \u0635\u062d\u0627\u0626\u0641 \u0623\u0639\u0645\u0627\u0644\u0643\u0645",
-    "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
-    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
-    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d",
-    "\u062a\u0642\u0628\u0644 \u0627\u0644\u0644\u0647 \u0645\u0646\u0643\u0645 \u0635\u0627\u0644\u062d \u0627\u0644\u0623\u0639\u0645\u0627\u0644",
-    "\u0634\u0643\u0631 \u0627\u0644\u0644\u0647 \u0633\u0639\u064a\u0643\u0645",
-    "\u0646\u0639\u062a\u0630\u0631 \u0645\u0646\u0643\u0645",
-    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627 \u0639\u0644\u0649 \u0627\u0647\u062a\u0645\u0627\u0645\u0643\u0645",
-    "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
-    "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647",
-    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627\u064b \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
-    "\u0623\u0628\u0634\u0631\u0648\u0627\u060c \u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647",
-    "\u062c\u0639\u0644\u0647 \u0627\u0644\u0644\u0647 \u0641\u064a \u0635\u062d\u0627\u0626\u0641 \u0623\u0639\u0645\u0627\u0644\u0643\u0645",
-    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
-    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u062a\u0642\u0628\u0651\u0644 \u0627\u0644\u0644\u0647 \u0645\u0646\u0643\u0645",
-    "\u0627\u0644\u062d\u0645\u062f \u0644\u0644\u0647 \u0639\u0644\u0649 \u0627\u0644\u062a\u064a\u0633\u064a\u0631\u060c \u062a\u0645 \u0627\u0644\u0645\u0637\u0644\u0648\u0628",
-    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627 \u0639\u0644\u0649 \u0627\u0644\u0645\u062a\u0627\u0628\u0639\u0629\u060c \u0648\u0646\u0641\u0639 \u0627\u0644\u0644\u0647 \u0628\u0643\u0645",
-    "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
-    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0633\u0639\u064a\u0643\u0645",
-    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643",
-    "\u062c\u0632\u0627\u0643 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
-    "\u062d\u064a\u0627\u0643 \u0627\u0644\u0644\u0647",
-    "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u062c\u0647\u0648\u062f\u0643\u0645",
-    "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647",
-    "\u0633\u0645\u0639\u064b\u0627 \u0648\u0637\u0627\u0639\u0629\u060c \u062d\u0641\u0638\u0643\u0645 \u0627\u0644\u0644\u0647",
-    "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647",
-    "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
-    "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
-    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0648\u0646\u0641\u0639 \u0628\u0643\u0645"
-  ],
-  "last_checkin_date": "2026-11-29",
-  "checkins": [
-    {
-      "date": "2026-11-25",
-      "message_id": 62
-    },
-    {
-      "date": "2026-11-29",
-      "message_id": 150
-    }
-  ],
-  "activity": {
-    "date": "2026-12-05",
-    "human_events": 3
+ "offset": 109084555,
+ "chat_id": -1004488348585,
+ "owner_telegram_id": 5763295123,
+ "next_id": 41,
+ "requests": [
+  {
+   "id": 1,
+   "message_id": 8,
+   "status": "ignored",
+   "bot_message_ids": [],
+   "branch": null,
+   "pr": null,
+   "summary": ""
   },
-  "lock": null,
-  "last_run_at": 1796537374,
-  "health": {
-    "failures": 0
+  {
+   "id": 2,
+   "message_id": 9,
+   "status": "done",
+   "bot_message_ids": [
+    10,
+    12,
+    14,
+    18
+   ],
+   "branch": null,
+   "pr": null,
+   "summary": "Logo changed to The Emblem (v01.08.000)"
   },
-  "offers": []
+  {
+   "id": 3,
+   "message_id": 16,
+   "status": "ignored",
+   "bot_message_ids": [],
+   "branch": null,
+   "pr": null,
+   "summary": ""
+  },
+  {
+   "id": 4,
+   "message_id": 20,
+   "status": "answered",
+   "bot_message_ids": [
+    22
+   ],
+   "branch": null,
+   "pr": null,
+   "summary": "Suggestions for promo card posted; waiting for requester's reply"
+  },
+  {
+   "id": 5,
+   "message_id": 23,
+   "status": "done",
+   "bot_message_ids": [
+    24,
+    26,
+    33
+   ],
+   "branch": "claude/todo-5",
+   "pr": 2,
+   "summary": "Palestine page fixes published (PR 2, v01.14.001); approved by owner in Claude Code",
+   "issue": 1,
+   "merge_sha": "941e9b86048c58f9129005695532e235ccaa53f7"
+  },
+  {
+   "id": 6,
+   "message_id": 38,
+   "status": "done",
+   "bot_message_ids": [
+    39,
+    41
+   ],
+   "branch": "claude/todo-6",
+   "pr": 3,
+   "summary": "How to Pray page improved (v01.16.004)",
+   "theme": "accessibility",
+   "from_suggestion": 36,
+   "merge_sha": "9947824470458b0db046a6c744ea7a70a0e33990"
+  },
+  {
+   "id": 7,
+   "message_id": 42,
+   "status": "done",
+   "bot_message_ids": [
+    44
+   ],
+   "branch": "claude/todo-7",
+   "pr": 4,
+   "merge_sha": "d5aae8b5a1085ee6ea490fa946daddb9f7444334",
+   "summary": "Jesus page chart image + text blocks (v01.18.003)",
+   "from_suggestion": 42,
+   "theme": "clarity"
+  },
+  {
+   "id": 8,
+   "message_id": 45,
+   "status": "done",
+   "bot_message_ids": [
+    46
+   ],
+   "branch": "claude/todo-8",
+   "pr": 5,
+   "merge_sha": "0ab4057be9b55d3a973c69122efc7c15e8439991",
+   "summary": "Jesus page chart rebuilt as styled comparison (v01.19.000)",
+   "theme": "clarity"
+  },
+  {
+   "id": 9,
+   "message_id": 51,
+   "status": "done",
+   "bot_message_ids": [
+    52,
+    54,
+    56,
+    58,
+    59
+   ],
+   "branch": "claude/todo-9b",
+   "pr": 8,
+   "summary": "Jesus page: video button + both videos + Jesus in Islam section published (v01.20.000)",
+   "theme": "content",
+   "merge_sha": "21b39346d64214aeae37c79a01a6218e957caa4c",
+   "answered_message_ids": [
+    53
+   ],
+   "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): directly under the two embedded videos (the video grid; do NOT add or change the videos) and before the comparison table, add this section exactly (Markdown; keep every Quran/hadith quote word for word):\n\n## Jesus in Islam (peace be upon him)\n\nMuslims love and honour Jesus, known in Arabic as \u02bf\u012as\u0101 ibn Maryam (\"Jesus, son of Mary\"). He is one of the greatest messengers God ever sent, and believing in him is part of the Islamic faith itself: a person cannot be a Muslim while rejecting Jesus. The Quran mentions him by name 25 times and gives him special titles found for no other prophet. It calls him the Messiah (al-Mas\u012b\u1e25), \"a word from Him\" and \"a soul [created at a command] from Him\" (Quran 3:45, 4:171). Muslims count him among the five greatest messengers, the prophets of \"firm resolve\": Noah, Abraham, Moses, Jesus and Muhammad.\n\n### His mother, Mary\n\nMary holds a place of honour in Islam that few people realise. She is the only woman mentioned by name in the Quran, and she is mentioned more often there than in the entire New Testament. The angels told her: \"Indeed Allah has chosen you and purified you and chosen you above the women of the worlds\" (Quran 3:42).\n\nThe Quran tells her story from before her birth. Her mother, from the family of \u02bfImr\u0101n, dedicated her unborn child to God's service. Mary grew up devoted to worship in the temple in Jerusalem, under the care of the prophet Zechariah. A whole chapter of the Quran, Surah Maryam, is named after her, and another, \u0100l \u02bfImr\u0101n, is named after her family. Muslims see her as a model of faith, purity and patience for all believers, men and women.\n\n### A miraculous birth\n\nThe angels brought Mary the good news of \"a word from Him, whose name will be the Messiah, Jesus, the son of Mary \u2013 distinguished in this world and the Hereafter\" (Quran 3:45). Jesus was born to her without a father, and Muslims believe this completely. Yet a miraculous birth does not make him divine. The Quran explains: \"The example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, 'Be,' and he was\" (Quran 3:59). Adam had neither father nor mother, and no one considers him God.\n\nWhen Mary brought the baby to her people, they accused her. She pointed to the child, and the newborn Jesus spoke from the cradle to defend her: \"Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet\" (Quran 19:30). His very first words were that he is God's servant. He also said: \"Peace is on me the day I was born and the day I will die and the day I am raised alive\" (Quran 19:33).\n\n### His message\n\nJesus was sent as a messenger to the Children of Israel. He confirmed the Torah that Moses had brought before him, and God gave him a scripture of his own, the Gospel (Inj\u012bl), \"in which was guidance and light\" (Quran 3:49, 5:46). Muslims believe in the original Gospel revealed to Jesus as the word of God.\n\nHis message was the same one every prophet brought, from Adam to Muhammad: worship the One God alone. In the Quran he tells his people to \"worship Allah, my Lord and your Lord\" (Quran 5:117). He called them back to sincere faith, obedience to God's law and good character. When most of his people turned away, a small group of disciples (al-\u1e24aw\u0101riyy\u016bn) stood with him: \"We have believed in Allah and testify that we are Muslims [submitting to Him]\" (Quran 3:52). In Islam, a \"Muslim\" is anyone who submits to God, so Jesus and his true followers were Muslims in this original sense.\n\n### His miracles, by God's permission\n\nGod supported Jesus with clear miracles, so that people would know he was truly His messenger. The Quran lists them:\n\n- He formed the shape of a bird from clay, breathed into it, and it became a living bird.\n- He healed people born blind and people with leprosy.\n- He brought the dead back to life.\n- He told people what they had eaten and what they had stored in their homes.\n\nEach time, the Quran adds that it happened \"by permission of Allah\" (Quran 3:49, 5:110). Jesus never claimed this power as his own. Moses parting the sea and Muhammad receiving the Quran were also miracles from God, and none of them made a prophet divine.\n\n### A human messenger, not God\n\nThe Quran is clear that Jesus was a human being and a servant of God: \"The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food\" (Quran 5:75). Someone who needs food to live depends on God, just like every other human being.\n\nThe Quran also describes a conversation on the Day of Judgment. God will ask Jesus whether he told people to worship him and his mother. Jesus will answer: \"It was not for me to say that to which I have no right\u2026 I said not to them except what You commanded me \u2013 to worship Allah, my Lord and your Lord\" (Quran 5:116\u2013117). Muslims therefore see the belief in Jesus as God, or as the Son of God, as a later addition that Jesus himself never taught. Honouring him truly means following what he actually taught.\n\n### The cross\n\nMuslims believe Jesus was not killed and not crucified. The Quran says: \"They did not kill him, nor did they crucify him; but [another] was made to resemble him to them\u2026 Rather, Allah raised him to Himself\" (Quran 4:157\u2013158). God had promised him: \"I will take you and raise you to Myself\" (Quran 3:55).\n\nSo in Islam, the story of Jesus does not end in defeat. God saved His messenger from his enemies and raised him up alive. Muslims also do not believe that anyone needs to die to pay for the sins of others. Each person is responsible for their own deeds, and God forgives whoever sincerely turns back to Him.\n\n### His return\n\nMuslims believe Jesus is alive with God and will return to earth before the Day of Judgment. According to authentic reports from Prophet Muhammad, recorded in Sahih al-Bukhari and Sahih Muslim, he will come back as a just ruler. He will defeat the False Messiah (al-Dajj\u0101l), end oppression and fill the earth with justice and peace. He will live a full life, and then die like every other human being.\n\n### Jesus and Muhammad\n\nJesus and Muhammad, peace be upon them both, are closely linked in Islam. Jesus gave good news of the prophet who would come after him: \"a messenger to come after me, whose name is A\u1e25mad\" (Quran 61:6), and A\u1e25mad is another name of Muhammad. Prophet Muhammad in turn said: \"I am the closest of people to Jesus, son of Mary\u2026 The prophets are brothers; their mothers are different, but their religion is one\" (Sahih al-Bukhari 3442\u20133443).\n\nThis is why Muslims always say \"peace be upon him\" after the name of Jesus. To follow Islam is to follow the same message Jesus brought: believe in the One God, worship Him alone, and live a life of faith and good deeds.",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Add 'Jesus in Islam' section under the videos",
+     "status": "done",
+     "version": "01.20.000"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "message_id": 55,
+   "status": "done",
+   "bot_message_ids": [
+    57
+   ],
+   "branch": "claude/todo-10",
+   "pr": 7,
+   "merge_sha": "795b9623c4d693c4e2a9610e9ec9db4615756a27",
+   "summary": "Jesus page: second video added (v01.19.005)",
+   "theme": "content"
+  },
+  {
+   "id": 11,
+   "message_id": 60,
+   "status": "done",
+   "bot_message_ids": [
+    61
+   ],
+   "branch": "claude/todo-11",
+   "pr": 9,
+   "merge_sha": "f1840d3bb989798b56e08d8cce722a4e4d251ef4",
+   "summary": "Get Involved: welcome, jump links, contact button (v01.20.001)",
+   "from_suggestion": 60,
+   "theme": "engagement"
+  },
+  {
+   "id": 12,
+   "message_id": 63,
+   "status": "done",
+   "bot_message_ids": [
+    64
+   ],
+   "branch": "claude/todo-12-1",
+   "pr": 10,
+   "merge_sha": "8cc9a6ab4c18d2f20758852efbbdfc628d9b293a",
+   "summary": "Jesus chart: Islamic View column separates summary from Quran reference (v01.20.009)",
+   "theme": "clarity"
+  },
+  {
+   "id": 13,
+   "message_id": 65,
+   "status": "done",
+   "bot_message_ids": [
+    66,
+    68
+   ],
+   "branch": "claude/todo-13-1",
+   "pr": 11,
+   "merge_sha": "ccc7c9353cc43d8f70195ad7d3d9392ae1c2f483",
+   "summary": "Verify Jesus chart Quran references; remove reference on row 14",
+   "theme": "content"
+  },
+  {
+   "id": 14,
+   "message_id": 67,
+   "status": "done",
+   "bot_message_ids": [
+    69,
+    70,
+    71,
+    76
+   ],
+   "branch": "claude/todo-14-1",
+   "pr": 12,
+   "merge_sha": "29d65494029d82c5e2567dd9e3f1b5691a00f7c1",
+   "summary": "Jesus page closing remarks rephrased (v01.24.01), then rewritten as 'Finding Jesus through Islam' (v01.24.06); screenshots 70/71 and done message 69 updated",
+   "theme": "clarity",
+   "version": "v01.24.01",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Rephrase the Yusuf Estes and Sin\u00e9ad O\u2019Connor remarks",
+     "status": "done",
+     "merge_sha": "29d65494029d82c5e2567dd9e3f1b5691a00f7c1",
+     "version": "01.24.01",
+     "pr": 12
+    },
+    {
+     "n": 2,
+     "title": "Owner follow-up: section 'Finding Jesus through Islam' with clearer wording",
+     "status": "done",
+     "merge_sha": "c523e80013a679606f99450b61983e4a00e66f07",
+     "version": "01.24.06",
+     "note": "published directly to main by the owner's session (no PR)"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "message_id": 85,
+   "status": "done",
+   "bot_message_ids": [
+    86,
+    87,
+    88,
+    89,
+    109
+   ],
+   "branch": "claude/todo-15-1",
+   "pr": 13,
+   "merge_sha": "07e88dfe2a1a8a80f96fd6355f95aece7b1d09cd",
+   "summary": "God page: 99 names section moved up with button (v01.24.12)",
+   "theme": "navigation"
+  },
+  {
+   "id": 16,
+   "message_id": 91,
+   "status": "done",
+   "bot_message_ids": [
+    92,
+    93,
+    94,
+    95,
+    96,
+    98,
+    99,
+    100,
+    101,
+    102,
+    110
+   ],
+   "branch": "claude/todo-16-1",
+   "pr": 14,
+   "summary": "Homepage: 99 Names guide section (preview) + 7 missing old-homepage videos",
+   "theme": "content",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Feature the 99 Beautiful Names guide on the homepage",
+     "status": "done",
+     "pr": 14,
+     "version": "01.25.00",
+     "merge_sha": "1b0b6d64a0d6bcccc8b900eabb489ed434925666"
+    },
+    {
+     "n": 2,
+     "title": "Add the 7 old-homepage videos missing from the site (3 Quran, 4 stories)",
+     "status": "done",
+     "pr": 15,
+     "version": "01.26.00",
+     "merge_sha": "541123d7d4bdbb307c75983e72350a9df4e21767"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "message_id": 97,
+   "status": "done",
+   "bot_message_ids": [
+    103,
+    106,
+    107,
+    113
+   ],
+   "branch": "claude/todo-17-1",
+   "pr": 16,
+   "summary": "Quran page: QR-code translations chart preview above PDF (v01.26.01)",
+   "theme": "content",
+   "merge_sha": "4d0e52a1948d2edfdd13f9ad3fec0aad4715f730",
+   "answered_message_ids": [
+    104
+   ]
+  },
+  {
+   "id": 18,
+   "message_id": 105,
+   "status": "done",
+   "bot_message_ids": [
+    116,
+    118,
+    119,
+    117,
+    120,
+    121,
+    123,
+    124
+   ],
+   "from_suggestion": 105,
+   "theme": "navigation",
+   "summary": "Stories page: intro, grouped videos with jump links, closing link",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Add warm introduction at top of Stories page",
+     "status": "done",
+     "pr": 17,
+     "merge_sha": "497211a9a0dea38e9d8274a35893e692b2abf6d2",
+     "version": "v01.26.02"
+    },
+    {
+     "n": 2,
+     "title": "Group videos under four headings with jump links",
+     "status": "done",
+     "pr": 18,
+     "merge_sha": "f955fb6f2e290e38e6b9df0b66f25f7a4a5f7c60",
+     "version": "v01.26.03"
+    },
+    {
+     "n": 3,
+     "title": "Replace closing heading with AllAmericanMuslim.com link, remove raw address",
+     "status": "done",
+     "pr": 19,
+     "merge_sha": "b41eaf5a3f1bdf0ab9d43df70aa4b5347866d07f",
+     "version": "v01.26.04"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "message_id": 126,
+   "status": "done",
+   "bot_message_ids": [
+    127,
+    128,
+    130
+   ],
+   "branch": "claude/todo-19-1",
+   "pr": 20,
+   "merge_sha": "adb852ad517b2c17c51a81b9afc7e61c02008810",
+   "summary": "Stories page: removed AllAmericanMuslim link (v01.26.05)",
+   "theme": "content"
+  },
+  {
+   "id": 20,
+   "message_id": 131,
+   "status": "reverted",
+   "bot_message_ids": [
+    133,
+    136,
+    139
+   ],
+   "branch": "claude/todo-20-1",
+   "pr": 21,
+   "summary": "Homepage slideshow 5 photos (preview posted)",
+   "from_suggestion": 131,
+   "theme": "photos",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Add sunrise and calligraphy photos to the homepage slideshow",
+     "status": "reverted",
+     "pr": 21,
+     "preview_message_id": 133,
+     "preview_at": 1795896256,
+     "merge_sha": "6eb6961cdeb6e87b7167dc74a4dbc93a5c9c4daa",
+     "version": "v01.26.06"
+    }
+   ],
+   "merge_sha": "6eb6961cdeb6e87b7167dc74a4dbc93a5c9c4daa"
+  },
+  {
+   "id": 21,
+   "message_id": 138,
+   "status": "answered",
+   "bot_message_ids": [
+    140,
+    142
+   ],
+   "summary": "Welcome New Muslim PDF: current version already downloadable; no change needed",
+   "theme": "content",
+   "answered_message_ids": [
+    141
+   ]
+  },
+  {
+   "id": 22,
+   "message_id": 143,
+   "status": "done",
+   "bot_message_ids": [
+    145,
+    151
+   ],
+   "branch": "claude/todo-22-1",
+   "pr": 23,
+   "merge_sha": "8a7c74e9cd10af528080f138e9c35a3beeaf5202",
+   "summary": "Clear link names on the Muhammad page (v01.26.08)",
+   "from_suggestion": 143,
+   "theme": "accessibility",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Clear link names on the Prophet Muhammad page",
+     "status": "done",
+     "pr": 23,
+     "merge_sha": "8a7c74e9cd10af528080f138e9c35a3beeaf5202",
+     "version": "v01.26.08"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "message_id": 152,
+   "status": "done",
+   "bot_message_ids": [
+    153
+   ],
+   "branch": "claude/todo-23-1",
+   "pr": 24,
+   "merge_sha": "54204226150c0e067a491bfafe24be034b2ab205",
+   "summary": "Contact form mailto now addresses the two ministry emails (v01.26.09)",
+   "theme": "engagement"
+  },
+  {
+   "id": 24,
+   "message_id": 154,
+   "status": "done",
+   "bot_message_ids": [
+    157,
+    158,
+    159,
+    169
+   ],
+   "branch": "claude/todo-24-1",
+   "pr": 25,
+   "merge_sha": "794290bd2de382774e9d30fe1aa7ffaadba04ea3",
+   "summary": "Quran 101 sample handouts page: title, intro, readable dated downloads (v01.26.11)",
+   "from_suggestion": 154,
+   "theme": "clarity"
+  },
+  {
+   "id": 25,
+   "message_id": 156,
+   "status": "needs-info",
+   "bot_message_ids": [
+    160,
+    166,
+    168,
+    170
+   ],
+   "summary": "99 names email-gated PDF: owner said leave page as is until an email service is selected; free options recommended",
+   "theme": "engagement"
+  },
+  {
+   "id": 26,
+   "message_id": 161,
+   "status": "done",
+   "bot_message_ids": [
+    163,
+    164,
+    165,
+    171
+   ],
+   "branch": "claude/todo-26-1",
+   "pr": 26,
+   "merge_sha": "69d14641c0e1ae4d409c013d6258d55777bf8894",
+   "summary": "Quran 101 handouts: descriptive titles (v01.26.12)",
+   "theme": "clarity"
+  },
+  {
+   "id": 27,
+   "message_id": 172,
+   "status": "done",
+   "bot_message_ids": [
+    173,
+    174
+   ],
+   "branch": "claude/todo-27-1",
+   "pr": 27,
+   "merge_sha": "ffea2cfff57eef7a745f534aa280d398debdf757",
+   "summary": "Free Quran page: clearer title on the download link (v01.26.13)",
+   "theme": "clarity",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Retitle PDF download link on Free Quran page",
+     "status": "done",
+     "pr": 27,
+     "merge_sha": "ffea2cfff57eef7a745f534aa280d398debdf757",
+     "version": "v01.26.13"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "message_id": 177,
+   "status": "done",
+   "bot_message_ids": [
+    178,
+    179,
+    180
+   ],
+   "branch": "claude/todo-28-1",
+   "pr": 28,
+   "merge_sha": "f3e222d6fc4bc9aaba0a48d19f1842b109189192",
+   "summary": "Dawah Toolkit: intro, clearer download titles (v01.26.14)",
+   "theme": "engagement",
+   "from_suggestion": 177,
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Dawah Toolkit intro, titles, descriptions, headings",
+     "status": "done",
+     "pr": 28,
+     "merge_sha": "f3e222d6fc4bc9aaba0a48d19f1842b109189192",
+     "version": "v01.26.14"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "message_id": 181,
+   "status": "done",
+   "bot_message_ids": [
+    182,
+    185,
+    186
+   ],
+   "branch": "claude/todo-29-1",
+   "pr": 29,
+   "summary": "Weekly check spelling fixes: all 5 published (v01.26.16)",
+   "from_suggestion": 181,
+   "theme": "content",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Fix four spelling mistakes (Quran, Muhammad, AI insights, Stories)",
+     "status": "done",
+     "pr": 29,
+     "merge_sha": "03fc226539bd2b313218916589072198f7459219",
+     "version": "v01.26.15"
+    },
+    {
+     "n": 2,
+     "title": "Remove leftover first line on the original-sin Q&A page",
+     "status": "done",
+     "pr": 30,
+     "merge_sha": "2e6f1951a3700b10d964d07b1d6974abf9c22d0b",
+     "version": "v01.26.16"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "message_id": 188,
+   "status": "done",
+   "bot_message_ids": [
+    189,
+    190,
+    191
+   ],
+   "branch": "claude/todo-30-1",
+   "pr": 31,
+   "merge_sha": "fcbc0135742ae0e1da3ffc9f2d976054e0b8b387",
+   "summary": "Removed stray leftover line and divider at bottom of original-sin Q&A page (v01.26.17)",
+   "theme": "content",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Remove stray line at bottom of original-sin Q&A page",
+     "status": "done",
+     "pr": 31,
+     "merge_sha": "fcbc0135742ae0e1da3ffc9f2d976054e0b8b387",
+     "version": "v01.26.17"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "message_id": 192,
+   "status": "done",
+   "bot_message_ids": [
+    193,
+    195,
+    196
+   ],
+   "summary": "Removed credits line at bottom of original-sin Q&A page (v01.26.18)",
+   "theme": "other",
+   "branch": "claude/todo-31-1",
+   "pr": 32,
+   "merge_sha": "3f29bdcd3ff728f3b3b6d9d1807bd1d079956488",
+   "page": "/qa/is-life-a-punishment-for-original-sin/",
+   "answered_message_ids": [
+    194
+   ]
+  },
+  {
+   "id": 32,
+   "message_id": 198,
+   "status": "declined",
+   "bot_message_ids": [
+    200
+   ],
+   "branch": null,
+   "pr": null,
+   "from_report": 198,
+   "theme": "clarity",
+   "summary": "Home page long sentences: nothing to split (only Quran 2:136 exceeds 35 words); closed without change",
+   "todo": "Page /: split each sentence over 35 words into two or three"
+  },
+  {
+   "id": 33,
+   "message_id": 201,
+   "status": "done",
+   "bot_message_ids": [
+    203,
+    204,
+    205
+   ],
+   "branch": "claude/todo-33-1",
+   "pr": 33,
+   "merge_sha": "10592dbf78d8a502f57b0a34e84186761626fbad",
+   "summary": "Jesus page: Instagram player + first reel (v01.27.00)",
+   "theme": "content",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Add Instagram player and first reel to the Jesus page",
+     "status": "done",
+     "pr": 33,
+     "merge_sha": "10592dbf78d8a502f57b0a34e84186761626fbad",
+     "version": "v01.27.00"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "message_id": 202,
+   "status": "done",
+   "bot_message_ids": [
+    203,
+    207,
+    227
+   ],
+   "branch": "claude/todo-34-1",
+   "pr": 34,
+   "summary": "Jesus page: second Instagram reel",
+   "theme": "content",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Add second Instagram reel (Df0jeSXA0OY) to the Jesus page",
+     "status": "done",
+     "pr": 34,
+     "merge_sha": "b57707596944085f8e7f1a2430850462cfaad4f3",
+     "version": "v01.28.00"
+    }
+   ],
+   "merge_sha": "b57707596944085f8e7f1a2430850462cfaad4f3"
+  },
+  {
+   "id": 35,
+   "message_id": 210,
+   "status": "done",
+   "bot_message_ids": [
+    212,
+    214,
+    228
+   ],
+   "branch": "claude/todo-35-1",
+   "pr": 35,
+   "merge_sha": "262f4f63166ee5c905e9ab1bf3ee83d40d16d02a",
+   "summary": "Jesus page: new titles for the two Instagram videos (v01.28.01)",
+   "theme": "clarity"
+  },
+  {
+   "id": 36,
+   "message_id": 211,
+   "status": "done",
+   "bot_message_ids": [
+    213,
+    216,
+    217,
+    219,
+    220,
+    221,
+    229,
+    230
+   ],
+   "branch": null,
+   "pr": null,
+   "summary": "Add Instagram reel DfNm8irTxBT to Quran and History pages",
+   "theme": "content",
+   "todo": "Add the Instagram reel with id DfNm8irTxBT (<InstagramReel id=\"DfNm8irTxBT\" title=\"...\" />) to content/pages/learn/quran.mdx (task 1) and content/pages/learn/history.mdx (task 2), near the existing videos.",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Add the Instagram video to the Quran page",
+     "status": "done",
+     "pr": 36,
+     "merge_sha": "718dc94772f4e00befd844d0af73ade7977e7588",
+     "version": "v01.28.02"
+    },
+    {
+     "n": 2,
+     "title": "Add the Instagram video to the History page",
+     "status": "done",
+     "pr": 37,
+     "merge_sha": "b935aabae3d0cad7351c2c4e2529dc2e29a1010c",
+     "version": "v01.28.03"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "message_id": 222,
+   "status": "done",
+   "bot_message_ids": [
+    224,
+    225,
+    226
+   ],
+   "branch": "claude/todo-37-1",
+   "pr": 38,
+   "merge_sha": "3548949517aa83c403012847f3a7d0602815defa",
+   "summary": "Tidied inner peace Q&A page (v01.32.03)",
+   "theme": "accessibility",
+   "from_suggestion": 222
+  },
+  {
+   "id": 38,
+   "message_id": 231,
+   "status": "queued",
+   "bot_message_ids": [
+    234,
+    237,
+    239,
+    240,
+    241,
+    247,
+    253
+   ],
+   "branch": null,
+   "pr": null,
+   "summary": "Stories page: remove 2 videos, rename section, add featured video",
+   "theme": "content",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Remove two videos from the Stories page",
+     "status": "done",
+     "pr": 39,
+     "merge_sha": "d6bf7ccccdfb7e6841eaa9cfc9099861c014d746",
+     "version": "v01.32.04"
+    },
+    {
+     "n": 2,
+     "title": "Rename the 'Journeys of young people and families' section",
+     "status": "declined"
+    },
+    {
+     "n": 3,
+     "title": "Add featured video Aj-o0eGj920 at the top of the Stories page",
+     "status": "done",
+     "pr": 40,
+     "merge_sha": "b494b52d136af1d3135f9afe5648171cd57dd289",
+     "version": "v01.32.05"
+    },
+    {
+     "n": 4,
+     "title": "Change the featured video title on the Stories page to the exact YouTube title",
+     "status": "queued"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "message_id": 232,
+   "status": "done",
+   "bot_message_ids": [
+    235,
+    245,
+    250,
+    251,
+    252
+   ],
+   "branch": null,
+   "pr": null,
+   "summary": "History page: new Instagram video title",
+   "theme": "content",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Change the History page Instagram video title",
+     "status": "done",
+     "pr": 41,
+     "merge_sha": "fd59e9b86946e7aa4ea9ca84e17cc21f526ef2ab",
+     "version": "v01.32.06"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "message_id": 233,
+   "status": "needs-info",
+   "bot_message_ids": [
+    236,
+    246,
+    254
+   ],
+   "branch": null,
+   "pr": null,
+   "summary": "Quran page: new Instagram video title",
+   "theme": "content",
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Change the Quran page Instagram video title",
+     "status": "needs-info"
+    }
+   ]
+  }
+ ],
+ "awaiting": [
+  {
+   "key": "m60",
+   "message_id": 60,
+   "sent_at": 1795616006,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "d14.1",
+   "kind": "done",
+   "message_id": 69,
+   "request_id": 14,
+   "sent_at": 1795661671,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "m79",
+   "message_id": 79,
+   "sent_at": 1795719733,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "m83",
+   "message_id": 83,
+   "sent_at": 1795730531,
+   "reminders": 2,
+   "closed": true,
+   "reminded_at": 1795752110
+  },
+  {
+   "key": "o86",
+   "message_id": 86,
+   "sent_at": 1795744958,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "d15.1",
+   "kind": "done",
+   "message_id": 87,
+   "request_id": 15,
+   "sent_at": 1795748870,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "p16.1",
+   "kind": "preview",
+   "message_id": 92,
+   "request_id": 16,
+   "sent_at": 1795763092,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "d16.1",
+   "kind": "done",
+   "message_id": 94,
+   "request_id": 16,
+   "sent_at": 1795766681,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "d16.2",
+   "kind": "done",
+   "message_id": 98,
+   "request_id": 16,
+   "sent_at": 1795770524,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "r17",
+   "message_id": 103,
+   "sent_at": 1795770584,
+   "request_id": 17,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "d17.1",
+   "kind": "done",
+   "message_id": 106,
+   "request_id": 17,
+   "sent_at": 1795796005,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "m105",
+   "message_id": 105,
+   "sent_at": 1795716716,
+   "reminders": 2,
+   "reminded_at": 1795827719,
+   "closed": true
+  },
+  {
+   "key": "d18.1",
+   "kind": "done",
+   "message_id": 117,
+   "request_id": 18,
+   "sent_at": 1795835306,
+   "closed": true
+  },
+  {
+   "key": "d18.2",
+   "kind": "done",
+   "message_id": 120,
+   "request_id": 18,
+   "sent_at": 1795838912,
+   "closed": true
+  },
+  {
+   "key": "d18.3",
+   "kind": "done",
+   "message_id": 123,
+   "request_id": 18,
+   "sent_at": 1795842486,
+   "closed": true
+  },
+  {
+   "key": "d19.1",
+   "kind": "done",
+   "message_id": 127,
+   "request_id": 19,
+   "sent_at": 1795857807,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "m131",
+   "message_id": 131,
+   "sent_at": 1795885864,
+   "reminders": 1,
+   "reminded_at": 1795892533,
+   "closed": true
+  },
+  {
+   "key": "p20.1",
+   "kind": "preview",
+   "message_id": 133,
+   "request_id": 20,
+   "sent_at": 1795896256,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "d20.1",
+   "kind": "done",
+   "message_id": 136,
+   "request_id": 20,
+   "sent_at": 1795903489,
+   "closed": true
+  },
+  {
+   "key": "m138",
+   "message_id": 138,
+   "sent_at": 1795907277,
+   "request_id": 21,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "m143",
+   "message_id": 143,
+   "sent_at": 1795968815,
+   "reminders": 1,
+   "reminded_at": 1795982536,
+   "closed": true
+  },
+  {
+   "key": "d22.1",
+   "kind": "done",
+   "message_id": 145,
+   "request_id": 22,
+   "sent_at": 1795986411,
+   "followed_up": true,
+   "closed": true
+  },
+  {
+   "key": "d23.1",
+   "kind": "done",
+   "message_id": 153,
+   "request_id": 23,
+   "sent_at": 1796022481,
+   "closed": true
+  },
+  {
+   "key": "d24.1",
+   "kind": "done",
+   "message_id": 157,
+   "request_id": 24,
+   "sent_at": 1796076487,
+   "followed_up": true,
+   "closed": true
+  },
+  {
+   "key": "m160",
+   "message_id": 160,
+   "sent_at": 1796076487,
+   "request_id": 25,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "d26.1",
+   "kind": "done",
+   "message_id": 163,
+   "request_id": 26,
+   "sent_at": 1796080071,
+   "followed_up": true,
+   "closed": true
+  },
+  {
+   "key": "m166",
+   "message_id": 166,
+   "sent_at": 1796080071,
+   "request_id": 25,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "m168",
+   "message_id": 168,
+   "sent_at": 1796083320,
+   "request_id": 25,
+   "reminders": 1,
+   "reminded_at": 1796094128,
+   "closed": true
+  },
+  {
+   "key": "d27.1",
+   "kind": "done",
+   "message_id": 173,
+   "request_id": 27,
+   "sent_at": 1796141357,
+   "closed": true
+  },
+  {
+   "key": "d28.1",
+   "kind": "done",
+   "message_id": 178,
+   "request_id": 28,
+   "sent_at": 1796232124,
+   "closed": true
+  },
+  {
+   "key": "d29.1",
+   "kind": "done",
+   "message_id": 182,
+   "request_id": 29,
+   "sent_at": 1796317609,
+   "closed": true
+  },
+  {
+   "key": "d29.2",
+   "kind": "done",
+   "message_id": 185,
+   "request_id": 29,
+   "sent_at": 1796321351,
+   "closed": true
+  },
+  {
+   "key": "d30.1",
+   "kind": "done",
+   "message_id": 189,
+   "request_id": 30,
+   "sent_at": 1796325035,
+   "closed": true
+  },
+  {
+   "key": "m193",
+   "message_id": 193,
+   "sent_at": 1796328161,
+   "request_id": 31,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "d31.1",
+   "kind": "done",
+   "message_id": 195,
+   "request_id": 31,
+   "sent_at": 1796332118,
+   "closed": true
+  },
+  {
+   "key": "d33.1",
+   "kind": "done",
+   "message_id": 204,
+   "request_id": 33,
+   "sent_at": 1796418511,
+   "closed": true
+  },
+  {
+   "key": "d34.1",
+   "kind": "done",
+   "message_id": 207,
+   "request_id": 34,
+   "sent_at": 1796422095,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "d35.1",
+   "kind": "done",
+   "message_id": 212,
+   "request_id": 35,
+   "sent_at": 1796425681,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "d36.1",
+   "kind": "done",
+   "message_id": 216,
+   "request_id": 36,
+   "sent_at": 1796429253,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "d36.2",
+   "kind": "done",
+   "message_id": 219,
+   "request_id": 36,
+   "sent_at": 1796432862,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "d37.1",
+   "kind": "done",
+   "message_id": 224,
+   "request_id": 37,
+   "sent_at": 1796504926,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "d38.1",
+   "kind": "done",
+   "message_id": 237,
+   "request_id": 38,
+   "sent_at": 1796515646,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "d38.3",
+   "kind": "done",
+   "message_id": 240,
+   "request_id": 38,
+   "sent_at": 1796519813,
+   "closed": true,
+   "followed_up": true
+  },
+  {
+   "key": "n39",
+   "message_id": 245,
+   "sent_at": 1796522537,
+   "request_id": 39,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "n40",
+   "message_id": 246,
+   "sent_at": 1796522537,
+   "request_id": 40,
+   "reminders": 1,
+   "closed": false,
+   "reminded_at": 1796537374
+  },
+  {
+   "key": "d39.1",
+   "kind": "done",
+   "message_id": 250,
+   "request_id": 39,
+   "sent_at": 1796537374,
+   "closed": false
+  },
+  {
+   "key": "d38.4q",
+   "message_id": 253,
+   "request_id": 38,
+   "sent_at": 1796537374,
+   "reminders": 0,
+   "closed": true
+  }
+ ],
+ "queue": [
+  "38.4",
+  "40.1"
+ ],
+ "recent_phrases": [
+  "\u0627\u0644\u062d\u0645\u062f \u0644\u0644\u0647\u060c \u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647",
+  "\u0633\u062f\u062f \u0627\u0644\u0644\u0647 \u062e\u0637\u0627\u0643\u0645 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u062c\u0647\u0648\u062f\u0643\u0645",
+  "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647",
+  "\u062c\u0639\u0644\u0647 \u0627\u0644\u0644\u0647 \u0641\u064a \u0635\u062d\u0627\u0626\u0641 \u0623\u0639\u0645\u0627\u0644\u0643\u0645",
+  "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
+  "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d",
+  "\u062a\u0642\u0628\u0644 \u0627\u0644\u0644\u0647 \u0645\u0646\u0643\u0645 \u0635\u0627\u0644\u062d \u0627\u0644\u0623\u0639\u0645\u0627\u0644",
+  "\u0634\u0643\u0631 \u0627\u0644\u0644\u0647 \u0633\u0639\u064a\u0643\u0645",
+  "\u0646\u0639\u062a\u0630\u0631 \u0645\u0646\u0643\u0645",
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627 \u0639\u0644\u0649 \u0627\u0647\u062a\u0645\u0627\u0645\u0643\u0645",
+  "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
+  "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647",
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627\u064b \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
+  "\u0623\u0628\u0634\u0631\u0648\u0627\u060c \u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647",
+  "\u062c\u0639\u0644\u0647 \u0627\u0644\u0644\u0647 \u0641\u064a \u0635\u062d\u0627\u0626\u0641 \u0623\u0639\u0645\u0627\u0644\u0643\u0645",
+  "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u062a\u0642\u0628\u0651\u0644 \u0627\u0644\u0644\u0647 \u0645\u0646\u0643\u0645",
+  "\u0627\u0644\u062d\u0645\u062f \u0644\u0644\u0647 \u0639\u0644\u0649 \u0627\u0644\u062a\u064a\u0633\u064a\u0631\u060c \u062a\u0645 \u0627\u0644\u0645\u0637\u0644\u0648\u0628",
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627 \u0639\u0644\u0649 \u0627\u0644\u0645\u062a\u0627\u0628\u0639\u0629\u060c \u0648\u0646\u0641\u0639 \u0627\u0644\u0644\u0647 \u0628\u0643\u0645",
+  "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0633\u0639\u064a\u0643\u0645",
+  "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643",
+  "\u062c\u0632\u0627\u0643 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
+  "\u062d\u064a\u0627\u0643 \u0627\u0644\u0644\u0647",
+  "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u062c\u0647\u0648\u062f\u0643\u0645",
+  "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647",
+  "\u0633\u0645\u0639\u064b\u0627 \u0648\u0637\u0627\u0639\u0629\u060c \u062d\u0641\u0638\u0643\u0645 \u0627\u0644\u0644\u0647",
+  "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647",
+  "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
+  "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0648\u0646\u0641\u0639 \u0628\u0643\u0645"
+ ],
+ "last_checkin_date": "2026-11-29",
+ "checkins": [
+  {
+   "date": "2026-11-25",
+   "message_id": 62
+  },
+  {
+   "date": "2026-11-29",
+   "message_id": 150
+  }
+ ],
+ "activity": {
+  "date": "2026-12-05",
+  "human_events": 3
+ },
+ "lock": {
+  "started_at": 1796540505,
+  "run": "2026-12-06T07:01Z"
+ },
+ "last_run_at": 1796537374,
+ "health": {
+  "failures": 0
+ },
+ "offers": []
 }
