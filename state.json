@@ -1,5 +1,5 @@
 {
-  "offset": 109084555,
+  "offset": 109084558,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 41,
@@ -746,7 +746,7 @@
     {
       "id": 38,
       "message_id": 231,
-      "status": "queued",
+      "status": "done",
       "bot_message_ids": [
         234,
         237,
@@ -756,7 +756,8 @@
         247,
         253,
         255,
-        259
+        259,
+        262
       ],
       "branch": null,
       "pr": null,
@@ -787,8 +788,14 @@
         {
           "n": 4,
           "title": "Change the featured video title on the Stories page to the exact YouTube title",
-          "status": "needs-info"
+          "status": "done",
+          "pr": 42,
+          "merge_sha": "734a5246bd7c7775ae7837eb1059627c16f0d8ea",
+          "version": "v01.37.03"
         }
+      ],
+      "answered_message_ids": [
+        261
       ]
     },
     {
@@ -821,12 +828,13 @@
     {
       "id": 40,
       "message_id": 233,
-      "status": "needs-info",
+      "status": "queued",
       "bot_message_ids": [
         236,
         246,
         254,
-        257
+        257,
+        263
       ],
       "branch": null,
       "pr": null,
@@ -836,8 +844,11 @@
         {
           "n": 1,
           "title": "Change the Quran page Instagram video title",
-          "status": "needs-info"
+          "status": "queued"
         }
+      ],
+      "answered_message_ids": [
+        260
       ]
     }
   ],
@@ -1216,7 +1227,7 @@
       "sent_at": 1796522537,
       "request_id": 40,
       "reminders": 2,
-      "closed": false,
+      "closed": true,
       "reminded_at": 1796572929
     },
     {
@@ -1241,16 +1252,21 @@
       "message_id": 255,
       "sent_at": 1796544141,
       "reminders": 1,
-      "reminded_at": 1796576513
+      "reminded_at": 1796576513,
+      "closed": true
+    },
+    {
+      "key": "d38.4",
+      "kind": "done",
+      "message_id": 262,
+      "request_id": 38,
+      "sent_at": 1796591320
     }
   ],
   "queue": [
-    "38.4",
     "40.1"
   ],
   "recent_phrases": [
-    "شكر الله سعيكم",
-    "نعتذر منكم",
     "جزاكم الله خيرا على اهتمامكم",
     "حياكم الله",
     "تم بحمد الله وتوفيقه",
@@ -1278,7 +1294,9 @@
     "خلصنا الشغلة وقاعدين نستنى رأيكم",
     "أحسن الله إليكم",
     "يسّر الله أمرك",
-    "بارك الله في وقتك"
+    "بارك الله في وقتك",
+    "شكر الله سعيكم",
+    "جزاكم الله خيرًا على التوضيح"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -1295,11 +1313,8 @@
     "date": "2026-12-06",
     "human_events": 0
   },
-  "lock": {
-    "started_at": 1796590910,
-    "run": "2026-12-06T21:01"
-  },
-  "last_run_at": 1796587315,
+  "lock": null,
+  "last_run_at": 1796591320,
   "health": {
     "failures": 0
   },
