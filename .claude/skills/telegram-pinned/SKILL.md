@@ -96,7 +96,7 @@ The bot checks the group every hour, day and night, and answers commands at the 
 👀 Seen · ✍ Working on it · 💯 Done and live (the reply starts with ✅) · 🤔 More information needed (please reply) · 🙏 Cannot be done (with the reason)
 
 6️⃣ Reminders and check-ins
-If a question or idea gets no answer, the bot sends one gentle reminder after 3 hours (8 AM–9 PM Pacific), and at 6 PM one 🕖 Waiting for you list. If you have not looked at your published change within 3 hours, the bot sends one friendly note. On quiet days, the bot may post one friendly check-in in the afternoon. To pause all reminders and check-ins until the next morning, send /mute; a 👎 only skips that one message.
+If a question or idea gets no answer, the bot sends one gentle reminder after 3 hours (8 AM–9 PM Pacific), and at 6 PM a 🕖 Waiting for you list. If you have not looked at your published change within 3 hours, the bot sends one friendly note. On quiet days, the bot may post one friendly check-in in the afternoon. To pause all reminders and check-ins until the next morning, send /mute; a 👎 only skips that one message.
 
 7️⃣ If something goes wrong
 Owners are alerted if the bot stops. No reply to a request within two hours? Please send it again.

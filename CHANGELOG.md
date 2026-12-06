@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.37.01 — 2026-12-06 (patch)
+
+- Telegram bot: pinned help under 4,000 characters
+
 ## v01.37.00 — 2026-12-06 (minor)
 
 - Telegram bot: headline first line on every message, details folded in expandable quotes, silent messages when nothing is needed, tap buttons (Do it / Skip / Publish / I've read it / Undo), one reminder plus an evening 'waiting for you' note
