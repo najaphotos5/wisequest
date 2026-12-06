@@ -1,8 +1,8 @@
 {
-  "offset": 109084549,
+  "offset": 109084552,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 38,
+  "next_id": 41,
   "requests": [
     {
       "id": 1,
@@ -742,6 +742,77 @@
       "summary": "Tidied inner peace Q&A page (v01.32.03)",
       "theme": "accessibility",
       "from_suggestion": 222
+    },
+    {
+      "id": 38,
+      "message_id": 231,
+      "status": "queued",
+      "bot_message_ids": [
+        234,
+        237
+      ],
+      "branch": null,
+      "pr": null,
+      "summary": "Stories page: remove 2 videos, rename section, add featured video",
+      "theme": "content",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Remove two videos from the Stories page",
+          "status": "done",
+          "pr": 39,
+          "merge_sha": "d6bf7ccccdfb7e6841eaa9cfc9099861c014d746",
+          "version": "v01.32.04"
+        },
+        {
+          "n": 2,
+          "title": "Rename the 'Journeys of young people and families' section",
+          "status": "queued"
+        },
+        {
+          "n": 3,
+          "title": "Add featured video Aj-o0eGj920 at the top of the Stories page",
+          "status": "queued"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "message_id": 232,
+      "status": "queued",
+      "bot_message_ids": [
+        235
+      ],
+      "branch": null,
+      "pr": null,
+      "summary": "History page: new Instagram video title",
+      "theme": "content",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Change the History page Instagram video title",
+          "status": "queued"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "message_id": 233,
+      "status": "queued",
+      "bot_message_ids": [
+        236
+      ],
+      "branch": null,
+      "pr": null,
+      "summary": "Quran page: new Instagram video title",
+      "theme": "content",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Change the Quran page Instagram video title",
+          "status": "queued"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -1085,13 +1156,23 @@
       "request_id": 37,
       "sent_at": 1796504926,
       "closed": false
+    },
+    {
+      "key": "d38.1",
+      "kind": "done",
+      "message_id": 237,
+      "request_id": 38,
+      "sent_at": 1796515646,
+      "closed": false
     }
   ],
-  "queue": [],
+  "queue": [
+    "38.2",
+    "38.3",
+    "39.1",
+    "40.1"
+  ],
   "recent_phrases": [
-    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643",
-    "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647",
-    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627",
     "\u062c\u0639\u0644\u0647 \u0627\u0644\u0644\u0647 \u0641\u064a \u0645\u064a\u0632\u0627\u0646 \u062d\u0633\u0646\u0627\u062a\u0643\u0645",
     "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647",
     "\u0646\u0641\u0639 \u0627\u0644\u0644\u0647 \u0628\u0643\u0645 \u0627\u0644\u0625\u0633\u0644\u0627\u0645 \u0648\u0627\u0644\u0645\u0633\u0644\u0645\u064a\u0646",
@@ -1118,7 +1199,10 @@
     "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
     "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0633\u0639\u064a\u0643\u0645",
     "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643",
-    "\u062c\u0632\u0627\u0643 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627"
+    "\u062c\u0632\u0627\u0643 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
+    "\u062d\u064a\u0627\u0643 \u0627\u0644\u0644\u0647",
+    "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u062c\u0647\u0648\u062f\u0643\u0645",
+    "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647 \u0648\u062a\u0648\u0641\u064a\u0642\u0647"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -1132,14 +1216,11 @@
     }
   ],
   "activity": {
-    "date": "2026-12-05",
-    "human_events": 0
+    "date": "2026-12-06",
+    "human_events": 3
   },
-  "lock": {
-    "started_at": 1796515296,
-    "run": "run-1796515292"
-  },
-  "last_run_at": 1796511740,
+  "lock": null,
+  "last_run_at": 1796515646,
   "health": {
     "failures": 0
   },
