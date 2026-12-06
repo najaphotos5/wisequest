@@ -1,5 +1,5 @@
 {
-  "offset": 109084552,
+  "offset": 109084553,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 41,
@@ -746,10 +746,13 @@
     {
       "id": 38,
       "message_id": 231,
-      "status": "queued",
+      "status": "done",
       "bot_message_ids": [
         234,
-        237
+        237,
+        239,
+        240,
+        241
       ],
       "branch": null,
       "pr": null,
@@ -767,12 +770,15 @@
         {
           "n": 2,
           "title": "Rename the 'Journeys of young people and families' section",
-          "status": "queued"
+          "status": "declined"
         },
         {
           "n": 3,
           "title": "Add featured video Aj-o0eGj920 at the top of the Stories page",
-          "status": "queued"
+          "status": "done",
+          "pr": 40,
+          "merge_sha": "b494b52d136af1d3135f9afe5648171cd57dd289",
+          "version": "v01.32.05"
         }
       ]
     },
@@ -1155,7 +1161,8 @@
       "message_id": 224,
       "request_id": 37,
       "sent_at": 1796504926,
-      "closed": false
+      "closed": true,
+      "followed_up": true
     },
     {
       "key": "d38.1",
@@ -1164,18 +1171,21 @@
       "request_id": 38,
       "sent_at": 1796515646,
       "closed": false
+    },
+    {
+      "key": "d38.3",
+      "kind": "done",
+      "message_id": 240,
+      "request_id": 38,
+      "sent_at": 1796519813,
+      "closed": false
     }
   ],
   "queue": [
-    "38.2",
-    "38.3",
     "39.1",
     "40.1"
   ],
   "recent_phrases": [
-    "جعله الله في ميزان حسناتكم",
-    "تم بفضل الله وتوفيقه",
-    "نفع الله بكم الإسلام والمسلمين",
     "الحمد لله، تم بفضل الله",
     "سدد الله خطاكم وبارك في جهودكم",
     "تم بحمد الله وتوفيقه",
@@ -1202,7 +1212,10 @@
     "جزاك الله خيرًا",
     "حياك الله",
     "وفقكم الله وبارك في جهودكم",
-    "تم بحمد الله وتوفيقه"
+    "تم بحمد الله وتوفيقه",
+    "سمعًا وطاعة، حفظكم الله",
+    "تم بفضل الله وتوفيقه",
+    "أحسن الله إليكم"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -1216,14 +1229,11 @@
     }
   ],
   "activity": {
-    "date": "2026-12-06",
-    "human_events": 3
+    "date": "2026-12-05",
+    "human_events": 1
   },
-  "lock": {
-    "started_at": 1796518901,
-    "run": "2026-12-06T01:01Z"
-  },
-  "last_run_at": 1796515646,
+  "lock": null,
+  "last_run_at": 1796519813,
   "health": {
     "failures": 0
   },
