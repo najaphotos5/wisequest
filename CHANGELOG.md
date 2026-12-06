@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.39.01 — 2026-12-06 (patch)
+
+- Quran page: exact title for the Instagram video
+
 ## v01.39.00 — 2026-12-06 (minor)
 
 - Weekly report: a ~1 minute vertical highlights video (visitors, this week vs last, improvements, top pages, needs attention) sent with the Friday report; animated story charts
