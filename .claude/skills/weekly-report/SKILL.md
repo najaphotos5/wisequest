@@ -1,6 +1,6 @@
 ---
 name: weekly-report
-description: Build and post the weekly wisequest.org report in the WiseQuest Telegram group. It covers visitors and engagement vs last week (Google Analytics), what is going well and what is not, quality-score changes and what was published, sent as ONE message with the PDF analysis attached. It gives no suggestions. Used by the "WiseQuest weekly report" cloud routine every Friday (6 AM Pacific; there is no daily idea on Fridays). Edit the Lessons section to steer it.
+description: Build and post the weekly wisequest.org report in the WiseQuest Telegram group. It covers visitors and engagement vs last week (Google Analytics), what is going well and what is not, quality-score changes and what was published, sent as ONE message with the PDF analysis attached, followed by a ~1 minute highlights video. It gives no suggestions. Used by the "WiseQuest weekly report" cloud routine every Friday (6 AM Pacific; there is no daily idea on Fridays). Edit the Lessons section to steer it.
 ---
 
 # Weekly report: what went well, what didn't, compared with last week
@@ -88,7 +88,18 @@ Rules for the text:
 2. **Send one message: the PDF with the report as its caption.** `sendDocument` to `-1004488348585` (in the 📊 Reports topic, `message_thread_id` = `state.topics.reports` from `state.json`, when Topics are on: telegram-topics) (multipart/form-data, `document=@<pdf>` named `WiseQuest-report-<YYYY-MM-DD>.pdf`, `caption=<the message>`). Count the caption first: if it is over 1,000 characters, shorten it (fewer ✅/⚠️ lines) rather than splitting it.
    - If the PDF failed to generate, send the same text with `sendMessage` instead (with `link_preview_options={"is_disabled":true}`) and add "The PDF could not be created this week." Note it in the run summary.
    - Exactly **one** message, not pinned. **Never call getUpdates.** The hourly assistant is the only reader.
-3. Append this week's entry to `reports.json` on `claude/telegram-state` (separate worktree): `{week_end, message_id, pdf_sent, pdf_file_id (the `document.file_id` from the sendDocument response, so reminders can re-attach the PDF), totals, pages:{path:{views, engagedSec}}, quality:{averageText, averagePage, pages}, going_well:[…], not_going_well:[…]}`. If the push is rejected because the branch moved, fetch, re-apply and push again. Write **only** `reports.json`.
+3. **The week in one minute (video).** Right after the report, make a ~1 minute vertical highlights video with `npx tsx scripts/report-video.ts <spec.json> --out /tmp/wisequest-week-<date>.mp4` (spec format: `scripts/story-cards.ts` plus per-slide `seconds`; ffmpeg and Chrome are preinstalled in the cloud). Use only this report's facts, in this order, about 7–9 seconds each:
+   1. `cover` "This week at WiseQuest", the period, a calm photo from `public/img/` (5 s)
+   2. `stat` visitors this week with ▲/▼ vs last week and a `columns` chart (visitors per day if you have the daily numbers from `npm run ga -- daily 7 --json`, otherwise visitors per week from `reports.json`)
+   3. `compare` "This week vs last week": visitors, page views, reading time per visitor, average page score (`good: false` for a worse number)
+   4. `list` "Improved this week": up to 5 visitor-facing improvements, in plain words
+   5. `ranking` "Most-viewed pages" (top 3–5 with views) or reading time, whichever the report highlights
+   6. `list` with `"tone": "attention"` "Needs attention": the report's ⚠️ items, facts only (no fixes or suggestions)
+   7. optionally one more `stat` or `trend` if the week has a clear story (e.g. the quality score, or visitors per week once 3+ weeks exist)
+   8. `closing` "Explore more", `url` "wisequest.org", a photo (5 s)
+   Then extract 4 frames (`ffmpeg -ss <t> -i <video> -frames:v 1 …`) and **look at them**: no overlapping or cut-off text, numbers match the report. Fix the spec and re-render if needed.
+   Send it with `sendVideo` (multipart, `video=@…`, `width` 1080, `height` 1920, `duration`, `supports_streaming: true`) as a **reply to the report message** (same topic, `message_thread_id` = `state.topics.reports` when Topics are on), `disable_notification: true`, `parse_mode: "HTML"`, caption: `<b>🎬 The week in one minute · <period></b>` plus one Arabic line and the tags `#report #video`. If the video fails at any step, skip it and say so in the run summary; never delay or block the report for it.
+4. Append this week's entry to `reports.json` on `claude/telegram-state` (separate worktree): `{week_end, message_id, video_message_id, pdf_sent, pdf_file_id (the `document.file_id` from the sendDocument response, so reminders can re-attach the PDF), totals, pages:{path:{views, engagedSec}}, quality:{averageText, averagePage, pages}, going_well:[…], not_going_well:[…]}`. If the push is rejected because the branch moved, fetch, re-apply and push again. Write **only** `reports.json`.
 
 ## 5. Keep improving (monthly)
 

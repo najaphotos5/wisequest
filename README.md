@@ -35,7 +35,7 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 - daily suggestion: 6 AM Pacific, Saturday–Thursday (Thursdays: site-health sweep)
 - stories: Tuesdays and Saturdays at 10 AM Pacific, story images of the site's progress, only when there is something worth showing
 - site review: Fridays at 12:30 AM Pacific, writes the improvement backlog used by the daily idea (no message)
-- weekly report: Fridays at 6 AM Pacific (replaces the daily suggestion): what went well and what didn't vs last week, with the PDF in the same message, no suggestions
+- weekly report: Fridays at 6 AM Pacific (replaces the daily suggestion): what went well and what didn't vs last week, with the PDF in the same message and a ~1 minute highlights video (`scripts/report-video.ts`), no suggestions
 
 Their state is on the `claude/telegram-state` branch. Never merge it into `main`.
 

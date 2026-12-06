@@ -2,7 +2,9 @@
  * Story cards: tall 1080×1920 PNG slides (phone-story format) for the WiseQuest Telegram group, made from a small
  * JSON spec. Used by the `stories` skill (twice a week, only when there is something worth showing).
  *
- *   npx tsx scripts/story-cards.ts <spec.json> [--out <dir>] [--html]     → prints JSON { slides: [png paths] }
+ *   npx tsx scripts/story-cards.ts <spec.json> [--out <dir>] [--html] [--only <n>] [--progress <0..1>] [--suffix <s>]
+ *     → prints JSON { slides: [png paths] }. --only renders slide n (1-based); --progress draws charts and counters part-way
+ *       (for animation frames, used by scripts/report-video.ts); --suffix is added to the file names.
  *
  * Spec:
  *   { "period": "30 Nov – 6 Dec",
@@ -14,6 +16,8 @@
  *       { "type": "list",    "title": "Improved this week", "items": [{ "title": "Jesus page", "text": "Key points and chapters" }] },
  *       { "type": "ranking", "title": "Most-read pages", "subtitle": "Average reading time", "items": [{ "label": "Jesus in Islam", "value": 107, "display": "1 min 47 s" }] },
  *       { "type": "trend",   "title": "Visitors per week", "labels": ["8 Nov", …], "values": [12, …], "display": ["12", …] },
+ *       { "type": "compare", "title": "This week vs last week", "items": [{ "label": "Visitors", "display": "65", "prevDisplay": "42", "delta": "▲ 55%", "good": true }] },
+ *       { "type": "list", "tone": "attention", "title": "Needs attention", "items": [ … ] },   (orange markers instead of ticks)
  *       { "type": "quote",   "text": "…", "source": "…" },          (only verified text: see the stories skill)
  *       { "type": "closing", "title": "Explore more", "text": "…", "url": "wisequest.org", "image": "public/img/books.jpg" } ] }
  *
@@ -33,18 +37,22 @@ const arg = (name: string, def?: string) => {
   const i = args.indexOf(`--${name}`);
   return i > -1 ? args[i + 1] : def;
 };
-const SPEC = args.find((a, i) => !a.startsWith("--") && !["--out"].includes(args[i - 1]));
+const SPEC = args.find((a, i) => !a.startsWith("--") && !["--out", "--only", "--progress", "--suffix"].includes(args[i - 1]));
 if (!SPEC) {
   console.error("usage: npx tsx scripts/story-cards.ts <spec.json> [--out <dir>] [--html]");
   process.exit(1);
 }
 const OUT = path.resolve(arg("out", path.join(os.tmpdir(), `wisequest-story-${new Date().toISOString().slice(0, 10)}`))!);
 const KEEP_HTML = args.includes("--html");
+const ONLY = arg("only") ? Number(arg("only")) : undefined;
+const P = Math.max(0, Math.min(1, Number(arg("progress", "1"))));
+const EP = 1 - Math.pow(1 - P, 3); // ease-out
+const SUFFIX = arg("suffix", "");
 
-type Item = { title?: string; text?: string; label?: string; value?: number; display?: string };
+type Item = { title?: string; text?: string; label?: string; value?: number; display?: string; prevDisplay?: string; delta?: string; good?: boolean };
 type Chart = { kind: "columns"; title?: string; labels: string[]; values: number[] };
 type Slide = {
-  type: "cover" | "stat" | "list" | "ranking" | "trend" | "quote" | "closing";
+  type: "cover" | "stat" | "list" | "ranking" | "trend" | "quote" | "closing" | "compare"; tone?: "attention";
   kicker?: string; title?: string; subtitle?: string; image?: string; label?: string; value?: string; delta?: string;
   good?: boolean; note?: string; chart?: Chart; items?: Item[]; labels?: string[]; values?: number[]; display?: string[];
   text?: string; source?: string; url?: string;
@@ -79,14 +87,14 @@ const W = 1080, H = 1920, PAD = 88;
 /** Vertical columns, one series. The highest (or last) column is highlighted and labelled. */
 function columns(labels: string[], values: number[], w: number, h: number): string {
   const max = Math.max(1, ...values);
-  const n = values.length, gap = 18, bw = Math.max(8, Math.min(90, (w - gap * (n - 1)) / n)), base = h - 56;
+  const n = values.length, gap = n <= 3 ? 60 : 18, bw = Math.max(8, Math.min(n <= 3 ? 240 : 90, (w - gap * (n - 1)) / n)), base = h - 56;
   const hi = values.indexOf(Math.max(...values));
   const grid = [0.5, 1].map((t) => `<line x1="0" x2="${w}" y1="${base - (base - 40) * t}" y2="${base - (base - 40) * t}" stroke="${C.line}" stroke-width="2"/>`).join("");
   const bars = values.map((v, i) => {
-    const x = i * (bw + gap) + (w - (n * bw + (n - 1) * gap)) / 2, bh = Math.max(6, ((base - 40) * v) / max), y = base - bh;
+    const x = i * (bw + gap) + (w - (n * bw + (n - 1) * gap)) / 2, bh = Math.max(6, ((base - 40) * v * EP) / max), y = base - bh;
     const fill = i === hi ? C.accent : C.brand;
     const r = Math.min(8, bw / 2);
-    const label = i === hi ? `<text x="${x + bw / 2}" y="${y - 16}" text-anchor="middle" font-size="34" font-weight="700" fill="${C.ink}">${esc(v)}</text>` : "";
+    const label = i === hi && P >= 1 ? `<text x="${x + bw / 2}" y="${y - 16}" text-anchor="middle" font-size="34" font-weight="700" fill="${C.ink}">${esc(v)}</text>` : "";
     return `<path d="M${x},${base} V${y + r} Q${x},${y} ${x + r},${y} H${x + bw - r} Q${x + bw},${y} ${x + bw},${y + r} V${base} Z" fill="${fill}"/>${label}
       <text x="${x + bw / 2}" y="${h - 12}" text-anchor="middle" font-size="28" fill="${C.muted}">${esc(labels[i])}</text>`;
   }).join("");
@@ -97,13 +105,13 @@ function columns(labels: string[], values: number[], w: number, h: number): stri
 function line(labels: string[], values: number[], display: string[] | undefined, w: number, h: number): string {
   const max = Math.max(1, ...values), min = 0, n = values.length, top = 70, base = h - 60, left = 20, right = w - 20;
   const X = (i: number) => left + (n === 1 ? (right - left) / 2 : ((right - left) * i) / (n - 1));
-  const Y = (v: number) => base - ((base - top) * (v - min)) / (max - min || 1);
+  const Y = (v: number) => base - ((base - top) * (v * EP - min)) / (max - min || 1);
   const pts = values.map((v, i) => `${X(i)},${Y(v)}`).join(" ");
   const grid = [0.5, 1].map((t) => `<line x1="0" x2="${w}" y1="${base - (base - top) * t}" y2="${base - (base - top) * t}" stroke="${C.line}" stroke-width="2"/>`).join("");
   const marks = values.map((v, i) => {
     const last = i === n - 1;
     return `<circle cx="${X(i)}" cy="${Y(v)}" r="${last ? 14 : 9}" fill="${last ? C.accent : C.brand}" stroke="${C.bg}" stroke-width="4"/>` +
-      (last ? `<text x="${X(i)}" y="${Y(v) - 30}" text-anchor="${n > 1 ? "end" : "middle"}" font-size="38" font-weight="700" fill="${C.ink}">${esc(display?.[i] ?? v)}</text>` : "");
+      (last && P >= 1 ? `<text x="${X(i)}" y="${Y(v) - 30}" text-anchor="${n > 1 ? "end" : "middle"}" font-size="38" font-weight="700" fill="${C.ink}">${esc(display?.[i] ?? v)}</text>` : "");
   }).join("");
   const xl = labels.map((l, i) => (i === 0 || i === n - 1 || n <= 6) ? `<text x="${X(i)}" y="${h - 14}" text-anchor="${i === 0 ? "start" : i === n - 1 ? "end" : "middle"}" font-size="28" fill="${C.muted}">${esc(l)}</text>` : "").join("");
   return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="${esc(F.body)}">${grid}<line x1="0" x2="${w}" y1="${base}" y2="${base}" stroke="${C.muted}" stroke-width="2"/>
@@ -116,8 +124,8 @@ function ranking(items: Item[], w: number): string {
   return items.slice(0, 5).map((it, i) => `
     <div class="rank">
       <div class="rank-label"><span class="rank-n">${i + 1}</span>${esc(it.label)}</div>
-      <div class="rank-row"><div class="rank-bar" style="width:${Math.max(4, ((it.value ?? 0) / max) * (w - 260))}px;background:${i === 0 ? C.accent : C.brand}"></div>
-      <div class="rank-val">${esc(it.display ?? it.value)}</div></div>
+      <div class="rank-row"><div class="rank-bar" style="width:${Math.max(4, ((it.value ?? 0) / max) * (w - 260) * EP)}px;background:${i === 0 ? C.accent : C.brand}"></div>
+      <div class="rank-val" style="opacity:${P >= 1 ? 1 : 0}">${esc(it.display ?? it.value)}</div></div>
     </div>`).join("");
 }
 
@@ -130,14 +138,21 @@ function slideHtml(s: Slide, index: number, total: number): string {
         <div class="cover-text"><div class="kicker">${esc(s.kicker)}</div><h1 class="big">${esc(s.title)}</h1><div class="sub">${esc(s.subtitle ?? spec.period)}</div></div>`;
       break;
     case "stat":
-      body = `<div class="label">${esc(s.label)}</div><div class="hero">${esc(s.value)}</div>
+      body = `${s.chart ? "" : `<div style="margin:auto 0">`}<div class="label">${esc(s.label)}</div><div class="hero">${esc(/^\d+$/.test(s.value ?? "") ? Math.round(Number(s.value) * EP) : s.value)}</div>
         ${s.delta ? `<div class="delta ${s.good === false ? "bad" : "good"}">${esc(s.delta)}</div>` : ""}
         ${s.note ? `<div class="note">${esc(s.note)}</div>` : ""}
-        ${s.chart ? `<div class="chart"><div class="chart-title">${esc(s.chart.title)}</div>${columns(s.chart.labels, s.chart.values, inner, 760)}</div>` : ""}`;
+        ${s.chart ? `<div class="chart"><div class="chart-title">${esc(s.chart.title)}</div>${columns(s.chart.labels, s.chart.values, inner, 760)}</div>` : "</div>"}`;
       break;
     case "list":
       body = `<h2>${esc(s.title)}</h2><div class="list">${(s.items ?? []).slice(0, 5).map((it) => `
-        <div class="item"><div class="tick">✓</div><div><div class="item-title">${esc(it.title)}</div>${it.text ? `<div class="item-text">${esc(it.text)}</div>` : ""}</div></div>`).join("")}</div>`;
+        <div class="item${s.tone === "attention" ? " warn" : ""}"><div class="tick">${s.tone === "attention" ? "!" : "✓"}</div><div><div class="item-title">${esc(it.title)}</div>${it.text ? `<div class="item-text">${esc(it.text)}</div>` : ""}</div></div>`).join("")}</div>`;
+      break;
+    case "compare":
+      body = `<h2>${esc(s.title)}</h2>${s.subtitle ? `<div class="note">${esc(s.subtitle)}</div>` : ""}<div class="cmp">${(s.items ?? []).slice(0, 4).map((it) => `
+        <div class="cmp-row"><div class="cmp-label">${esc(it.label)}</div>
+          <div class="cmp-nums"><div><div class="cmp-now">${esc(it.display)}</div><div class="cmp-cap">this week</div></div>
+          <div><div class="cmp-prev">${esc(it.prevDisplay)}</div><div class="cmp-cap">last week</div></div>
+          ${it.delta ? `<div class="cmp-delta ${it.good === false ? "bad" : "good"}">${esc(it.delta)}</div>` : ""}</div></div>`).join("")}</div>`;
       break;
     case "ranking":
       body = `<h2>${esc(s.title)}</h2>${s.subtitle ? `<div class="note">${esc(s.subtitle)}</div>` : ""}<div class="ranks">${ranking(s.items ?? [], inner)}</div>`;
@@ -181,6 +196,17 @@ h2{font-size:88px;margin-bottom:28px}
 .tick{flex:none;width:64px;height:64px;border-radius:50%;background:${C.brand};color:#fff;font-size:40px;font-weight:700;display:flex;align-items:center;justify-content:center}
 .item-title{font-family:${F.display};font-weight:600;font-size:50px;line-height:1.15}
 .item-text{font-size:38px;color:${C.muted};margin-top:8px;line-height:1.35}
+.item.warn{background:#fdf0e2}.item.warn .tick{background:${C.accent}}
+.cmp{flex:1;display:flex;flex-direction:column;justify-content:space-evenly}
+.cmp-row{border-top:2px solid ${C.line};padding-top:30px}
+.cmp-label{font-size:44px;color:${C.muted};font-weight:600;margin-bottom:12px}
+.cmp-nums{display:flex;align-items:flex-end;gap:70px}
+.cmp-now{font-family:${F.display};font-weight:700;font-size:130px;line-height:1}
+.cmp-prev{font-family:${F.display};font-weight:600;font-size:72px;line-height:1;color:${C.muted}}
+.cmp-cap{font-size:30px;color:${C.muted};margin-top:8px}
+.cmp-delta{margin-left:auto;font-size:48px;font-weight:700;align-self:center}
+.cmp-delta.good::before{content:"";display:inline-block;width:22px;height:22px;border-radius:50%;background:${C.brand};margin-right:14px;vertical-align:middle}
+.cmp-delta.bad::before{content:"";display:inline-block;width:22px;height:22px;border-radius:50%;background:${C.accent};margin-right:14px;vertical-align:middle}
 .ranks{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;margin-top:20px}
 .rank-label{font-size:52px;font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:20px}
 .rank-n{width:56px;height:56px;border-radius:50%;background:${C.ink};color:#fff;font-size:32px;display:flex;align-items:center;justify-content:center}
@@ -213,8 +239,9 @@ function chrome(): string {
 fs.mkdirSync(OUT, { recursive: true });
 const pngs: string[] = [];
 spec.slides.forEach((s, i) => {
-  const html = path.join(OUT, `slide-${i + 1}.html`);
-  const png = path.join(OUT, `slide-${i + 1}.png`);
+  if (ONLY && ONLY !== i + 1) return;
+  const html = path.join(OUT, `slide-${i + 1}${SUFFIX}.html`);
+  const png = path.join(OUT, `slide-${i + 1}${SUFFIX}.png`);
   fs.writeFileSync(html, slideHtml(s, i, spec.slides.length));
   execFileSync(chrome(), ["--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
     `--window-size=${W},${H}`, "--virtual-time-budget=4000", "--allow-file-access-from-files", `--screenshot=${png}`, `file://${html}`], { stdio: "ignore", timeout: 120000 });
