@@ -5,6 +5,8 @@ description: Every command members can send to the WiseQuest bot in the Telegram
 
 # Telegram commands
 
+**Topics:** if the group has Topics turned on, every message goes to the right topic (`message_thread_id`) as `.claude/skills/telegram-topics/SKILL.md` says. Answer every command in the topic it was sent from.
+
 Commands are handled by the hourly assistant at its next run, so replies arrive within about an hour. Follow `telegram-voice` for wording: an Arabic opening and closing, and formal English for all information. Reply under the command message (`reply_parameters`).
 
 **Basics:**

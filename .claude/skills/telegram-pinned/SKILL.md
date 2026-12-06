@@ -66,7 +66,7 @@ Reply "move 3 to 1" = change the order (your own tasks; owners can move any task
 /status = what the bot is doing now
 /status 12 = the history of request 12
 /queue = the current queue
-/history = the last 10 published changes
+/history = the last 10 changes
 /undo = undo the last published change
 /revert 7 = undo request 7 · /revert 7.2 = undo only task 2 of request 7
 /idea = suggest an improvement now
@@ -101,7 +101,7 @@ If a question or idea receives no answer, the bot sends a gentle reminder after 
 7️⃣ If something goes wrong
 The owners are alerted automatically if the bot stops working. If a request gets no reply within two hours, please send it again.
 
-🔎 Tap a tag such as #r12, #idea or #report to see every message about it.
+🔎 Each request gets its own topic with all its updates; tap a tag (#r12, #idea) to find messages.
 📖 For Quran verses or hadith, please include the source (e.g. Quran 2:255, Sahih Muslim 26). The bot never invents or rewords religious text.
 For questions not about the website, please use wisequest.org/contact
 ```

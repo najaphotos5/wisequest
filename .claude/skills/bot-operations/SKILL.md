@@ -48,6 +48,7 @@ The hourly run keeps `state.health = {failures, last_error_kind, alerted_at}`.
 - **A failed run** is one that could not finish its main work: the build or check-links failed on main itself, merging or deploying failed, the state push failed after retries, or GitHub was unreachable. Then add 1 to `failures` and set `last_error_kind`.
 - **A successful run** sets `failures = 0`.
 - **Alert** when `failures ≥ 2` and there has been no alert in the last 12 hours (`alerted_at`). Post one short message to the group:
+  - send it in the 🚨 Bot alerts topic (`message_thread_id` = `state.topics.alerts`) when Topics are on (telegram-topics), otherwise in the chat
   - mention both owners as `<a href="tg://user?id=5763295123">owner</a>` and `<a href="tg://user?id=5186537636">owner</a>`, with `parse_mode: HTML`
   - add one formal English line per problem, e.g. "The last 2 runs could not publish: the website build is failing on main. Please take a look."
   - then set `alerted_at`

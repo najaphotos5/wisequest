@@ -5,6 +5,8 @@ description: When and how the WiseQuest bot sends unprompted messages in the Tel
 
 # Nudges: reminders and the quiet-day check-in
 
+**Topics:** if the group has Topics turned on, every message goes to the right topic (`message_thread_id`) as `.claude/skills/telegram-topics/SKILL.md` says. Reminders and follow-ups go in the same topic as the message they are about; check-ins go to General.
+
 The hourly assistant runs this **every run**, even when nothing else happened. All wording follows `.claude/skills/telegram-voice/SKILL.md`: an Arabic opening and closing, and formal English for all information.
 
 State lives in `state.json` on branch `claude/telegram-state`, as ids, times and counts only. Never store names or message text.

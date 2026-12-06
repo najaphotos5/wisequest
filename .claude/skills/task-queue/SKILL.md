@@ -5,6 +5,8 @@ description: How the hourly WiseQuest Telegram assistant splits big or multi-par
 
 # Task queue: one task per hour
 
+**Topics:** if the group has Topics turned on, every message goes to the right topic (`message_thread_id`) as `.claude/skills/telegram-topics/SKILL.md` says. Each new request gets its own topic, and all its questions, previews and done replies go there.
+
 Every website change waits in **one shared queue**. Each hourly run works on **exactly one task**, the first ready one in the queue, and publishes it. The next run takes the next task.
 
 **Why split at all: quality.** One small task per run means the whole hour goes to doing that one change really well, instead of rushing several. Each task must be finished to a high standard before it is published (see "Quality bar" below). Small tasks are also easier to check and to undo.

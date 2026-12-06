@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.34.00 — 2026-12-06 (minor)
+
+- Telegram bot: Topics support — one topic per request (closed when done) plus Daily ideas, Reports and Bot alerts topics; switches on automatically once owners enable Topics
+
 ## v01.33.00 — 2026-12-06 (minor)
 
 - Telegram bot: every message ends with hashtags (#request #r12, #idea, #input, #report…) so a tap shows one topic or request
