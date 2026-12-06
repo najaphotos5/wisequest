@@ -1,6 +1,6 @@
 ---
 name: telegram-nudges
-description: When and how the WiseQuest bot sends unprompted messages in the Telegram group. (A) gentle reminders when a question or idea gets no answer for 3 hours (at most two per message). (A2) one friendly "did you see it?" follow-up 3 hours after a change is published, if the requester has not responded. (A3) one "you may have missed it" reminder about the Friday report until each owner has liked it. (B) one playful Arabic check-in in the afternoon on quiet days. Only /mute pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4).
+description: When and how the WiseQuest bot sends unprompted messages in the Telegram group. (A) one gentle reminder when a question or idea gets no answer for 3 hours. (A2) one friendly "did you see it?" follow-up 3 hours after a change is published, if the requester has not responded. (A3) one "you may have missed it" reminder about the Friday report until each owner has liked it. (A4) one evening "waiting for you" note in General listing what still needs a person. (B) one playful Arabic check-in in the afternoon on quiet days. Only /mute pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4).
 ---
 
 # Nudges: reminders and the quiet-day check-in
@@ -15,7 +15,7 @@ State lives in `state.json` on branch `claude/telegram-state`, as ids, times and
 
 The bot only runs once an hour, so "after 3 hours" means **the run closest to the 3-hour mark, rounding down**: a 3-hour timer is due when **at least 2 h 30 min** have passed (`now − start ≥ 9000 seconds`).
 
-For example, a message sent at 3:11 PM is due at the run around 5:50 PM, not the one around 6:50 PM. The same applies to every 3-hour timer in this file: the first and second reminders, and the follow-up after publishing.
+For example, a message sent at 3:11 PM is due at the run around 5:50 PM, not the one around 6:50 PM. The same applies to every 3-hour timer in this file: the reminder, and the follow-up after publishing.
 
 ## Shared: only /mute pauses nudges
 
@@ -53,11 +53,11 @@ The same applies to a reply rejecting an idea ("no", "skip", "لا"): it answers
 - reminders are not paused
 - the person it waits on has not used `/mute` (their key in `state.muted` is missing or expired; see telegram-commands). Ideas waiting on the whole group are not affected by one person's mute.
 - the local time is between 8:00 and 21:00 America/Los_Angeles
-- the entry is open and has fewer than 2 reminders
+- the entry is open and has no reminder yet (`reminders` is 0)
 - the 3-hour timer since the later of `sent_at` and `reminded_at` is due (rounded down, see above)
 
 Then send **one** gentle reminder as a reply to its `message_id`, add 1 to `reminders` and set `reminded_at`.
-- At most **two** reminders per message, and the second is due 3 hours after the first, rounded down.
+- At most **one** reminder per message. After that, anything still waiting is listed in the evening "waiting for you" note (A4) instead of a second reminder.
 - At most 2 reminders per run.
 - Record the reminder's id in the request's `bot_message_ids`, if there is a request.
 
@@ -65,7 +65,6 @@ Then send **one** gentle reminder as a reply to its `message_id`, add 1 to `remi
 - Use a warm Arabic opening and closing, chosen fresh from the telegram-voice bank.
 - Add one line saying what is waiting, e.g. "This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 👎 to skip." or "When convenient, please reply to the questions above (or react 👍 to the proposal), and I will take care of the rest."
 - End with "Please take your time."
-- The second reminder uses different phrases and politely says it is the last one, e.g. "This is my final reminder about this; I will leave it with you."
 - Use the singular when the message waits on one person (the requester) and the plural for the group.
 - Never mention the 3 hours.
 
@@ -107,6 +106,28 @@ The weekly report (with the PDF analysis) is posted on Fridays at 6 AM Pacific a
   - an Arabic opening (a light joke only as often as the `HUMOUR_LEVEL` table gives for reminders; Friday touch, e.g. جمعة مباركة)
   - formal English: "In case you missed it, this week's website report is above, with the full analysis attached here as well. It shows what went well and what did not compared with last week, and takes about a minute to read. Once you have read it, please react 👍 to the report so we know it has been seen."
   - an Arabic closing.
+
+## A4. Evening "waiting for you" note (once a day)
+
+On the first run at or after **18:00 America/Los_Angeles** (up to 21:00), post **one** short note in **General** listing everything that still needs a person, if anything does:
+- open `state.awaiting` entries (questions, ideas, input requests, offers) that already had their one reminder, or that are older than 6 hours
+- previews waiting for approval
+- today's Friday report not yet read by an owner (after its A3 reminder)
+Skip it when nothing is waiting, when `/mute` is active for the group (`muted_all_until`), or when one was already sent today (`state.last_waiting_note_date`).
+
+Format (HTML, with a notification):
+```
+<b>🕖 Waiting for you</b>
+مساء الخير، حياكم الله 🌙
+• ❓ #12 Ramadan page: a question about the photo → <link to the message>
+• 👀 #13 Fix Quran link: preview ready to publish → <link>
+• 🙋 Today's input request: a video for the Prayer page → <link>
+Please take your time; a reply or a tap on the message is all that is needed.
+#waiting
+```
+- One line per item, at most 6 (then "…and N more"), each linking to the exact message (`https://t.me/c/4488348585/<message_id>`, or with the topic id when Topics are on: telegram-topics section 4).
+- Items listed here get **no further reminders**. An item stays in the note on later evenings until it is answered, but never more than 3 evenings; after that, close its entry silently.
+- Set `state.last_waiting_note_date` = today.
 
 ## B. Quiet-day check-in (once a day, ~3 PM Pacific)
 

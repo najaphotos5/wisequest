@@ -92,6 +92,17 @@ If anyone else sends these, reply kindly that only the site owners can use the c
 | `/resume` | Clear `state.paused`. Reply with the queue order and "Publishing has resumed." |
 | `/priority <N>` | Move all waiting tasks of request N to the front of the queue, keeping their order. A task already in progress stays first. Reply with the new queue order. |
 
+## Button taps (callback_query)
+
+The reader (`scripts/telegram-updates.cjs`) also returns taps on the bot's inline buttons as `callback_query` updates (`from.id`, `data`, `message`). Handle them in the same run, after messages and reactions, following the button table in `telegram-voice` ("Formatting, notifications and buttons"):
+- `i:<id>:y` / `i:<id>:n`: same as a 👍 / 👎 on idea `<id>`.
+- `p:<request>.<task>:y` / `:c`: same as approving the preview / asking for a change (then ask what to change, in the request's topic).
+- `o:<ask_id>:y` / `:n`: same as 👍 / 👎 on the "Shall I add this?" offer.
+- `r:<id>:read`: the report counts as read by this owner (telegram-nudges A3).
+- `u:<request>.<task>`: ask "Are you sure you want to undo task <request>.<task>?" with buttons `Yes, undo` (`uy:<request>.<task>`) / `No` (`un:<request>.<task>`); `uy` = `/revert <request>.<task>`.
+- `x` or anything unknown: answer the tap and ignore it.
+Same permission rules as the matching reaction or command. Always `answerCallbackQuery` (ignore "too old" errors) and then replace the buttons as telegram-voice says.
+
 ## Replies to an input request (🙋 ideas)
 
 A daily idea logged as `"kind": "input"` asks the group for something (a video, a decision, a photo or a fact). A reply to it **is** the answer: react 👀, thank them warmly, and act on it without asking "shall I add it?":

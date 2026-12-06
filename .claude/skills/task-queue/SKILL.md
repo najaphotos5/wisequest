@@ -179,6 +179,9 @@ Each request has **one status card**: a bot message that shows its progress and 
 
 ### 3b. Done message: one message with its screenshots
 
+Headline `<b>✅ Done · #<id> <title> (task n of N)</b>` first, then the Arabic line, then what changed (details folded in `<blockquote expandable>`), the version, the live link and the revert line. Add `🔗 See it live` and `↩️ Undo` buttons when it is a single message (not an album). Previews get the `✅ Publish` / `✏️ Change` buttons (telegram-voice).
+
+
 When before/after screenshots exist, the done text is the **caption of the screenshot album**, not a separate message: `sendMediaGroup` with the caption on the first photo (the "before"), replying to the request (or in its topic). Telegram captions allow 1,024 characters (emoji count as 2): keep the done text under 1,000; if it is longer, shorten it rather than splitting. Without screenshots, send the done text alone with `sendMessage`. Save the album's first message id as the done message (for reactions, `/revert` replies and follow-ups).
 
 ## 4. Changing the order

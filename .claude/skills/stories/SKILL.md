@@ -61,7 +61,7 @@ Always start with a **cover** and end with a **closing** slide. In between, pick
 ## 5. Post and log
 
 1. `sendMediaGroup` to `-1004488348585` with the PNGs as photos, in order (in the 📊 Reports topic, `message_thread_id` = `state.topics.reports` from `state.json`, when Topics are on: telegram-topics).
-2. The **caption on the first photo** (under 1,000 characters), following `telegram-voice`:
+2. The **caption on the first photo** (under 1,000 characters, `parse_mode: "HTML"`, `disable_notification: true`), following `telegram-voice`, starting with the headline `<b>📸 Story · This week at WiseQuest</b>` (or "This month…"):
    - an Arabic opening (e.g. ما شاء الله، تبارك الله for good news), then
    - formal English: one line on what the story shows, then "Feel free to save these images and share them as your story, so more people discover wisequest.org."
    - an Arabic closing and the tags `#story` (plus `#monthly` for a recap).

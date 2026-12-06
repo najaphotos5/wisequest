@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.37.00 — 2026-12-06 (minor)
+
+- Telegram bot: headline first line on every message, details folded in expandable quotes, silent messages when nothing is needed, tap buttons (Do it / Skip / Publish / I've read it / Undo), one reminder plus an evening 'waiting for you' note
+
 ## v01.36.00 — 2026-12-06 (minor)
 
 - Stories: twice-weekly story images (1080×1920) of visitors, records, improvements and progress charts, posted only when there is something worth showing

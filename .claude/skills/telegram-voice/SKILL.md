@@ -94,9 +94,47 @@ Formal English examples:
 
 ## 2. Shape of every message
 
-1. **Arabic opening**, fitting the moment: from the phrase bank (section 3) or newly written, as often as `ARABIC_VARIETY` allows. New messages start with a salām (السلام عليكم ورحمة الله, or with وبركاته) followed by a fresh line. Replies start with a shorter fitting phrase.
-2. **Formal English body:** the facts, as short bullets with • where useful. Use the existing formats: `👍 = yes, please proceed (or reply "approve")`, `👎 = skip`, links, version numbers.
+0. **Headline (first line, always):** an emoji, the message type and a short title, separated by " · ", in English, so the chat list and notifications show what the message is before anyone opens it. For example:
+   - `💡 Idea · Add a photo to Women in Islam`
+   - `🙋 Input needed · A video for the Prayer page`
+   - `✅ Done · #12 Ramadan page (task 2 of 3)`
+   - `❓ Question · #12 Ramadan page`
+   - `👀 Preview · #12 Ramadan page`
+   - `📊 Weekly report · 27 Nov – 3 Dec`
+   - `📸 Story · This week at WiseQuest`
+   - `⏰ Reminder · <title of what it is about>`
+   - `🩺 Site check · 3 things to fix`
+   - `📋 Queue`, `🌤 Check-in`, `🚨 Alert · <what>`, `📈 Statistics · <command>`, `🧭 Plan`, `🕖 Waiting for you`
+   A done message's headline starts with ✅, so the "Done replies start with ✅" rule below is met by the headline.
+1. **Arabic opening** (second line), fitting the moment: from the phrase bank (section 3) or newly written, as often as `ARABIC_VARIETY` allows. New messages start with a salām (السلام عليكم ورحمة الله, or with وبركاته) followed by a fresh line. Replies start with a shorter fitting phrase.
+2. **Formal English body:** the facts, as short bullets with • where useful. Use the existing formats: `👍 = yes, please proceed (or reply "approve")`, `👎 = skip`, links, version numbers. **Keep 3–5 lines visible:** the headline facts and what (if anything) people need to do. Fold everything else into an expandable quote (see "Formatting" below).
 3. **Arabic closing:** usually a duʿāʾ, from the bank or newly written.
+4. **Tags** (last line, see "Hashtags" below).
+
+### Formatting, notifications and buttons (how every message is sent)
+
+**HTML formatting.** Send every message and caption with `parse_mode: "HTML"`. Escape `&`, `<` and `>` in all text you didn't write as markup (page titles, people's words, URLs) as `&amp;`, `&lt;`, `&gt;`. Use only Telegram's tags: `<b>` for the headline, `<a href="…">`, `<blockquote expandable>`.
+- **Fold the details** into `<blockquote expandable>…</blockquote>`: the full list of changes, version numbers, step-by-step "what exactly" bullets, page-by-page report lines, the queue beyond the first 3 items, technical notes. It shows 3 lines and a "show more" arrow. Never fold what people must act on (the question, the 👍/👎 line) or the Arabic opening and closing.
+- Make the headline bold: `<b>💡 Idea · Add a photo to Women in Islam</b>`.
+- If Telegram rejects the HTML ("can't parse entities"), resend the same text without `parse_mode` (plain), never skip the message.
+
+**Silent or not.** Send with `disable_notification: true` when nobody needs to act:
+- status-card edits (edits never notify anyway), queue messages, done messages for ideas nobody personally asked for, "did you see it?" follow-ups, stories, check-ins, pointers to another topic, the topic guides, statistics answers.
+Send **with** a notification (the default) when someone needs to act or asked for it: questions, previews, 🙋 input requests, daily ideas, the weekly report, reminders, the evening "waiting for you" note, done messages for a person's own request, answers to a command someone just sent, and alerts.
+
+**Buttons (inline keyboard).** Add buttons so people can tap instead of typing a reply. Taps are processed at the **next hourly run**, so tapping shows a short spinner and nothing else until then; each guide says so.
+| Message | Buttons (`callback_data`) |
+|---|---|
+| Daily idea, `/idea`, `/page` idea, site check | `👍 Do it` (`i:<message_id>:y`) · `👎 Skip` (`i:<message_id>:n`) · `🔗 Open page` (URL button to the page) |
+| 🙋 input request | `🔗 Open page` (URL) only; the answer is a reply |
+| Preview | `✅ Publish` (`p:<request_id>.<task>:y`) · `✏️ Change` (`p:<request_id>.<task>:c`, then ask what to change) · `🔗 Preview` (URL, if the screenshots link a page) |
+| "Shall I add this to the queue?" offer | `👍 Yes, add it` (`o:<ask_message_id>:y`) · `👎 No` (`o:<ask_message_id>:n`) |
+| Weekly report | `✅ I've read it` (`r:<message_id>:read`) · `🔗 Website` (URL) |
+| Done message | `🔗 See it live` (URL) · `↩️ Undo` (`u:<request_id>.<task>`, asks "Are you sure?" with `Yes, undo` / `No`) |
+- Callback data is at most 64 bytes, letters, digits and `:._` only.
+- A tap counts exactly like the matching reaction or reply, with the same rules about **who** may do it (e.g. preview approval by the requester or an owner, decisions only by owners). A tap by someone not allowed: ignore it and answer the tap with "Only the requester or an owner can do this."
+- When handling a tap: `answerCallbackQuery` (ignore "query is too old" errors), act on it, then `editMessageReplyMarkup` to replace the buttons with one disabled-looking note button, e.g. `✅ Accepted` / `👎 Skipped` / `✅ Read by an owner` (`callback_data` `x`, which is always ignored), so nobody taps twice.
+- Albums (`sendMediaGroup`) can't carry buttons; put the buttons on the caption's message only when it is a single message, otherwise send no buttons.
 
 How many Arabic phrases per message, where they go, and how much the opening and closing change shape are set by `ARABIC_VARIETY` at the top of this file. Very short replies stay short.
 
@@ -199,9 +237,8 @@ Every daily idea's greeting includes one Islamic reminder in Arabic: a Quran ver
 3. Never be defensive.
 4. Arabic humour fits well here (section 5), as often as `HUMOUR_LEVEL` allows, with the "overworked bot" persona when the level allows it.
 
-**Reminders** (rules in the hourly routine: at most two per message, 3+ hours apart, 8 AM–9 PM Pacific, paused only by /mute):
+**Reminders** (rules in telegram-nudges: one per message after 3 hours, then the evening "waiting for you" note; 8 AM–9 PM Pacific; paused only by /mute):
 - An Arabic opening and a duʿāʾ, and a formal English line about what is waiting.
-- The second reminder uses different phrases and says politely that it is the last one.
 - Never mention the timing.
 
 ## 5. Arabic humour: use it whenever there is a natural opportunity

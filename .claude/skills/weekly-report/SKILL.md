@@ -47,10 +47,10 @@ The message is the **caption of the PDF**, so the report and its analysis arrive
 The Arabic greeting and closing lines here are only examples: write fresh ones following `.claude/skills/telegram-voice/SKILL.md` (rotate; don't repeat last week's).
 
 ```
-السلام عليكم ورحمة الله
-جمعة مباركة 🤍
+<b>📊 Weekly report · <Fri d> – <Thu d></b>
+السلام عليكم ورحمة الله، جمعة مباركة 🤍
 
-📊 Week <Fri d> – <Thu d> vs the week before
+📊 Compared with the week before:
 👥 Visitors 48 (▲14%) · Views 210 (▲8%) · Reading time 52s (▼5s)
 ⭐ Quality: text 8.1/10 (▲0.2) · pages 91/100 (▲1)
 🛠 Published: 16 updates
@@ -72,6 +72,7 @@ The Arabic greeting and closing lines here are only examples: write fresh ones f
 ```
 
 Rules for the text:
+- **Layout:** the bold headline first; `parse_mode: "HTML"`; if there are more than 2 lines under ✅ or ⚠️, keep the 2 most important visible and fold the rest in `<blockquote expandable>`. Add the `✅ I've read it` and `🔗 Website` buttons (telegram-voice). Send with a notification.
 - **No suggestions:** no 👉 action, no 👍/👎 line, no "→ fix", no "consider…". Facts and comparisons only.
 - Up to 4 lines each under ✅ and ⚠️, the most important first. If nothing clearly went well or badly, say so in one line ("No clear changes this week; visits were similar").
 - The PDF has the details (all pages, sources, devices, feedback, quality per page). The caption is only the headline picture.

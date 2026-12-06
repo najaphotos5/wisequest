@@ -39,7 +39,7 @@ Keep their ids in `state.topics` (on `claude/telegram-state`): `{ideas, reports,
 | `alerts` | 🚨 Bot alerts | `16478047` (red) | health alerts, missed-message notices, the topics-right notice (#alert) |
 
 - **A short guide pinned in each fixed topic.** Right after creating a fixed topic (or if `state.topics.<key>_guide` is missing), post this guide in it and pin it (`pinChatMessage`, `disable_notification: true`); save its id as `state.topics.<key>_guide`. If pinning isn't allowed, keep the message unpinned.
-  - 💡 Daily ideas: "📌 This topic has the daily improvement idea (6 AM Pacific, except Fridays) and the Thursday site check. 👍 = please do it · 👎 = skip it · reply to adjust it. Ideas marked 🙋 need your input: just reply with what they ask for. #idea"
+  - 💡 Daily ideas: "📌 This topic has the daily improvement idea (6 AM Pacific, except Fridays) and the Thursday site check. 👍 or the 👍 Do it button = please do it · 👎 or 👎 Skip = skip it · reply to adjust it. Button taps are handled within the hour. Ideas marked 🙋 need your input: just reply with what they ask for. #idea"
   - 📊 Reports: "📌 This topic has the Friday website report, with the full analysis as a PDF, and the answers to statistics commands. Please like the report once you have read it. #report"
   - 📊 and 💡 guides are in formal English; one Arabic line (e.g. حياكم الله) may open them.
   - 🚨 Bot alerts: "📌 This topic has alerts about the bot itself (for example if it stops running). Only the owners need to act here. #alert"

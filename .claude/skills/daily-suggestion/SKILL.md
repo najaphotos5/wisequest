@@ -45,10 +45,8 @@ What to post:
 - **Everything fine:** post a normal idea and don't mention the check.
 
 ```
-السلام عليكم ورحمة الله
-أسعد الله صباحكم 🌅
-
-🩺 Weekly site check: a few things to fix
+<b>🩺 Site check · <N> things to fix</b>
+السلام عليكم ورحمة الله، أسعد الله صباحكم 🌅
 
 • <page link>: <problem, e.g. "a video that no longer exists", "a link to a page that no longer exists", "typo: recieve → receive">
 • ...
@@ -99,9 +97,8 @@ Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes:
 - **At most one input request per week:** don't post one if `suggestions.json` has an entry with `"kind": "input"` in the last 7 days (Pacific dates). Never on the Thursday site check. On other days, post a normal idea.
 - **They must look clearly different** from a normal idea, so nobody mistakes them for "👍 = do it". Use 🙋 instead of 💡, say plainly that the bot needs their input, and say exactly what to send. There is no 👍 line:
   ```
+  <b>🙋 Input needed · <short title></b>
   <salām, morning line and Islamic reminder, as usual>
-
-  🙋 We need your input: <short title>
 
   To continue with <page or topic>, the bot needs something only you can provide.
 
@@ -123,11 +120,9 @@ Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes:
 ## 4. Write the message (plain text, ~120–180 words, no markdown tables)
 
 ```
-السلام عليكم ورحمة الله
-أسعد الله صباحكم 🌅
+<b>💡 Idea · <short title></b>
+السلام عليكم ورحمة الله، أسعد الله صباحكم 🌅
 <one Islamic reminder: a verse, hadith or dhikr from the islamic-reminders skill>
-
-💡 Today's idea: <short title>
 
 Why: <1–2 sentences on the benefit for visitors>
 
@@ -144,6 +139,8 @@ Effort: small | medium
 ```
 
 The Arabic greeting and closing lines in the templates here are only examples: pick fresh ones from the phrase bank in `.claude/skills/telegram-voice/SKILL.md` each time (rotate; don't repeat yesterday's or last week's).
+
+**Layout, folding, buttons:** follow telegram-voice "Shape of every message" and "Formatting, notifications and buttons": the bold headline first, "What exactly" bullets folded in `<blockquote expandable>` when there are more than 2, the 👍 Do it / 👎 Skip / 🔗 Open page buttons (keep the 👍/👎 text line too, for people who prefer reacting), `parse_mode: "HTML"`.
 
 **Every daily idea includes one Islamic reminder in its greeting:** a verse, hadith or dhikr reminder, following `.claude/skills/islamic-reminders/SKILL.md` (verses and hadith only from its verified lists, copied exactly). Log its id as `reminder` in the `suggestions.json` entry so it isn't repeated too soon. A message with a verse or hadith gets no joke. The Thursday site-check message gets one too.
 
