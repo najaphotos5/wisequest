@@ -29,6 +29,7 @@ Every person and agent working on this repo, Claude or not, must follow these fi
 | [`islamic-reminders`](.claude/skills/islamic-reminders/SKILL.md) | quote a Quran verse, hadith or dhikr reminder in a bot message (only from its verified lists), or change those lists. |
 | [`daily-suggestion`](.claude/skills/daily-suggestion/SKILL.md) | post the daily improvement idea. |
 | [`weekly-report`](.claude/skills/weekly-report/SKILL.md) | post the Friday weekly report. |
+| [`stories`](.claude/skills/stories/SKILL.md) | make or post story images of the site's progress (`scripts/story-cards.ts`). |
 | [`site-review`](.claude/skills/site-review/SKILL.md) | run the weekly big-picture review and update the improvement backlog the daily idea draws from. |
 | [`website-report`](.claude/skills/website-report/SKILL.md) | create or change the detailed analytics PDF (`npm run report:pdf`) sent with the Friday report and /report. |
 | [`analytics`](.claude/skills/analytics/SKILL.md) | read Google Analytics for the site. |

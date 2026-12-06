@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.36.00 — 2026-12-06 (minor)
+
+- Stories: twice-weekly story images (1080×1920) of visitors, records, improvements and progress charts, posted only when there is something worth showing
+
 ## v01.35.00 — 2026-12-06 (minor)
 
 - Telegram bot: one live status card per request (edited, pinned in its topic), done text as the screenshot album caption, pinned guides in the fixed topics, statistics answered in Reports, temporary notes tidied away

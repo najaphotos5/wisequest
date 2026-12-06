@@ -24,6 +24,7 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 | [islamic-reminders](.claude/skills/islamic-reminders/SKILL.md) | The verified verses, hadith and dhikr reminders the bot may use in its greetings |
 | [daily-suggestion](.claude/skills/daily-suggestion/SKILL.md) | The daily improvement idea |
 | [weekly-report](.claude/skills/weekly-report/SKILL.md) | The Friday weekly report |
+| [stories](.claude/skills/stories/SKILL.md) | Story images (1080×1920) celebrating visitors, records and improvements, twice a week when there is a reason |
 | [site-review](.claude/skills/site-review/SKILL.md) | The weekly big-picture review: a prioritized improvement backlog from visitors, feedback and the whole site, used by the daily idea |
 | [website-report](.claude/skills/website-report/SKILL.md) | The detailed analytics PDF (`npm run report:pdf`) attached to the Friday report and /report |
 | [analytics](.claude/skills/analytics/SKILL.md) | Reading Google Analytics |
@@ -32,6 +33,7 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 - hourly Telegram assistant (every hour, around the clock): requests, queue, publishing, reminders, quiet-day check-in
 - health check: every 3 hours, alerts the owners if the hourly assistant stops
 - daily suggestion: 6 AM Pacific, Saturday–Thursday (Thursdays: site-health sweep)
+- stories: Tuesdays and Saturdays at 10 AM Pacific, story images of the site's progress, only when there is something worth showing
 - site review: Fridays at 12:30 AM Pacific, writes the improvement backlog used by the daily idea (no message)
 - weekly report: Fridays at 6 AM Pacific (replaces the daily suggestion): what went well and what didn't vs last week, with the PDF in the same message, no suggestions
 

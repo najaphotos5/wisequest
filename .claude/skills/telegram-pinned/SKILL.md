@@ -50,7 +50,7 @@ Example: /todo Add a page about Ramadan with fasting times for Sacramento
 You may ask for several things in one message; the bot divides them into tasks. If you write a request without /todo, the bot will ask whether to add it to the queue (👍 = yes).
 
 2️⃣ Daily ideas and the weekly report
-Every morning at 6 AM Pacific the bot suggests one improvement from its weekly plan. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it: what went well and what did not vs last week, with the PDF.
+Every morning at 6 AM Pacific the bot suggests one improvement from its weekly plan. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it: what went well and what did not vs last week, with the PDF. Twice a week it may share 📸 story images to post as your own story.
 👍 or reply "approve" = please do it
 👎 or reply "no" = skip it
 To adjust an idea, reply with the change. 🙋 ideas need your input: just reply.
@@ -64,16 +64,16 @@ Reply "move 3 to 1" = change the order (your own tasks; owners can move any task
 
 4️⃣ Commands
 /status = what the bot is doing now
-/status 12 = the history of request 12
+/status 12 = history of request 12
 /queue = the current queue
-/history = the last 10 changes
+/history = last 10 changes
 /undo = undo the last published change
-/revert 7 = undo request 7 · /revert 7.2 = undo only task 2 of request 7
+/revert 7 = undo request 7 · /revert 7.2 = only task 2
 /idea = suggest an improvement now
 /report = website statistics
 /page jesus = statistics and ideas for one page
 /plan = the improvement plan
-/check = check for broken links, missing videos and heavy pages
+/check = check for broken links, dead videos, slow pages
 /mute = no reminders until tomorrow morning
 /help = a short version of this message
 Owners only: /pause and /resume publishing · /priority 12 = move request 12 to the front
@@ -99,7 +99,7 @@ The bot checks the group every hour, day and night, and answers commands at the 
 If a question or idea receives no answer, the bot sends a gentle reminder after 3 hours, at most two per message, between 8 AM and 9 PM Pacific. If you have not looked at your published change within 3 hours, the bot sends one friendly note. On quiet days, the bot may post one friendly check-in in the afternoon. To pause all reminders and check-ins until the next morning, send /mute; a 👎 only skips that one message.
 
 7️⃣ If something goes wrong
-The owners are alerted automatically if the bot stops working. If a request gets no reply within two hours, please send it again.
+Owners are alerted if the bot stops. No reply to a request within two hours? Please send it again.
 
 🔎 Each request gets its own topic with all its updates; tap a tag (#r12, #idea) to find messages.
 📖 For Quran verses or hadith, please include the source (e.g. Quran 2:255, Sahih Muslim 26). The bot never invents or rewords religious text.
