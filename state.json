@@ -1,5 +1,5 @@
 {
-  "offset": 109084558,
+  "offset": 109084559,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 41,
@@ -828,29 +828,35 @@
     {
       "id": 40,
       "message_id": 233,
-      "status": "needs-info",
+      "status": "done",
       "bot_message_ids": [
         236,
         246,
         254,
         257,
         263,
-        264
+        264,
+        266
       ],
       "branch": null,
-      "pr": null,
+      "pr": 43,
       "summary": "Quran page: new Instagram video title",
       "theme": "content",
       "tasks": [
         {
           "n": 1,
           "title": "Change the Quran page Instagram video title",
-          "status": "needs-info"
+          "status": "done",
+          "pr": 43,
+          "merge_sha": "35a8a7673566f16dba35280594583e1eed2a64c2",
+          "version": "v01.39.01"
         }
       ],
       "answered_message_ids": [
-        260
-      ]
+        260,
+        265
+      ],
+      "merge_sha": "35a8a7673566f16dba35280594583e1eed2a64c2"
     }
   ],
   "awaiting": [
@@ -1268,12 +1274,18 @@
       "message_id": 264,
       "sent_at": 1796594543,
       "request_id": 40,
-      "reminders": 0
+      "reminders": 0,
+      "closed": true
+    },
+    {
+      "key": "d40.1",
+      "kind": "done",
+      "message_id": 266,
+      "request_id": 40,
+      "sent_at": 1796598496
     }
   ],
-  "queue": [
-    "40.1"
-  ],
+  "queue": [],
   "recent_phrases": [
     "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627 \u0639\u0644\u0649 \u0627\u0647\u062a\u0645\u0627\u0645\u0643\u0645",
     "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
@@ -1304,7 +1316,8 @@
     "\u064a\u0633\u0651\u0631 \u0627\u0644\u0644\u0647 \u0623\u0645\u0631\u0643",
     "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643",
     "\u0634\u0643\u0631 \u0627\u0644\u0644\u0647 \u0633\u0639\u064a\u0643\u0645",
-    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d"
+    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d",
+    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645 \u0648\u062a\u0642\u0628\u0644 \u0627\u0644\u0644\u0647 \u0645\u0646\u0643\u0645"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -1319,13 +1332,10 @@
   ],
   "activity": {
     "date": "2026-12-06",
-    "human_events": 0
+    "human_events": 1
   },
-  "lock": {
-    "started_at": 1796598110,
-    "run": "2026-12-06T15"
-  },
-  "last_run_at": 1796594546,
+  "lock": null,
+  "last_run_at": 1796598496,
   "health": {
     "failures": 0
   },
