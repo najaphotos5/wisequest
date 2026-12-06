@@ -1,5 +1,5 @@
 {
-  "offset": 109084553,
+  "offset": 109084555,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 41,
@@ -746,14 +746,15 @@
     {
       "id": 38,
       "message_id": 231,
-      "status": "done",
+      "status": "queued",
       "bot_message_ids": [
         234,
         237,
         239,
         240,
         241,
-        247
+        247,
+        253
       ],
       "branch": null,
       "pr": null,
@@ -780,16 +781,24 @@
           "pr": 40,
           "merge_sha": "b494b52d136af1d3135f9afe5648171cd57dd289",
           "version": "v01.32.05"
+        },
+        {
+          "n": 4,
+          "title": "Change the featured video title on the Stories page to the exact YouTube title",
+          "status": "queued"
         }
       ]
     },
     {
       "id": 39,
       "message_id": 232,
-      "status": "needs-info",
+      "status": "done",
       "bot_message_ids": [
         235,
-        245
+        245,
+        250,
+        251,
+        252
       ],
       "branch": null,
       "pr": null,
@@ -799,7 +808,10 @@
         {
           "n": 1,
           "title": "Change the History page Instagram video title",
-          "status": "needs-info"
+          "status": "done",
+          "pr": 41,
+          "merge_sha": "fd59e9b86946e7aa4ea9ca84e17cc21f526ef2ab",
+          "version": "v01.32.06"
         }
       ]
     },
@@ -809,7 +821,8 @@
       "status": "needs-info",
       "bot_message_ids": [
         236,
-        246
+        246,
+        254
       ],
       "branch": null,
       "pr": null,
@@ -1191,19 +1204,36 @@
       "sent_at": 1796522537,
       "request_id": 39,
       "reminders": 0,
-      "closed": false
+      "closed": true
     },
     {
       "key": "n40",
       "message_id": 246,
       "sent_at": 1796522537,
       "request_id": 40,
-      "reminders": 0,
+      "reminders": 1,
+      "closed": false,
+      "reminded_at": 1796537374
+    },
+    {
+      "key": "d39.1",
+      "kind": "done",
+      "message_id": 250,
+      "request_id": 39,
+      "sent_at": 1796537374,
       "closed": false
+    },
+    {
+      "key": "d38.4q",
+      "message_id": 253,
+      "request_id": 38,
+      "sent_at": 1796537374,
+      "reminders": 0,
+      "closed": true
     }
   ],
   "queue": [
-    "39.1",
+    "38.4",
     "40.1"
   ],
   "recent_phrases": [
@@ -1253,13 +1283,10 @@
   ],
   "activity": {
     "date": "2026-12-05",
-    "human_events": 1
+    "human_events": 3
   },
-  "lock": {
-    "started_at": 1796536904,
-    "run": "2026-12-06T06:01Z"
-  },
-  "last_run_at": 1796533324,
+  "lock": null,
+  "last_run_at": 1796537374,
   "health": {
     "failures": 0
   },
