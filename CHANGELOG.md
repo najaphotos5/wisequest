@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.32.05 — 2026-12-06 (patch)
+
+- Stories page: added a featured video at the top
+
 ## v01.32.04 — 2026-12-06 (patch)
 
 - Stories page: removed two videos
