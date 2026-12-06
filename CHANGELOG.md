@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.38.01 — 2026-12-06 (patch)
+
+- Instagram videos show their real cover image instead of a blank card (Jesus, Bible and Quran pages)
+
 ## v01.38.00 — 2026-12-06 (minor)
 
 - Daily idea and weekly review: SEO ideas (search titles, descriptions, structured data, share previews, internal links, owner actions), at least 2 a week, to bring more visitors
