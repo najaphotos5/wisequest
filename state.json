@@ -754,7 +754,8 @@
     240,
     241,
     247,
-    253
+    253,
+    255
    ],
    "branch": null,
    "pr": null,
@@ -785,7 +786,7 @@
     {
      "n": 4,
      "title": "Change the featured video title on the Stories page to the exact YouTube title",
-     "status": "queued"
+     "status": "needs-info"
     }
    ]
   },
@@ -1230,6 +1231,12 @@
    "sent_at": 1796537374,
    "reminders": 0,
    "closed": true
+  },
+  {
+   "key": "r38",
+   "message_id": 255,
+   "sent_at": 1796544141,
+   "reminders": 0
   }
  ],
  "queue": [
@@ -1285,11 +1292,8 @@
   "date": "2026-12-05",
   "human_events": 3
  },
- "lock": {
-  "started_at": 1796544111,
-  "run": "2026-12-06T08:01Z"
- },
- "last_run_at": 1796540523,
+ "lock": null,
+ "last_run_at": 1796544141,
  "health": {
   "failures": 0
  },
