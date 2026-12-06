@@ -122,5 +122,16 @@
   "message_id": 222,
   "sent_at": "2026-12-05T14:11:02Z",
   "todo": "On https://wisequest.org/qa/how-to-find-inner-peace/ (content/qa/how-to-find-inner-peace.mdx): (1) remove the leftover first line 'and tranquility?' under the front matter; (2) turn the line starting '### It is a process, and a process requires steps…' into a normal paragraph (remove the ###); (3) change the five step headings ('### 1- Understand the Majesty of Allah' through '### 5- Be Content with Allah’s Decree') from ### to ##; (4) give the final image (/wp/2022-11-491994_0c5bab8a.jpg) a short alt text that truthfully describes the picture (look at it first; if unclear use a neutral description). Do not touch any Quran or hadith text."
+ },
+ {
+  "date": "2026-12-06",
+  "theme": "clarity",
+  "page": "/learn/jesus/",
+  "title": "Key points at the top of the Jesus page (Step 1 of 3)",
+  "message_id": 256,
+  "sent_at": 1796566262,
+  "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): add a 'summary:' list of 3-5 short key points to the page's front matter (the same way content/pages/learn/muhammad.mdx does), so a Key points box appears at the top. Write each point only from the page's own existing text, e.g. that Muslims love and honour Jesus (peace be upon him) as one of the greatest messengers of God; that he was born miraculously to Mary; that he is a human messenger and servant of God, not God; that his message was to worship the One God. Do not add, move, or reword any Quran or Bible quote, and do not change the videos, the comparison chart or any other content. This is step 1 of 3 of backlog item B1.",
+  "reminder": "Q10",
+  "backlog_id": "B1"
  }
 ]
