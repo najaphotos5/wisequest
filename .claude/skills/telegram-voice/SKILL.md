@@ -111,6 +111,26 @@ How many Arabic phrases per message, where they go, and how much the opening and
 - Masculine singular (ـك, أبشر, صلِّ) to one man.
 - Feminine singular (ـكِ, أبشري, صلّي) to one woman. Only use it when the person's gender is clear from their own words; otherwise use the plural, which is polite and safe.
 
+**Hashtags: every bot message ends with a tag line.** Telegram makes `#tags` tappable: tapping one shows every message with that tag, so people can follow one topic or one request without scrolling. The last line of every bot message (after the Arabic closing) is its tags, separated by spaces:
+
+| Message | Tags |
+|---|---|
+| Anything about a request: the "shall I add it?" offer, the split into tasks, queue updates, questions, previews, done replies, reverts, follow-ups | `#request #r<id>` (e.g. `#request #r12`). Task-level messages may add `#r<id>_<n>` (e.g. `#r12_2`) |
+| Daily idea | `#idea` |
+| Idea that needs input (🙋) | `#input` (plus `#video` for a video request) |
+| Thursday site check | `#sitecheck` |
+| Weekly report, `/report` and the report reminder | `#report` |
+| Statistics commands (`/stats`, `/top`, `/page`, …) | `#stats` |
+| `/plan` | `#plan` |
+| Quiet-day check-in | `#checkin` |
+| Health alerts and missed-message notices | `#alert` |
+| `/status`, `/queue`, `/history`, `/help` | `#status` |
+
+- **Reminders** keep the tags of the message they remind about and add `#reminder` (e.g. `#idea #reminder`, `#request #r12 #reminder`).
+- When an accepted idea becomes a request, its messages from then on use `#request #r<id>`.
+- Tags are lowercase English, no spaces inside a tag, never names. They never appear on the website.
+- In report captions they count toward the 1,000-character limit.
+
 **Done replies always start with ✅.** Every message announcing a published change starts with ✅ on its first line, before the Arabic phrase (e.g. "✅ تم بحمد الله"). This goes on the reply text, and the 💯 reaction goes on the request. Telegram doesn't allow ✅ as a reaction.
 
 ## 3. Phrase bank (a menu, not a script)
@@ -303,6 +323,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-06: Owner found the many replies and tasks confusing. Every message now ends with hashtags (#request #r12, #idea, #report…), so tapping one shows the whole topic or request.
 - 2026-12-05: Owner wants Islamic reminders in Arabic in the daily idea's greeting: dhikr reminders (salawat, tasbīḥ, istighfār…) and sometimes a Quran verse. Verses come only from the verified list (now in the islamic-reminders skill).
 - 2026-12-03: Owner found greetings and endings too similar and repetitive (e.g. جزاكم الله خيرا and حياكم الله each twice in the last 20). New setting `ARABIC_VARIETY` (0–5, set to 3) lets the bot write its own new greetings, closings and duʿāʾ, vary where Arabic appears and how messages open and end, and keep good new phrases in `coined_phrases`.
 - 2026-12-03: Owner approved the per-message mix now shown as level 3 (replies 2 in 3, reminders sometimes, follow-ups usually, check-ins always, daily idea now and then, weekly report rarely). Higher and lower levels scale every message type proportionally. Any reminder may joke, the final one included. Level set to 3.

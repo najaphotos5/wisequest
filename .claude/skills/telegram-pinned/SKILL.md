@@ -101,7 +101,7 @@ If a question or idea receives no answer, the bot sends a gentle reminder after 
 7️⃣ If something goes wrong
 The owners are alerted automatically if the bot stops working. If a request gets no reply within two hours, please send it again.
 
-Changes are published automatically; the bot asks only when a request is unclear.
+🔎 Tap a tag such as #r12, #idea or #report to see every message about it.
 📖 For Quran verses or hadith, please include the source (e.g. Quran 2:255, Sahih Muslim 26). The bot never invents or rewords religious text.
 For questions not about the website, please use wisequest.org/contact
 ```

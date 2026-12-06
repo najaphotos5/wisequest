@@ -55,6 +55,7 @@ What to post:
 
 👍 = yes, please fix them (or reply "approve")
 👎 = keep them for now
+#sitecheck
 ```
 
 ## 2. Update preferences (learn from people)
@@ -110,6 +111,7 @@ Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes:
 
   ✍️ Please reply to this message with <the input>. A reply is all that is needed; there is nothing to approve yet.
   👎 = skip this for now
+  #input
   ```
 - Ask for **one** thing per request, as a clear question. If it is a choice, list the options (A, B, C) so a one-letter reply works.
 - **Decisions** that only owners can make say so: "This is a decision for the owners."
@@ -138,6 +140,7 @@ Effort: small | medium
 
 👍 = yes, please proceed (or reply "approve")
 👎 = skip
+#idea
 ```
 
 The Arabic greeting and closing lines in the templates here are only examples: pick fresh ones from the phrase bank in `.claude/skills/telegram-voice/SKILL.md` each time (rotate; don't repeat yesterday's or last week's).

@@ -68,6 +68,7 @@ The Arabic greeting and closing lines here are only examples: write fresh ones f
 🤍 Please remember Surat Al-Kahf and plenty of salawat today.
 📄 The full analysis is in the PDF.
 وفقنا الله وإياكم
+#report
 ```
 
 Rules for the text:

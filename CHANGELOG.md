@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.33.00 — 2026-12-06 (minor)
+
+- Telegram bot: every message ends with hashtags (#request #r12, #idea, #input, #report…) so a tap shows one topic or request
+
 ## v01.32.06 — 2026-12-06 (patch)
 
 - History page: updated the Instagram video title
