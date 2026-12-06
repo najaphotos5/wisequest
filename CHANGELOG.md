@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.37.03 — 2026-12-06 (patch)
+
+- Stories page: featured video now shows its exact YouTube title
+
 ## v01.37.02 — 2026-12-06 (patch)
 
 - Telegram bot: pinned help trimmed
