@@ -752,7 +752,8 @@
         237,
         239,
         240,
-        241
+        241,
+        247
       ],
       "branch": null,
       "pr": null,
@@ -1172,7 +1173,8 @@
       "message_id": 237,
       "request_id": 38,
       "sent_at": 1796515646,
-      "closed": false
+      "closed": true,
+      "followed_up": true
     },
     {
       "key": "d38.3",
@@ -1180,7 +1182,8 @@
       "message_id": 240,
       "request_id": 38,
       "sent_at": 1796519813,
-      "closed": false
+      "closed": true,
+      "followed_up": true
     },
     {
       "key": "n39",
@@ -1233,7 +1236,9 @@
     "تم بحمد الله وتوفيقه",
     "سمعًا وطاعة، حفظكم الله",
     "تم بفضل الله وتوفيقه",
-    "أحسن الله إليكم"
+    "أحسن الله إليكم",
+    "حياكم الله",
+    "جزاكم الله خيرًا ونفع بكم"
   ],
   "last_checkin_date": "2026-11-29",
   "checkins": [
@@ -1250,11 +1255,8 @@
     "date": "2026-12-05",
     "human_events": 1
   },
-  "lock": {
-    "started_at": 1796529701,
-    "run": "2026-12-06T04:01"
-  },
-  "last_run_at": 1796526116,
+  "lock": null,
+  "last_run_at": 1796529721,
   "health": {
     "failures": 0
   },
