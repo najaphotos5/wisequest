@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.39.02 — 2026-12-06 (patch)
+
+- Telegram bot: every hourly run reads the voice, topics, commands, queue and nudges skills and checks Topics first, so the topic setup actually starts
+
 ## v01.39.01 — 2026-12-06 (patch)
 
 - Quran page: exact title for the Instagram video

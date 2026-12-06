@@ -27,10 +27,22 @@ node scripts/telegram-updates.cjs fetch <state.offset> > /tmp/updates.json   # d
 node scripts/telegram-updates.cjs ack <nextOffset from the JSON>             # only after processing, and after saving state.offset
 ```
 
-- `fetch` always asks for `message` and `message_reaction`.
+- `fetch` always asks for `message`, `message_reaction` and `callback_query` (button taps).
 - It cross-checks with Telegram's pending count and retries up to 3 times when Telegram says messages are waiting but returns none.
 - It prints a summary line (number of updates, ids, age of the oldest). **Copy that line into the run summary.**
 - If a message turns out to be much older than the previous run, say so in the run summary ("arrived late from Telegram: sent HH:MM, first seen HH:MM"). That makes delivery delays visible.
+
+## 1c. Every run: read these skills and check Topics (after taking the lock)
+
+The routine prompt is short on purpose; the rules live in the skills. **Every hourly run reads all of these before sending anything**, because each one changes how messages look or where they go:
+- `.claude/skills/telegram-voice/SKILL.md`: wording, the headline first line, HTML formatting, expandable details, silent sends, buttons and hashtags
+- `.claude/skills/telegram-topics/SKILL.md`: where each message goes
+- `.claude/skills/telegram-commands/SKILL.md`, `.claude/skills/task-queue/SKILL.md` and `.claude/skills/telegram-nudges/SKILL.md`
+
+**Topics check (every run, before processing updates):** follow `telegram-topics` section 1:
+- `getChat` to see whether `is_forum` is on, and `getChatMember` for the bot's own rights (`can_manage_topics`, `can_pin_messages`).
+- If Topics are on and the bot can manage them, make sure the fixed topics (💡 Daily ideas, 📊 Reports, 🚨 Bot alerts) exist and have their pinned guides (`telegram-topics` section 2), creating any that are missing and saving the ids in `state.topics`.
+- Record the result as `state.topics.checked_at`, `is_forum`, `can_manage`, `can_pin`, and put one line in the run summary: "Topics: on/off · manage: yes/no · pin: yes/no · fixed topics: ok/created/missing".
 
 ## 2. Missed messages (start of every run, after taking the lock)
 
