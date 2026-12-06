@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.32.04 — 2026-12-06 (patch)
+
+- Stories page: removed two videos
+
 ## v01.32.03 — 2026-12-05 (patch)
 
 - Tidied the inner peace Q&A: removed stray line, fixed headings, added photo description
