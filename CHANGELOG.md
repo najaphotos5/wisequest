@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.38.00 — 2026-12-06 (minor)
+
+- Daily idea and weekly review: SEO ideas (search titles, descriptions, structured data, share previews, internal links, owner actions), at least 2 a week, to bring more visitors
+
 ## v01.37.03 — 2026-12-06 (patch)
 
 - Stories page: featured video now shows its exact YouTube title

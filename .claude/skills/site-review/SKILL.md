@@ -85,7 +85,7 @@ For each lens, write candidate items with: the page(s), the **evidence** (which 
    - Calls to action and "next steps" at the bottom of pages.
    - Consistency between similar pages, video clutter, page weight, accessibility (alt text, link text, contrast).
 7. **Content quality.** Low `textScore`/`pageScore` pages and their top issues. Leftovers from the old WordPress site (stray symbols, "credits" lines, file-name link text). Clickbait or broken video titles. Dead items from `site-health.json` not yet fixed.
-8. **Growth.** How people find the site: search titles and descriptions, share previews, links from local mosques and partners, QR cards. These are suggestions only; never suggest changing settings, scripts or deployment.
+8. **Growth and SEO (an owner priority: more visitors).** How people find the site: search titles (50–60 characters) and descriptions (140–160) per page from the built HTML, headings, internal links, share previews (`og:image`), structured data (FAQ on Q&A pages, Organization on the homepage, Event for Quran 101), page speed, alt text, the sitemap, pages for common searches, and owner actions (Google Search Console, Bing Webmaster Tools, a Google Business Profile, links from local mosques and partners, QR cards). Keep at least 3 SEO items in the backlog, with theme `seo`. Small SEO code changes (metadata, sitemap, robots, structured data) are fine; never suggest changing settings, scripts or deployment otherwise.
 
 Skip anything that is political or controversial, that would need new religious text, or that the group has firmly rejected in the last 4 weeks.
 

@@ -58,7 +58,7 @@ What to post:
 
 ## 2. Update preferences (learn from people)
 
-Themes: `clarity` (shorter sentences, plain words) · `photos` (carousel, page header photos, visuals) · `engagement` (calls to action, featured content, homepage sections) · `content` (new or missing useful content) · `navigation` (menus, mobile, finding things) · `accessibility` (alt text, link text, contrast) · `trust` (About page, contact details, local info).
+Themes: `clarity` (shorter sentences, plain words) · `photos` (carousel, page header photos, visuals) · `engagement` (calls to action, featured content, homepage sections) · `content` (new or missing useful content) · `navigation` (menus, mobile, finding things) · `accessibility` (alt text, link text, contrast) · `trust` (About page, contact details, local info) · `seo` (getting found on Google and other search engines, and in AI assistants, so more people visit).
 
 Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes: [..]}`. Start every theme at 1.0, then:
 - +0.5 for each suggestion in that theme that got ❤ 🔥 🎉 reactions (count once per suggestion; 👍 counts as adoption below)
@@ -68,6 +68,7 @@ Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes:
 - −0.3 for each suggestion ignored for 7+ days (no reactions, not adopted)
 - −0.7 for each adopted change in that theme that was later reverted
 - Clamp weights to between 0.2 and 4.0.
+- **SEO is an owner priority** (more visitors): `seo` starts at **2.0** instead of 1.0, and at least **2 ideas a week** are SEO ideas (count the last 7 days in `suggestions.json`), unless the week's site check or an input request fills those days.
 
 ## 3. Pick ONE idea
 
@@ -78,7 +79,7 @@ Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes:
    - are already done (check git log and history) or already requested
    - need new Quran or hadith wording (never suggest inventing religious text)
    - are political or controversial
-   - touch site settings, scripts or deployment
+   - touch site settings, scripts or deployment (exception: small SEO changes in page metadata, `app/sitemap.ts`, `app/robots.ts` or structured data are allowed as `seo` ideas)
 3. Usually pick the highest-priority backlog candidate; when two are close, prefer the higher-weighted theme. Without a backlog, pick the best candidate in the highest-weighted theme, i.e. best impact for little effort. About **1 day in 5**, pick from a lower-weighted, less-used theme instead ("exploring"), so the ideas stay varied.
 4. It must be doable as **one** request, and finishable in one focused change.
 
@@ -90,6 +91,18 @@ Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes:
 - **Add a video** to a page where one would help (an abstract topic, a page that is all text, a page visitors leave quickly): only a video that is **already on the site** elsewhere (e.g. on Stories) or one a member suggested. You can't search YouTube from the sandbox, so never pick a new video yourself.
 - **Ask the group for something only they can give** (a video, a decision, a photo, a fact): an input request, at most once a week (see "Ideas that need your input" below).
 - **A UX or UI change:** the homepage, menu, phone layout, next-step links, buttons. Describe it as before → after.
+- **SEO (getting more visitors from search).** One concrete improvement per idea, naming the page and the exact before → after. Base it on evidence: `npm run ga -- sources 28 --json` and `landing 28 --json` (how people arrive), the page's current title and description in the built HTML (`out/<path>/index.html`: `<title>`, `meta name="description"`, `og:*`), and the backlog's growth items. Examples:
+  - **Search title and description:** rewrite a page's title (50–60 characters) and description (140–160 characters) to match what people search for, e.g. "Jesus in Islam" → "Who is Jesus in Islam? What Muslims Believe About Jesus (ʿĪsā)".
+  - **Answer the question people search:** a clear 2–3 sentence answer at the top of a page or Q&A, using the words people type ("Do Muslims believe in Jesus?").
+  - **Headings with search words:** one `#` title and clear `##` headings that describe each section.
+  - **Internal links:** link 2–3 related pages to each other with descriptive link text (never "click here").
+  - **Share previews:** a fitting `og:image` and description so links shared in WhatsApp, Telegram and social media look inviting.
+  - **Structured data:** FAQ structured data on Q&A pages, `Organization`/`WebSite` on the homepage, `Event` for Quran 101 times on the Local page.
+  - **Image alt text and file names** that describe the image.
+  - **Speed:** pages over 2 MB (`/check` lists them): compress photos, lazy-load videos.
+  - **New pages for common searches** with no page yet (from the backlog's missing-content items).
+  - **Owner actions** (as 🙋 input requests, at most one a week): submit the site to Google Search Console and Bing Webmaster Tools, create a Google Business Profile for Quran 101, ask local mosques and partners to link to wisequest.org.
+  - Never stuff keywords, never write misleading titles, never change religious text for SEO, and never change a page's address without the preview rule (task-queue 2b) and a redirect.
 - **Clearer wording, accessibility, trust, and growth** ideas, as before.
 - A large backlog item is offered **one step at a time**, saying which step it is (e.g. "Step 1 of 3: …").
 
