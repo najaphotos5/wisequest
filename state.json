@@ -1292,7 +1292,10 @@
   "date": "2026-12-06",
   "human_events": 0
  },
- "lock": null,
+ "lock": {
+  "started_at": 1796554907,
+  "run": "2026-12-06T07:21Z"
+ },
  "last_run_at": 1796551308,
  "health": {
   "failures": 0
