@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.37.02 — 2026-12-06 (patch)
+
+- Telegram bot: pinned help trimmed
+
 ## v01.37.01 — 2026-12-06 (patch)
 
 - Telegram bot: pinned help under 4,000 characters
