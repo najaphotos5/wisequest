@@ -127,7 +127,7 @@ On a day when people haven't engaged much, the bot posts **one** friendly check-
 
 Then send one message (not a reply), set `state.last_checkin_date` = today and append `{date, message_id}` to `state.checkins` (keep the last 14).
 
-**Message:** one Arabic line (playful as often as `HUMOUR_LEVEL` allows, otherwise warm, e.g. حياكم الله، طابت أوقاتكم), then formal English, then an Arabic closing:
+**Message (keep it short: 3 lines at most, and different from the last 5 check-ins):** one Arabic line (playful as often as `HUMOUR_LEVEL` allows, otherwise warm, e.g. حياكم الله، طابت أوقاتكم), then formal English, then an Arabic closing:
 ```
 شبيك لبيك، كلود بين إيديكم 🧞
 It has been a quiet day. Is there anything I can help with? You can send /todo with a request at any time, or reply here with an idea.

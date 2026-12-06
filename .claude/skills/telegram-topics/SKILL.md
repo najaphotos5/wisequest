@@ -38,10 +38,16 @@ Keep their ids in `state.topics` (on `claude/telegram-state`): `{ideas, reports,
 | `reports` | 📊 Reports | `7322096` (blue) | the weekly report and its reminder (#report), `/report`, statistics commands (#stats) |
 | `alerts` | 🚨 Bot alerts | `16478047` (red) | health alerts, missed-message notices, the topics-right notice (#alert) |
 
+- **A short guide pinned in each fixed topic.** Right after creating a fixed topic (or if `state.topics.<key>_guide` is missing), post this guide in it and pin it (`pinChatMessage`, `disable_notification: true`); save its id as `state.topics.<key>_guide`. If pinning isn't allowed, keep the message unpinned.
+  - 💡 Daily ideas: "📌 This topic has the daily improvement idea (6 AM Pacific, except Fridays) and the Thursday site check. 👍 = please do it · 👎 = skip it · reply to adjust it. Ideas marked 🙋 need your input: just reply with what they ask for. #idea"
+  - 📊 Reports: "📌 This topic has the Friday website report, with the full analysis as a PDF, and the answers to statistics commands. Please like the report once you have read it. #report"
+  - 📊 and 💡 guides are in formal English; one Arabic line (e.g. حياكم الله) may open them.
+  - 🚨 Bot alerts: "📌 This topic has alerts about the bot itself (for example if it stops running). Only the owners need to act here. #alert"
 - Only the hourly assistant creates topics and writes `state.topics`. The daily idea, weekly report and health check **read** `state.topics` and send with `message_thread_id`; if the topic they need is missing, they send to General (the hourly assistant creates it on its next run).
 - If sending to a stored topic fails because it was deleted ("message thread not found"), send to General instead, and the hourly assistant recreates the topic and saves the new id.
 - **General** (no `message_thread_id`): normal chat, new `/todo` requests, `/help`, `/status`, `/queue`, `/history`, quiet-day check-ins, and the pinned help message.
-- A command sent inside a topic is answered **in that same topic** (`message_thread_id` = the message's), except that statistics answers sent from General stay in General. Always answer where the person asked.
+- A command sent inside a topic is answered **in that same topic** (`message_thread_id` = the message's).
+- **Keep General calm:** statistics commands (`/stats`, `/top`, `/live`, `/sources`, `/where`, `/devices`, `/downloads`, `/trend`, `/compare`, `/journey`, `/feedback`, `/report`) and `/page` sent in General are answered in **📊 Reports**; in General, reply with one short line linking to the answer ("The answer is in 📊 Reports: <link>"), tagged `#stats`.
 
 ## 3. One topic per request
 
@@ -65,6 +71,14 @@ Keep their ids in `state.topics` (on `claude/telegram-state`): `{ideas, reports,
 - Never delete topics.
 
 **Requests before Topics:** requests that started in the single chat stay there until finished; only new requests get topics.
+
+## 3b. Tidy up the bot's temporary notes
+
+Some bot messages only matter until something happens. Once that happens, **delete them** (`deleteMessage`; bots can delete their own messages within 48 hours) so they don't clutter the chat:
+- "I will answer this in the next hour": delete it once the answer is posted.
+- The "Shall I add this to the queue?" offer: delete it once it is accepted (the request topic link replaces it), declined or expired.
+- A one-line "the answer is in 📊 Reports" pointer: keep it (it is the link).
+Track them in `state.temp_messages` = `[{message_id, until: "<what ends it>", sent_at}]`. Never delete messages that people reacted to with anything other than the expected 👍, never delete done messages, previews, questions, ideas or reports, and never delete messages written by people.
 
 ## 4. Links to topics
 

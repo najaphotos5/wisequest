@@ -139,7 +139,7 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
 - **Tested cases (2026-11-25):** one paragraph · two paragraphs · tall section (long) · very tall (long-cut) · cells in each table column on a phone · text inside a collapsed chapter · text that also appears in the footer (the article wins) · text not on the page (exit 2, no image) · a new page (top) · a photo by selector · desktop width. Re-run these after changing the script.
 - **Desktop-only layout changes:** add `--width 1280 --height 800`.
 - **Check before sending:** open both PNGs and look at them. Is the highlighted block the change? If not, retake with better words. If the script can't find the text after two tries, send no screenshots and say so in the run summary.
-- **Sending:** `sendMediaGroup` with `multipart/form-data` (attach://before, attach://after) and `reply_parameters` to the done or preview message.
+- **Sending:** `sendMediaGroup` with `multipart/form-data` (attach://before, attach://after). For a done task the done text is the album's caption (section 3b); for a preview, reply to the preview message.
 - **Tools:** the script uses the preinstalled Chrome (the Playwright browser download is blocked in the cloud). Never add Playwright to the project's package.json.
 - **If anything fails:** skip the screenshots and mention it only in the run summary. Never let screenshots delay or block publishing.
 
@@ -155,8 +155,31 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
   If you would prefer a different order, please reply, for example: move 3 to 1.
   ```
   Keep each line short. If more than 8 tasks are waiting, show the first 8 and "…and N more".
-- **After each task is done:** the usual "done" reply under the request. Its first line always starts with ✅, followed by "Task n of N done" when there are several tasks. Include what changed, the version, the live link and "If you would like this task undone, please reply /revert <id>.<n>." Add "Next up: <next task title>" if this request still has tasks left, or the closing duʿāʾ when it was the last one.
+- **After each task is done:** the usual "done" reply under the request. Its first line always starts with ✅, followed by "Task n of N done" when there are several tasks. Include what changed, the version, the live link and "If you would like this task undone, please reply /revert <id>.<n>." Don't add "Next up" (the status card shows it); add or the closing duʿāʾ when it was the last one.
 - Never post more than one queue message per request per run.
+
+### 3a. One live status card per request (edit it, don't re-post)
+
+Each request has **one status card**: a bot message that shows its progress and is **edited** as things change, so the chat isn't filled with "next up" and queue messages.
+- **Where:** the first message in the request's topic, pinned there (`pinChatMessage` with `disable_notification: true`) when Topics are on (telegram-topics). Without Topics, it is the bot's first reply under the request (not pinned). Save `requests[<id>].card_message_id`.
+- **Content** (formal English, no Arabic phrases except the first line, tags at the end):
+  ```
+  📌 Request 12 · Add a Ramadan page
+  ✅ 1. Create the page (v01.34.02)
+  ✍ 2. Add fasting times for Sacramento (in progress)
+  ⏳ 3. Link it from the menu (3rd in the queue)
+  🤔 Waiting for: your answer about the photo
+  Updated 2:01 PM
+  #request #r12
+  ```
+  Statuses: ⏳ queued (with queue position) · ✍ in progress · 👀 preview waiting · 🤔 needs your answer · ✅ done (version) · 🙏 declined · ↩️ reverted.
+- **Edit it** (`editMessageText`) every run in which anything about the request changes: a task starts, finishes, moves in the queue, waits for an answer, or is reverted. Ignore "message is not modified" errors. If editing fails because the card is gone, post a new card and save its id.
+- **These no longer get their own message:** the task split, queue position changes, "next up", "now working on it". They only update the card. (The whole-queue message in section 3 is still sent once when a new request joins a non-empty queue.)
+- **These still get a new message**, because a person needs to act or should be notified: questions (needs-info), previews, each task's done message (3b) and the final "all done" closing.
+
+### 3b. Done message: one message with its screenshots
+
+When before/after screenshots exist, the done text is the **caption of the screenshot album**, not a separate message: `sendMediaGroup` with the caption on the first photo (the "before"), replying to the request (or in its topic). Telegram captions allow 1,024 characters (emoji count as 2): keep the done text under 1,000; if it is longer, shorten it rather than splitting. Without screenshots, send the done text alone with `sendMessage`. Save the album's first message id as the done message (for reactions, `/revert` replies and follow-ups).
 
 ## 4. Changing the order
 

@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.35.00 — 2026-12-06 (minor)
+
+- Telegram bot: one live status card per request (edited, pinned in its topic), done text as the screenshot album caption, pinned guides in the fixed topics, statistics answered in Reports, temporary notes tidied away
+
 ## v01.34.00 — 2026-12-06 (minor)
 
 - Telegram bot: Topics support — one topic per request (closed when done) plus Daily ideas, Reports and Bot alerts topics; switches on automatically once owners enable Topics
