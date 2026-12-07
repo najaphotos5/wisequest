@@ -1,5 +1,5 @@
 {
-  "offset": 109084573,
+  "offset": 109084575,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 44,
@@ -928,7 +928,8 @@
       "status": "queued",
       "bot_message_ids": [
         295,
-        297
+        297,
+        299
       ],
       "branch": null,
       "pr": null,
@@ -940,12 +941,12 @@
         {
           "n": 1,
           "title": "Replace the page title with the new Search for Truth title",
-          "status": "queued"
+          "status": "needs-info"
         },
         {
           "n": 2,
           "title": "Bold the last paragraph of the page",
-          "status": "queued"
+          "status": "needs-info"
         },
         {
           "n": 3,
@@ -1416,6 +1417,13 @@
       "request_id": 42,
       "sent_at": 1796673966,
       "reminders": 0
+    },
+    {
+      "key": "m299",
+      "message_id": 299,
+      "sent_at": 1796677333,
+      "reminders": 0,
+      "closed": false
     }
   ],
   "queue": [
@@ -1474,11 +1482,8 @@
     "date": "2026-12-07",
     "human_events": 4
   },
-  "lock": {
-    "started_at": 1796677294,
-    "run": "2026-12-07T21:01Z"
-  },
-  "last_run_at": 1796673966,
+  "lock": null,
+  "last_run_at": 1796677333,
   "health": {
     "failures": 0
   },
