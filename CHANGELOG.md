@@ -8,9 +8,17 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.42.00 — 2026-12-07 (minor)
+
+- Link previews: every page shows its own picture when shared (request #42)
+
 ## v01.41.00 — 2026-12-07 (minor)
 
-- Link previews: every page now shows its own picture when shared in WhatsApp, Telegram and social media
+- Telegram bot: one task per request unless there is a real reason, decide-then-undo instead of asking, exact website wording saved with each task so nobody is asked twice, clear requests queued without 'shall I add this?'
+
+## v01.40.02 — 2026-12-07 (patch)
+
+- Search for Truth page: new title (request #43)
 
 ## v01.40.01 — 2026-12-07 (patch)
 
