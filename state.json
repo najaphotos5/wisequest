@@ -1,8 +1,8 @@
 {
-  "offset": 109084569,
+  "offset": 109084573,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 42,
+  "next_id": 44,
   "requests": [
     {
       "id": 1,
@@ -892,6 +892,67 @@
         285
       ],
       "merge_sha": "5cda849ec7187ae7e3faf7b325515d2946129f4d"
+    },
+    {
+      "id": 42,
+      "message_id": 289,
+      "status": "queued",
+      "bot_message_ids": [
+        294,
+        296,
+        298
+      ],
+      "branch": "claude/todo-42-1",
+      "pr": 45,
+      "summary": "Link previews: share images on every page",
+      "theme": "engagement",
+      "from_suggestion": 289,
+      "topic_id": 292,
+      "card_message_id": 296,
+      "todo": "Add og:image/twitter:image share images per page (existing cover photos), default WiseQuest photo otherwise.",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Add share images (og:image, twitter:image) to all pages",
+          "status": "preview",
+          "pr": 45,
+          "version": "v01.41.00",
+          "preview_message_id": 298,
+          "preview_at": 1796673966
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "message_id": 291,
+      "status": "queued",
+      "bot_message_ids": [
+        295,
+        297
+      ],
+      "branch": null,
+      "pr": null,
+      "summary": "Search for Truth page: new title, bold last paragraph, spell check",
+      "theme": "content",
+      "topic_id": 293,
+      "card_message_id": 297,
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Replace the page title with the new Search for Truth title",
+          "status": "queued"
+        },
+        {
+          "n": 2,
+          "title": "Bold the last paragraph of the page",
+          "status": "queued"
+        },
+        {
+          "n": 3,
+          "title": "Spell check and correct errors on the page",
+          "status": "queued"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -1347,17 +1408,22 @@
       "sent_at": 1796616390,
       "followed_up": true,
       "closed": true
+    },
+    {
+      "key": "p42.1",
+      "kind": "preview",
+      "message_id": 298,
+      "request_id": 42,
+      "sent_at": 1796673966,
+      "reminders": 0
     }
   ],
-  "queue": [],
+  "queue": [
+    "43.1",
+    "43.2",
+    "43.3"
+  ],
   "recent_phrases": [
-    "جزاك الله خيرًا",
-    "حياك الله",
-    "وفقكم الله وبارك في جهودكم",
-    "تم بحمد الله وتوفيقه",
-    "سمعًا وطاعة، حفظكم الله",
-    "تم بفضل الله وتوفيقه",
-    "أحسن الله إليكم",
     "حياكم الله",
     "جزاكم الله خيرًا ونفع بكم",
     "يسر الله أمركم",
@@ -1382,7 +1448,12 @@
     "أحسن الله إليكم",
     "بارك الله في وقتكم",
     "أحسن الله إليك",
-    "بارك الله في وقتك"
+    "بارك الله في وقتك",
+    "شكر الله سعيكم",
+    "أبشر، على راسي",
+    "بسم الله، على بركة الله نبدأ",
+    "حاضر، توكلنا على الله",
+    "أبشروا، هذه معاينة قبل النشر"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -1401,13 +1472,10 @@
   ],
   "activity": {
     "date": "2026-12-07",
-    "human_events": 0
+    "human_events": 4
   },
-  "lock": {
-    "started_at": 1796673697,
-    "run": "2026-12-07T20:01Z"
-  },
-  "last_run_at": 1796670124,
+  "lock": null,
+  "last_run_at": 1796673966,
   "health": {
     "failures": 0
   },
