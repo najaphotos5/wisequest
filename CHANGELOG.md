@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.42.00 — 2026-12-07 (minor)
+
+- Link previews: every page shows its own picture when shared (request #42)
+
 ## v01.41.00 — 2026-12-07 (minor)
 
 - Telegram bot: one task per request unless there is a real reason, decide-then-undo instead of asking, exact website wording saved with each task so nobody is asked twice, clear requests queued without 'shall I add this?'

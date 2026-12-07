@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { shareMetadata } from "@/lib/share";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { NextSteps } from "@/components/NextSteps";
@@ -18,7 +19,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = await getPage("qa", (await params).slug);
-  return page ? { title: page.meta.title, description: page.meta.description } : {};
+  return page ? { title: page.meta.title, description: page.meta.description, ...shareMetadata(`/qa/${page.slug}`, page.meta.title, page.meta.description) } : {};
 }
 
 export default async function QaPage({ params }: Props) {

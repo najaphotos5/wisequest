@@ -7,6 +7,7 @@ import { ArticleBody } from "@/components/ArticleBody";
 import { PageHeader } from "@/components/PageShell";
 import { getPage, listSlugs } from "@/lib/content";
 import { renderMdx } from "@/lib/mdx";
+import { shareMetadata } from "@/lib/share";
 
 type Props = { params: Promise<{ slug: string[] }> };
 
@@ -22,7 +23,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = await getPage("pages", (await params).slug.join("/"));
   if (!page) return {};
-  return { title: page.meta.title, description: page.meta.description, alternates: { canonical: `/${page.slug}` } };
+  return { title: page.meta.title, description: page.meta.description, alternates: { canonical: `/${page.slug}` }, ...shareMetadata(`/${page.slug}`, page.meta.title, page.meta.description) };
 }
 
 export default async function ContentPage({ params }: Props) {

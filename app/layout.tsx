@@ -8,6 +8,7 @@ import { PageFeedback } from "@/components/PageFeedback";
 import { readFileSync } from "node:fs";
 import { execSync } from "node:child_process";
 import { site } from "@/lib/site";
+import { shareMetadata } from "@/lib/share";
 import "./globals.css";
 
 const display = Kanit({ variable: "--font-display", subsets: ["latin"], weight: ["500", "600", "700"] });
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: `${site.title} | ${site.name}`, template: `%s | ${site.name}` },
   description: site.description,
-  openGraph: { siteName: site.name, type: "website", locale: "en_US" },
+  ...shareMetadata("/", site.title, site.description),
   alternates: { languages: { es: "/es" } },
 };
 
