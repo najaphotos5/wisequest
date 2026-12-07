@@ -68,3 +68,9 @@ export function imageFor(path: string) {
   const key = images[path.replace(/\/$/, "") || "/"];
   return key ? `/img/${key}.jpg` : "/img/hero.jpg";
 }
+
+/** Link-preview picture for a route: a 1200×630 copy of its cover photo in public/img/share. */
+export function shareImageFor(path: string) {
+  const key = images[path.replace(/\/$/, "") || "/"] ?? "hero";
+  return `/img/share/${key}.jpg`;
+}

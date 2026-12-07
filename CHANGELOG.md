@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.41.00 — 2026-12-07 (minor)
+
+- Link previews: every page now shows its own picture when shared in WhatsApp, Telegram and social media
+
 ## v01.40.01 — 2026-12-07 (patch)
 
 - Search for Truth page: the owner-provided text and a 'Recommended videos' heading (request #41)

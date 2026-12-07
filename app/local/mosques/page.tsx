@@ -1,11 +1,16 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { shareMetadata } from "@/lib/share";
 import { PageHeader } from "@/components/PageShell";
 import mosques from "@/data/mosques.json";
 
+const title = "Mosques in the Greater Sacramento Area";
+const description = "Addresses, phone numbers, and websites for mosques in Sacramento, Roseville, Folsom, Elk Grove, and Natomas.";
+
 export const metadata: Metadata = {
-  title: "Mosques in the Greater Sacramento Area",
-  description: "Addresses, phone numbers, and websites for mosques in Sacramento, Roseville, Folsom, Elk Grove, and Natomas.",
+  title,
+  description,
+  ...shareMetadata("/local/mosques", title, description),
 };
 
 export default function MosquesPage() {

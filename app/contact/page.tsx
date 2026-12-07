@@ -1,13 +1,18 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { shareMetadata } from "@/lib/share";
 import { Suspense } from "react";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { PageHeader } from "@/components/PageShell";
 import { site } from "@/lib/site";
 
+const title = "Talk to Us";
+const description = "Questions about Islam? Want to become Muslim or visit a mosque? Reach a friendly local volunteer.";
+
 export const metadata: Metadata = {
-  title: "Talk to Us",
-  description: "Questions about Islam? Want to become Muslim or visit a mosque? Reach a friendly local volunteer.",
+  title,
+  description,
+  ...shareMetadata("/contact", title, description),
 };
 
 export default function ContactPage() {

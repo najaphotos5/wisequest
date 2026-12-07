@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
+import { shareMetadata } from "@/lib/share";
 import { PageHeader } from "@/components/PageShell";
 import { ImageCard } from "@/components/visual";
 import { listPages } from "@/lib/content";
 import { imageFor } from "@/lib/visuals";
 
+const title = "Learn About Islam";
+const description = "Articles and videos on the Quran, Prophet Muhammad ﷺ, Jesus in Islam, women in Islam, and history.";
+
 export const metadata: Metadata = {
-  title: "Learn About Islam",
-  description: "Articles and videos on the Quran, Prophet Muhammad ﷺ, Jesus in Islam, women in Islam, and history.",
+  title,
+  description,
+  ...shareMetadata("/learn", title, description),
 };
 
 export default async function LearnIndex() {

@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
+import { shareMetadata } from "@/lib/share";
 import Link from "next/link";
 import { PageHeader } from "@/components/PageShell";
 import sessions from "@/data/sessions.json";
 import { site } from "@/lib/site";
 
+const title = "Quran 101: Explore the Quran Near You";
+const description = "Free weekly Quran 101 gatherings in Roseville and Sacramento. Friendly discussion, a free Quran, and refreshments. All faiths welcome.";
+
 export const metadata: Metadata = {
-  title: "Quran 101: Explore the Quran Near You",
-  description: "Free weekly Quran 101 gatherings in Roseville and Sacramento. Friendly discussion, a free Quran, and refreshments. All faiths welcome.",
+  title,
+  description,
+  ...shareMetadata("/local", title, description),
 };
 
 const expect = [

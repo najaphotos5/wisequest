@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
+import { shareMetadata } from "@/lib/share";
 import { QuranRequestForm } from "@/components/forms/QuranRequestForm";
 import { Download } from "@/components/mdx";
 import { PageHeader } from "@/components/PageShell";
 
+const title = "Get a Free Quran";
+const description = "Request a free English translation of the Quran by mail, or read and download it online today.";
+
 export const metadata: Metadata = {
-  title: "Get a Free Quran",
-  description: "Request a free English translation of the Quran by mail, or read and download it online today.",
+  title,
+  description,
+  ...shareMetadata("/resources/free-quran", title, description),
 };
 
 export default function FreeQuranPage() {

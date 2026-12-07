@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
+import { shareMetadata } from "@/lib/share";
 import Link from "next/link";
 import { PageHeader } from "@/components/PageShell";
 import { QaSearch } from "@/components/QaSearch";
 import { getQaEntries } from "@/lib/qa";
 
+const title = "Questions & Answers";
+const description = "Honest answers to big questions about God, suffering, forgiveness, the purpose of life, and Islam.";
+
 export const metadata: Metadata = {
-  title: "Questions & Answers",
-  description: "Honest answers to big questions about God, suffering, forgiveness, the purpose of life, and Islam.",
+  title,
+  description,
+  ...shareMetadata("/qa", title, description),
 };
 
 export default async function QaIndex() {
