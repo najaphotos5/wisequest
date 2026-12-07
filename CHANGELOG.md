@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.40.02 — 2026-12-07 (patch)
+
+- Search for Truth page: new title (request #43)
+
 ## v01.40.01 — 2026-12-07 (patch)
 
 - Search for Truth page: the owner-provided text and a 'Recommended videos' heading (request #41)
