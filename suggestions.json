@@ -133,5 +133,16 @@
   "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): add a 'summary:' list of 3-5 short key points to the page's front matter (the same way content/pages/learn/muhammad.mdx does), so a Key points box appears at the top. Write each point only from the page's own existing text, e.g. that Muslims love and honour Jesus (peace be upon him) as one of the greatest messengers of God; that he was born miraculously to Mary; that he is a human messenger and servant of God, not God; that his message was to worship the One God. Do not add, move, or reword any Quran or Bible quote, and do not change the videos, the comparison chart or any other content. This is step 1 of 3 of backlog item B1.",
   "reminder": "Q10",
   "backlog_id": "B1"
+ },
+ {
+  "date": "2026-12-07",
+  "theme": "seo",
+  "page": "/",
+  "title": "Show a picture when our links are shared",
+  "message_id": 289,
+  "sent_at": 1796652583,
+  "reminder": "D9",
+  "backlog_id": "B6",
+  "todo": "On https://wisequest.org/ (app/layout.tsx and the per-page metadata, using the cover photos in lib/visuals.ts): add a share image (og:image and twitter:image, with alt text) so links shared in WhatsApp, Telegram and social media show a picture. Each page uses its own existing cover photo; pages without one use one default WiseQuest image (existing logo/emblem or an existing site photo, no new photos). Start with the homepage, /learn/jesus/ and /resources/free-quran/, then apply the same rule to all pages. Use absolute https://wisequest.org URLs, set twitter card to summary_large_image, keep the image under about 300 KB. No visible change on the pages and no religious text touched. Verify in the built HTML (out/<path>/index.html) that og:image is present."
  }
 ]
