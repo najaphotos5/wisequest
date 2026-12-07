@@ -1,5 +1,5 @@
 {
-  "offset": 109084567,
+  "offset": 109084568,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 42,
@@ -867,7 +867,8 @@
         278,
         279,
         282,
-        284
+        284,
+        286
       ],
       "branch": "claude/todo-41-1",
       "pr": 44,
@@ -880,10 +881,13 @@
           "title": "New Search for Truth page with two videos, Learn menu link and homepage card",
           "status": "preview",
           "pr": 44,
-          "version": "v01.40.00",
-          "preview_message_id": 284,
-          "preview_at": 1796609103
+          "version": "v01.40.01",
+          "preview_message_id": 286,
+          "preview_at": 1796612675
         }
+      ],
+      "answered_message_ids": [
+        285
       ]
     }
   ],
@@ -1319,6 +1323,15 @@
       "message_id": 284,
       "request_id": 41,
       "sent_at": 1796609103,
+      "reminders": 0,
+      "closed": true
+    },
+    {
+      "key": "p41.2",
+      "kind": "preview",
+      "message_id": 286,
+      "request_id": 41,
+      "sent_at": 1796612675,
       "reminders": 0
     }
   ],
@@ -1358,7 +1371,9 @@
     "\u0633\u0644\u0651\u0645\u0643 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u0648\u0642\u062a\u0643",
     "\u062c\u0632\u0627\u0643 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
     "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u0646\u0635 \u0627\u0644\u0642\u064a\u0651\u0645",
-    "\u0633\u0644\u0651\u0645\u0643 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u0648\u0642\u062a\u0643"
+    "\u0633\u0644\u0651\u0645\u0643 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u0648\u0642\u062a\u0643",
+    "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
+    "\u0648\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u0646\u0635 \u0627\u0644\u0642\u064a\u0651\u0645"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -1379,11 +1394,8 @@
     "date": "2026-12-07",
     "human_events": 3
   },
-  "lock": {
-    "started_at": 1796612523,
-    "run": "2026-12-07T03:02Z"
-  },
-  "last_run_at": 1796609103,
+  "lock": null,
+  "last_run_at": 1796612675,
   "health": {
     "failures": 0
   },
