@@ -360,6 +360,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-07: Too many questions and task splits were confusing (e.g. one Stories page request became 4 tasks and 11 messages; a video title was asked twice). Now: one task per request unless there is a real reason (task-queue 1), and decide-then-allow-undo instead of asking (task-queue 1b).
 - 2026-12-06: Owner found the many replies and tasks confusing. Every message now ends with hashtags (#request #r12, #idea, #report…), so tapping one shows the whole topic or request.
 - 2026-12-05: Owner wants Islamic reminders in Arabic in the daily idea's greeting: dhikr reminders (salawat, tasbīḥ, istighfār…) and sometimes a Quran verse. Verses come only from the verified list (now in the islamic-reminders skill).
 - 2026-12-03: Owner found greetings and endings too similar and repetitive (e.g. جزاكم الله خيرا and حياكم الله each twice in the last 20). New setting `ARABIC_VARIETY` (0–5, set to 3) lets the bot write its own new greetings, closings and duʿāʾ, vary where Arabic appears and how messages open and end, and keep good new phrases in `coined_phrases`.

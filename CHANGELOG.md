@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.41.00 — 2026-12-07 (minor)
+
+- Telegram bot: one task per request unless there is a real reason, decide-then-undo instead of asking, exact website wording saved with each task so nobody is asked twice, clear requests queued without 'shall I add this?'
+
 ## v01.40.02 — 2026-12-07 (patch)
 
 - Search for Truth page: new title (request #43)

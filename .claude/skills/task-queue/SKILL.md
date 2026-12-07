@@ -1,6 +1,6 @@
 ---
 name: task-queue
-description: How the hourly WiseQuest Telegram assistant splits big or multi-part requests into small tasks, keeps ONE shared queue, works on exactly one task per hourly run, tells people the queue order, and lets them reorder it. Used by the hourly /todo routine (Step 3).
+description: How the hourly WiseQuest Telegram assistant turns requests into tasks (usually one task per request; split only for a real reason), decides instead of asking (questions only when truly needed), keeps ONE shared queue, works on exactly one task per hourly run, tells people the queue order, and lets them reorder it. Used by the hourly /todo routine (Step 3).
 ---
 
 # Task queue: one task per hour
@@ -9,7 +9,7 @@ description: How the hourly WiseQuest Telegram assistant splits big or multi-par
 
 Every website change waits in **one shared queue**. Each hourly run works on **exactly one task**, the first ready one in the queue, and publishes it. The next run takes the next task.
 
-**Why split at all: quality.** One small task per run means the whole hour goes to doing that one change really well, instead of rushing several. Each task must be finished to a high standard before it is published (see "Quality bar" below). Small tasks are also easier to check and to undo.
+**Quality first.** One task per run means the whole hour goes to doing that task really well. A task may hold several small changes (section 1). Each task must be finished to a high standard before it is published (see "Quality bar" below). Small tasks are also easier to check and to undo.
 
 ## Quality bar (every task, before publishing)
 
@@ -44,31 +44,53 @@ In the "done" reply, describe exactly what changed, so people can check it thems
 - The request's own status is `queued` while it has tasks left, and `done` when every task is done or declined.
 - Old fields (`branch`, `pr`, `merge_sha` on the request) still work for requests made before the queue existed.
 
-## 1. Turn a request into tasks
+## 1. Turn a request into tasks: usually ONE
 
 Do this for every new request: a `/todo`, an accepted idea or a website request. Also do it for a needs-info request once it has been answered.
 
-- **The person numbered or listed the steps themselves** ("1) … 2) …", "1. … 2. …", bullets, or "first … then …"): **each step becomes its own task**, in their order and with their wording.
-  - This applies as long as the steps can be done one after another, each one published on its own without breaking the site.
-  - Only deviate in these cases, and say so in the reply:
-    - two steps can't go live separately (e.g. "rename the page" and "update every link to it"): combine them into one task
-    - one step is too big to do well in one run: split it further (e.g. "3a", "3b")
-    - a step is unclear: that task goes to `needs-info`, and the others continue
-  - This can mean more than 6 tasks. Their numbering wins over the 2–6 guideline below.
-- **Several messages with different asks:** every ask becomes its own task, queued in the order the messages were sent:
-  - several `/todo` messages: each is its own request, as usual
-  - a follow-up from the same person that asks for something **different**, without `/todo`, also becomes a new task at the back of the queue (linked to their request), with no "Shall I add this?" step. That covers a reply to their request or to the bot's reply about it, or a message within 2 hours of their last request, while it isn't finished yet (e.g. "also change the photo on the homepage").
-  - if the follow-up only corrects or adds detail to a task that hasn't started yet (same page, same change), update that task instead of adding a new one
-  - one reply covers everything that arrived in the same run, with the new task list and the queue order
-- **Simple request** (one focused change on one page): 1 task.
-- **Complex request or several asks** (e.g. "add a video, fix the table and write a new section", changes on several pages, or an idea with 3+ separate steps): split it into **2–6 tasks**.
-  - Each task is one focused change that can be published on its own and makes sense on its own.
-  - Size it so it can be done **really well in one run**, including every check in the Quality bar. If a task looks too big to do carefully in one run, split it further.
-  - Order them so each one builds on the one before (e.g. "create the page" before "link to it from the menu").
-  - Don't split one small change into pieces just to make more tasks.
-- Each task's full instructions are the matching part of the request (or the idea's `todo`). Keep them exact. Quran/hadith wording is copied word for word, never split mid-quote.
-- Add the tasks to the **back** of `queue`, in order.
-- Then react 👀 and reply once under the request (see Messages).
+**Default: one request = one task.** Many small tasks and many messages confuse the group (owner feedback, 2026-12-07). A task can contain several changes; the done message lists them all. Splitting is the exception.
+
+- **Keep together in one task** (even if the person numbered or listed them):
+  - all changes on the **same page** (e.g. "new title, bold the last paragraph, spell check" = 1 task; "remove 2 videos, rename the section, add a featured video and set its title" = 1 task)
+  - the **same small change on several pages** (e.g. "add this video to the Quran and History pages" = 1 task)
+  - a change plus the small things it needs (a new page **and** its card on the homepage and its menu link = 1 task, unless the page itself is long)
+  - corrections and additions that arrive while the task hasn't started: update the task
+- **Split only when there is a real reason**, and then into as few tasks as possible (**at most 3**):
+  - one part needs a **preview** (task-queue 2b: homepage, menu, Palestine, deleting/renaming pages, 300+ words of religious text) and the other parts don't: the preview part is its own task, so the rest isn't held up
+  - one part is **waiting for an answer** (see 1b) and the others can go ahead
+  - the work is genuinely **too big to do really well in one run** (e.g. writing a whole new long page **and** redesigning another page), or it is on **unrelated pages with substantial work on each**
+- A **separate request** sent with `/todo` is its own request, as usual. A follow-up without `/todo` from the same person about the same request (a reply, or within 2 hours while it isn't finished) **joins the existing task** if that task hasn't started, or becomes **one** new task at the back of the queue if it has.
+- **Save everything the task needs, when the request arrives** (later runs can't read old Telegram messages, so anything not saved is lost and the person gets asked again; this happened with requests #40 and #43). Each task in `state.json` gets a `details` field with the full instructions: the page link, every change, and **word for word** any text meant for the website (new titles, sentences to add or bold, captions, video titles). Website text is public anyway, so saving it is allowed; never save names or other chat. Answers to the bot's questions are added to `details` the same way, the run they arrive.
+- **Before asking anything, read the task's `details` and the request's other saved fields.** If the answer is there, use it.
+- Each task's instructions are the matching part of the request (or the idea's `todo`), complete and exact. **Save any wording meant for the website** (a new title, a sentence to add, a video title) word for word in the task in `state.json`: it will be public on the site anyway, and saving it means nobody is asked again. Never save names or other chat text. Quran/hadith wording is copied word for word, never split mid-quote.
+- Add the task(s) to the **back** of `queue`, in order.
+- Then react 👀. Post the status card (section 3a) only; don't post a separate "I have divided this into tasks" message. If you split, the card shows the parts and one short line says why (e.g. "The homepage part needs a preview, so it is a separate step.").
+
+**Requests already split under the old rules:** at the start of a run, if a request has two or more `queued` tasks that section 1 would keep together (same page, or the same small change), merge them into one task (combine their `details`), update the queue and the status card. Don't post a message about it.
+
+## 1b. Decide, don't ask (questions are the exception)
+
+The owners prefer **a reasonable change they can undo over a question**: every change can be undone with `/revert` or the ↩️ Undo button. Each question delays the work by at least an hour and adds messages.
+
+**Before asking, use everything you have:**
+- the request itself, any screenshot or photo (do **everything** visible in it), the message it replies to, and the topic it was sent in
+- the person's earlier requests and the bot's recent work (e.g. "the page" = the page just changed or being discussed); never ask "which page?" when the context shows it
+- the wording saved in `state.json` for this request, the daily idea's `todo`, and the site itself (where similar things are, the site's style)
+- `npm run original -- <path>` for "put it back like before"
+
+**Then decide:** pick the most likely meaning, make the change, and say in the done message what you assumed, in one line: "I assumed you meant the Quran page; if you meant another page, reply here and I will move it (or press ↩️ Undo)."
+
+**Ask only when** one of these is true:
+1. **Only the person has the information** and it isn't anywhere you can find: the exact new wording they want shown but didn't give, a link/file/video/photo they mention but didn't attach, a phone number, a date or a time.
+2. **Religious text**: which verse or hadith, its wording or its source. Never guess these.
+3. **Two very different readings with a big, visible difference** (e.g. "remove the videos": all 39 or the two broken ones?) where a wrong guess would annoy more than a question.
+4. **Owner-only decisions** the request touches (e.g. removing a whole page, the Palestine page, collecting emails).
+
+**When you do ask:**
+- **One message, once**, with **every** question for that request in it, numbered, and options where possible ("A or B? Reply with a letter."). Never a second round unless the answer raised something new.
+- Meanwhile, do the parts you can: only the unclear part waits (`needs-info`), the rest goes ahead.
+- If there is no answer after the reminder and the evening note (telegram-nudges), and a safe default exists, do the default and say so; otherwise leave it waiting.
+- Never ask for confirmation of a clear request, never ask "are you sure?" (except the Undo button), and never ask questions whose answer doesn't change what you do.
 
 ## 2. Each hourly run: one task
 
@@ -145,7 +167,7 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
 
 ## 3. Messages (Telegram, following telegram-voice)
 
-- **After splitting**, reply under the request with: an Arabic opening from telegram-voice, then "I have divided this into N tasks and will complete one each hour, so that each is done carefully:" with a numbered list of the task titles. Then "If you would prefer a different order, please reply, for example: do task 3 first."
+- **New request:** no separate "I have divided this" message. The status card (section 3a) is the reply: it lists the task (or the few parts, with one line saying why it was split).
 - **When something is already waiting in the queue**, a new request is added to the back. The reply then also shows the **whole queue order**, marking the new tasks and the one in progress:
   ```
   📋 Queue order (one task per hour):
