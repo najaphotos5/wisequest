@@ -50,6 +50,7 @@ export const nav: NavItem[] = [
       { label: "Prophet Muhammad ﷺ", href: "/learn/muhammad" },
       { label: "His Teachings", href: "/learn/muhammad/teachings" },
       { label: "Jesus in Islam", href: "/learn/jesus" },
+      { label: "The Search for Truth", href: "/learn/search-for-truth" },
       { label: "Women in Islam", href: "/learn/women" },
       { label: "History", href: "/learn/history" },
       { label: "AI Insights", href: "/learn/ai-insights" },

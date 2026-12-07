@@ -8,6 +8,14 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.40.01 — 2026-12-07 (patch)
+
+- Search for Truth page: the owner-provided text and a 'Recommended videos' heading (request #41)
+
+## v01.40.00 — 2026-12-07 (minor)
+
+- New page: The Search for Truth, with two Yaqeen Institute talks, plus Learn menu and homepage links
+
 ## v01.39.02 — 2026-12-06 (patch)
 
 - Telegram bot: every hourly run reads the voice, topics, commands, queue and nudges skills and checks Topics first, so the topic setup actually starts
