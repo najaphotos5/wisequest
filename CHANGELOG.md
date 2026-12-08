@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.43.00 — 2026-12-08 (minor)
+
+- Telegram bot: changes go live straight away, including the homepage and menu, with an undo line instead of a preview; previews only for long religious text and suggested videos
+
 ## v01.42.03 — 2026-12-08 (patch)
 
 - Search for Truth page: essentials card first, Have a question last

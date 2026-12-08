@@ -104,21 +104,23 @@ The owners prefer **a reasonable change they can undo over a question**: every c
 4. If the task turns out to need information: ask (🤔 + numbered questions), set the task to `needs-info` and leave it in the queue. If time is left, you may start the next ready task, but **never publish more than one task per run**.
 5. If the task isn't allowed: decline that task only (🙏 + reason), set it to `declined`, remove it from the queue. The other tasks of the request carry on.
 
-## 2b. Preview before publishing (big or sensitive changes only)
+## 2b. Publish first, undo if needed (previews are rare)
 
-Most tasks publish straight away. These need a **preview first**:
-- the homepage, the main menu/navigation, the footer or anything shown on every page (site-wide layout, colours, fonts, `app/layout.tsx`, `lib/site.ts`, `app/globals.css`)
-- the Palestine page
-- deleting, renaming or moving a page (anything that changes a URL)
-- adding or replacing more than ~300 words of religious content
-- a change that touches 5 or more pages
-- adding a video a member suggested (telegram-commands "Replies to an input request"): publish only on a 👍 from the suggester or an owner, never automatically after 2 hours
+**Publish changes straight away, including the homepage, the menu, the footer, site-wide design and changes across many pages.** The owners prefer seeing the change live and undoing it if they don't like it over being asked first (owner feedback, 2026-12-07). Every change can be undone with `/revert` or the ↩️ Undo button.
+
+For a bigger change (homepage, menu, site-wide, 5+ pages, renaming or moving a page), the done message says so plainly, in one line after the changes: "This changes the homepage for every visitor. If you would prefer it differently, reply here with what to change, or press ↩️ Undo to put it back." Include before/after screenshots as usual. Never ask for approval first. When a page is renamed or moved, always add the redirect from the old address in the same task.
+
+**A preview first is only for these two cases**, where a mistake would be about religion and the bot cannot fully check it itself:
+- adding or replacing more than ~300 words of **religious content** (explanations of beliefs, verses, hadith)
+- adding a **video** a member suggested (telegram-commands "Replies to an input request"), because the bot cannot watch it: publish only on a 👍 from the suggester or an owner, never automatically
+
+**Previews already waiting** under the old rules for anything else (e.g. a homepage card): publish them on the next run, and post the normal done message with the undo line.
 
 How it works:
 1. Do the work on the task's branch and open the PR as usual, meeting the Quality bar, but **don't merge**.
 2. Take screenshots of the changed page(s) from the **local build** (section 2c), at phone width and desktop width.
 3. Reply under the request with:
-   - an Arabic opening, then: "This is a larger change, so here is a preview before it goes live:"
+   - an Arabic opening, then: "This touches religious content (or a video I cannot watch), so here is a preview before it goes live:"
    - the screenshots (a media group)
    - 2–4 bullets saying exactly what changes
    - "👍 = publish it now · Reply with any changes you would like. If there is no reply within 2 hours, I will publish it."
