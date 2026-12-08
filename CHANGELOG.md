@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.42.03 — 2026-12-08 (patch)
+
+- Search for Truth page: essentials card first, Have a question last
+
 ## v01.42.02 — 2026-12-08 (patch)
 
 - Search for Truth page: card linking to Start with the essentials
