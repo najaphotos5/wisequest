@@ -1,5 +1,5 @@
 {
-  "offset": 109084577,
+  "offset": 109084578,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 44,
@@ -928,13 +928,15 @@
     {
       "id": 43,
       "message_id": 291,
-      "status": "queued",
+      "status": "done",
       "bot_message_ids": [
         295,
         297,
         299,
         301,
-        302
+        302,
+        305,
+        307
       ],
       "branch": null,
       "pr": null,
@@ -954,10 +956,14 @@
         {
           "n": 2,
           "title": "Bold the last paragraph and spell check the page",
-          "status": "queued",
-          "details": "Page /learn/search-for-truth/ (content/pages/learn/search-for-truth.mdx): make the last paragraph bold, and correct spelling and grammar errors on the whole page (wording otherwise unchanged)."
+          "status": "done",
+          "details": "Page /learn/search-for-truth/ (content/pages/learn/search-for-truth.mdx): make the last paragraph bold, and correct spelling and grammar errors on the whole page (wording otherwise unchanged). Follow-up: also remove the subtitle (description) under the title.",
+          "pr": 47,
+          "version": "v01.42.01",
+          "merge_sha": "713053a1d4ab6ea2db4158953738706f6743a2a6"
         }
-      ]
+      ],
+      "merge_sha": "713053a1d4ab6ea2db4158953738706f6743a2a6"
     }
   ],
   "awaiting": [
@@ -1445,11 +1451,17 @@
       "request_id": 42,
       "sent_at": 1796684857,
       "closed": false
+    },
+    {
+      "key": "d43.2",
+      "kind": "done",
+      "message_id": 307,
+      "request_id": 43,
+      "sent_at": 1796688528,
+      "closed": false
     }
   ],
-  "queue": [
-    "43.2"
-  ],
+  "queue": [],
   "recent_phrases": [
     "بارك الله في وقتكم",
     "خلصنا الشغلة وقاعدين نستنى رأيكم",
@@ -1501,11 +1513,8 @@
     "date": "2026-12-07",
     "human_events": 5
   },
-  "lock": {
-    "started_at": 1796688118,
-    "run": "2026-12-08T00:01"
-  },
-  "last_run_at": 1796684857,
+  "lock": null,
+  "last_run_at": 1796688528,
   "health": {
     "failures": 0
   },
