@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.45.01 — 2026-12-08 (patch)
+
+- Quran page: updated The Deen Show free Quran link
+
 ## v01.45.00 — 2026-12-08 (minor)
 
 - Home page: one featured story video instead of three
