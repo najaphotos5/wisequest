@@ -1,5 +1,5 @@
 {
-  "offset": 109084602,
+  "offset": 109084604,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 50,
@@ -1119,14 +1119,19 @@
     {
       "id": 49,
       "message_id": 370,
-      "status": "needs-info",
+      "status": "done",
       "bot_message_ids": [
-        371
+        371,
+        374,
+        375,
+        376
       ],
-      "branch": null,
-      "pr": null,
-      "summary": "Owner follow-up: resize/place two cards; page unknown",
-      "theme": "other"
+      "branch": "claude/todo-49-1",
+      "pr": 55,
+      "summary": "Homepage essentials cards: one per row on phones (v01.45.03)",
+      "theme": "navigation",
+      "merge_sha": "b0c622c5c47a14ed814e58dc318ea7588437cc01",
+      "done_at": 1796760505
     }
   ],
   "awaiting": [
@@ -1675,7 +1680,7 @@
       "message_id": 337,
       "request_id": 47,
       "sent_at": 1796746618,
-      "closed": false
+      "closed": true
     },
     {
       "key": "q48",
@@ -1699,13 +1704,19 @@
       "request_id": 49,
       "sent_at": 1796756542,
       "reminders": 0,
+      "closed": true
+    },
+    {
+      "key": "d49.1",
+      "kind": "done",
+      "message_id": 374,
+      "request_id": 49,
+      "sent_at": 1796760505,
       "closed": false
     }
   ],
   "queue": [],
   "recent_phrases": [
-    "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
-    "\u0648\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u0646\u0635 \u0627\u0644\u0642\u064a\u0651\u0645",
     "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
     "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
     "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
@@ -1733,7 +1744,9 @@
     "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
     "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u0648\u0641\u0642\u0643\u0645 \u0644\u0643\u0644 \u062e\u064a\u0631",
     "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a\u0643\u0645",
-    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0627\u0644\u0645\u062a\u0627\u0628\u0639\u0629"
+    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0627\u0644\u0645\u062a\u0627\u0628\u0639\u0629",
+    "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647 \u0648\u0645\u0646\u0651\u0647",
+    "\u0627\u0644\u0644\u0647\u0645 \u0628\u0627\u0631\u0643 \u0644\u0643\u0645 \u0641\u064a \u0633\u0639\u064a\u0643\u0645"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -1752,13 +1765,10 @@
   ],
   "activity": {
     "date": "2026-12-08",
-    "human_events": 8
+    "human_events": 10
   },
-  "lock": {
-    "started_at": 1796760101,
-    "run": "2026-12-08T20:01Z"
-  },
-  "last_run_at": 1796756542,
+  "lock": null,
+  "last_run_at": 1796760505,
   "health": {
     "failures": 0
   },
