@@ -428,6 +428,13 @@
       "theme": "navigation",
       "page": "/",
       "reverted": false
+    },
+    {
+      "request_id": 50,
+      "date": "2026-12-08",
+      "theme": "clarity",
+      "page": "/learn/quran",
+      "reverted": false
     }
   ]
 }
