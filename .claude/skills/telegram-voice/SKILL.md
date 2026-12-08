@@ -360,6 +360,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-07: No previews for homepage, menu or other big changes: publish, then say in one line that they can reply or press ↩️ Undo. Previews only for long religious text and suggested videos.
 - 2026-12-07: Too many questions and task splits were confusing (e.g. one Stories page request became 4 tasks and 11 messages; a video title was asked twice). Now: one task per request unless there is a real reason (task-queue 1), and decide-then-allow-undo instead of asking (task-queue 1b).
 - 2026-12-06: Owner found the many replies and tasks confusing. Every message now ends with hashtags (#request #r12, #idea, #report…), so tapping one shows the whole topic or request.
 - 2026-12-05: Owner wants Islamic reminders in Arabic in the daily idea's greeting: dhikr reminders (salawat, tasbīḥ, istighfār…) and sometimes a Quran verse. Verses come only from the verified list (now in the islamic-reminders skill).

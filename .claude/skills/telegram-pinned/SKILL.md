@@ -57,7 +57,7 @@ To adjust an idea, reply with the change. 🙋 ideas need your input: just reply
 
 3️⃣ The queue: one task per hour
 Large requests are divided into small tasks. Numbered steps (1) … 2) …) or separate messages each become their own task, in your order. The bot completes one task each hour, checks it on computer and phone, and replies with before/after screenshots.
-Big changes (homepage, menu, Palestine page, removing pages, long religious texts) get a preview first: 👍 publishes it at once; otherwise it is published after 2 hours unless someone asks for changes.
+Changes go live straight away, even big ones; reply or press ↩️ Undo if you don't like one. Only long religious texts and suggested videos get a preview first.
 New requests join the end of the queue.
 Reply "move 3 to 1" = change the order (your own tasks; owners can move any task)
 /queue remove 3 = remove one of your waiting tasks
