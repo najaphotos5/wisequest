@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.45.04 — 2026-12-08 (patch)
+
+- Quran page: removed a duplicate PDF download (same file listed twice)
+
 ## v01.45.03 — 2026-12-08 (patch)
 
 - Homepage essentials: cards stack one per row on phones, Prophet Muhammad between Who is God? and What is the Quran?
