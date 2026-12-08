@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.42.01 — 2026-12-08 (patch)
+
+- Search for Truth page: subtitle removed, last paragraph bold
+
 ## v01.42.00 — 2026-12-07 (minor)
 
 - Link previews: every page shows its own picture when shared (request #42)
