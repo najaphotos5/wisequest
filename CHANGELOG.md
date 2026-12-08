@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.45.03 — 2026-12-08 (patch)
+
+- Homepage essentials: cards stack one per row on phones, Prophet Muhammad between Who is God? and What is the Quran?
+
 ## v01.45.02 — 2026-12-08 (patch)
 
 - About Us: new cover photo of a Muslim man in prayer
