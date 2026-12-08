@@ -144,5 +144,16 @@
   "reminder": "D9",
   "backlog_id": "B6",
   "todo": "On https://wisequest.org/ (app/layout.tsx and the per-page metadata, using the cover photos in lib/visuals.ts): add a share image (og:image and twitter:image, with alt text) so links shared in WhatsApp, Telegram and social media show a picture. Each page uses its own existing cover photo; pages without one use one default WiseQuest image (existing logo/emblem or an existing site photo, no new photos). Start with the homepage, /learn/jesus/ and /resources/free-quran/, then apply the same rule to all pages. Use absolute https://wisequest.org URLs, set twitter card to summary_large_image, keep the image under about 300 KB. No visible change on the pages and no religious text touched. Verify in the built HTML (out/<path>/index.html) that og:image is present."
+ },
+ {
+  "date": "2026-12-08",
+  "theme": "trust",
+  "page": "/learn/quran/",
+  "title": "Remove a dead link on the Quran page",
+  "message_id": 333,
+  "sent_at": 1796738979,
+  "reminder": "D12",
+  "backlog_id": "B4",
+  "todo": "On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx, around line 108), under 'Get a free printed copy', remove the line '- [The Deen Show](https://thedeenshow.com/product/free-quran-english-translation/) (ships within the US & UK)' because the link returns a 404 error. Keep the Sacramento area request and WhyIslam lines exactly as they are. Do not touch the YouTube videos on the Stories page."
  }
 ]

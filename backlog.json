@@ -112,9 +112,9 @@
    "effort": "small",
    "priority": "P1",
    "needs_owner": false,
-   "status": "open",
+   "status": "suggested",
    "first_seen": "2026-12-05",
-   "last_suggested": null,
+   "last_suggested": "2026-12-08",
    "snooze_until": null
   },
   {
