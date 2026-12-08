@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { imageFor } from "@/lib/visuals";
 import { NextSteps } from "@/components/NextSteps";
 import { PageFeedback } from "@/components/PageFeedback";
 import { DevPageInfo } from "@/components/DevPageInfo";
@@ -61,7 +62,13 @@ export default async function ContentPage({ params }: Props) {
         }
       />
       <PageFeedback placement="inline" />
-      <NextSteps />
+      <NextSteps
+        extra={
+          page.slug === "learn/search-for-truth"
+            ? { title: "Start with the essentials", body: "New to Islam? Begin with three simple answers: what Islam is, who God is and what the Quran is.", href: "/#essentials", image: imageFor("/start"), section: "Start Here" }
+            : undefined
+        }
+      />
       <DevPageInfo page={page} kind="pages" />
     </article>
   );

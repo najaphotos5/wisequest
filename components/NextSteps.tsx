@@ -6,13 +6,20 @@ const steps = [
   { title: "Meet us in person", body: "Join a relaxed weekly Quran 101 session with refreshments.", href: "/local", image: "/img/local.jpg", section: "Local" },
 ];
 
-export function NextSteps() {
+type Step = (typeof steps)[number];
+
+export function NextSteps({ extra }: { extra?: Step }) {
   return (
     <section aria-labelledby="next-steps" className="bg-surface-2 py-16">
       <SectionTitle id="next-steps">Your next step</SectionTitle>
       <div className="mx-auto mt-10 grid max-w-6xl gap-6 px-4 md:grid-cols-3">
         {steps.map((s) => <ImageCard key={s.href} {...s} />)}
       </div>
+      {extra && (
+        <div className="mx-auto mt-6 max-w-md px-4">
+          <ImageCard {...extra} />
+        </div>
+      )}
     </section>
   );
 }
