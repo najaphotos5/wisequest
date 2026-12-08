@@ -1,8 +1,8 @@
 {
-  "offset": 109084588,
+  "offset": 109084589,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 46,
+  "next_id": 47,
   "requests": [
     {
       "id": 1,
@@ -1051,6 +1051,24 @@
         }
       ],
       "merge_sha": "65d8363a811411ec145be6eb1c426edc52e3ecb4"
+    },
+    {
+      "id": 46,
+      "message_id": 327,
+      "status": "done",
+      "bot_message_ids": [
+        329,
+        330,
+        331,
+        332
+      ],
+      "branch": "claude/todo-46-1",
+      "pr": 52,
+      "merge_sha": "98231efe09bc9508fcabcc1e40f6c7cd387a6c8f",
+      "summary": "Home page: one featured story video instead of three (v01.45.00)",
+      "theme": "content",
+      "topic_id": 328,
+      "done_at": 1796717787
     }
   ],
   "awaiting": [
@@ -1646,11 +1664,8 @@
     "date": "2026-12-07",
     "human_events": 7
   },
-  "lock": {
-    "started_at": 1796716915,
-    "run": "2026-12-08T08:01"
-  },
-  "last_run_at": 1796713614,
+  "lock": null,
+  "last_run_at": 1796717787,
   "health": {
     "failures": 0
   },
