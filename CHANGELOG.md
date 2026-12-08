@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.45.02 — 2026-12-08 (patch)
+
+- About Us: new cover photo of a Muslim man in prayer
+
 ## v01.45.01 — 2026-12-08 (patch)
 
 - Quran page: updated The Deen Show free Quran link
