@@ -1,5 +1,5 @@
 {
-  "offset": 109084587,
+  "offset": 109084588,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 46,
@@ -1017,7 +1017,9 @@
         320,
         321,
         322,
-        323
+        323,
+        325,
+        326
       ],
       "branch": "claude/todo-45-1",
       "pr": 50,
@@ -1036,6 +1038,16 @@
           "preview_at": 1796706568,
           "details": "Main page: add a card linking to Prophet Muhammad (/learn/muhammad) under the Who is God? card in Start with the essentials.",
           "merge_sha": "65d8363a811411ec145be6eb1c426edc52e3ecb4"
+        },
+        {
+          "n": 2,
+          "title": "Place Prophet Muhammad card beside Who is God on the main page (2-column on phones/tablets)",
+          "status": "done",
+          "pr": 51,
+          "version": "v01.44.01",
+          "merge_sha": "4652ef9b38f70aa0c489efcab50ddfe1e5623ef7",
+          "details": "Main page, Start with the essentials: Prophet Muhammad card right next to Who is God card.",
+          "follow_up_message_id": 324
         }
       ],
       "merge_sha": "65d8363a811411ec145be6eb1c426edc52e3ecb4"
@@ -1570,6 +1582,14 @@
       "request_id": 45,
       "sent_at": 1796709941,
       "closed": false
+    },
+    {
+      "key": "d45.2",
+      "kind": "done",
+      "message_id": 325,
+      "request_id": 45,
+      "sent_at": 1796713614,
+      "closed": false
     }
   ],
   "queue": [],
@@ -1624,13 +1644,10 @@
   ],
   "activity": {
     "date": "2026-12-07",
-    "human_events": 6
+    "human_events": 7
   },
-  "lock": {
-    "started_at": 1796713311,
-    "run": "2026-12-08T07:01Z"
-  },
-  "last_run_at": 1796709941,
+  "lock": null,
+  "last_run_at": 1796713614,
   "health": {
     "failures": 0
   },
