@@ -39,9 +39,7 @@ const learn = [
 ];
 
 const stories = [
-  { id: "5Gr54pYc3Ak", title: "How I came to Islam: Dr. Laurence Brown" },
-  { id: "Hjz_YIvlCw8", title: "Why I left the far right: Joram van Klaveren" },
-  { id: "tcZAc9umdko", title: "Why millions are embracing Islam" },
+  { id: "Aj-o0eGj920", title: 'Christian Preacher Converts to Islam! - "I Tried to Make Muslims Christians"' },
 ];
 
 export default async function Home() {
@@ -178,7 +176,7 @@ export default async function Home() {
         <p className="mx-auto mt-4 max-w-2xl px-4 text-center text-white/75">
           Pastors, priests, and sincere men and women from every background share why they embraced Islam.
         </p>
-        <div className="mx-auto mt-6 grid max-w-6xl gap-6 px-4 md:grid-cols-3 [&_figcaption]:text-white/70">
+        <div className="mx-auto mt-6 max-w-3xl px-4 [&_figcaption]:text-white/70">
           {stories.map((s) => <YouTube key={s.id} {...s} />)}
         </div>
         <p className="mt-6 text-center">
