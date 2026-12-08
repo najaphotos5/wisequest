@@ -9,6 +9,7 @@ import { asset } from "@/lib/asset";
 const essentials = [
   { title: "What is Islam?", body: "Not a new religion, but the one message every prophet brought: worship the One God.", href: "/start", section: "Start Here" },
   { title: "Who is God?", body: "The One Creator, Most Merciful, without partners or equals, in His own words.", href: "/start/god", section: "Start Here" },
+  { title: "Prophet Muhammad ﷺ", body: "His life, mercy, and what historians say about him.", href: "/learn/muhammad", section: "Learn" },
   { title: "What is the Quran?", body: "God's final revelation, preserved word for word for over 1,400 years.", href: "/learn/quran", section: "Learn" },
 ];
 
@@ -74,7 +75,7 @@ export default async function Home() {
       {/* Essentials */}
       <section aria-labelledby="essentials" className="mx-auto max-w-6xl px-4 py-20">
         <SectionTitle id="essentials">Start with the essentials</SectionTitle>
-        <div className="mt-10 grid gap-8 md:grid-cols-3">
+        <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {essentials.map((c) => <ImageCard key={c.href} {...c} image={imageFor(c.href)} />)}
         </div>
       </section>
