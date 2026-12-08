@@ -1,5 +1,5 @@
 {
-  "offset": 109084593,
+  "offset": 109084600,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 49,
@@ -1019,7 +1019,8 @@
         322,
         323,
         325,
-        326
+        326,
+        369
       ],
       "branch": "claude/todo-45-1",
       "pr": 50,
@@ -1093,21 +1094,27 @@
     {
       "id": 48,
       "message_id": 340,
-      "status": "needs-info",
+      "status": "done",
       "bot_message_ids": [
         342,
         343,
         344,
         345,
         354,
-        355
+        355,
+        360,
+        366,
+        367,
+        368
       ],
-      "branch": null,
-      "pr": null,
-      "summary": "Replace About Us photo with a praying Muslim; four Pexels options posted for owner to choose (A: ids 7129553, B: 7129560, C: 30890561, D: 17003810)",
+      "branch": "claude/todo-48-1",
+      "pr": 54,
+      "summary": "About Us: new cover photo of a Muslim man in prayer (v01.45.02)",
       "theme": "photos",
       "topic_id": 341,
-      "todo": "On /about (content/pages/about.mdx, public/img/about.jpg, data/image-credits.json key 'about'): replace the cover photo with the Pexels photo the owner chooses: A pexels.com/photo/7129553, B 7129560, C 30890561, D 17003810. Download from images.pexels.com via Telegram getFile if hosts are blocked (resend by URL to topic 341 to get file_id). Resize to 1600px wide, update alt text and credit."
+      "todo": "On /about (content/pages/about.mdx, public/img/about.jpg, data/image-credits.json key 'about'): replace the cover photo with the Pexels photo the owner chooses: A pexels.com/photo/7129553, B 7129560, C 30890561, D 17003810. Download from images.pexels.com via Telegram getFile if hosts are blocked (resend by URL to topic 341 to get file_id). Resize to 1600px wide, update alt text and credit.",
+      "merge_sha": "ea0a08ffa51010888622d880ef109d062c9af52f",
+      "done_at": 1796753327
     }
   ],
   "awaiting": [
@@ -1638,7 +1645,8 @@
       "message_id": 322,
       "request_id": 45,
       "sent_at": 1796709941,
-      "closed": false
+      "closed": true,
+      "followed_up": true
     },
     {
       "key": "d45.2",
@@ -1646,7 +1654,8 @@
       "message_id": 325,
       "request_id": 45,
       "sent_at": 1796713614,
-      "closed": false
+      "closed": true,
+      "followed_up": true
     },
     {
       "key": "d47.1",
@@ -1662,6 +1671,14 @@
       "request_id": 48,
       "sent_at": 1796749409,
       "reminders": 0,
+      "closed": true
+    },
+    {
+      "key": "d48.1",
+      "kind": "done",
+      "message_id": 368,
+      "request_id": 48,
+      "sent_at": 1796753327,
       "closed": false
     }
   ],
@@ -1719,13 +1736,10 @@
   ],
   "activity": {
     "date": "2026-12-08",
-    "human_events": 2
+    "human_events": 6
   },
-  "lock": {
-    "started_at": 1796752901,
-    "run": "2026-12-08T18:01Z"
-  },
-  "last_run_at": 1796749409,
+  "lock": null,
+  "last_run_at": 1796753327,
   "health": {
     "failures": 0
   },
