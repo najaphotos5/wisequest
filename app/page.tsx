@@ -75,8 +75,12 @@ export default async function Home() {
       {/* Essentials */}
       <section aria-labelledby="essentials" className="mx-auto max-w-6xl px-4 py-20">
         <SectionTitle id="essentials">Start with the essentials</SectionTitle>
-        <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
-          {essentials.map((c) => <ImageCard key={c.href} {...c} image={imageFor(c.href)} />)}
+        <div className="mt-10 grid grid-cols-2 gap-4 sm:gap-8 lg:grid-cols-4">
+          {essentials.map((c, i) => (
+            <div key={c.href} className={i === 0 || i === essentials.length - 1 ? "col-span-2 flex lg:col-span-1 [&>a]:w-full" : "flex [&>a]:w-full"}>
+              <ImageCard {...c} image={imageFor(c.href)} />
+            </div>
+          ))}
         </div>
       </section>
 

@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.44.01 — 2026-12-08 (patch)
+
+- Home page: Prophet Muhammad card now sits right beside Who is God on phones and tablets
+
 ## v01.44.00 — 2026-12-08 (minor)
 
 - Home page: Prophet Muhammad card under Who is God
