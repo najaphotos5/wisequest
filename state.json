@@ -1,8 +1,8 @@
 {
-  "offset": 109084578,
+  "offset": 109084581,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 44,
+  "next_id": 45,
   "requests": [
     {
       "id": 1,
@@ -965,6 +965,31 @@
         }
       ],
       "merge_sha": "713053a1d4ab6ea2db4158953738706f6743a2a6"
+    },
+    {
+      "id": 44,
+      "message_id": 309,
+      "status": "done",
+      "bot_message_ids": [
+        310
+      ],
+      "branch": "claude/todo-44-1",
+      "pr": 48,
+      "summary": "Search for Truth page: Start with the essentials card",
+      "theme": "navigation",
+      "topic_id": 293,
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Add Start with the essentials card below Your next step on the Search for Truth page",
+          "status": "done",
+          "pr": 48,
+          "version": "v01.42.02",
+          "merge_sha": "8078960b05d016edcf1658dc02e27c7d8fda4f4a",
+          "details": "Page /learn/search-for-truth/: add a card below the \"Your next step\" section linking to the \"Start with the essentials\" section on the main page."
+        }
+      ],
+      "merge_sha": "8078960b05d016edcf1658dc02e27c7d8fda4f4a"
     }
   ],
   "awaiting": [
@@ -1461,14 +1486,18 @@
       "request_id": 43,
       "sent_at": 1796688528,
       "closed": false
+    },
+    {
+      "key": "d44.1",
+      "kind": "done",
+      "message_id": 310,
+      "request_id": 44,
+      "sent_at": 1796695683,
+      "closed": false
     }
   ],
   "queue": [],
   "recent_phrases": [
-    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
-    "\u062e\u0644\u0635\u0646\u0627 \u0627\u0644\u0634\u063a\u0644\u0629 \u0648\u0642\u0627\u0639\u062f\u064a\u0646 \u0646\u0633\u062a\u0646\u0649 \u0631\u0623\u064a\u0643\u0645",
-    "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
-    "\u064a\u0633\u0651\u0631 \u0627\u0644\u0644\u0647 \u0623\u0645\u0631\u0643",
     "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643",
     "\u0634\u0643\u0631 \u0627\u0644\u0644\u0647 \u0633\u0639\u064a\u0643\u0645",
     "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0627\u0644\u062a\u0648\u0636\u064a\u062d",
@@ -1496,7 +1525,9 @@
     "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
     "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647",
     "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
-    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645"
+    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
+    "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647 \u0648\u0645\u0646\u0651\u0647",
+    "\u062c\u0632\u0627\u0643 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u0627"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -1515,13 +1546,10 @@
   ],
   "activity": {
     "date": "2026-12-07",
-    "human_events": 5
+    "human_events": 6
   },
-  "lock": {
-    "started_at": 1796695311,
-    "run": "2026-12-08T02:01Z"
-  },
-  "last_run_at": 1796691727,
+  "lock": null,
+  "last_run_at": 1796695683,
   "health": {
     "failures": 0
   },
