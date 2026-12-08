@@ -1,8 +1,8 @@
 {
-  "offset": 109084582,
+  "offset": 109084584,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 45,
+  "next_id": 46,
   "requests": [
     {
       "id": 1,
@@ -974,7 +974,9 @@
       "status": "done",
       "bot_message_ids": [
         310,
-        314
+        314,
+        317,
+        318
       ],
       "branch": "claude/todo-44-1",
       "pr": 48,
@@ -990,11 +992,48 @@
           "version": "v01.42.02",
           "merge_sha": "8078960b05d016edcf1658dc02e27c7d8fda4f4a",
           "details": "Page /learn/search-for-truth/: add a card below the \"Your next step\" section linking to the \"Start with the essentials\" section on the main page."
+        },
+        {
+          "n": 2,
+          "title": "Move essentials card first, Have a question last",
+          "status": "done",
+          "pr": 49,
+          "version": "v01.42.03",
+          "merge_sha": "cd82a6d5c9a42001ae21fa853b25e9c0582a6de1",
+          "details": "Page /learn/search-for-truth/: Start with the essentials card first under Your next step; Have a question? card last."
         }
       ],
-      "merge_sha": "8078960b05d016edcf1658dc02e27c7d8fda4f4a",
+      "merge_sha": "cd82a6d5c9a42001ae21fa853b25e9c0582a6de1",
       "answered_message_ids": [
-        313
+        313,
+        315
+      ]
+    },
+    {
+      "id": 45,
+      "message_id": 316,
+      "status": "queued",
+      "bot_message_ids": [
+        320,
+        321
+      ],
+      "branch": "claude/todo-45-1",
+      "pr": 50,
+      "summary": "Home page: Prophet Muhammad card under Who is God",
+      "theme": "navigation",
+      "topic_id": 319,
+      "card_message_id": 320,
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Add Prophet Muhammad card under Who is God on the main page",
+          "status": "preview",
+          "pr": 50,
+          "version": "v01.43.00",
+          "preview_message_id": 321,
+          "preview_at": 1796706568,
+          "details": "Main page: add a card linking to Prophet Muhammad (/learn/muhammad) under the Who is God? card in Start with the essentials."
+        }
       ]
     }
   ],
@@ -1502,6 +1541,23 @@
       "request_id": 44,
       "sent_at": 1796695683,
       "closed": false
+    },
+    {
+      "key": "d44.2",
+      "kind": "done",
+      "message_id": 317,
+      "request_id": 44,
+      "sent_at": 1796706568,
+      "closed": false
+    },
+    {
+      "key": "p45.1",
+      "kind": "preview",
+      "message_id": 321,
+      "request_id": 45,
+      "sent_at": 1796706568,
+      "reminders": 0,
+      "closed": false
     }
   ],
   "queue": [],
@@ -1556,11 +1612,8 @@
     "date": "2026-12-07",
     "human_events": 6
   },
-  "lock": {
-    "started_at": 1796706104,
-    "run": "2026-12-08T05:01Z"
-  },
-  "last_run_at": 1796702522,
+  "lock": null,
+  "last_run_at": 1796706568,
   "health": {
     "failures": 0
   },

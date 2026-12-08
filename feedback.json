@@ -379,6 +379,13 @@
       "theme": "navigation",
       "page": "/learn/search-for-truth",
       "reverted": false
+    },
+    {
+      "request_id": 45,
+      "date": "2026-12-08",
+      "theme": "navigation",
+      "page": "/",
+      "reverted": false
     }
   ]
 }
