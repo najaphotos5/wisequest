@@ -2,34 +2,34 @@
   "reactions": {
     "58": {},
     "60": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "105": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "131": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "143": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "176": {
-      "👎": 1
+      "\ud83d\udc4e": 1
     },
     "177": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "181": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "198": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "222": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "289": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "317": {}
   },
@@ -105,6 +105,12 @@
       "request_id": 42,
       "date": "2026-12-07",
       "via": "reaction"
+    },
+    {
+      "suggestion_message_id": 333,
+      "request_id": 47,
+      "date": "2026-12-08",
+      "via": "reply"
     }
   ],
   "requests": [
@@ -393,6 +399,13 @@
       "date": "2026-12-08",
       "theme": "content",
       "page": "/",
+      "reverted": false
+    },
+    {
+      "request_id": 47,
+      "date": "2026-12-08",
+      "theme": "trust",
+      "page": "/learn/quran/",
       "reverted": false
     }
   ]
