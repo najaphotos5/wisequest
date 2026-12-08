@@ -1,8 +1,8 @@
 {
-  "offset": 109084591,
+  "offset": 109084593,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 48,
+  "next_id": 49,
   "requests": [
     {
       "id": 1,
@@ -1089,6 +1089,25 @@
       "topic_id": 335,
       "done_at": 1796746618,
       "todo": "On /learn/quran/ replace the Deen Show link with https://www.thedeenshow.com/free-quran/ and remove '(ships within the US & UK)'."
+    },
+    {
+      "id": 48,
+      "message_id": 340,
+      "status": "needs-info",
+      "bot_message_ids": [
+        342,
+        343,
+        344,
+        345,
+        354,
+        355
+      ],
+      "branch": null,
+      "pr": null,
+      "summary": "Replace About Us photo with a praying Muslim; four Pexels options posted for owner to choose (A: ids 7129553, B: 7129560, C: 30890561, D: 17003810)",
+      "theme": "photos",
+      "topic_id": 341,
+      "todo": "On /about (content/pages/about.mdx, public/img/about.jpg, data/image-credits.json key 'about'): replace the cover photo with the Pexels photo the owner chooses: A pexels.com/photo/7129553, B 7129560, C 30890561, D 17003810. Download from images.pexels.com via Telegram getFile if hosts are blocked (resend by URL to topic 341 to get file_id). Resize to 1600px wide, update alt text and credit."
     }
   ],
   "awaiting": [
@@ -1636,6 +1655,14 @@
       "request_id": 47,
       "sent_at": 1796746618,
       "closed": false
+    },
+    {
+      "key": "q48",
+      "message_id": 354,
+      "request_id": 48,
+      "sent_at": 1796749409,
+      "reminders": 0,
+      "closed": false
     }
   ],
   "queue": [],
@@ -1692,13 +1719,10 @@
   ],
   "activity": {
     "date": "2026-12-08",
-    "human_events": 1
+    "human_events": 2
   },
-  "lock": {
-    "started_at": 1796749299,
-    "run": "2026-12-08T17:01Z"
-  },
-  "last_run_at": 1796746618,
+  "lock": null,
+  "last_run_at": 1796749409,
   "health": {
     "failures": 0
   },
