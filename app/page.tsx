@@ -112,19 +112,17 @@ export default async function Home() {
         <div className="mt-10 grid gap-8 md:grid-cols-3">
           {moreQa.map((q) => <ImageCard key={q.href} href={q.href} image={imageFor(q.href)} section="Q&A" title={q.title} body={q.description} />)}
         </div>
+        {featured && (
+          <div className="mt-10 overflow-hidden rounded-2xl" aria-label="Featured question">
+            <PhotoHero image={imageFor(featured.href)} section="Q&A" title={featured.title} description={featured.description}>
+              <Link href={featured.href} className="btn-light mt-8 self-start px-7 py-3 text-base">Read the answer</Link>
+            </PhotoHero>
+          </div>
+        )}
         <p className="mt-10 text-center">
           <Link href="/qa" className="btn-ghost px-7 py-3 text-base">See all questions</Link>
         </p>
       </section>
-
-      {/* Featured question */}
-      {featured && (
-        <section aria-label="Featured question">
-          <PhotoHero image={imageFor(featured.href)} section="Q&A" title={featured.title} description={featured.description}>
-            <Link href={featured.href} className="btn-light mt-8 self-start px-7 py-3 text-base">Read the answer</Link>
-          </PhotoHero>
-        </section>
-      )}
 
       {/* Five pillars */}
       <section aria-labelledby="pillars" className="relative isolate overflow-hidden">
