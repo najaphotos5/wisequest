@@ -1,8 +1,8 @@
 {
-  "offset": 109084611,
+  "offset": 109084613,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 52,
+  "next_id": 53,
   "requests": [
     {
       "id": 1,
@@ -1177,6 +1177,32 @@
           "version": "v01.45.05"
         }
       ]
+    },
+    {
+      "id": 52,
+      "message_id": 393,
+      "status": "done",
+      "bot_message_ids": [
+        394,
+        395,
+        396
+      ],
+      "branch": "claude/todo-52-1",
+      "pr": 58,
+      "merge_sha": "0c2275ca688396643a8a80ac3ac6f8bbb28f818c",
+      "summary": "Homepage: suffering card moved inside Questions people ask (v01.45.06)",
+      "theme": "navigation",
+      "topic_id": 389,
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Move suffering card inside Questions section",
+          "status": "done",
+          "pr": 58,
+          "merge_sha": "0c2275ca688396643a8a80ac3ac6f8bbb28f818c",
+          "version": "v01.45.06"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -1774,6 +1800,14 @@
       "request_id": 51,
       "sent_at": 1796775117,
       "closed": false
+    },
+    {
+      "key": "d52.1",
+      "kind": "done",
+      "message_id": 394,
+      "request_id": 52,
+      "sent_at": 1796778473,
+      "closed": false
     }
   ],
   "queue": [],
@@ -1831,11 +1865,8 @@
     "date": "2026-12-08",
     "human_events": 12
   },
-  "lock": {
-    "started_at": 1796778108,
-    "run": "2026-12-09T01:01Z"
-  },
-  "last_run_at": 1796775117,
+  "lock": null,
+  "last_run_at": 1796778473,
   "health": {
     "failures": 0
   },
