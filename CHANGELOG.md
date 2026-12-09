@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.45.07 — 2026-12-09 (patch)
+
+- Telegram bot: every message states the version and whether the website changed
+
 ## v01.45.06 — 2026-12-09 (patch)
 
 - Homepage: the 'Why is there suffering' card now sits inside Questions people ask, above See all questions
