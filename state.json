@@ -1666,7 +1666,8 @@
       "message_id": 262,
       "request_id": 38,
       "sent_at": 1796591320,
-      "followed_up": true
+      "followed_up": true,
+      "closed": true
     },
     {
       "key": "r40",
@@ -1682,7 +1683,8 @@
       "message_id": 266,
       "request_id": 40,
       "sent_at": 1796598496,
-      "followed_up": true
+      "followed_up": true,
+      "closed": true
     },
     {
       "key": "p41.1",
@@ -1929,11 +1931,8 @@
     "date": "2026-12-09",
     "human_events": 3
   },
-  "lock": {
-    "started_at": 1796839303,
-    "run": "2026-12-09T18:02Z"
-  },
-  "last_run_at": 1796835703,
+  "lock": null,
+  "last_run_at": 1796839313,
   "health": {
     "failures": 0
   },
@@ -1945,7 +1944,7 @@
     "reports_guide": 274,
     "alerts": 275,
     "alerts_guide": 276,
-    "checked_at": 1796832588,
+    "checked_at": 1796839313,
     "is_forum": true,
     "can_manage": true,
     "can_pin": true
