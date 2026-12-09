@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.45.06 — 2026-12-09 (patch)
+
+- Homepage: the 'Why is there suffering' card now sits inside Questions people ask, above See all questions
+
 ## v01.45.05 — 2026-12-09 (patch)
 
 - Homepage: moved the 'Why is there suffering' card below the 'Questions people ask' section
