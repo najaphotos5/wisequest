@@ -155,5 +155,16 @@
   "reminder": "D12",
   "backlog_id": "B4",
   "todo": "On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx, around line 108), under 'Get a free printed copy', remove the line '- [The Deen Show](https://thedeenshow.com/product/free-quran-english-translation/) (ships within the US & UK)' because the link returns a 404 error. Keep the Sacramento area request and WhyIslam lines exactly as they are. Do not touch the YouTube videos on the Stories page."
+ },
+ {
+  "date": "2026-12-09",
+  "theme": "seo",
+  "page": "/resources/free-quran/",
+  "title": "Better Google title for the Free Quran page",
+  "message_id": 400,
+  "sent_at": 1796825468,
+  "todo": "On https://wisequest.org/resources/free-quran/ (app/resources/free-quran/page.tsx): change the search title constant from \"Get a Free Quran\" to \"Get a Free English Quran by Mail\", and the description constant to \"Request a free English translation of the Quran by mail, at no cost and with no obligation. You can also read, listen to and download it online today.\" Change only the page metadata (title and description); the visible page header, form and links stay exactly as they are.",
+  "reminder": "Q19",
+  "backlog_id": "B15"
  }
 ]

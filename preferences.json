@@ -9,7 +9,7 @@
   "trust": 1.0,
   "seo": 2.0
  },
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "notes": [
   "trust picked 2026-11-26: clarity, content, accessibility, engagement all used in the last 7 days; trust never suggested yet",
   "Thursday sweep: video/external checkers could not reach the internet (all unknown), results ignored; 10 pages proofread, no typos found",
@@ -23,7 +23,8 @@
   "accessibility picked 2026-12-05: /qa/how-to-find-inner-peace/ leftover fragment, H3 without H2, empty alt; content/engagement/clarity used within 7 days; Saturday so no sweep; msg 198 adopted",
   "clarity picked 2026-12-06: backlog B1 step 1 (Jesus page key points, P1); clarity unused for 6 days; Sunday so no sweep or Lessons update; msg 222 adopted",
   "seo picked 2026-12-07: owner priority, no SEO idea in last 7 days; backlog B6 (no og:image on any page, 88% of sessions are shared/direct links); Monday Lessons update skipped, nothing new beyond 12 adoptions, 1 👎 (History intro); video/external checks not due (Monday)",
-  "trust picked 2026-12-08: backlog B4 (P1, dead Deen Show link, confirmed still in quran.mdx); trust least used theme; Tuesday so no sweep or Lessons update; 12 adoptions, 1 👎 (History intro), no new reverts"
+  "trust picked 2026-12-08: backlog B4 (P1, dead Deen Show link, confirmed still in quran.mdx); trust least used theme; Tuesday so no sweep or Lessons update; 12 adoptions, 1 👎 (History intro), no new reverts",
+  "seo picked 2026-12-09: backlog B15 step 1 narrowed to /resources/free-quran/ (title+description); second SEO idea this week; homepage avoided (members changing it today), Jesus page suggested 12-06; Wednesday so no sweep or Lessons update; 13 adoptions, 1 👎 (History intro), no new reverts"
  ],
  "proofread_cursor": 20
 }
