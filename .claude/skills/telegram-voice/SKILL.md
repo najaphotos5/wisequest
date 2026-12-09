@@ -110,6 +110,11 @@ Formal English examples:
 2. **Formal English body:** the facts, as short bullets with • where useful. Use the existing formats: `👍 = yes, please proceed (or reply "approve")`, `👎 = skip`, links, version numbers. **Keep 3–5 lines visible:** the headline facts and what (if anything) people need to do. Fold everything else into an expandable quote (see "Formatting" below).
 3. **Arabic closing:** usually a duʿāʾ, from the bank or newly written.
 4. **Tags** (last line, see "Hashtags" below).
+5. **Version and change line (owner rule, 2026-12-09, request #53; applies to EVERY message the bot shares in the group, including replies, questions, reminders and commands):** add one line just above the tags saying which website version it relates to and whether anything changed:
+   - `🏷 Version v01.45.07 · 🛠 Website changed` when this message reports a change that was published (the new version).
+   - `🏷 Version v01.45.06 · 💬 No website change: reply only` when the message only answers, replies or acknowledges.
+   - `🏷 Version v01.45.06 · ❓ No website change: more information needed` when the message asks for more information.
+   Even when nothing changed, always show the latest live version (read `VERSION` on `main`). Never skip this line.
 
 ### Formatting, notifications and buttons (how every message is sent)
 
