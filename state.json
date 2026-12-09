@@ -1,5 +1,5 @@
 {
-  "offset": 109084619,
+  "offset": 109084621,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 55,
@@ -1929,11 +1929,8 @@
     "date": "2026-12-09",
     "human_events": 3
   },
-  "lock": {
-    "started_at": 1796835693,
-    "run": "17:01"
-  },
-  "last_run_at": 1796832588,
+  "lock": null,
+  "last_run_at": 1796835703,
   "health": {
     "failures": 0
   },
