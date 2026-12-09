@@ -2,36 +2,39 @@
   "reactions": {
     "58": {},
     "60": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "105": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "131": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "143": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "176": {
-      "\ud83d\udc4e": 1
+      "👎": 1
     },
     "177": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "181": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "198": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "222": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "289": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
-    "317": {}
+    "317": {},
+    "400": {
+      "👍": 1
+    }
   },
   "adoptions": [
     {
@@ -111,6 +114,12 @@
       "request_id": 47,
       "date": "2026-12-08",
       "via": "reply"
+    },
+    {
+      "suggestion_message_id": 400,
+      "request_id": 54,
+      "date": "2026-12-09",
+      "via": "reaction"
     }
   ],
   "requests": [
@@ -455,6 +464,13 @@
       "date": "2026-12-09",
       "theme": "other",
       "page": "",
+      "reverted": false
+    },
+    {
+      "request_id": 54,
+      "date": "2026-12-09",
+      "theme": "other",
+      "page": "/resources/free-quran/",
       "reverted": false
     }
   ]

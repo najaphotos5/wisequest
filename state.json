@@ -1,8 +1,8 @@
 {
-  "offset": 109084617,
+  "offset": 109084619,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 54,
+  "next_id": 55,
   "requests": [
     {
       "id": 1,
@@ -1227,6 +1227,34 @@
           "details": "Every bot message in the group must tag the related version (latest if no change) and state whether a change was made, a reply only, or info needed."
         }
       ]
+    },
+    {
+      "id": 54,
+      "message_id": 400,
+      "status": "done",
+      "bot_message_ids": [
+        402,
+        403,
+        404
+      ],
+      "branch": "claude/todo-54-1",
+      "pr": 60,
+      "merge_sha": "fb57fd0c1412e5c3413bd6d2f007fe8a68a298b5",
+      "summary": "Free Quran page: clearer Google title and description (v01.45.08)",
+      "theme": "other",
+      "from_suggestion": 400,
+      "topic_id": 401,
+      "card_message_id": 404,
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Update Free Quran page search title and description",
+          "status": "done",
+          "pr": 60,
+          "merge_sha": "fb57fd0c1412e5c3413bd6d2f007fe8a68a298b5",
+          "version": "v01.45.08"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -1840,15 +1868,17 @@
       "request_id": 53,
       "sent_at": 1796782849,
       "closed": true
+    },
+    {
+      "key": "d54.1",
+      "kind": "done",
+      "message_id": 402,
+      "request_id": 54,
+      "sent_at": 1796832588
     }
   ],
   "queue": [],
   "recent_phrases": [
-    "أحسن الله إليك",
-    "بارك الله في وقتك",
-    "شكر الله سعيكم",
-    "أبشر، على راسي",
-    "بسم الله، على بركة الله نبدأ",
     "حاضر، توكلنا على الله",
     "أبشروا، هذه معاينة قبل النشر",
     "جزاكم الله خيرًا على التوضيح",
@@ -1876,7 +1906,9 @@
     "اللهم انفع بهذا الموقع كل من يقصده",
     "الحمد لله على التمام، وجزاكم الله خيرًا على التوجيه",
     "اللهم اجعله خالصًا لوجهك الكريم",
-    "تم بحمد الله"
+    "تم بحمد الله",
+    "الحمد لله على التيسير",
+    "نفع الله بكم وبجهودكم"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -1895,13 +1927,10 @@
   ],
   "activity": {
     "date": "2026-12-09",
-    "human_events": 2
+    "human_events": 3
   },
-  "lock": {
-    "started_at": 1796832105,
-    "run": "2026-12-09 16:01Z"
-  },
-  "last_run_at": 1796828511,
+  "lock": null,
+  "last_run_at": 1796832588,
   "health": {
     "failures": 0
   },
@@ -1913,7 +1942,7 @@
     "reports_guide": 274,
     "alerts": 275,
     "alerts_guide": 276,
-    "checked_at": 1796738516,
+    "checked_at": 1796832588,
     "is_forum": true,
     "can_manage": true,
     "can_pin": true
