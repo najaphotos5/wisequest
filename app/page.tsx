@@ -106,15 +106,6 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Featured question */}
-      {featured && (
-        <section aria-label="Featured question">
-          <PhotoHero image={imageFor(featured.href)} section="Q&A" title={featured.title} description={featured.description}>
-            <Link href={featured.href} className="btn-light mt-8 self-start px-7 py-3 text-base">Read the answer</Link>
-          </PhotoHero>
-        </section>
-      )}
-
       {/* More Q&A */}
       <section aria-labelledby="questions" className="mx-auto max-w-6xl px-4 py-20">
         <SectionTitle id="questions">Questions people ask</SectionTitle>
@@ -125,6 +116,15 @@ export default async function Home() {
           <Link href="/qa" className="btn-ghost px-7 py-3 text-base">See all questions</Link>
         </p>
       </section>
+
+      {/* Featured question */}
+      {featured && (
+        <section aria-label="Featured question">
+          <PhotoHero image={imageFor(featured.href)} section="Q&A" title={featured.title} description={featured.description}>
+            <Link href={featured.href} className="btn-light mt-8 self-start px-7 py-3 text-base">Read the answer</Link>
+          </PhotoHero>
+        </section>
+      )}
 
       {/* Five pillars */}
       <section aria-labelledby="pillars" className="relative isolate overflow-hidden">
