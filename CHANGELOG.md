@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.45.08 — 2026-12-09 (patch)
+
+- Free Quran page: clearer Google title and description
+
 ## v01.45.07 — 2026-12-09 (patch)
 
 - Telegram bot: every message states the version and whether the website changed
