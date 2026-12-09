@@ -4,8 +4,8 @@ import { QuranRequestForm } from "@/components/forms/QuranRequestForm";
 import { Download } from "@/components/mdx";
 import { PageHeader } from "@/components/PageShell";
 
-const title = "Get a Free Quran";
-const description = "Request a free English translation of the Quran by mail, or read and download it online today.";
+const title = "Get a Free English Quran by Mail";
+const description = "Request a free English translation of the Quran by mail, at no cost and with no obligation. You can also read, listen to and download it online today.";
 
 export const metadata: Metadata = {
   title,
