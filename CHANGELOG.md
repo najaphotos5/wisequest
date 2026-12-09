@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.45.05 — 2026-12-09 (patch)
+
+- Homepage: moved the 'Why is there suffering' card below the 'Questions people ask' section
+
 ## v01.45.04 — 2026-12-08 (patch)
 
 - Quran page: removed a duplicate PDF download (same file listed twice)
