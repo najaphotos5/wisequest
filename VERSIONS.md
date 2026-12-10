@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-10 16:06 UTC._
+_Updated 2026-12-10 17:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-10 16:06 UTC._
 | [v01.31.01](https://github.com/najaphotos5/wisequest/commit/71129c37f1eade06bc2b1c70da0461a405b1e4b8) | 2026-12-05 | Telegram bot: a dislike on a message (or its reminder) stops all reminders about that message only |  |
 | [v01.31.00](https://github.com/najaphotos5/wisequest/commit/406db8193ac4b387ff3ba3eefd5a99f27b372586) | 2026-12-05 | Telegram bot: only /mute pauses reminders (a 👎 just skips that message; the old 7-day pause is lifted); ideas can add a video or ask the group to suggest one for a page; islamic-reminders skill (hadith awaiting owner review) |  |
 | [v01.30.00](https://github.com/najaphotos5/wisequest/commit/d46fc7518482a873d3df4bb302e1c128d6757e9e) | 2026-12-05 | Friday report: facts only (going well vs not, compared with last week) in one message with the PDF; daily idea greets with an Arabic Islamic reminder (dhikr or a verified Quran verse); site review moved to 12:30 AM |  |
-| [v01.29.00](https://github.com/najaphotos5/wisequest/commit/d7e14cdb416af6b3d19a85f523cc865205724863) | 2026-12-05 | Weekly site review: big-picture improvement backlog from visitors, feedback and the whole site, which steers the daily idea, the weekly report and /plan |  |
