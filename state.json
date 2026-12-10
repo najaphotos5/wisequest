@@ -1,5 +1,5 @@
 {
-  "offset": 109084635,
+  "offset": 109084636,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 59,
@@ -2013,7 +2013,8 @@
       "request_id": 56,
       "sent_at": 1796864700,
       "reminders": 1,
-      "reminded_at": 1796869994
+      "reminded_at": 1796869994,
+      "closed": true
     },
     {
       "key": "d56.1",
@@ -2101,13 +2102,10 @@
   ],
   "activity": {
     "date": "2026-12-10",
-    "human_events": 4
+    "human_events": 5
   },
-  "lock": {
-    "started_at": 1796936518,
-    "run": "2026-12-10T21:01Z"
-  },
-  "last_run_at": 1796932945,
+  "lock": null,
+  "last_run_at": 1796936539,
   "health": {
     "failures": 0
   },
