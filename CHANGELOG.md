@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.47.03 — 2026-12-10 (patch)
+
+- Instagram reel on the homepage Five Pillars and New Muslims page
+
 ## v01.47.02 — 2026-12-10 (patch)
 
 - Telegram bot: screenshots only when they help (off by default); hourly routine instructions moved into the repo (.claude/routines/hourly-assistant.md)

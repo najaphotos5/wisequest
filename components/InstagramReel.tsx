@@ -8,9 +8,9 @@ import { asset } from "@/lib/asset";
  * Covers are saved in public/img/reels/<id>.jpg (Instagram gives sites no thumbnail link like YouTube does);
  * if a cover is missing, the plain card is shown instead.
  */
-export function InstagramReel({ id, title = "Instagram video" }: { id: string; title?: string }) {
+export function InstagramReel({ id, title = "Instagram video", cover = true }: { id: string; title?: string; cover?: boolean }) {
   const [play, setPlay] = useState(false);
-  const [noCover, setNoCover] = useState(false);
+  const [noCover, setNoCover] = useState(!cover);
   const url = `https://www.instagram.com/reel/${id}/`;
   return (
     <figure className="not-prose my-6">
