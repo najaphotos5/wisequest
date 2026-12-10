@@ -56,7 +56,7 @@ Every morning at 6 AM Pacific the bot suggests one improvement from its weekly p
 To adjust an idea, reply with the change. 🙋 ideas need your input: just reply.
 
 3️⃣ The queue: one task per hour
-The bot completes one task each hour, checks it on computer and phone, and replies with before/after screenshots and the version before → after, each linked to its exact change.
+The bot completes one task each hour, checks it on computer and phone, and replies with what changed (with screenshots when they help) and the version before → after, each linked to its exact change.
 Every change goes live straight away, with no approval step; reply or press ↩️ Undo if you don't like one.
 New requests join the end of the queue.
 Reply "move 3 to 1" = change the order (your own tasks; owners can move any task)

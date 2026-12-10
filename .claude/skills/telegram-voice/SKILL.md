@@ -365,6 +365,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-10: Owner: stop sending before/after screenshots that add little (two identical grey video placeholders for #56), highlight the wrong thing or don't help. Screenshots are now off by default and sent only for clearly visual changes that pass the checks in task-queue 2c.
 - 2026-12-10: Owner asked for more Arabic humour: `HUMOUR_LEVEL` raised from 3 to 4 (the "A lot" column). Level 3 stays the reference balance the table scales from.
 - 2026-12-10: Owner asked why the bot still asked whether to publish (a preview of a suggested Instagram video). No previews at all now, not even for videos or long religious text: publish, then ask them to check it and offer ↩️ Undo.
 - 2026-12-10: Owner wants every message to show the version before and after a change, each linked to its commit (the latest commit with that version at that time), so the change behind any request is easy to find. New /requests command and request/version logs on the `claude/version-log` branch (`scripts/version-log.ts`).

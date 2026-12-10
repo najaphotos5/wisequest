@@ -36,4 +36,6 @@ Every person and agent working on this repo, Claude or not, must follow these fi
 
 The original WordPress site (wisequest.home.blog) is the first commit in the history and is also on the branch `original-site`. Compare any page with `npm run original -- <path>`. On 2026-11-25 `main` was rebased once, at the owner's request, onto that snapshot. The old history is kept on `backup/main-before-original-rebase`. The never-force-push rule still applies.
 
+The hourly Telegram assistant's full routine instructions are in [`.claude/routines/hourly-assistant.md`](.claude/routines/hourly-assistant.md) (its cloud prompt just points there).
+
 Working state for the Telegram routines lives on the `claude/telegram-state` branch (never merge it into `main`). The version logs (REQUESTS.md: each Telegram request with its before → after versions and commits; VERSIONS.md: every version and its commit) live on the `claude/version-log` branch, regenerated from main's history by `npm run version-log -- publish` (never edit them by hand, never merge that branch). The repo is public: never commit names, messages, tokens or keys.

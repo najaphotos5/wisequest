@@ -107,7 +107,7 @@ The owners prefer **a reasonable change they can undo over a question**: every c
 
 **Publish changes straight away, including the homepage, the menu, the footer, site-wide design and changes across many pages.** The owners prefer seeing the change live and undoing it if they don't like it over being asked first (owner feedback, 2026-12-07). Every change can be undone with `/revert` or the ↩️ Undo button.
 
-For a bigger change (homepage, menu, site-wide, 5+ pages, renaming or moving a page), the done message says so plainly, in one line after the changes: "This changes the homepage for every visitor. If you would prefer it differently, reply here with what to change, or press ↩️ Undo to put it back." Include before/after screenshots as usual. Never ask for approval first. When a page is renamed or moved, always add the redirect from the old address in the same task.
+For a bigger change (homepage, menu, site-wide, 5+ pages, renaming or moving a page), the done message says so plainly, in one line after the changes: "This changes the homepage for every visitor. If you would prefer it differently, reply here with what to change, or press ↩️ Undo to put it back." Add screenshots only if section 2c says they help. Never ask for approval first. When a page is renamed or moved, always add the redirect from the old address in the same task.
 
 **There are no previews: never ask whether to publish** (owner rule, 2026-12-10; this replaces any mention of previews in the routine prompt, e.g. "big or sensitive tasks get a preview"). This includes videos the bot cannot watch and long religious text. Make the change, publish it, and in the done message ask them to check it and say how to undo it:
 - **A video a member suggested** (the bot cannot watch it): "I cannot watch videos myself, so please take a look at it on the page. If it isn't right, reply with what to change, or press ↩️ Undo to remove it."
@@ -116,11 +116,23 @@ For a bigger change (homepage, menu, site-wide, 5+ pages, renaming or moving a p
 
 **Previews still waiting** from the old rules (status `preview`): publish them at the start of the next run (it counts as that run's one publish), delete the old preview message's buttons (`editMessageReplyMarkup` with an empty keyboard), and post the normal done message with the check-and-undo line.
 
-## 2c. Screenshots (previews and "done" replies)
+## 2c. Screenshots (only when they help)
 
-**After every published task**, reply to the "done" message with a phone-width **before** and **after** screenshot of **the part that changed**, as a media group with the captions "🔴 BEFORE (old text)" and "🟢 AFTER (new text, now live)". For a brand-new page there is only "After". People should see exactly what changed without opening the site. **Never** send the top of the page, the footer, or anything unrelated.
+**Default: no screenshots** (this replaces any "always send before/after screenshots" in the routine prompt or older rules). Send them only when the picture shows something the done message's words can't (owner rule, 2026-12-10: screenshots that add little, highlight the wrong thing or look the same before and after are worse than none). Most done messages are text only, with the `🔗 See it live` link.
 
-**Always use `scripts/screenshot.cjs` with `--text`.** It finds the words on the page (opening "Show the full page" on chapter pages), scrolls them to the middle of the screen, outlines that block in yellow and takes the screenshot. If the words aren't found, it exits with code 2 and takes no screenshot.
+**Send screenshots only when ALL of these are true:**
+1. The change is **visual**: something moved, a layout changed, a new section, card or photo appeared, a photo was replaced, or a design detail changed. A sentence like "Moved the suffering card inside Questions people ask" is clearer with a picture; "Retitled the video" is not.
+2. **Before and after look clearly different** at a glance. If they would look nearly the same, send nothing.
+3. The image shows **real content**, not a placeholder: a video card with no cover (grey box, "Tap to play"), an empty embed, a loading state or a blank area is never worth a screenshot.
+4. The yellow outline is **on the change itself** and nothing else. Open both PNGs and check. If the outline is on the wrong block, on a whole section, or on something unchanged, retake once with better `--text`/`--selector`; if it is still wrong, send no screenshots.
+
+**Never send screenshots for:** wording or spelling edits (quote the old → new words in the message instead), title or link-text changes, search titles, descriptions and other metadata, share images, removals where "after" shows only what was already there, embedded videos without a real cover, the same element added on several pages (describe it, with links), and bot or skill changes.
+
+**One picture is often enough:** for a new section, card or photo, send only the "After". Use a before/after pair only when the point is the difference (a move, a replacement, a layout change). At most one pair per task.
+
+When they do help, reply to the "done" message with a phone-width **before** and **after** screenshot of **the part that changed**, as a media group with the captions "🔴 BEFORE (old text)" and "🟢 AFTER (new text, now live)". For a brand-new page there is only "After". People should see exactly what changed without opening the site. **Never** send the top of the page, the footer, or anything unrelated.
+
+**How to take them: always use `scripts/screenshot.cjs` with `--text`.** It finds the words on the page (opening "Show the full page" on chapter pages), scrolls them to the middle of the screen, outlines that block in yellow and takes the screenshot. If the words aren't found, it exits with code 2 and takes no screenshot.
 
 ```bash
 mkdir -p /tmp/shot && cd /tmp/shot && [ -d node_modules/playwright ] || (npm init -y >/dev/null && npm i playwright@1 >/dev/null); cd -   # once per run, outside the repo
@@ -128,7 +140,6 @@ mkdir -p /tmp/shot && cd /tmp/shot && [ -d node_modules/playwright ] || (npm ini
 node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/shot/before.png --text "<words from changed block 1, old text>" --text "<block 2, old text>" --label Before
 # AFTER: on the live site, once the deploy is confirmed, using words from the NEW text
 node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/shot/after.png --text "<words from changed block 1, new text>" --text "<block 2, new text>" --label After
-# PREVIEW (task-queue 2b): the same, from the local build: npx -y serve out -l 4321 & … http://localhost:4321/<path>/
 ```
 
 - **Highlight every changed block:** give one `--text` per changed paragraph, list item, table cell or heading in that area, so **all** of them are outlined in yellow, not just the first. Use the same blocks, in the same order, for before and after.
@@ -140,14 +151,14 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
   - `long`: they are taller than the screen, so one long screenshot covers all of them plus a little context (up to 2400 px).
   - `long-cut`: even longer, so the image is cut at 2400 px and fades out with "… the change continues below". That is fine. Mention in the done reply that the screenshot shows the first part.
   - `top`: no `--text` was given (brand-new page).
-- **Changed places far apart on the page** (e.g. the top and the bottom): send one before/after pair per place, up to 2 pairs, rather than one huge image.
+- **Changed places far apart on the page** (e.g. the top and the bottom): show the more important one, and describe the other in words.
 - **Wide tables:** the script scrolls the table sideways so the changed cell is visible next to the frozen columns. Give the cell's own words.
 - **Non-text changes** (a photo, a button, a video): use `--selector "<css>"` (e.g. `--selector "figure img[src*='mosque']"`) instead of, or together with, `--text`.
 - **Every new or changed block counts:** include new headings and introductions too, not just the edited sentences.
 - **Tested cases (2026-11-25):** one paragraph · two paragraphs · tall section (long) · very tall (long-cut) · cells in each table column on a phone · text inside a collapsed chapter · text that also appears in the footer (the article wins) · text not on the page (exit 2, no image) · a new page (top) · a photo by selector · desktop width. Re-run these after changing the script.
 - **Desktop-only layout changes:** add `--width 1280 --height 800`.
-- **Check before sending:** open both PNGs and look at them. Is the highlighted block the change? If not, retake with better words. If the script can't find the text after two tries, send no screenshots and say so in the run summary.
-- **Sending:** `sendMediaGroup` with `multipart/form-data` (attach://before, attach://after). For a done task the done text is the album's caption (section 3b); for a preview, reply to the preview message.
+- **Check before sending:** open every PNG and look at it against the four conditions above. If any fails, send no screenshots (just the text done message) and note why in the run summary.
+- **Sending:** `sendMediaGroup` with `multipart/form-data` (attach://before, attach://after), or `sendPhoto` for a single "After". The done text is the caption (section 3b).
 - **Tools:** the script uses the preinstalled Chrome (the Playwright browser download is blocked in the cloud). Never add Playwright to the project's package.json.
 - **If anything fails:** skip the screenshots and mention it only in the run summary. Never let screenshots delay or block publishing.
 
@@ -185,12 +196,12 @@ Each request has **one status card**: a bot message that shows its progress and 
 - **These no longer get their own message:** the task split, queue position changes, "next up", "now working on it". They only update the card. (The whole-queue message in section 3 is still sent once when a new request joins a non-empty queue.)
 - **These still get a new message**, because a person needs to act or should be notified: questions (needs-info), each task's done message (3b) and the final "all done" closing.
 
-### 3b. Done message: one message with its screenshots
+### 3b. Done message (with screenshots only when they help)
 
 Headline `<b>✅ Done · #<id> <title> (task n of N)</b>` first, then the Arabic line, then what changed (details folded in `<blockquote expandable>`), the live link, the revert line and the version line `🏷 vBEFORE → vAFTER · 🛠 Website changed · see changes` with each version linked to its commit (telegram-voice rule 5). Save `version_before` with the task. After a task is done (or reverted), update `request-log.json` on `claude/telegram-state` (same worktree and retry rules as `state.json`): `requests.<id>.asked` = one or two sentences summarising what was asked (written when the request is queued), and `requests.<id>.tasks.<n>` = one sentence on what this task changed on the site (or `changed` for a one-task request, `outcome` when it ends without a change: answered, declined, on hold). Summaries only: never a person's name, never their message word for word (the repo is public). Then run `npx tsx scripts/version-log.ts publish` so REQUESTS.md and VERSIONS.md include it (failures there never block the done message). Add `🔗 See it live` and `↩️ Undo` buttons when it is a single message (not an album).
 
 
-When before/after screenshots exist, the done text is the **caption of the screenshot album**, not a separate message: `sendMediaGroup` with the caption on the first photo (the "before"), replying to the request (or in its topic). Telegram captions allow 1,024 characters (emoji count as 2): keep the done text under 1,000; if it is longer, shorten it rather than splitting. Without screenshots, send the done text alone with `sendMessage`. Save the album's first message id as the done message (for reactions, `/revert` replies and follow-ups).
+When section 2c says screenshots help, the done text is the **caption of the screenshot album**, not a separate message: `sendMediaGroup` with the caption on the first photo (the "before"), replying to the request (or in its topic). Telegram captions allow 1,024 characters (emoji count as 2): keep the done text under 1,000; if it is longer, shorten it rather than splitting. Without screenshots, send the done text alone with `sendMessage`. Save the album's first message id as the done message (for reactions, `/revert` replies and follow-ups).
 
 ## 4. Changing the order
 

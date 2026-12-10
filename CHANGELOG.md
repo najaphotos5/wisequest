@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.47.02 — 2026-12-10 (patch)
+
+- Telegram bot: screenshots only when they help (off by default); hourly routine instructions moved into the repo (.claude/routines/hourly-assistant.md)
+
 ## v01.47.01 — 2026-12-10 (patch)
 
 - Telegram bot: humour level 4
