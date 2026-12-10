@@ -166,5 +166,15 @@
   "todo": "On https://wisequest.org/resources/free-quran/ (app/resources/free-quran/page.tsx): change the search title constant from \"Get a Free Quran\" to \"Get a Free English Quran by Mail\", and the description constant to \"Request a free English translation of the Quran by mail, at no cost and with no obligation. You can also read, listen to and download it online today.\" Change only the page metadata (title and description); the visible page header, form and links stay exactly as they are.",
   "reminder": "Q19",
   "backlog_id": "B15"
+ },
+ {
+  "date": "2026-12-10",
+  "theme": "content",
+  "page": "/qa/is-this-life-like-a-dream/",
+  "title": "Weekly site check: 4 grammar fixes",
+  "message_id": 425,
+  "sent_at": 1796911889,
+  "reminder": "D3",
+  "todo": "Fix these 4 grammar slips (do not touch Quran verses, hadith, Arabic or names): (1) https://wisequest.org/qa/is-this-life-like-a-dream/ (content/qa/is-this-life-like-a-dream.mdx line 23): change 'the little bit of water we pull out of it almost nothing compared to the entire sea' to 'the little bit of water we pull out of it is almost nothing compared to the entire sea'; (2) https://wisequest.org/qa/how-to-find-inner-peace/ (content/qa/how-to-find-inner-peace.mdx line 23): change 'One of the advice of the Prophet Muhammad (peace be upon him) was:' to 'One piece of advice from the Prophet Muhammad (peace be upon him) was:'; (3) https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx line 30): change 'our both humble origins' to 'both our humble origins'; (4) https://wisequest.org/qa/does-god-care-about-us/ (content/qa/does-god-care-about-us.mdx line 96): change 'The all mighty God, is the most Merciful' to 'The all-mighty God is the most Merciful'."
  }
 ]
