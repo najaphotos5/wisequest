@@ -502,6 +502,13 @@
       "theme": "content",
       "page": "/qa/is-this-life-like-a-dream/",
       "reverted": false
+    },
+    {
+      "request_id": 59,
+      "date": "2026-12-10",
+      "theme": "content",
+      "page": "/learn/search-for-truth",
+      "reverted": false
     }
   ]
 }
