@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-10 02:21 UTC._
+_Updated 2026-12-10 02:31 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.47.00](https://github.com/najaphotos5/wisequest/commit/134523bef898aac5a1fa01dff994807d4d43f120) | 2026-12-09 | Telegram bot: no previews at all (videos and religious text publish straight away with check-and-undo); REQUESTS.md lists every request with what was asked and what changed |  |
 | [v01.46.00](https://github.com/najaphotos5/wisequest/commit/fe18af78316a063141febcdb6d98bf1b469fa038) | 2026-12-09 | Telegram bot: every message links the version before and after to its commits; new /requests command; request and version logs on the claude/version-log branch |  |
 | [v01.45.09](https://github.com/najaphotos5/wisequest/commit/37848a772c725a1640f1c9ee97ac315beb5f9d8f) | 2026-12-10 | Renamed Teachings page to Sample Teachings of Prophet Muhammad ﷺ | [#55.1](REQUESTS.md#request-55) |
 | [v01.45.08](https://github.com/najaphotos5/wisequest/commit/fb57fd0c1412e5c3413bd6d2f007fe8a68a298b5) | 2026-12-09 | Free Quran page: clearer Google title and description | [#54.1](REQUESTS.md#request-54) |
@@ -90,7 +91,7 @@ _Updated 2026-12-10 02:21 UTC._
 | [v01.24.09](https://github.com/najaphotos5/wisequest/commit/79d3e808851ddcd5dab53bc126d53b1d531b4ff3) | 2026-11-25 | History now starts from the original WordPress site (main rebased onto it; backup kept) |  |
 | [v01.24.08](https://github.com/najaphotos5/wisequest/commit/f1ddbcfe51df4f12c59b67265d5fbd3c4d2361bf) | 2026-11-25 | Original WordPress site preserved on branch original-site; npm run original compares any page with it |  |
 | [v01.24.07](https://github.com/najaphotos5/wisequest/commit/31ce0fef3ce95a4b55654513dd5610b552a3c9f0) | 2026-11-25 | Bot screenshots: long and cut screenshots for big changes, wide-table cells, selectors, chapter pages; tested edge cases |  |
-| [v01.24.06](https://github.com/najaphotos5/wisequest/commit/c523e80013a679606f99450b61983e4a00e66f07) | 2026-11-25 | Jesus page: closing remarks rewritten as 'Finding Jesus through Islam' (Yusuf Estes, Sinéad O’Connor) |  |
+| [v01.24.06](https://github.com/najaphotos5/wisequest/commit/c523e80013a679606f99450b61983e4a00e66f07) | 2026-11-25 | Jesus page: closing remarks rewritten as 'Finding Jesus through Islam' (Yusuf Estes, Sinéad O’Connor) | [#14.2](REQUESTS.md#request-14) |
 | [v01.24.05](https://github.com/najaphotos5/wisequest/commit/65799645fb4e44bfa50ff453ed4127b0bf28d8c6) | 2026-11-25 | Bot: read Telegram only through scripts/telegram-updates.cjs (consistent, cross-checked, logged) |  |
 | [v01.24.04](https://github.com/najaphotos5/wisequest/commit/fdef2e29d05626202269bf2346e29118cc3637ae) | 2026-11-25 | Bot screenshots: highlight every changed block, big BEFORE/AFTER labels |  |
 | [v01.24.03](https://github.com/najaphotos5/wisequest/commit/15fe454ca298b59af95a5e5987f98cc694c646f3) | 2026-11-25 | Bot screenshots: always centred on and highlighting the changed text (scripts/screenshot.cjs) |  |
@@ -161,7 +162,7 @@ _Updated 2026-12-10 02:21 UTC._
 | [v01.10.001](https://github.com/najaphotos5/wisequest/commit/4ccb953f89afe857c8562eb17a3ef20cfe725ea9) | 2026-11-22 | Dev mode: clear 'Back to normal mode' button; ?dev is removed from the address after switching |  |
 | [v01.10.000](https://github.com/najaphotos5/wisequest/commit/e1f80713c06141a0953b1609816682b120771153) | 2026-11-22 | Dev mode: top banner, offline text and page quality scores, per-page change history, and a Telegram change-request button |  |
 | [v01.09.000](https://github.com/najaphotos5/wisequest/commit/14312ac75e041d557d8ccc2ee8f1e72a77fa534a) | 2026-11-22 | Hidden dev mode: click the footer version 5 times (or ?dev=1) for page details and overlays; dev browsers are not tracked in Analytics |  |
-| [v01.08.000](https://github.com/najaphotos5/wisequest/commit/dc54ef4b6a6cb7d1fe31202a8ae0c14609c35901) | 2026-11-22 | New logo: The Emblem (navy seal with gold ring, 8-point star and open book), chosen in the Telegram group |  |
+| [v01.08.000](https://github.com/najaphotos5/wisequest/commit/dc54ef4b6a6cb7d1fe31202a8ae0c14609c35901) | 2026-11-22 | New logo: The Emblem (navy seal with gold ring, 8-point star and open book), chosen in the Telegram group | [#2](REQUESTS.md#request-2) |
 | [v01.07.000](https://github.com/najaphotos5/wisequest/commit/7b55240a2d79c87d373187d7ce7eb26d3b8ccdc7) | 2026-11-22 | Homepage photo now cycles between three bright mosque photos, with lighter shading |  |
 | [v01.06.000](https://github.com/najaphotos5/wisequest/commit/a856776b8aad410babe957f9531bd5c138e90b15) | 2026-11-22 | Added Google Analytics to see page views and reading time; updated privacy policy |  |
 | [v01.05.000](https://github.com/najaphotos5/wisequest/commit/303fa235dad2ec5cbfbb751ba436ddf49b80835a) | 2026-11-22 | Moved the site to wisequest.org, with redirects for old WordPress links |  |
