@@ -1,61 +1,270 @@
 {
   "_about": "Summaries for REQUESTS.md (scripts/version-log.ts). Per request: asked = a short summary of what was requested (never a person's name or their message word for word), changed = what was done; per task: tasks.<n> = what that task changed. The hourly bot adds an entry when it queues a request and fills the task summary when a task is done (task-queue). Public repo: summaries only.",
   "requests": {
-    "1": { "asked": "A message in the group that was not a website request.", "outcome": "No action needed." },
-    "2": { "asked": "Change the site logo to The Emblem.", "changed": "The site logo was replaced with The Emblem." },
-    "3": { "asked": "A message in the group that was not a website request.", "outcome": "No action needed." },
-    "4": { "asked": "Ideas for a promotional card.", "outcome": "Suggestions were posted in the group; no website change was requested after that." },
-    "5": { "asked": "Fix the issues the quality score listed for the Palestine page.", "changed": "Palestine page: long sentences shortened, raw web addresses replaced with named links, all-caps toned down, a spelling fix, the 26 videos grouped under headings, the UN link corrected and the sources turned into a proper list." },
-    "6": { "asked": "Make the How to Pray page friendlier (accepted daily idea).", "changed": "How to Pray page: a short introduction, app buttons instead of raw web addresses, alt text on the app images and a readable title and description for the booklet." },
-    "7": { "asked": "Fix the broken comparison chart on the Jesus page, using the supplied chart image (accepted idea).", "changed": "Jesus page: the supplied chart image added, the flattened chart lines rebuilt as one block per topic, alt text on the chart images and a spelling fix." },
-    "8": { "asked": "The chart image was low quality: rebuild the table on the page itself and make it look good.", "changed": "Jesus page: the chart images replaced by a styled comparison built into the page (one card per topic, three columns on computers, stacked on phones), quotes kept word for word." },
-    "9": { "asked": "On the Jesus page, add a video link under the Shedinger quote, then add a prepared 'Jesus in Islam' section.", "changed": "Jesus page: a video button under the Shedinger quote, then the 'Jesus in Islam' section with every quote word for word from the prepared text." },
-    "10": { "asked": "Add a second YouTube video to the Jesus page.", "changed": "Jesus page: the video embedded under the existing video button." },
-    "11": { "asked": "Make the Get Involved page more welcoming (accepted daily idea).", "changed": "Get Involved page: a short welcome, jump links to Volunteer, Donate and the Dawah toolkit, and a Contact us button at the end." },
-    "12": { "asked": "Make clear in the Jesus page chart that the Islamic View column is a summary of the teaching, with the Quran verse referenced separately.", "changed": "Jesus page chart: each Islamic View cell shows the teaching, then a separate 'Quran reference' line; the column header explains this. No Quran text added or changed." },
-    "13": { "asked": "Check that the Quran references in the Jesus page chart are relevant, and remove the reference on the circumcision row.", "changed": "Jesus page chart: the circumcision row no longer shows a Quran reference; the other rows were checked and left unchanged." },
-    "14": { "asked": "Rephrase the two closing remarks at the bottom of the Jesus page so they read better; then, as a follow-up, give them their own clearer section.", "tasks": { "1": "Jesus page: the two closing remarks reworded, same facts.", "2": "Jesus page: the remarks rewritten as a section titled 'Finding Jesus through Islam'." } },
-    "15": { "asked": "Make the 99 Beautiful Names section easier to find on the God page.", "changed": "God page: the 99 Names section moved up, right after the introduction, with a short intro and a button to the illustrated guide." },
-    "16": { "asked": "Feature the 99 Beautiful Names guide on the homepage, and add the videos from the old homepage that were missing from the new site.", "tasks": { "1": "Homepage: a new 99 Beautiful Names section with a short intro and a button to the guide.", "2": "The 7 missing old-homepage videos added: 3 on the Quran page and 4 on the Stories page." } },
-    "17": { "asked": "Bring back the old site's chart of Quran translations with QR codes, downloadable, on the Quran page.", "changed": "Quran page: a preview image of the QR-code translations chart above its PDF download." },
-    "18": { "asked": "Improve the Stories page: a warm introduction, the videos grouped by theme, and a clearer closing link (accepted idea).", "tasks": { "1": "Stories page: a two-sentence welcome at the top.", "2": "Stories page: the videos grouped under headings with jump links (no video added or removed).", "3": "Stories page: the closing heading replaced by a clear 'More stories' link." } },
-    "19": { "asked": "Remove the AllAmericanMuslim link and its heading at the bottom of the Stories page.", "changed": "Stories page: the closing link and heading removed." },
-    "20": { "asked": "Add more photos to the homepage slideshow (accepted idea).", "tasks": { "1": "Homepage slideshow: two photos added (5 in total)." }, "outcome": "Reverted at the group's request, so the slideshow is back to its earlier photos." },
-    "21": { "asked": "Update the Welcome New Muslim PDF.", "outcome": "The current version was already available to download, so nothing needed to change." },
-    "22": { "asked": "Use clear link names on the Prophet Muhammad page (accepted idea).", "changed": "Prophet Muhammad page: raw web addresses replaced by descriptive link names (same links), the audiobook links merged and the Farewell Sermon download renamed." },
-    "23": { "asked": "When the contact form opens the email app, fill in the two ministry email addresses.", "changed": "Contact form: the email it prepares is now addressed to the two ministry addresses." },
-    "24": { "asked": "Tidy the Quran 101 handouts page: an introduction, readable dated titles and a page name that says these are samples (accepted idea).", "changed": "Quran 101 handouts page: a short introduction, each download with a readable dated title and a one-line description, newest first, and the page renamed 'Quran 101 sample handouts'." },
-    "25": { "asked": "Offer the 99 Names PDF in exchange for an email address.", "outcome": "On hold: the owners chose to leave the page as it is until an email service is picked (free options were suggested)." },
-    "26": { "asked": "Give the Quran 101 handout links shorter, more descriptive titles (follow-up to request 24).", "changed": "Quran 101 handouts: each download now names the topic of that session, taken from the PDF itself." },
-    "27": { "asked": "Retitle the download link on the Free Quran page.", "changed": "Free Quran page: the download link now reads 'Download and listen to the Holy Quran in your preferred language'." },
-    "28": { "asked": "Make the Dawah Toolkit page clearer (accepted idea).", "changed": "Dawah Toolkit: an introduction, clearer download titles with one-line descriptions and section headings; files and links unchanged." },
-    "29": { "asked": "Fix the spelling mistakes found by the weekly check (accepted).", "tasks": { "1": "Four spelling fixes on the Quran, Prophet Muhammad, AI insights and Stories pages.", "2": "A stray leftover first line removed from the original-sin Q&A answer." } },
-    "30": { "asked": "Remove the stray text shown in a screenshot at the bottom of the original-sin Q&A page.", "changed": "Original-sin Q&A page: the stray line and the divider above it removed." },
-    "31": { "asked": "Remove the credits line at the bottom of the original-sin Q&A page.", "changed": "Original-sin Q&A page: the credits line removed." },
-    "32": { "asked": "Split the long sentences on the homepage (from the weekly report).", "outcome": "Nothing to split: the only long sentence is a Quran verse (2:136), which is never reworded. Closed without a change." },
-    "33": { "asked": "Add an Instagram video to the Jesus page.", "changed": "Jesus page: a click-to-play Instagram video player (it loads Instagram only when played) with the first video under the existing videos." },
-    "34": { "asked": "Add a second Instagram video to the Jesus page.", "changed": "Jesus page: the second Instagram video under the first, both titled part 1 and part 2." },
-    "35": { "asked": "Give the two short videos on the Jesus page new titles.", "changed": "Jesus page: the two Instagram videos retitled as requested." },
-    "36": { "asked": "Add an Instagram video to the Quran and History pages.", "tasks": { "1": "Quran page: the Instagram video added under the first video grid.", "2": "History page: the same Instagram video added below the videos." } },
-    "37": { "asked": "Tidy the inner peace Q&A page (accepted idea).", "changed": "Inner peace Q&A: a leftover first line removed, the intro heading made a paragraph, the five steps given proper headings and alt text added to the last image." },
-    "38": { "asked": "On the Stories page: remove two videos, rename a section and feature one video at the top.", "tasks": { "1": "Stories page: the two videos removed.", "2": "Not done: the section rename was dropped.", "3": "Stories page: the featured video added at the top, under the introduction.", "4": "Stories page: the featured video given its exact YouTube title." } },
-    "39": { "asked": "Give the History page's Instagram video a new title.", "changed": "History page: the Instagram video retitled as requested." },
-    "40": { "asked": "Use the exact title for the Quran page's Instagram video.", "changed": "Quran page: the Instagram video retitled with the exact title." },
-    "41": { "asked": "A new page about searching for the truth, with two Yaqeen Institute talks.", "changed": "New page 'The Search for Truth' with the two talks and two photos, linked from the Learn menu and a homepage card." },
-    "42": { "asked": "Show a picture when a page is shared in WhatsApp, Telegram or social media (accepted idea).", "changed": "Every page now has its own share image (its cover photo, or the WiseQuest default); no visible change on the pages." },
-    "43": { "asked": "On the Search for Truth page: a new title, the last paragraph in bold, no subtitle and a spelling check.", "tasks": { "1": "Search for Truth page: the new title (the duplicate heading removed).", "2": "Search for Truth page: subtitle removed, last paragraph bold, spelling checked (no errors found)." } },
-    "44": { "asked": "On the Search for Truth page, add a card to 'Start with the essentials' on the homepage, then put it first.", "tasks": { "1": "Search for Truth page: a card under 'Your next step' linking to 'Start with the essentials'.", "2": "Search for Truth page: the essentials card moved first and 'Have a question?' last." } },
-    "45": { "asked": "Add a Prophet Muhammad card on the homepage under 'Who is God?', then place it right next to it.", "tasks": { "1": "Homepage: a Prophet Muhammad card in 'Start with the essentials'.", "2": "Homepage: the Prophet Muhammad card side by side with 'Who is God?' on phones and tablets." } },
-    "46": { "asked": "Replace the three videos at the bottom of the homepage with the one featured on the Stories page.", "changed": "Homepage: the stories section now shows the single featured video, centred." },
-    "47": { "asked": "Update the Deen Show free Quran link on the Quran page.", "changed": "Quran page: the Deen Show link updated and the shipping note removed." },
-    "48": { "asked": "A new cover photo for the About Us page.", "changed": "About Us: a new cover photo of a Muslim man in prayer (the option the owner chose), with alt text and credit." },
-    "49": { "asked": "Fix the two side-by-side essentials cards on the homepage on phones.", "changed": "Homepage: the essentials cards are one per row on phones, two on tablets and four on computers." },
-    "50": { "asked": "Remove the duplicate PDF at the bottom of the Quran page's downloads.", "changed": "Quran page: the duplicate download removed (both cards pointed to the same file)." },
-    "51": { "asked": "Move the 'Why is there suffering' card under 'Questions people ask' on the homepage.", "changed": "Homepage: the 'Why is there suffering' card now comes after 'Questions people ask'." },
-    "52": { "asked": "Put the 'Why is there suffering' card inside 'Questions people ask', above 'See all questions' (follow-up to request 51).", "changed": "Homepage: the card sits inside 'Questions people ask', just above 'See all questions'." },
-    "53": { "asked": "In every bot message, show the related version and whether the website changed.", "changed": "Bot messages now end with a version line saying whether the website changed, it was a reply only, or more information is needed." },
-    "54": { "asked": "Give the Free Quran page a clearer Google title and description (accepted idea).", "changed": "Free Quran page: a clearer search title and description; nothing visible on the page changed." },
-    "55": { "asked": "Rename the Teachings of Prophet Muhammad page to 'Sample Teachings of Prophet Muhammad' everywhere.", "changed": "The page title, homepage card and Learn menu now say 'Sample Teachings'; the web address is unchanged." },
-    "56": { "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.", "tasks": { "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)." } }
+    "1": {
+      "asked": "A message in the group that was not a website request.",
+      "outcome": "No action needed."
+    },
+    "2": {
+      "asked": "Change the site logo to The Emblem.",
+      "changed": "The site logo was replaced with The Emblem."
+    },
+    "3": {
+      "asked": "A message in the group that was not a website request.",
+      "outcome": "No action needed."
+    },
+    "4": {
+      "asked": "Ideas for a promotional card.",
+      "outcome": "Suggestions were posted in the group; no website change was requested after that."
+    },
+    "5": {
+      "asked": "Fix the issues the quality score listed for the Palestine page.",
+      "changed": "Palestine page: long sentences shortened, raw web addresses replaced with named links, all-caps toned down, a spelling fix, the 26 videos grouped under headings, the UN link corrected and the sources turned into a proper list."
+    },
+    "6": {
+      "asked": "Make the How to Pray page friendlier (accepted daily idea).",
+      "changed": "How to Pray page: a short introduction, app buttons instead of raw web addresses, alt text on the app images and a readable title and description for the booklet."
+    },
+    "7": {
+      "asked": "Fix the broken comparison chart on the Jesus page, using the supplied chart image (accepted idea).",
+      "changed": "Jesus page: the supplied chart image added, the flattened chart lines rebuilt as one block per topic, alt text on the chart images and a spelling fix."
+    },
+    "8": {
+      "asked": "The chart image was low quality: rebuild the table on the page itself and make it look good.",
+      "changed": "Jesus page: the chart images replaced by a styled comparison built into the page (one card per topic, three columns on computers, stacked on phones), quotes kept word for word."
+    },
+    "9": {
+      "asked": "On the Jesus page, add a video link under the Shedinger quote, then add a prepared 'Jesus in Islam' section.",
+      "changed": "Jesus page: a video button under the Shedinger quote, then the 'Jesus in Islam' section with every quote word for word from the prepared text."
+    },
+    "10": {
+      "asked": "Add a second YouTube video to the Jesus page.",
+      "changed": "Jesus page: the video embedded under the existing video button."
+    },
+    "11": {
+      "asked": "Make the Get Involved page more welcoming (accepted daily idea).",
+      "changed": "Get Involved page: a short welcome, jump links to Volunteer, Donate and the Dawah toolkit, and a Contact us button at the end."
+    },
+    "12": {
+      "asked": "Make clear in the Jesus page chart that the Islamic View column is a summary of the teaching, with the Quran verse referenced separately.",
+      "changed": "Jesus page chart: each Islamic View cell shows the teaching, then a separate 'Quran reference' line; the column header explains this. No Quran text added or changed."
+    },
+    "13": {
+      "asked": "Check that the Quran references in the Jesus page chart are relevant, and remove the reference on the circumcision row.",
+      "changed": "Jesus page chart: the circumcision row no longer shows a Quran reference; the other rows were checked and left unchanged."
+    },
+    "14": {
+      "asked": "Rephrase the two closing remarks at the bottom of the Jesus page so they read better; then, as a follow-up, give them their own clearer section.",
+      "tasks": {
+        "1": "Jesus page: the two closing remarks reworded, same facts.",
+        "2": "Jesus page: the remarks rewritten as a section titled 'Finding Jesus through Islam'."
+      }
+    },
+    "15": {
+      "asked": "Make the 99 Beautiful Names section easier to find on the God page.",
+      "changed": "God page: the 99 Names section moved up, right after the introduction, with a short intro and a button to the illustrated guide."
+    },
+    "16": {
+      "asked": "Feature the 99 Beautiful Names guide on the homepage, and add the videos from the old homepage that were missing from the new site.",
+      "tasks": {
+        "1": "Homepage: a new 99 Beautiful Names section with a short intro and a button to the guide.",
+        "2": "The 7 missing old-homepage videos added: 3 on the Quran page and 4 on the Stories page."
+      }
+    },
+    "17": {
+      "asked": "Bring back the old site's chart of Quran translations with QR codes, downloadable, on the Quran page.",
+      "changed": "Quran page: a preview image of the QR-code translations chart above its PDF download."
+    },
+    "18": {
+      "asked": "Improve the Stories page: a warm introduction, the videos grouped by theme, and a clearer closing link (accepted idea).",
+      "tasks": {
+        "1": "Stories page: a two-sentence welcome at the top.",
+        "2": "Stories page: the videos grouped under headings with jump links (no video added or removed).",
+        "3": "Stories page: the closing heading replaced by a clear 'More stories' link."
+      }
+    },
+    "19": {
+      "asked": "Remove the AllAmericanMuslim link and its heading at the bottom of the Stories page.",
+      "changed": "Stories page: the closing link and heading removed."
+    },
+    "20": {
+      "asked": "Add more photos to the homepage slideshow (accepted idea).",
+      "tasks": {
+        "1": "Homepage slideshow: two photos added (5 in total)."
+      },
+      "outcome": "Reverted at the group's request, so the slideshow is back to its earlier photos."
+    },
+    "21": {
+      "asked": "Update the Welcome New Muslim PDF.",
+      "outcome": "The current version was already available to download, so nothing needed to change."
+    },
+    "22": {
+      "asked": "Use clear link names on the Prophet Muhammad page (accepted idea).",
+      "changed": "Prophet Muhammad page: raw web addresses replaced by descriptive link names (same links), the audiobook links merged and the Farewell Sermon download renamed."
+    },
+    "23": {
+      "asked": "When the contact form opens the email app, fill in the two ministry email addresses.",
+      "changed": "Contact form: the email it prepares is now addressed to the two ministry addresses."
+    },
+    "24": {
+      "asked": "Tidy the Quran 101 handouts page: an introduction, readable dated titles and a page name that says these are samples (accepted idea).",
+      "changed": "Quran 101 handouts page: a short introduction, each download with a readable dated title and a one-line description, newest first, and the page renamed 'Quran 101 sample handouts'."
+    },
+    "25": {
+      "asked": "Offer the 99 Names PDF in exchange for an email address.",
+      "outcome": "On hold: the owners chose to leave the page as it is until an email service is picked (free options were suggested)."
+    },
+    "26": {
+      "asked": "Give the Quran 101 handout links shorter, more descriptive titles (follow-up to request 24).",
+      "changed": "Quran 101 handouts: each download now names the topic of that session, taken from the PDF itself."
+    },
+    "27": {
+      "asked": "Retitle the download link on the Free Quran page.",
+      "changed": "Free Quran page: the download link now reads 'Download and listen to the Holy Quran in your preferred language'."
+    },
+    "28": {
+      "asked": "Make the Dawah Toolkit page clearer (accepted idea).",
+      "changed": "Dawah Toolkit: an introduction, clearer download titles with one-line descriptions and section headings; files and links unchanged."
+    },
+    "29": {
+      "asked": "Fix the spelling mistakes found by the weekly check (accepted).",
+      "tasks": {
+        "1": "Four spelling fixes on the Quran, Prophet Muhammad, AI insights and Stories pages.",
+        "2": "A stray leftover first line removed from the original-sin Q&A answer."
+      }
+    },
+    "30": {
+      "asked": "Remove the stray text shown in a screenshot at the bottom of the original-sin Q&A page.",
+      "changed": "Original-sin Q&A page: the stray line and the divider above it removed."
+    },
+    "31": {
+      "asked": "Remove the credits line at the bottom of the original-sin Q&A page.",
+      "changed": "Original-sin Q&A page: the credits line removed."
+    },
+    "32": {
+      "asked": "Split the long sentences on the homepage (from the weekly report).",
+      "outcome": "Nothing to split: the only long sentence is a Quran verse (2:136), which is never reworded. Closed without a change."
+    },
+    "33": {
+      "asked": "Add an Instagram video to the Jesus page.",
+      "changed": "Jesus page: a click-to-play Instagram video player (it loads Instagram only when played) with the first video under the existing videos."
+    },
+    "34": {
+      "asked": "Add a second Instagram video to the Jesus page.",
+      "changed": "Jesus page: the second Instagram video under the first, both titled part 1 and part 2."
+    },
+    "35": {
+      "asked": "Give the two short videos on the Jesus page new titles.",
+      "changed": "Jesus page: the two Instagram videos retitled as requested."
+    },
+    "36": {
+      "asked": "Add an Instagram video to the Quran and History pages.",
+      "tasks": {
+        "1": "Quran page: the Instagram video added under the first video grid.",
+        "2": "History page: the same Instagram video added below the videos."
+      }
+    },
+    "37": {
+      "asked": "Tidy the inner peace Q&A page (accepted idea).",
+      "changed": "Inner peace Q&A: a leftover first line removed, the intro heading made a paragraph, the five steps given proper headings and alt text added to the last image."
+    },
+    "38": {
+      "asked": "On the Stories page: remove two videos, rename a section and feature one video at the top.",
+      "tasks": {
+        "1": "Stories page: the two videos removed.",
+        "2": "Not done: the section rename was dropped.",
+        "3": "Stories page: the featured video added at the top, under the introduction.",
+        "4": "Stories page: the featured video given its exact YouTube title."
+      }
+    },
+    "39": {
+      "asked": "Give the History page's Instagram video a new title.",
+      "changed": "History page: the Instagram video retitled as requested."
+    },
+    "40": {
+      "asked": "Use the exact title for the Quran page's Instagram video.",
+      "changed": "Quran page: the Instagram video retitled with the exact title."
+    },
+    "41": {
+      "asked": "A new page about searching for the truth, with two Yaqeen Institute talks.",
+      "changed": "New page 'The Search for Truth' with the two talks and two photos, linked from the Learn menu and a homepage card."
+    },
+    "42": {
+      "asked": "Show a picture when a page is shared in WhatsApp, Telegram or social media (accepted idea).",
+      "changed": "Every page now has its own share image (its cover photo, or the WiseQuest default); no visible change on the pages."
+    },
+    "43": {
+      "asked": "On the Search for Truth page: a new title, the last paragraph in bold, no subtitle and a spelling check.",
+      "tasks": {
+        "1": "Search for Truth page: the new title (the duplicate heading removed).",
+        "2": "Search for Truth page: subtitle removed, last paragraph bold, spelling checked (no errors found)."
+      }
+    },
+    "44": {
+      "asked": "On the Search for Truth page, add a card to 'Start with the essentials' on the homepage, then put it first.",
+      "tasks": {
+        "1": "Search for Truth page: a card under 'Your next step' linking to 'Start with the essentials'.",
+        "2": "Search for Truth page: the essentials card moved first and 'Have a question?' last."
+      }
+    },
+    "45": {
+      "asked": "Add a Prophet Muhammad card on the homepage under 'Who is God?', then place it right next to it.",
+      "tasks": {
+        "1": "Homepage: a Prophet Muhammad card in 'Start with the essentials'.",
+        "2": "Homepage: the Prophet Muhammad card side by side with 'Who is God?' on phones and tablets."
+      }
+    },
+    "46": {
+      "asked": "Replace the three videos at the bottom of the homepage with the one featured on the Stories page.",
+      "changed": "Homepage: the stories section now shows the single featured video, centred."
+    },
+    "47": {
+      "asked": "Update the Deen Show free Quran link on the Quran page.",
+      "changed": "Quran page: the Deen Show link updated and the shipping note removed."
+    },
+    "48": {
+      "asked": "A new cover photo for the About Us page.",
+      "changed": "About Us: a new cover photo of a Muslim man in prayer (the option the owner chose), with alt text and credit."
+    },
+    "49": {
+      "asked": "Fix the two side-by-side essentials cards on the homepage on phones.",
+      "changed": "Homepage: the essentials cards are one per row on phones, two on tablets and four on computers."
+    },
+    "50": {
+      "asked": "Remove the duplicate PDF at the bottom of the Quran page's downloads.",
+      "changed": "Quran page: the duplicate download removed (both cards pointed to the same file)."
+    },
+    "51": {
+      "asked": "Move the 'Why is there suffering' card under 'Questions people ask' on the homepage.",
+      "changed": "Homepage: the 'Why is there suffering' card now comes after 'Questions people ask'."
+    },
+    "52": {
+      "asked": "Put the 'Why is there suffering' card inside 'Questions people ask', above 'See all questions' (follow-up to request 51).",
+      "changed": "Homepage: the card sits inside 'Questions people ask', just above 'See all questions'."
+    },
+    "53": {
+      "asked": "In every bot message, show the related version and whether the website changed.",
+      "changed": "Bot messages now end with a version line saying whether the website changed, it was a reply only, or more information is needed."
+    },
+    "54": {
+      "asked": "Give the Free Quran page a clearer Google title and description (accepted idea).",
+      "changed": "Free Quran page: a clearer search title and description; nothing visible on the page changed."
+    },
+    "55": {
+      "asked": "Rename the Teachings of Prophet Muhammad page to 'Sample Teachings of Prophet Muhammad' everywhere.",
+      "changed": "The page title, homepage card and Learn menu now say 'Sample Teachings'; the web address is unchanged."
+    },
+    "56": {
+      "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
+      "tasks": {
+        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+      }
+    },
+    "58": {
+      "asked": "Accepted the weekly site check idea: fix four grammar slips on three Q&A pages and Purpose of Life.",
+      "tasks": {
+        "1": "changed"
+      }
+    }
   }
 }

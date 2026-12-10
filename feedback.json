@@ -34,6 +34,9 @@
     "317": {},
     "400": {
       "👍": 1
+    },
+    "425": {
+      "👍": 1
     }
   },
   "adoptions": [
@@ -119,6 +122,12 @@
       "suggestion_message_id": 400,
       "request_id": 54,
       "date": "2026-12-09",
+      "via": "reaction"
+    },
+    {
+      "suggestion_message_id": 425,
+      "request_id": 58,
+      "date": "2026-12-10",
       "via": "reaction"
     }
   ],
@@ -485,6 +494,13 @@
       "date": "2026-12-10",
       "theme": "content",
       "page": "/",
+      "reverted": false
+    },
+    {
+      "request_id": 58,
+      "date": "2026-12-10",
+      "theme": "content",
+      "page": "/qa/is-this-life-like-a-dream/",
       "reverted": false
     }
   ]
