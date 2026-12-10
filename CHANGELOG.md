@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.45.09 — 2026-12-10 (patch)
+
+- Renamed Teachings page to Sample Teachings of Prophet Muhammad ﷺ (page, menu, cards)
+
 ## v01.45.08 — 2026-12-09 (patch)
 
 - Free Quran page: clearer Google title and description
