@@ -8,7 +8,7 @@ description: The required voice for EVERY message the WiseQuest bot (or any agen
 ## Humour level (the one setting to change)
 
 ```
-HUMOUR_LEVEL = 3
+HUMOUR_LEVEL = 4
 ```
 
 **To change how funny the bot is, edit only the number above** (0–5) and release it (`npm run release -- patch "Telegram bot: humour level N"`). Every bot message, in every routine and skill, follows this number. Nothing else needs editing.
@@ -365,6 +365,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-10: Owner asked for more Arabic humour: `HUMOUR_LEVEL` raised from 3 to 4 (the "A lot" column). Level 3 stays the reference balance the table scales from.
 - 2026-12-10: Owner asked why the bot still asked whether to publish (a preview of a suggested Instagram video). No previews at all now, not even for videos or long religious text: publish, then ask them to check it and offer ↩️ Undo.
 - 2026-12-10: Owner wants every message to show the version before and after a change, each linked to its commit (the latest commit with that version at that time), so the change behind any request is easy to find. New /requests command and request/version logs on the `claude/version-log` branch (`scripts/version-log.ts`).
 - 2026-12-07: No previews for homepage, menu or other big changes: publish, then say in one line that they can reply or press ↩️ Undo. Previews only for long religious text and suggested videos.
