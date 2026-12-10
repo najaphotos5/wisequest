@@ -179,7 +179,7 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
   If you would prefer a different order, please reply, for example: move 3 to 1.
   ```
   Keep each line short. If more than 8 tasks are waiting, show the first 8 and "…and N more".
-- **After each task is done:** the usual "done" reply under the request. Its first line always starts with ✅, followed by "Task n of N done" when there are several tasks. Include what changed, the version, the live link and "If you would like this task undone, please reply /revert <id>.<n>." Don't add "Next up" (the status card shows it); add or the closing duʿāʾ when it was the last one.
+- **After each task is done:** the usual "done" reply under the request. Its first line always starts with ✅, followed by "Task n of N done" when there are several tasks. Include what changed, the version line with the before → after versions linked to their commits (telegram-voice, rule 5: `npx tsx scripts/version-log.ts links <merge_sha>`), the live link and "If you would like this task undone, please reply /revert <id>.<n>." Don't add "Next up" (the status card shows it); add or the closing duʿāʾ when it was the last one.
 - Never post more than one queue message per request per run.
 
 ### 3a. One live status card per request (edit it, don't re-post)
@@ -203,7 +203,7 @@ Each request has **one status card**: a bot message that shows its progress and 
 
 ### 3b. Done message: one message with its screenshots
 
-Headline `<b>✅ Done · #<id> <title> (task n of N)</b>` first, then the Arabic line, then what changed (details folded in `<blockquote expandable>`), the version, the live link and the revert line. Add `🔗 See it live` and `↩️ Undo` buttons when it is a single message (not an album). Previews get the `✅ Publish` / `✏️ Change` buttons (telegram-voice).
+Headline `<b>✅ Done · #<id> <title> (task n of N)</b>` first, then the Arabic line, then what changed (details folded in `<blockquote expandable>`), the live link, the revert line and the version line `🏷 vBEFORE → vAFTER · 🛠 Website changed · see changes` with each version linked to its commit (telegram-voice rule 5). Save `version_before` with the task. After a task is done (or reverted), run `npx tsx scripts/version-log.ts publish` so REQUESTS.md and VERSIONS.md include it (failures there never block the done message). Add `🔗 See it live` and `↩️ Undo` buttons when it is a single message (not an album). Previews get the `✅ Publish` / `✏️ Change` buttons (telegram-voice).
 
 
 When before/after screenshots exist, the done text is the **caption of the screenshot album**, not a separate message: `sendMediaGroup` with the caption on the first photo (the "before"), replying to the request (or in its topic). Telegram captions allow 1,024 characters (emoji count as 2): keep the done text under 1,000; if it is longer, shorten it rather than splitting. Without screenshots, send the done text alone with `sendMessage`. Save the album's first message id as the done message (for reactions, `/revert` replies and follow-ups).
