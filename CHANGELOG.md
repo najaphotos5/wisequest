@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.47.04 — 2026-12-10 (patch)
+
+- Instagram reel title is now Self-discipline
+
 ## v01.47.03 — 2026-12-10 (patch)
 
 - Instagram reel on the homepage Five Pillars and New Muslims page

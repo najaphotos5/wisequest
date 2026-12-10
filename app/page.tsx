@@ -142,7 +142,7 @@ export default async function Home() {
             ))}
           </ol>
           <div className="mx-auto mt-10 max-w-sm rounded-2xl bg-surface px-4 text-ink shadow-lg">
-            <InstagramReel id="DgvJY70APDN" title="Watch this short video" cover={false} />
+            <InstagramReel id="DgvJY70APDN" title="Self-discipline" cover={false} />
           </div>
           <p className="mt-10 text-center">
             <Link href="/start#five-pillars" className="btn-light px-7 py-3 text-base">Learn about each pillar</Link>
