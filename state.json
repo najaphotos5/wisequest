@@ -1288,17 +1288,18 @@
     {
       "id": 56,
       "message_id": 412,
-      "status": "queued",
+      "status": "done",
       "bot_message_ids": [
         414,
         415,
         416,
         418,
-        419
+        419,
+        421
       ],
       "branch": "claude/todo-56-1",
       "pr": 62,
-      "summary": "Instagram reel DgvJY70APDN on homepage Five Pillars and New Muslims encouragement (preview, v01.45.10)",
+      "summary": "Instagram reel on homepage Five Pillars and New Muslims page (v01.47.03)",
       "theme": "content",
       "topic_id": 413,
       "card_message_id": 415,
@@ -1306,13 +1307,16 @@
         {
           "n": 1,
           "title": "Place Instagram reel on homepage Five Pillars and New Muslims page",
-          "status": "preview",
+          "status": "done",
           "pr": 62,
           "preview_message_id": 418,
           "preview_at": 1796864700,
-          "details": "Embed <InstagramReel id=DgvJY70APDN> (neutral title: Watch this short video; owner may give a better title) in the Five Pillars section of the homepage (app/page.tsx) and in Words of encouragement on /new-muslims/ after the two YouTube videos. Branch claude/todo-56-1, PR 62 (unmerged until owner thumbs-up)."
+          "details": "Embed <InstagramReel id=DgvJY70APDN> (neutral title: Watch this short video; owner may give a better title) in the Five Pillars section of the homepage (app/page.tsx) and in Words of encouragement on /new-muslims/ after the two YouTube videos. Branch claude/todo-56-1, PR 62 (unmerged until owner thumbs-up).",
+          "merge_sha": "7710832e65d49e1ff31989f8357e396cd3e38735",
+          "version": "v01.47.03"
         }
-      ]
+      ],
+      "merge_sha": "7710832e65d49e1ff31989f8357e396cd3e38735"
     }
   ],
   "awaiting": [
@@ -1952,6 +1956,13 @@
       "sent_at": 1796864700,
       "reminders": 1,
       "reminded_at": 1796869994
+    },
+    {
+      "key": "d56.1",
+      "kind": "done",
+      "message_id": 421,
+      "request_id": 56,
+      "sent_at": 1796872087
     }
   ],
   "queue": [],
@@ -1985,7 +1996,9 @@
     "بارك الله فيكم، وجزاكم الله خيرًا",
     "حياكم الله، أبشر بإذن الله",
     "تم بحمد الله، جزاك الله خيرًا على التوجيه",
-    "اللهم انفع بهذا الموقع كل من يقصده"
+    "اللهم انفع بهذا الموقع كل من يقصده",
+    "تم بحمد الله، نسأل الله أن ينفع به",
+    "اللهم اجعله خالصًا لوجهك، وبارك في جهودكم"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -2006,11 +2019,8 @@
     "date": "2026-12-09",
     "human_events": 4
   },
-  "lock": {
-    "started_at": 1796871715,
-    "run": "2026-12-10T03:01"
-  },
-  "last_run_at": 1796868126,
+  "lock": null,
+  "last_run_at": 1796872087,
   "health": {
     "failures": 0
   },
