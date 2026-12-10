@@ -479,6 +479,13 @@
       "theme": "navigation",
       "page": "/learn/muhammad/teachings",
       "reverted": false
+    },
+    {
+      "request_id": 56,
+      "date": "2026-12-10",
+      "theme": "content",
+      "page": "/",
+      "reverted": false
     }
   ]
 }
