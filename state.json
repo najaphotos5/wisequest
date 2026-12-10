@@ -1,8 +1,8 @@
 {
-  "offset": 109084626,
+  "offset": 109084627,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 57,
+  "next_id": 58,
   "requests": [
     {
       "id": 1,
@@ -1317,6 +1317,30 @@
         }
       ],
       "merge_sha": "7710832e65d49e1ff31989f8357e396cd3e38735"
+    },
+    {
+      "id": 57,
+      "message_id": 420,
+      "status": "done",
+      "bot_message_ids": [
+        424
+      ],
+      "branch": "claude/todo-57-1",
+      "pr": 63,
+      "merge_sha": "bd8e483a8007bdb204e698b9c1fd55181b586e06",
+      "summary": "Instagram reel title set to Self-discipline (v01.47.04)",
+      "theme": "content",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Set reel title to Self-discipline",
+          "status": "done",
+          "pr": 63,
+          "merge_sha": "bd8e483a8007bdb204e698b9c1fd55181b586e06",
+          "version": "v01.47.04",
+          "version_before": "v01.47.03"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -1963,6 +1987,13 @@
       "message_id": 421,
       "request_id": 56,
       "sent_at": 1796872087
+    },
+    {
+      "key": "d57.1",
+      "kind": "done",
+      "message_id": 424,
+      "request_id": 57,
+      "sent_at": 1796875676
     }
   ],
   "queue": [],
@@ -2019,11 +2050,8 @@
     "date": "2026-12-09",
     "human_events": 4
   },
-  "lock": {
-    "started_at": 1796875296,
-    "run": "2026-12-10T04:01"
-  },
-  "last_run_at": 1796872087,
+  "lock": null,
+  "last_run_at": 1796875676,
   "health": {
     "failures": 0
   },
