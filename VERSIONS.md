@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-10 17:02 UTC._
+_Updated 2026-12-10 22:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.47.06](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) | 2026-12-10 | Moved the 4500 Religions video to The Search for Truth with an introduction | [#59](REQUESTS.md#request-59) |
 | [v01.47.05](https://github.com/najaphotos5/wisequest/commit/55d86e38d78fc3b8d8b218133e66ad326dbecb7d) | 2026-12-10 | Fixed 4 grammar slips on Q&A and Purpose of Life pages | [#58.1](REQUESTS.md#request-58) |
 | [v01.47.04](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) | 2026-12-10 | Instagram reel title is now Self-discipline | [#57.1](REQUESTS.md#request-57) |
 | [v01.47.03](https://github.com/najaphotos5/wisequest/commit/7710832e65d49e1ff31989f8357e396cd3e38735) | 2026-12-10 | Add Instagram reel to homepage Five Pillars and New Muslims encouragement | [#56.1](REQUESTS.md#request-56) |
