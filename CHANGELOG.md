@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.47.06 — 2026-12-10 (patch)
+
+- Moved the 4500 Religions video to The Search for Truth with an introduction
+
 ## v01.47.05 — 2026-12-10 (patch)
 
 - Fixed 4 grammar slips on Q&A and Purpose of Life pages
