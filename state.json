@@ -2028,7 +2028,9 @@
       "kind": "done",
       "message_id": 424,
       "request_id": 57,
-      "sent_at": 1796875676
+      "sent_at": 1796875676,
+      "followed_up": true,
+      "closed": true
     },
     {
       "key": "d58.1",
@@ -2096,11 +2098,8 @@
     "date": "2026-12-10",
     "human_events": 1
   },
-  "lock": {
-    "started_at": 1796925709,
-    "run": "2026-12-10T18:01Z"
-  },
-  "last_run_at": 1796922142,
+  "lock": null,
+  "last_run_at": 1796925738,
   "health": {
     "failures": 0
   },
