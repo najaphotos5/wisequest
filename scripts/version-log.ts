@@ -9,8 +9,9 @@
  *
  * The version of a commit is the VERSION file in that commit (commit subjects are not trusted: some say "vv…" or a stale number).
  * When several commits share a version, each is listed; a version's link is always its LATEST commit at that time.
- * Requests are matched through the merged pull request's branch (claude/todo-<request>-<task>, claude/revert-<request>),
- * read with `gh api`. Without gh, the request log is skipped and only VERSIONS.md is written.
+ * Requests are matched through the merged pull request's branch (claude/todo-<request>-<task>, claude/revert-<request>, read with
+ * `gh api`), then the bot's state (state.json: merge_sha or version). Summaries (asked / changed / per task) come from
+ * request-log.json on claude/telegram-state, written by the bot (task-queue). Never copy names or messages into it.
  * Never merge `claude/version-log` into main; it is regenerated from main's history on every publish.
  */
 import { execFileSync } from "node:child_process";
@@ -93,27 +94,66 @@ function prBranches(): Map<number, string> | null {
   }
 }
 
+type StateTask = { n?: number; title?: string; status?: string; pr?: number; merge_sha?: string; version?: string };
+type StateReq = { id: number; status?: string; summary?: string; pr?: number; merge_sha?: string; version?: string; tasks?: StateTask[] };
+type LogEntry = { asked?: string; changed?: string; outcome?: string; tasks?: Record<string, string> };
+
+/** A JSON file from the bot's state branch (claude/telegram-state), or null. */
+function stateFile<T>(name: string): T | null {
+  try {
+    git("fetch", "-q", "origin", "claude/telegram-state");
+  } catch { /* use what we have */ }
+  try { return JSON.parse(git("show", `origin/claude/telegram-state:${name}`)) as T; } catch { return null; }
+}
+
+const STATUS: Record<string, string> = {
+  done: "✅ Done", reverted: "↩️ Reverted", queued: "⏳ Waiting", preview: "👀 Preview waiting", "in-progress": "✍ In progress",
+  "needs-info": "🤔 On hold", answered: "💬 Answered, no change needed", declined: "🙏 Declined", ignored: "Not a website request",
+};
+const md = (t: string) => t.replace(/\|/g, "\\|").replace(/\n+/g, " ");
+
 function build(dir: string) {
   fetchMain();
-  const commits = mainHistory();
-  const newestFirst = commits;
+  const newestFirst = mainHistory();
   const updated = new Date().toISOString().replace("T", " ").slice(0, 16) + " UTC";
   fs.mkdirSync(dir, { recursive: true });
 
-  // VERSIONS.md: one row per commit on main.
+  // Which commit belongs to which request: the PR branch first (claude/todo-<id>-<n>, claude/revert-<id>),
+  // then the bot's state (merge_sha, or the version for changes made without a PR).
   const prs = prBranches();
-  const reqOf = (c: Commit) => {
+  const state = stateFile<{ requests?: StateReq[] }>("state.json");
+  const log = stateFile<{ requests?: Record<string, LogEntry> }>("request-log.json")?.requests ?? {};
+  type Ref = { kind: string; id: number; task?: number };
+  const refOf = new Map<string, Ref>();
+  for (const c of newestFirst) {
     const ref = c.pr ? prs?.get(c.pr) : undefined;
     const m = ref?.match(/^claude\/(todo|revert)-(\d+)(?:-(\d+)|[a-z])?$/);
-    return m ? { kind: m[1], id: Number(m[2]), task: m[3] ? Number(m[3]) : undefined } : undefined;
+    if (m) refOf.set(c.sha, { kind: m[1], id: Number(m[2]), task: m[3] ? Number(m[3]) : undefined });
+  }
+  const bySha = (sha?: string) => (sha ? newestFirst.find((c) => c.sha.startsWith(sha)) : undefined);
+  const byVersion = (v?: string) => {
+    if (!v) return undefined;
+    const want = v.startsWith("v") ? v : `v${v}`;
+    const same = newestFirst.filter((c) => c.version === want);
+    return same[same.length - 1]; // the commit that introduced that version
   };
+  for (const r of state?.requests ?? []) {
+    const tasks = r.tasks?.length ? r.tasks : r.status === "done" || r.status === "reverted" ? [{ merge_sha: r.merge_sha, version: r.version ?? r.summary?.match(/\(v?(\d+\.\d+\.\d+)\)/)?.[1] } as StateTask] : [];
+    for (const t of tasks) {
+      if (t.status && !["done", "reverted"].includes(t.status)) continue;
+      const c = bySha(t.merge_sha) ?? byVersion(t.version);
+      if (c && !refOf.has(c.sha)) refOf.set(c.sha, { kind: "todo", id: r.id, task: r.tasks?.length ? t.n : undefined });
+    }
+  }
+
+  // VERSIONS.md: one row per commit on main.
   const seen = new Set<string>();
   const vrows = newestFirst.map((c) => {
-    const r = reqOf(c);
+    const r = refOf.get(c.sha);
     const dup = seen.has(c.version) ? " (earlier commit with the same version)" : "";
     seen.add(c.version);
     const req = r ? `[#${r.id}${r.task ? `.${r.task}` : ""}](REQUESTS.md#request-${r.id})${r.kind === "revert" ? " ↩️" : ""}` : "";
-    return `| ${vlink(c)}${dup} | ${c.date} | ${clean(c.subject)} | ${req} |`;
+    return `| ${vlink(c)}${dup} | ${c.date} | ${md(clean(c.subject))} | ${req} |`;
   });
   fs.writeFileSync(path.join(dir, "VERSIONS.md"),
     `# WiseQuest versions\n\nEvery version of wisequest.org, newest first. Each version links to its commit (the exact change). ` +
@@ -121,30 +161,48 @@ function build(dir: string) {
     `Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).\n\n_Updated ${updated}._\n\n` +
     `| Version | Date | Change | Request |\n|---|---|---|---|\n${vrows.join("\n")}\n`);
 
-  if (!prs) { console.error("gh not available: REQUESTS.md not written"); return { versions: vrows.length, requests: 0 }; }
-
-  // REQUESTS.md: grouped by request, newest request first. "Before" = the parent commit (latest commit at that time).
-  type Row = { c: Commit; task?: number; kind: string; before?: Commit };
+  // REQUESTS.md: every request, newest first. "Before" = the parent commit (the latest commit at that time).
+  type Row = { c: Commit; ref: Ref; before?: Commit };
   const byReq = new Map<number, Row[]>();
   newestFirst.forEach((c, i) => {
-    const r = reqOf(c);
-    if (!r) return;
-    const before = newestFirst[i + 1];
-    byReq.set(r.id, [...(byReq.get(r.id) ?? []), { c, task: r.task, kind: r.kind, before }]);
+    const ref = refOf.get(c.sha);
+    if (ref) byReq.set(ref.id, [...(byReq.get(ref.id) ?? []), { c, ref, before: newestFirst[i + 1] }]);
   });
-  const ids = [...byReq.keys()].sort((a, b) => b - a);
+  const stateById = new Map((state?.requests ?? []).map((r) => [r.id, r]));
+  const ids = [...new Set([...byReq.keys(), ...stateById.keys(), ...Object.keys(log).map(Number)])].sort((a, b) => b - a);
   const sections = ids.map((id) => {
-    const rows = byReq.get(id)!.slice().reverse(); // oldest task first
-    const reverted = rows.some((r) => r.kind === "revert");
-    const title = clean(rows.find((r) => r.kind === "todo")?.c.subject ?? rows[0].c.subject);
-    const lines = rows.map((r) =>
-      `| ${r.kind === "revert" ? "↩️ revert" : r.task ? `task ${r.task}` : "—"} | ${r.c.date} | ${r.before ? vlink(r.before) : "—"} → ${vlink(r.c)} | ${clean(r.c.subject)} | [changes](${r.before ? `${GH}/compare/${r.before.sha.slice(0, 12)}...${r.c.sha.slice(0, 12)}` : commitUrl(r.c.sha)}) · [PR #${r.c.pr}](${GH}/pull/${r.c.pr}) |`);
-    return `## Request ${id}\n\n**${title}**${reverted ? " (reverted)" : ""}\n\n| Task | Date | Version (before → after) | Change | Links |\n|---|---|---|---|---|\n${lines.join("\n")}\n`;
+    const rows = (byReq.get(id) ?? []).slice().reverse(); // oldest first
+    const st = stateById.get(id);
+    const e = log[String(id)] ?? {};
+    const reverted = st?.status === "reverted" || rows.some((r) => r.ref.kind === "revert");
+    const status = reverted ? STATUS.reverted : STATUS[st?.status ?? (rows.length ? "done" : "")] ?? st?.status ?? "";
+    const first = rows.find((r) => r.ref.kind === "todo");
+    const title = first ? clean(first.c.subject) : (st?.summary ?? "").split(/[;(]/)[0].trim() || e.asked || "Request";
+    const parts = [`## Request ${id}`, "", `**${md(title)}**`, "", `Status: ${status}`, ""];
+    if (e.asked) parts.push(`**Asked:** ${e.asked}`, "");
+    if (e.changed) parts.push(`**Changed:** ${e.changed}`, "");
+    if (e.outcome) parts.push(`**Outcome:** ${e.outcome}`, "");
+    if (rows.length) {
+      let k = 0;
+      const lines = rows.map((r) => {
+        const n = r.ref.kind === "revert" ? undefined : r.ref.task ?? (rows.filter((x) => x.ref.kind === "todo").length > 1 ? ++k : undefined);
+        const what = (n && e.tasks?.[String(n)]) || (rows.length === 1 && e.changed) || clean(r.c.subject);
+        const changes = r.before ? `${GH}/compare/${r.before.sha.slice(0, 12)}...${r.c.sha.slice(0, 12)}` : commitUrl(r.c.sha);
+        const pr = r.c.pr && prs?.has(r.c.pr) ? ` · [PR #${r.c.pr}](${GH}/pull/${r.c.pr})` : "";
+        return `| ${r.ref.kind === "revert" ? "↩️ revert" : n ? `task ${n}` : "—"} | ${r.c.date} | ${r.before ? vlink(r.before) : "—"} → ${vlink(r.c)} | ${md(what)} | [changes](${changes})${pr} |`;
+      });
+      parts.push("| Task | Date | Version (before → after) | What changed | Links |", "|---|---|---|---|---|", ...lines, "");
+    }
+    // Tasks that never reached the website (declined, waiting): listed so the request is complete.
+    const pending = (st?.tasks ?? []).filter((t) => t.status && !["done", "reverted"].includes(t.status));
+    for (const t of pending) parts.push(`- Task ${t.n}: ${STATUS[t.status!] ?? t.status}. ${e.tasks?.[String(t.n)] ?? ""}`.trim());
+    if (pending.length) parts.push("");
+    return parts.join("\n");
   });
   fs.writeFileSync(path.join(dir, "REQUESTS.md"),
-    `# WiseQuest requests\n\nEvery change requested in the Telegram group and published by the bot, newest request first. ` +
-    `Each version links to its commit; "changes" shows exactly what changed. All versions: [VERSIONS.md](VERSIONS.md).\n` +
-    `Requests still waiting are shown by /queue and /status in Telegram.\n\n_Updated ${updated}._\n\n${sections.join("\n")}`);
+    `# WiseQuest requests\n\nEvery request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, ` +
+    `each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. ` +
+    `All versions: [VERSIONS.md](VERSIONS.md).\n\n_Updated ${updated}._\n\n${sections.join("\n")}`);
   return { versions: vrows.length, requests: ids.length };
 }
 

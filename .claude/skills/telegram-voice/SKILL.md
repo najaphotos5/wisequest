@@ -99,7 +99,6 @@ Formal English examples:
    - `🙋 Input needed · A video for the Prayer page`
    - `✅ Done · #12 Ramadan page (task 2 of 3)`
    - `❓ Question · #12 Ramadan page`
-   - `👀 Preview · #12 Ramadan page`
    - `📊 Weekly report · 27 Nov – 3 Dec`
    - `📸 Story · This week at WiseQuest`
    - `⏰ Reminder · <title of what it is about>`
@@ -126,14 +125,14 @@ Formal English examples:
 
 **Silent or not.** Send with `disable_notification: true` when nobody needs to act:
 - status-card edits (edits never notify anyway), queue messages, done messages for ideas nobody personally asked for, "did you see it?" follow-ups, stories, check-ins, pointers to another topic, the topic guides, statistics answers.
-Send **with** a notification (the default) when someone needs to act or asked for it: questions, previews, 🙋 input requests, daily ideas, the weekly report, reminders, the evening "waiting for you" note, done messages for a person's own request, answers to a command someone just sent, and alerts.
+Send **with** a notification (the default) when someone needs to act or asked for it: questions, 🙋 input requests, daily ideas, the weekly report, reminders, the evening "waiting for you" note, done messages for a person's own request, answers to a command someone just sent, and alerts.
 
 **Buttons (inline keyboard).** Add buttons so people can tap instead of typing a reply. Taps are processed at the **next hourly run**, so tapping shows a short spinner and nothing else until then; each guide says so.
 | Message | Buttons (`callback_data`) |
 |---|---|
 | Daily idea, `/idea`, `/page` idea, site check | `👍 Do it` (`i:<message_id>:y`) · `👎 Skip` (`i:<message_id>:n`) · `🔗 Open page` (URL button to the page) |
 | 🙋 input request | `🔗 Open page` (URL) only; the answer is a reply |
-| Preview | `✅ Publish` (`p:<request_id>.<task>:y`) · `✏️ Change` (`p:<request_id>.<task>:c`, then ask what to change) · `🔗 Preview` (URL, if the screenshots link a page) |
+| Preview (old, no longer sent) | `✅ Publish` (`p:<request_id>.<task>:y`) · `✏️ Change` (`p:<request_id>.<task>:c`, then ask what to change) · `🔗 Preview` (URL, if the screenshots link a page) |
 | "Shall I add this to the queue?" offer | `👍 Yes, add it` (`o:<ask_message_id>:y`) · `👎 No` (`o:<ask_message_id>:n`) |
 | Weekly report | `✅ I've read it` (`r:<message_id>:read`) · `🔗 Website` (URL) |
 | Done message | `🔗 See it live` (URL) · `↩️ Undo` (`u:<request_id>.<task>`, asks "Are you sure?" with `Yes, undo` / `No`) |
@@ -366,6 +365,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-10: Owner asked why the bot still asked whether to publish (a preview of a suggested Instagram video). No previews at all now, not even for videos or long religious text: publish, then ask them to check it and offer ↩️ Undo.
 - 2026-12-10: Owner wants every message to show the version before and after a change, each linked to its commit (the latest commit with that version at that time), so the change behind any request is easy to find. New /requests command and request/version logs on the `claude/version-log` branch (`scripts/version-log.ts`).
 - 2026-12-07: No previews for homepage, menu or other big changes: publish, then say in one line that they can reply or press ↩️ Undo. Previews only for long religious text and suggested videos.
 - 2026-12-07: Too many questions and task splits were confusing (e.g. one Stories page request became 4 tasks and 11 messages; a video title was asked twice). Now: one task per request unless there is a real reason (task-queue 1), and decide-then-allow-undo instead of asking (task-queue 1b).

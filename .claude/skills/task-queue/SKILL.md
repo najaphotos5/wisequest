@@ -56,7 +56,6 @@ Do this for every new request: a `/todo`, an accepted idea or a website request.
   - a change plus the small things it needs (a new page **and** its card on the homepage and its menu link = 1 task, unless the page itself is long)
   - corrections and additions that arrive while the task hasn't started: update the task
 - **Split only when there is a real reason**, and then into as few tasks as possible (**at most 3**):
-  - one part needs a **preview** (task-queue 2b: homepage, menu, Palestine, deleting/renaming pages, 300+ words of religious text) and the other parts don't: the preview part is its own task, so the rest isn't held up
   - one part is **waiting for an answer** (see 1b) and the others can go ahead
   - the work is genuinely **too big to do really well in one run** (e.g. writing a whole new long page **and** redesigning another page), or it is on **unrelated pages with substantial work on each**
 - A **separate request** sent with `/todo` is its own request, as usual. A follow-up without `/todo` from the same person about the same request (a reply, or within 2 hours while it isn't finished) **joins the existing task** if that task hasn't started, or becomes **one** new task at the back of the queue if it has.
@@ -64,7 +63,7 @@ Do this for every new request: a `/todo`, an accepted idea or a website request.
 - **Before asking anything, read the task's `details` and the request's other saved fields.** If the answer is there, use it.
 - Each task's instructions are the matching part of the request (or the idea's `todo`), complete and exact. **Save any wording meant for the website** (a new title, a sentence to add, a video title) word for word in the task in `state.json`: it will be public on the site anyway, and saving it means nobody is asked again. Never save names or other chat text. Quran/hadith wording is copied word for word, never split mid-quote.
 - Add the task(s) to the **back** of `queue`, in order.
-- Then react 👀. Post the status card (section 3a) only; don't post a separate "I have divided this into tasks" message. If you split, the card shows the parts and one short line says why (e.g. "The homepage part needs a preview, so it is a separate step.").
+- Then react 👀. Post the status card (section 3a) only; don't post a separate "I have divided this into tasks" message. If you split, the card shows the parts and one short line says why.
 
 **Requests already split under the old rules:** at the start of a run, if a request has two or more `queued` tasks that section 1 would keep together (same page, or the same small change), merge them into one task (combine their `details`), update the queue and the status card. Don't post a message about it.
 
@@ -96,7 +95,7 @@ The owners prefer **a reasonable change they can undo over a question**: every c
 
 1. First handle reverts, commands and reorder requests (sections 4–5 and the telegram-commands skill). Answering questions doesn't count as the run's task.
    - **If publishing is paused** (`state.paused`, set by an owner with `/pause`): stop here. Keep recording, splitting and queueing new requests, and mention in replies that publishing is paused, but don't work on or publish tasks.
-   - **Previews first:** for every task in `preview` (section 2b), publish it if it was approved, or if 2 hours have passed with no 👎 and no change request. Publishing a preview counts as this run's one publish.
+   - **Old previews first:** any task still in `preview` (section 2b) is published now, whether or not anyone answered. Publishing it counts as this run's one publish.
 2. Take the **first task in `queue` whose status is `queued`**.
    - Skip tasks that are `needs-info`: they keep their place, and the next ready task goes ahead.
    - If the queue is empty, finish quietly.
@@ -104,33 +103,18 @@ The owners prefer **a reasonable change they can undo over a question**: every c
 4. If the task turns out to need information: ask (🤔 + numbered questions), set the task to `needs-info` and leave it in the queue. If time is left, you may start the next ready task, but **never publish more than one task per run**.
 5. If the task isn't allowed: decline that task only (🙏 + reason), set it to `declined`, remove it from the queue. The other tasks of the request carry on.
 
-## 2b. Publish first, undo if needed (previews are rare)
+## 2b. Publish first, undo if needed (no previews)
 
 **Publish changes straight away, including the homepage, the menu, the footer, site-wide design and changes across many pages.** The owners prefer seeing the change live and undoing it if they don't like it over being asked first (owner feedback, 2026-12-07). Every change can be undone with `/revert` or the ↩️ Undo button.
 
 For a bigger change (homepage, menu, site-wide, 5+ pages, renaming or moving a page), the done message says so plainly, in one line after the changes: "This changes the homepage for every visitor. If you would prefer it differently, reply here with what to change, or press ↩️ Undo to put it back." Include before/after screenshots as usual. Never ask for approval first. When a page is renamed or moved, always add the redirect from the old address in the same task.
 
-**A preview first is only for these two cases**, where a mistake would be about religion and the bot cannot fully check it itself:
-- adding or replacing more than ~300 words of **religious content** (explanations of beliefs, verses, hadith)
-- adding a **video** a member suggested (telegram-commands "Replies to an input request"), because the bot cannot watch it: publish only on a 👍 from the suggester or an owner, never automatically
+**There are no previews: never ask whether to publish** (owner rule, 2026-12-10; this replaces any mention of previews in the routine prompt, e.g. "big or sensitive tasks get a preview"). This includes videos the bot cannot watch and long religious text. Make the change, publish it, and in the done message ask them to check it and say how to undo it:
+- **A video a member suggested** (the bot cannot watch it): "I cannot watch videos myself, so please take a look at it on the page. If it isn't right, reply with what to change, or press ↩️ Undo to remove it."
+- **More than ~300 words of religious content** (beliefs, verses, hadith; still copied word for word from the source, never invented): "Please read the new text on the page. If anything should be worded differently, reply here, or press ↩️ Undo to put it back."
+- When a video has no title from the person, use a plain neutral title and invite a better one in the same done message ("Reply with a title you prefer and I will use it"). That is not a question that blocks publishing.
 
-**Previews already waiting** under the old rules for anything else (e.g. a homepage card): publish them on the next run, and post the normal done message with the undo line.
-
-How it works:
-1. Do the work on the task's branch and open the PR as usual, meeting the Quality bar, but **don't merge**.
-2. Take screenshots of the changed page(s) from the **local build** (section 2c), at phone width and desktop width.
-3. Reply under the request with:
-   - an Arabic opening, then: "This touches religious content (or a video I cannot watch), so here is a preview before it goes live:"
-   - the screenshots (a media group)
-   - 2–4 bullets saying exactly what changes
-   - "👍 = publish it now · Reply with any changes you would like. If there is no reply within 2 hours, I will publish it."
-4. Set the task status to `preview`, with `preview_message_id` (the text message) and `preview_at`. It leaves the queue's working slot, so later runs may work on the next task meanwhile.
-5. In later runs:
-   - **👍 or an approving reply** from the requester or an owner: publish it.
-   - **A reply asking for changes:** make them on the same branch (this counts as the run's task) and post a new preview. The 2 hours restart.
-   - **👎** with no explanation: set it to `needs-info` and ask what they would like changed.
-   - **2 hours with none of these:** publish it.
-6. If screenshots can't be taken, the preview is the bullets plus a short quote of the new text (up to ~500 characters).
+**Previews still waiting** from the old rules (status `preview`): publish them at the start of the next run (it counts as that run's one publish), delete the old preview message's buttons (`editMessageReplyMarkup` with an empty keyboard), and post the normal done message with the check-and-undo line.
 
 ## 2c. Screenshots (previews and "done" replies)
 
@@ -199,11 +183,11 @@ Each request has **one status card**: a bot message that shows its progress and 
   Statuses: ⏳ queued (with queue position) · ✍ in progress · 👀 preview waiting · 🤔 needs your answer · ✅ done (version) · 🙏 declined · ↩️ reverted.
 - **Edit it** (`editMessageText`) every run in which anything about the request changes: a task starts, finishes, moves in the queue, waits for an answer, or is reverted. Ignore "message is not modified" errors. If editing fails because the card is gone, post a new card and save its id.
 - **These no longer get their own message:** the task split, queue position changes, "next up", "now working on it". They only update the card. (The whole-queue message in section 3 is still sent once when a new request joins a non-empty queue.)
-- **These still get a new message**, because a person needs to act or should be notified: questions (needs-info), previews, each task's done message (3b) and the final "all done" closing.
+- **These still get a new message**, because a person needs to act or should be notified: questions (needs-info), each task's done message (3b) and the final "all done" closing.
 
 ### 3b. Done message: one message with its screenshots
 
-Headline `<b>✅ Done · #<id> <title> (task n of N)</b>` first, then the Arabic line, then what changed (details folded in `<blockquote expandable>`), the live link, the revert line and the version line `🏷 vBEFORE → vAFTER · 🛠 Website changed · see changes` with each version linked to its commit (telegram-voice rule 5). Save `version_before` with the task. After a task is done (or reverted), run `npx tsx scripts/version-log.ts publish` so REQUESTS.md and VERSIONS.md include it (failures there never block the done message). Add `🔗 See it live` and `↩️ Undo` buttons when it is a single message (not an album). Previews get the `✅ Publish` / `✏️ Change` buttons (telegram-voice).
+Headline `<b>✅ Done · #<id> <title> (task n of N)</b>` first, then the Arabic line, then what changed (details folded in `<blockquote expandable>`), the live link, the revert line and the version line `🏷 vBEFORE → vAFTER · 🛠 Website changed · see changes` with each version linked to its commit (telegram-voice rule 5). Save `version_before` with the task. After a task is done (or reverted), update `request-log.json` on `claude/telegram-state` (same worktree and retry rules as `state.json`): `requests.<id>.asked` = one or two sentences summarising what was asked (written when the request is queued), and `requests.<id>.tasks.<n>` = one sentence on what this task changed on the site (or `changed` for a one-task request, `outcome` when it ends without a change: answered, declined, on hold). Summaries only: never a person's name, never their message word for word (the repo is public). Then run `npx tsx scripts/version-log.ts publish` so REQUESTS.md and VERSIONS.md include it (failures there never block the done message). Add `🔗 See it live` and `↩️ Undo` buttons when it is a single message (not an album).
 
 
 When before/after screenshots exist, the done text is the **caption of the screenshot album**, not a separate message: `sendMediaGroup` with the caption on the first photo (the "before"), replying to the request (or in its topic). Telegram captions allow 1,024 characters (emoji count as 2): keep the done text under 1,000; if it is longer, shorten it rather than splitting. Without screenshots, send the done text alone with `sendMessage`. Save the album's first message id as the done message (for reactions, `/revert` replies and follow-ups).

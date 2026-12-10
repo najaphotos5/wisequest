@@ -57,7 +57,7 @@ To adjust an idea, reply with the change. 🙋 ideas need your input: just reply
 
 3️⃣ The queue: one task per hour
 The bot completes one task each hour, checks it on computer and phone, and replies with before/after screenshots and the version before → after, each linked to its exact change.
-Changes go live straight away, even big ones; reply or press ↩️ Undo if you don't like one. Only long religious texts and suggested videos get a preview first.
+Every change goes live straight away, with no approval step; reply or press ↩️ Undo if you don't like one.
 New requests join the end of the queue.
 Reply "move 3 to 1" = change the order (your own tasks; owners can move any task)
 /queue remove 3 = remove one of your waiting tasks

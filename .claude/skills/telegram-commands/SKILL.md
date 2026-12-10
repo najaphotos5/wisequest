@@ -97,7 +97,7 @@ If anyone else sends these, reply kindly that only the site owners can use the c
 
 The reader (`scripts/telegram-updates.cjs`) also returns taps on the bot's inline buttons as `callback_query` updates (`from.id`, `data`, `message`). Handle them in the same run, after messages and reactions, following the button table in `telegram-voice` ("Formatting, notifications and buttons"):
 - `i:<id>:y` / `i:<id>:n`: same as a 👍 / 👎 on idea `<id>`.
-- `p:<request>.<task>:y` / `:c`: same as approving the preview / asking for a change (then ask what to change, in the request's topic).
+- `p:<request>.<task>:y` / `:c` (buttons on old preview messages): `y` = publish it now if it is still waiting; `:c` = ask what to change, in the request's topic.
 - `o:<ask_id>:y` / `:n`: same as 👍 / 👎 on the "Shall I add this?" offer.
 - `r:<id>:read`: the report counts as read by this owner (telegram-nudges A3).
 - `u:<request>.<task>`: ask "Are you sure you want to undo task <request>.<task>?" with buttons `Yes, undo` (`uy:<request>.<task>`) / `No` (`un:<request>.<task>`); `uy` = `/revert <request>.<task>`.
@@ -109,7 +109,7 @@ Same permission rules as the matching reaction or command. Always `answerCallbac
 A daily idea logged as `"kind": "input"` asks the group for something (a video, a decision, a photo or a fact). A reply to it **is** the answer: react 👀, thank them warmly, and act on it without asking "shall I add it?":
 - **A clear answer:** queue it straight away like a `/todo`, using the idea's `todo` with the answer filled in. Decisions marked as owner decisions count only from an owner; if someone else answers, thank them and wait for an owner.
 - **An unclear or partial answer:** ask **one** short follow-up question.
-- **Video links** (`input_type: "video"`): one task per video, in the order sent. If the page already has about 3 videos, the task replaces the weakest one named in the idea, or asks the owners which to replace. Embed it with `<YouTube id title>` (update-site), with a clear, plain English title written by you (never the channel's clickbait title, no ALL CAPS), placed where the person said or in the most relevant section. **Always preview first** (task-queue section 2b), with a screenshot showing the video, because videos speak about religion and you cannot watch them: "Please watch the video before it goes live; 👍 publishes it." Publish only on a 👍 from the person who suggested it or an owner (never automatically after 2 hours). A playlist or channel link: ask kindly for a single video link.
+- **Video links** (`input_type: "video"`): one task per video, in the order sent. If the page already has about 3 videos, the task replaces the weakest one named in the idea, or asks the owners which to replace. Embed it with `<YouTube id title>` (update-site), with a clear, plain English title written by you (never the channel's clickbait title, no ALL CAPS), placed where the person said or in the most relevant section. **Publish it straight away** (task-queue section 2b: no previews), with a screenshot showing the video, and say in the done message: "I cannot watch videos myself, so please take a look at it on the page. If it isn't right, reply with what to change, or press ↩️ Undo to remove it." A playlist or channel link: ask kindly for a single video link.
 - If the idea came from the backlog, update that item (`needs_owner` answered, next step, or done).
 
 ## Requests without /todo

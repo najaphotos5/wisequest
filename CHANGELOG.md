@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.47.00 — 2026-12-10 (minor)
+
+- Telegram bot: no previews at all (videos and religious text publish straight away with check-and-undo); REQUESTS.md lists every request with what was asked and what changed
+
 ## v01.46.00 — 2026-12-10 (minor)
 
 - Telegram bot: every message links the version before and after to its commits; new /requests command; request and version logs on the claude/version-log branch
