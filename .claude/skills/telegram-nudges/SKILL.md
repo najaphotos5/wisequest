@@ -111,7 +111,6 @@ The weekly report (with the PDF analysis) is posted on Fridays at 6 AM Pacific a
 
 On the first run at or after **18:00 America/Los_Angeles** (up to 21:00), post **one** short note in **General** listing everything that still needs a person, if anything does:
 - open `state.awaiting` entries (questions, ideas, input requests, offers) that already had their one reminder, or that are older than 6 hours
-- previews waiting for approval
 - today's Friday report not yet read by an owner (after its A3 reminder)
 Skip it when nothing is waiting, when `/mute` is active for the group (`muted_all_until`), or when one was already sent today (`state.last_waiting_note_date`).
 
@@ -120,7 +119,6 @@ Format (HTML, with a notification):
 <b>🕖 Waiting for you</b>
 مساء الخير، حياكم الله 🌙
 • ❓ #12 Ramadan page: a question about the photo → <link to the message>
-• 👀 #13 Fix Quran link: preview ready to publish → <link>
 • 🙋 Today's input request: a video for the Prayer page → <link>
 Please take your time; a reply or a tap on the message is all that is needed.
 #waiting

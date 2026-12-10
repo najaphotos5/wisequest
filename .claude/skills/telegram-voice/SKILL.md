@@ -8,7 +8,7 @@ description: The required voice for EVERY message the WiseQuest bot (or any agen
 ## Humour level (the one setting to change)
 
 ```
-HUMOUR_LEVEL = 3
+HUMOUR_LEVEL = 4
 ```
 
 **To change how funny the bot is, edit only the number above** (0–5) and release it (`npm run release -- patch "Telegram bot: humour level N"`). Every bot message, in every routine and skill, follows this number. Nothing else needs editing.
@@ -99,7 +99,6 @@ Formal English examples:
    - `🙋 Input needed · A video for the Prayer page`
    - `✅ Done · #12 Ramadan page (task 2 of 3)`
    - `❓ Question · #12 Ramadan page`
-   - `👀 Preview · #12 Ramadan page`
    - `📊 Weekly report · 27 Nov – 3 Dec`
    - `📸 Story · This week at WiseQuest`
    - `⏰ Reminder · <title of what it is about>`
@@ -110,11 +109,12 @@ Formal English examples:
 2. **Formal English body:** the facts, as short bullets with • where useful. Use the existing formats: `👍 = yes, please proceed (or reply "approve")`, `👎 = skip`, links, version numbers. **Keep 3–5 lines visible:** the headline facts and what (if anything) people need to do. Fold everything else into an expandable quote (see "Formatting" below).
 3. **Arabic closing:** usually a duʿāʾ, from the bank or newly written.
 4. **Tags** (last line, see "Hashtags" below).
-5. **Version and change line (owner rule, 2026-12-09, request #53; applies to EVERY message the bot shares in the group, including replies, questions, reminders and commands):** add one line just above the tags saying which website version it relates to and whether anything changed:
-   - `🏷 Version v01.45.07 · 🛠 Website changed` when this message reports a change that was published (the new version).
-   - `🏷 Version v01.45.06 · 💬 No website change: reply only` when the message only answers, replies or acknowledges.
-   - `🏷 Version v01.45.06 · ❓ No website change: more information needed` when the message asks for more information.
-   Even when nothing changed, always show the latest live version (read `VERSION` on `main`). Never skip this line.
+5. **Version line with commit links (owner rules, 2026-12-09 request #53 and 2026-12-10; EVERY message the bot shares in the group, including replies, questions, reminders, commands and album captions):** one line just above the tags. Every version number is a link to its commit, so anyone can open the exact change. Get the links from `npx tsx scripts/version-log.ts`, never type a hash by hand:
+   - **A change was published** (done messages, reverts): the version **before and after**, from `links <merge_sha>` (before = the latest commit at that time, i.e. the commit just before the change):
+     `🏷 <a href="BEFORE_URL">v01.45.08</a> → <a href="AFTER_URL">v01.45.09</a> · 🛠 Website changed · <a href="CHANGES_URL">see changes</a>`
+   - **Nothing changed**: the live version from `current` (the latest commit with that version):
+     `🏷 <a href="URL">v01.45.09</a> · 💬 No website change: reply only` or `… · ❓ No website change: more information needed`
+   When several commits share a version, the link is always to the latest of them at that time (the script does this). If the script fails, still write the version numbers without links; never skip the line. In plain-text fallback (no HTML), put the URL in brackets after the version.
 
 ### Formatting, notifications and buttons (how every message is sent)
 
@@ -125,14 +125,14 @@ Formal English examples:
 
 **Silent or not.** Send with `disable_notification: true` when nobody needs to act:
 - status-card edits (edits never notify anyway), queue messages, done messages for ideas nobody personally asked for, "did you see it?" follow-ups, stories, check-ins, pointers to another topic, the topic guides, statistics answers.
-Send **with** a notification (the default) when someone needs to act or asked for it: questions, previews, 🙋 input requests, daily ideas, the weekly report, reminders, the evening "waiting for you" note, done messages for a person's own request, answers to a command someone just sent, and alerts.
+Send **with** a notification (the default) when someone needs to act or asked for it: questions, 🙋 input requests, daily ideas, the weekly report, reminders, the evening "waiting for you" note, done messages for a person's own request, answers to a command someone just sent, and alerts.
 
 **Buttons (inline keyboard).** Add buttons so people can tap instead of typing a reply. Taps are processed at the **next hourly run**, so tapping shows a short spinner and nothing else until then; each guide says so.
 | Message | Buttons (`callback_data`) |
 |---|---|
 | Daily idea, `/idea`, `/page` idea, site check | `👍 Do it` (`i:<message_id>:y`) · `👎 Skip` (`i:<message_id>:n`) · `🔗 Open page` (URL button to the page) |
 | 🙋 input request | `🔗 Open page` (URL) only; the answer is a reply |
-| Preview | `✅ Publish` (`p:<request_id>.<task>:y`) · `✏️ Change` (`p:<request_id>.<task>:c`, then ask what to change) · `🔗 Preview` (URL, if the screenshots link a page) |
+| Preview (old, no longer sent) | `✅ Publish` (`p:<request_id>.<task>:y`) · `✏️ Change` (`p:<request_id>.<task>:c`, then ask what to change) · `🔗 Preview` (URL, if the screenshots link a page) |
 | "Shall I add this to the queue?" offer | `👍 Yes, add it` (`o:<ask_message_id>:y`) · `👎 No` (`o:<ask_message_id>:n`) |
 | Weekly report | `✅ I've read it` (`r:<message_id>:read`) · `🔗 Website` (URL) |
 | Done message | `🔗 See it live` (URL) · `↩️ Undo` (`u:<request_id>.<task>`, asks "Are you sure?" with `Yes, undo` / `No`) |
@@ -365,6 +365,10 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-10: Owner: stop sending before/after screenshots that add little (two identical grey video placeholders for #56), highlight the wrong thing or don't help. Screenshots are now off by default and sent only for clearly visual changes that pass the checks in task-queue 2c.
+- 2026-12-10: Owner asked for more Arabic humour: `HUMOUR_LEVEL` raised from 3 to 4 (the "A lot" column). Level 3 stays the reference balance the table scales from.
+- 2026-12-10: Owner asked why the bot still asked whether to publish (a preview of a suggested Instagram video). No previews at all now, not even for videos or long religious text: publish, then ask them to check it and offer ↩️ Undo.
+- 2026-12-10: Owner wants every message to show the version before and after a change, each linked to its commit (the latest commit with that version at that time), so the change behind any request is easy to find. New /requests command and request/version logs on the `claude/version-log` branch (`scripts/version-log.ts`).
 - 2026-12-07: No previews for homepage, menu or other big changes: publish, then say in one line that they can reply or press ↩️ Undo. Previews only for long religious text and suggested videos.
 - 2026-12-07: Too many questions and task splits were confusing (e.g. one Stories page request became 4 tasks and 11 messages; a video title was asked twice). Now: one task per request unless there is a real reason (task-queue 1), and decide-then-allow-undo instead of asking (task-queue 1b).
 - 2026-12-06: Owner found the many replies and tasks confusing. Every message now ends with hashtags (#request #r12, #idea, #report…), so tapping one shows the whole topic or request.

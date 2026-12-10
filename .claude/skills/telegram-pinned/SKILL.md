@@ -47,7 +47,7 @@ Example: /todo Add a page about Ramadan with fasting times for Sacramento
 • Which page? Paste the link, e.g. wisequest.org/learn/quran
 • What should change, and why?
 • A screenshot helps: attach it and put /todo in the caption.
-You may ask for several things in one message; the bot divides them into tasks. If you write a request without /todo, the bot will ask whether to add it to the queue (👍 = yes).
+Clear requests without /todo are queued too.
 
 2️⃣ Daily ideas and the weekly report
 Every morning at 6 AM Pacific the bot suggests one improvement from its weekly plan. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it: what went well and what did not vs last week, with the PDF. Twice a week it may share 📸 story images to post as your own story.
@@ -56,8 +56,8 @@ Every morning at 6 AM Pacific the bot suggests one improvement from its weekly p
 To adjust an idea, reply with the change. 🙋 ideas need your input: just reply.
 
 3️⃣ The queue: one task per hour
-Large requests are divided into small tasks. Numbered steps (1) … 2) …) or separate messages each become their own task, in your order. The bot completes one task each hour, checks it on computer and phone, and replies with before/after screenshots.
-Changes go live straight away, even big ones; reply or press ↩️ Undo if you don't like one. Only long religious texts and suggested videos get a preview first.
+The bot completes one task each hour, checks it on computer and phone, and replies with what changed (with screenshots when they help) and the version before → after, each linked to its exact change.
+Every change goes live straight away, with no approval step; reply or press ↩️ Undo if you don't like one.
 New requests join the end of the queue.
 Reply "move 3 to 1" = change the order (your own tasks; owners can move any task)
 /queue remove 3 = remove one of your waiting tasks
@@ -67,6 +67,7 @@ Reply "move 3 to 1" = change the order (your own tasks; owners can move any task
 /status 12 = history of request 12
 /queue = the current queue
 /history = last 10 changes
+/requests = every request with its version and commit links
 /undo = undo the last published change
 /revert 7 = undo request 7 · /revert 7.2 = only task 2
 /idea = suggest an improvement now
@@ -114,7 +115,7 @@ For questions not about the website, please use wisequest.org/contact
 📌 Quick help
 /todo <request> = request a change (English or Arabic)
 👍 on an idea = do it · 👎 = skip
-/status · /queue · /history
+/status · /queue · /history · /requests
 /undo = undo the last change · /revert 7 = undo request 7
 /idea · /plan · /report · /page <name> · /check
 📊 /stats · /top · /live · /sources · /where · /devices · /downloads · /trend · /compare · /journey · /feedback

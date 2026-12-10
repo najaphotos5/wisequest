@@ -8,9 +8,25 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
-## v01.45.10 — 2026-12-10 (patch)
+## v01.47.03 — 2026-12-10 (patch)
 
-- Add Instagram reel to homepage Five Pillars and New Muslims encouragement (request #56)
+- Instagram reel on the homepage Five Pillars and New Muslims page
+
+## v01.47.02 — 2026-12-10 (patch)
+
+- Telegram bot: screenshots only when they help (off by default); hourly routine instructions moved into the repo (.claude/routines/hourly-assistant.md)
+
+## v01.47.01 — 2026-12-10 (patch)
+
+- Telegram bot: humour level 4
+
+## v01.47.00 — 2026-12-10 (minor)
+
+- Telegram bot: no previews at all (videos and religious text publish straight away with check-and-undo); REQUESTS.md lists every request with what was asked and what changed
+
+## v01.46.00 — 2026-12-10 (minor)
+
+- Telegram bot: every message links the version before and after to its commits; new /requests command; request and version logs on the claude/version-log branch
 
 ## v01.45.09 — 2026-12-10 (patch)
 

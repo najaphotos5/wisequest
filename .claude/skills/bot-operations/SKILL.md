@@ -51,7 +51,7 @@ Telegram keeps unread updates for only 24 hours.
 - If it is more than **20 hours** ago, some messages may have expired. After processing updates, post **one** message:
   - an Arabic apology opening (telegram-voice)
   - then formal English: "I was unable to check the group between <start> and <end> (Pacific time). Some messages from that period may not have reached me. If you sent a request then and have not received a reply, please send it again."
-- At the end of every successful run, set `state.last_run_at = now`.
+- At the end of every successful run, run `npx tsx scripts/version-log.ts publish` (regenerates REQUESTS.md and VERSIONS.md on the `claude/version-log` branch from main's history; it pushes only when something changed, and a failure is logged in the run summary, never alerted), then set `state.last_run_at = now`.
 
 ## 3. Health alerts
 
