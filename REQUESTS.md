@@ -2,7 +2,19 @@
 
 Every request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-10 05:01 UTC._
+_Updated 2026-12-10 16:06 UTC._
+
+## Request 58
+
+**Fixed 4 grammar slips on Q&A and Purpose of Life pages**
+
+Status: ✅ Done
+
+**Asked:** Accepted the weekly site check idea: fix four grammar slips on three Q&A pages and Purpose of Life.
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-10 | [v01.47.04](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) → [v01.47.05](https://github.com/najaphotos5/wisequest/commit/55d86e38d78fc3b8d8b218133e66ad326dbecb7d) | changed | [changes](https://github.com/najaphotos5/wisequest/compare/bd8e483a8007...55d86e38d78f) · [PR #64](https://github.com/najaphotos5/wisequest/pull/64) |
 
 ## Request 57
 
