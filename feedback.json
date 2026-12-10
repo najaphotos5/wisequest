@@ -2,41 +2,41 @@
   "reactions": {
     "58": {},
     "60": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "105": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "131": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "143": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "176": {
-      "👎": 1
+      "\ud83d\udc4e": 1
     },
     "177": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "181": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "198": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "222": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "289": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "317": {},
     "400": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     },
     "425": {
-      "👍": 1
+      "\ud83d\udc4d": 1
     }
   },
   "adoptions": [
@@ -508,6 +508,20 @@
       "date": "2026-12-10",
       "theme": "content",
       "page": "/learn/search-for-truth",
+      "reverted": false
+    },
+    {
+      "request_id": 60,
+      "date": "2026-12-10",
+      "theme": "content",
+      "page": "/start",
+      "reverted": false
+    },
+    {
+      "request_id": 61,
+      "date": "2026-12-10",
+      "theme": "content",
+      "page": "/start/god",
       "reverted": false
     }
   ]
