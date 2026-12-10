@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-10 02:20 UTC._
+_Updated 2026-12-10 02:21 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.46.00](https://github.com/najaphotos5/wisequest/commit/fe18af78316a063141febcdb6d98bf1b469fa038) | 2026-12-09 | Telegram bot: every message links the version before and after to its commits; new /requests command; request and version logs on the claude/version-log branch |  |
 | [v01.45.09](https://github.com/najaphotos5/wisequest/commit/37848a772c725a1640f1c9ee97ac315beb5f9d8f) | 2026-12-10 | Renamed Teachings page to Sample Teachings of Prophet Muhammad ﷺ | [#55.1](REQUESTS.md#request-55) |
 | [v01.45.08](https://github.com/najaphotos5/wisequest/commit/fb57fd0c1412e5c3413bd6d2f007fe8a68a298b5) | 2026-12-09 | Free Quran page: clearer Google title and description | [#54.1](REQUESTS.md#request-54) |
 | [v01.45.07](https://github.com/najaphotos5/wisequest/commit/b812c4f5c88e440883d4f102f12e7f2b5eacbd1b) | 2026-12-09 | Telegram bot: every message states the version and whether the website changed | [#53.1](REQUESTS.md#request-53) |
