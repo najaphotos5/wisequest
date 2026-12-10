@@ -2,7 +2,17 @@
 
 Every request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-10 03:08 UTC._
+_Updated 2026-12-10 04:07 UTC._
+
+## Request 57
+
+**Instagram reel title is now Self-discipline**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-10 | [v01.47.03](https://github.com/najaphotos5/wisequest/commit/7710832e65d49e1ff31989f8357e396cd3e38735) → [v01.47.04](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) | Instagram reel title is now Self-discipline | [changes](https://github.com/najaphotos5/wisequest/compare/7710832e65d4...bd8e483a8007) · [PR #63](https://github.com/najaphotos5/wisequest/pull/63) |
 
 ## Request 56
 
@@ -283,7 +293,7 @@ Status: ✅ Done
 
 ## Request 36
 
-**Added an Instagram video to the Quran page**
+**Added an Instagram video to the History page**
 
 Status: ✅ Done
 
@@ -291,8 +301,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-05 | — → [v01.28.02](https://github.com/najaphotos5/wisequest/commit/718dc94772f4e00befd844d0af73ade7977e7588) | Quran page: the Instagram video added under the first video grid. | [changes](https://github.com/najaphotos5/wisequest/commit/718dc94772f4e00befd844d0af73ade7977e7588) · [PR #36](https://github.com/najaphotos5/wisequest/pull/36) |
-| task 2 | 2026-12-05 | [v01.28.02](https://github.com/najaphotos5/wisequest/commit/718dc94772f4e00befd844d0af73ade7977e7588) → [v01.28.03](https://github.com/najaphotos5/wisequest/commit/b935aabae3d0cad7351c2c4e2529dc2e29a1010c) | History page: the same Instagram video added below the videos. | [changes](https://github.com/najaphotos5/wisequest/compare/718dc94772f4...b935aabae3d0) · [PR #37](https://github.com/najaphotos5/wisequest/pull/37) |
+| task 2 | 2026-12-05 | — → [v01.28.03](https://github.com/najaphotos5/wisequest/commit/b935aabae3d0cad7351c2c4e2529dc2e29a1010c) | History page: the same Instagram video added below the videos. | [changes](https://github.com/najaphotos5/wisequest/commit/b935aabae3d0cad7351c2c4e2529dc2e29a1010c) · [PR #37](https://github.com/najaphotos5/wisequest/pull/37) |
 
 ## Request 35
 

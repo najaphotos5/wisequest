@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-10 03:08 UTC._
+_Updated 2026-12-10 04:07 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.47.04](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) | 2026-12-10 | Instagram reel title is now Self-discipline | [#57.1](REQUESTS.md#request-57) |
 | [v01.47.03](https://github.com/najaphotos5/wisequest/commit/7710832e65d49e1ff31989f8357e396cd3e38735) | 2026-12-10 | Add Instagram reel to homepage Five Pillars and New Muslims encouragement | [#56.1](REQUESTS.md#request-56) |
 | [v01.47.02](https://github.com/najaphotos5/wisequest/commit/76d4ea2a4859a3a58326495d75d3a0f864167b9b) | 2026-12-09 | Telegram bot: screenshots only when they help (off by default); hourly routine instructions moved into the repo (.claude/routines/hourly-assistant.md) |  |
 | [v01.47.01](https://github.com/najaphotos5/wisequest/commit/cdfa0060ca32c1fc0016f2909c3a3fffdd0a9a88) | 2026-12-09 | Telegram bot: humour level 4 |  |
@@ -57,4 +58,3 @@ _Updated 2026-12-10 03:08 UTC._
 | [v01.30.00](https://github.com/najaphotos5/wisequest/commit/d46fc7518482a873d3df4bb302e1c128d6757e9e) | 2026-12-05 | Friday report: facts only (going well vs not, compared with last week) in one message with the PDF; daily idea greets with an Arabic Islamic reminder (dhikr or a verified Quran verse); site review moved to 12:30 AM |  |
 | [v01.29.00](https://github.com/najaphotos5/wisequest/commit/d7e14cdb416af6b3d19a85f523cc865205724863) | 2026-12-05 | Weekly site review: big-picture improvement backlog from visitors, feedback and the whole site, which steers the daily idea, the weekly report and /plan |  |
 | [v01.28.03](https://github.com/najaphotos5/wisequest/commit/b935aabae3d0cad7351c2c4e2529dc2e29a1010c) | 2026-12-05 | Added an Instagram video to the History page | [#36.2](REQUESTS.md#request-36) |
-| [v01.28.02](https://github.com/najaphotos5/wisequest/commit/718dc94772f4e00befd844d0af73ade7977e7588) | 2026-12-05 | Added an Instagram video to the Quran page | [#36.1](REQUESTS.md#request-36) |
