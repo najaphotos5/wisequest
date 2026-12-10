@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-10 22:09 UTC._
+_Updated 2026-12-10 23:08 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) | 2026-12-10 | Added the 4500 Religions video to What is Islam? and From Doubt to Faith | [#60.1](REQUESTS.md#request-60) |
 | [v01.47.06](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) | 2026-12-10 | Moved the 4500 Religions video to The Search for Truth with an introduction | [#59](REQUESTS.md#request-59) |
 | [v01.47.05](https://github.com/najaphotos5/wisequest/commit/55d86e38d78fc3b8d8b218133e66ad326dbecb7d) | 2026-12-10 | Fixed 4 grammar slips on Q&A and Purpose of Life pages | [#58.1](REQUESTS.md#request-58) |
 | [v01.47.04](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) | 2026-12-10 | Instagram reel title is now Self-discipline | [#57.1](REQUESTS.md#request-57) |
@@ -57,4 +58,3 @@ _Updated 2026-12-10 22:09 UTC._
 | [v01.32.00](https://github.com/najaphotos5/wisequest/commit/471d08d37ef68bb61f54e540a5c21b562d349d1d) | 2026-12-05 | Telegram bot: friendly 'you may have missed it' reminder for the Friday report; ideas that need people's input look different (🙋, clear ask, reply only) and come at most once a week |  |
 | [v01.31.01](https://github.com/najaphotos5/wisequest/commit/71129c37f1eade06bc2b1c70da0461a405b1e4b8) | 2026-12-05 | Telegram bot: a dislike on a message (or its reminder) stops all reminders about that message only |  |
 | [v01.31.00](https://github.com/najaphotos5/wisequest/commit/406db8193ac4b387ff3ba3eefd5a99f27b372586) | 2026-12-05 | Telegram bot: only /mute pauses reminders (a 👎 just skips that message; the old 7-day pause is lifted); ideas can add a video or ask the group to suggest one for a page; islamic-reminders skill (hadith awaiting owner review) |  |
-| [v01.30.00](https://github.com/najaphotos5/wisequest/commit/d46fc7518482a873d3df4bb302e1c128d6757e9e) | 2026-12-05 | Friday report: facts only (going well vs not, compared with last week) in one message with the PDF; daily idea greets with an Arabic Islamic reminder (dhikr or a verified Quran verse); site review moved to 12:30 AM |  |

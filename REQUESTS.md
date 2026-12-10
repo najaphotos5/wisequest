@@ -2,7 +2,17 @@
 
 Every request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-10 22:09 UTC._
+_Updated 2026-12-10 23:08 UTC._
+
+## Request 60
+
+**Added the 4500 Religions video to What is Islam? and From Doubt to Faith**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-10 | [v01.47.06](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) → [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) | Added the 4500 Religions video to What is Islam? and From Doubt to Faith | [changes](https://github.com/najaphotos5/wisequest/compare/369a21e78632...bc06425a0759) · [PR #66](https://github.com/najaphotos5/wisequest/pull/66) |
 
 ## Request 59
 
