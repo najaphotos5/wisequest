@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.47.07 — 2026-12-10 (patch)
+
+- Added the 4500 Religions video to What is Islam? and From Doubt to Faith
+
 ## v01.47.06 — 2026-12-10 (patch)
 
 - Moved the 4500 Religions video to The Search for Truth with an introduction
