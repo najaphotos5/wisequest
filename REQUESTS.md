@@ -2,7 +2,7 @@
 
 Every request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-10 04:07 UTC._
+_Updated 2026-12-10 05:01 UTC._
 
 ## Request 57
 
@@ -293,15 +293,11 @@ Status: ✅ Done
 
 ## Request 36
 
-**Added an Instagram video to the History page**
+**Add Instagram reel DfNm8irTxBT to Quran and History pages**
 
 Status: ✅ Done
 
 **Asked:** Add an Instagram video to the Quran and History pages.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 2 | 2026-12-05 | — → [v01.28.03](https://github.com/najaphotos5/wisequest/commit/b935aabae3d0cad7351c2c4e2529dc2e29a1010c) | History page: the same Instagram video added below the videos. | [changes](https://github.com/najaphotos5/wisequest/commit/b935aabae3d0cad7351c2c4e2529dc2e29a1010c) · [PR #37](https://github.com/najaphotos5/wisequest/pull/37) |
 
 ## Request 35
 
