@@ -472,6 +472,13 @@
       "theme": "other",
       "page": "/resources/free-quran/",
       "reverted": false
+    },
+    {
+      "request_id": 55,
+      "date": "2026-12-10",
+      "theme": "navigation",
+      "page": "/learn/muhammad/teachings",
+      "reverted": false
     }
   ]
 }
