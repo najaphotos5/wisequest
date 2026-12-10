@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.47.05 — 2026-12-10 (patch)
+
+- Fixed 4 grammar slips on Q&A and Purpose of Life pages
+
 ## v01.47.04 — 2026-12-10 (patch)
 
 - Instagram reel title is now Self-discipline
