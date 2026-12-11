@@ -1,25 +1,56 @@
 {
- "generated_at": 1796488586,
- "generated_at_iso": "2026-12-05T16:36:26Z",
- "week_of": "2026-12-05",
- "summary": "Most visitors land on the long homepage and leave within about 14 seconds, while the Jesus page holds readers for almost two minutes and the Free Quran page for about one. This week's focus is a shorter homepage that leads to those pages, chapters and key points on the Jesus page, an easier Prophet Muhammad page, and two broken things (a dead free-Quran link and sideways scrolling on Purpose of Life). Numbers are small and part of the desktop traffic (e.g. Singapore) looks automated, so treat page figures as signals, not trends; visitor feedback has only one answer so far.",
+ "generated_at": 1796978407,
+ "generated_at_iso": "2026-12-11T08:40:07Z",
+ "week_of": "2026-12-11",
+ "summary": "Visitors grew to 156 in 28 days and homepage reading time doubled to about 28 seconds, but most landings on the homepage still leave quickly, while the Jesus page (27 landings, almost 2 minutes of reading) and the Free Quran page remain the pages people come for. This week's focus is key points and chapters on the Jesus page with a clear next step to Contact and Become Muslim, the still-broken sideways scrolling on Purpose of Life, an easier Prophet Muhammad page and a missing search description on The Search for Truth. ChatGPT now sends more visitors than Google, so search registration and descriptions matter; about 30 single-visit desktop users from Singapore look automated, so page numbers are signals, not trends, and visitor feedback still has only one answer.",
  "signals_used": [
-  "analytics",
+  "analytics (28 days)",
   "page feedback",
-  "group feedback",
-  "scores",
-  "screenshots",
-  "site-health",
+  "group feedback (state files)",
+  "suggestions and adoptions",
+  "quality scores",
+  "site-health (10 Dec)",
+  "screenshots (27 pages, phone and desktop)",
   "git log",
-  "ux-review doc"
+  "built HTML (SEO, structured data)",
+  "UX-IMPROVEMENTS.md"
  ],
  "signals_missing": [
-  "previous backlog (first review)",
-  "GA comparison with the previous 28 days (tracking began 22 Nov)"
+  "GA comparison with the previous 28 days (tracking began 22 Nov, so the previous period is empty)",
+  "video thumbnails could not load in screenshots (network policy), video embeds not visually checked"
  ],
- "done_since_last": [],
+ "done_since_last": [
+  "B4",
+  "B6",
+  "B9"
+ ],
  "dropped": [],
  "items": [
+  {
+   "id": "B2",
+   "lens": "ux",
+   "theme": "engagement",
+   "title": "A shorter homepage with one clear next step",
+   "pages": [
+    "/"
+   ],
+   "evidence": "198 views and 127 landing sessions in 28 days; reading time improved to 28 s per visitor (was 14 s) but only 27% of landing sessions are engaged. On a 390 px phone the homepage is still about 15,600 px tall, and it has 2 H1 headings (hero and 'Why is there suffering?'). The group changed the homepage 8 times this week (one story video, card order), so keep their choices.",
+   "change": "First make the second H1 an H2 (no visible change). Then shorten the long card lists to 3 each with 'See all' links and add a 'Most read' row (Jesus page, Free Quran) under the hero, keeping every card the group placed this week.",
+   "steps": [
+    "Make the 'Why is there suffering?' heading an H2",
+    "Add a 'Most read' row with the Jesus page and Free Quran under the hero",
+    "Shorten the Learn and Q&A card lists to 3 each with 'See all' links"
+   ],
+   "next_step": 0,
+   "impact": 5,
+   "effort": "medium",
+   "priority": "P1",
+   "needs_owner": false,
+   "status": "open",
+   "first_seen": "2026-12-05",
+   "last_suggested": null,
+   "snooze_until": null
+  },
   {
    "id": "B1",
    "lens": "structure",
@@ -28,8 +59,8 @@
    "pages": [
     "/learn/jesus/"
    ],
-   "evidence": "Most-read article: 49 views, 107 s reading time per visitor, 26 sessions start there (avg session 3.7 min). At 1,827 words it has no key-points box and only one section heading, so it gets no chapter reading mode. The group asked for Jesus page changes 11 times; all adopted.",
-   "change": "Add a 'summary:' of 3-5 key points written only from the page's own text, and short ## headings for its existing parts (comparison chart, Instagram videos, 'Finding Jesus through Islam') so the chapter reader turns on. Do not move, add or reword any Quran or Bible quote.",
+   "evidence": "Still the most-read article: 52 views, 110 s reading time per visitor, 62% engaged, and the second landing page (27 sessions, 5.5 min average session). 1,937 words with a single ## heading, so no key-points box or chapter mode; the first screen is a video attribution line. Step 1 was suggested on 6 Dec with no answer yet.",
+   "change": "Add a 'summary:' of 3-5 key points written only from the page's own text, then short ## headings for its existing parts so the chapter reader turns on. Do not touch any Quran or Bible quote.",
    "steps": [
     "Add summary key points from the page's own text",
     "Add short ## headings to the existing parts so chapters appear",
@@ -46,32 +77,6 @@
    "snooze_until": null
   },
   {
-   "id": "B2",
-   "lens": "ux",
-   "theme": "engagement",
-   "title": "A shorter homepage with one clear next step",
-   "pages": [
-    "/"
-   ],
-   "evidence": "129 views and 87 landing sessions, but only 14 s reading time per visitor and 22% of sessions engaged. On a phone the homepage is about 14,700 px (17 screens) with 10+ sections. The two pages that hold readers (Jesus 107 s, Free Quran 58 s) are not featured near the top. Quality issue: two H1 headings.",
-   "change": "Trim the homepage to the hero, one 'Start here' row, a 'Most read' row featuring the Jesus page and the Free Quran offer, Quran 101, and the closing next step. Move long lists (all Q&A cards, Learn cards, the stories videos) behind 'See all' links. Leave the hero slideshow photos as they are (a photo change there was reverted on 28 Nov).",
-   "steps": [
-    "Fix the second H1 (make it an H2)",
-    "Add a 'Most read' row with the Jesus page and Free Quran right under the hero",
-    "Shorten the Learn and Q&A card lists to 3 each with 'See all' links",
-    "Replace the stories video block with one link card to /stories/"
-   ],
-   "next_step": 0,
-   "impact": 5,
-   "effort": "medium",
-   "priority": "P1",
-   "needs_owner": false,
-   "status": "open",
-   "first_seen": "2026-12-05",
-   "last_suggested": null,
-   "snooze_until": null
-  },
-  {
    "id": "B3",
    "lens": "content",
    "theme": "clarity",
@@ -79,7 +84,7 @@
    "pages": [
     "/learn/muhammad/"
    ],
-   "evidence": "27 views, 8 visitors, only 12 s reading time (second-most viewed article, lowest engagement); 6 sessions land there. Quality: 4 sentences over 35 words, 2 downloads titled like file names, 2 images with empty alt text, 6 videos. Was the weekly report action on 26 Nov and is not done yet.",
+   "evidence": "30 views, 8 visitors, 37 s reading time, but only 33% of the 6 sessions that land there are engaged (19 s average session). Score 7.8/10: 4 sentences over 35 words, 2 downloads titled like file names, 2 images with empty alt text, 6 videos.",
    "change": "Start with the written answer, not videos: give the two images real alt text, give the two downloads readable titles, split the long non-quote sentences, and move the videos into one grouped 'Videos' section near the end (at most 3 shown first).",
    "steps": [
     "Alt text for the 2 images and readable titles for the 2 downloads",
@@ -97,27 +102,6 @@
    "snooze_until": null
   },
   {
-   "id": "B4",
-   "lens": "content",
-   "theme": "trust",
-   "title": "Replace the dead Deen Show free-Quran link",
-   "pages": [
-    "/learn/quran/"
-   ],
-   "evidence": "Site-health check on 4 Dec: the Deen Show free Quran link returns 404 (content/pages/learn/quran.mdx line 108). The Quran page has 7 views and 42 s reading time; a dead order link loses people who want a Quran.",
-   "change": "Remove the dead link or point the line to the site's own /resources/free-quran/ page.",
-   "steps": [],
-   "next_step": 0,
-   "impact": 4,
-   "effort": "small",
-   "priority": "P1",
-   "needs_owner": false,
-   "status": "suggested",
-   "first_seen": "2026-12-05",
-   "last_suggested": "2026-12-08",
-   "snooze_until": null
-  },
-  {
    "id": "B5",
    "lens": "ux",
    "theme": "accessibility",
@@ -125,7 +109,7 @@
    "pages": [
     "/purpose-of-life/"
    ],
-   "evidence": "On a 390 px phone the page is 587 px wide: a raw audio address (islamicbulletin.org .mp3) pushes it sideways. Also a heading that says 'Click below to listen…', '3 min read' leftovers (3 of 11 paragraphs are 1-4 words). Page score 86. It is in the Start Here menu.",
+   "evidence": "Still broken on 11 Dec: on a 390 px phone the page scrolls 197 px sideways (raw .mp3 address), and the chapter picker shows 'Chapter 1 of 5: Click below to listen to a ve…'. Page score 86 (1 raw web address, 5 ALL-CAPS words).",
    "change": "Replace the raw audio address with a short button 'Listen to the talk (audio)', turn the 'Click below…' heading into plain text, and remove the WordPress leftovers. Keep every Quran quote unchanged.",
    "steps": [
     "Replace the raw .mp3 address with a labelled link and check no sideways scroll",
@@ -142,29 +126,55 @@
    "snooze_until": null
   },
   {
-   "id": "B6",
-   "lens": "growth",
+   "id": "B12",
+   "lens": "visitors",
    "theme": "engagement",
-   "title": "Show a picture when pages are shared",
+   "title": "Lead Jesus and Free Quran readers to a next step",
    "pages": [
-    "/",
     "/learn/jesus/",
-    "/resources/free-quran/"
+    "/resources/free-quran/",
+    "/become-muslim/",
+    "/contact/"
    ],
-   "evidence": "88% of sessions are 'direct' (shared links in chats, typed addresses). The built pages have no og:image, so links shared in WhatsApp or Telegram show no picture.",
-   "change": "Use each page's existing cover photo (lib/visuals.ts) as its share image, with a default for pages without one.",
+   "evidence": "Jesus page: 27 landing sessions and 110 s reading time; Free Quran: 16 landings, 46 s, 80% engaged. Yet Become Muslim has 6 views, Contact 7 (27 s) and only 8 form starts site-wide. Readers who are interested have no clear next step from the two pages they come for.",
+   "change": "At the end of the Jesus page add a short 'Have a question?' box linking to Contact and Q&A; on the Free Quran page after the form, link to Quran 101 and the Quran page.",
    "steps": [
-    "Add the share image to page metadata",
-    "Check a shared link preview for the homepage and the Jesus page"
+    "Jesus page closing box",
+    "Free Quran page follow-up links"
    ],
    "next_step": 0,
    "impact": 4,
    "effort": "small",
-   "priority": "P2",
+   "priority": "P1",
    "needs_owner": false,
-   "status": "suggested",
+   "status": "open",
    "first_seen": "2026-12-05",
-   "last_suggested": "2026-12-07",
+   "last_suggested": null,
+   "snooze_until": null
+  },
+  {
+   "id": "B14",
+   "lens": "ux",
+   "theme": "trust",
+   "title": "Contact and Quran forms that work without an email app",
+   "pages": [
+    "/contact/",
+    "/resources/free-quran/"
+   ],
+   "evidence": "8 form starts by 7 visitors in 28 days, and the contact email, phone and WhatsApp in lib/site.ts are still empty, so the forms depend on the visitor's email app.",
+   "change": "Owner picks a free form service; then the contact and free-Quran forms send directly and show a thank-you message.",
+   "steps": [
+    "Owner chooses the form service",
+    "Connect both forms and test"
+   ],
+   "next_step": 0,
+   "impact": 4,
+   "effort": "medium",
+   "priority": "P2",
+   "needs_owner": true,
+   "status": "open",
+   "first_seen": "2026-12-05",
+   "last_suggested": null,
    "snooze_until": null
   },
   {
@@ -175,12 +185,9 @@
    "pages": [
     "/learn/quran/"
    ],
-   "evidence": "Lowest page score on the site (75/100). 'Click here' link text, 1 raw web address, 19 ALL-CAPS words in video titles (e.g. SHOCKING, TRUTH), 2 sentences over 35 words. 7 views, 42 s.",
-   "change": "Rewrite the Quran 101 link as 'Join our Quran study group', turn the raw address into a named link, and write video titles in normal capitals without clickbait words. Do not change any Quran text.",
-   "steps": [
-    "Fix the 'Click here' link and raw address",
-    "Calm the video titles"
-   ],
+   "evidence": "Lowest page score on the site (77/100, text 7.3): 'Click here' link text, 1 raw web address, 1 sentence over 35 words. 18 views, 123 s reading time, 9 landing sessions (5.6 min average), so it is read closely.",
+   "change": "Rewrite the 'Click here' link as a descriptive link (e.g. 'Join our Quran study group') and turn the raw address into a named link. Do not change any Quran text or video.",
+   "steps": [],
    "next_step": 0,
    "impact": 3,
    "effort": "small",
@@ -202,7 +209,7 @@
     "/qa/is-life-a-punishment-for-original-sin/",
     "/qa/is-this-life-like-a-dream/"
    ],
-   "evidence": "Scores flag content images with empty alt text on 4 pages besides Muhammad and Inner Peace; several have machine file names (e.g. a long encoded .png). Screen readers skip them, and some may be low-quality AI or screenshot images.",
+   "evidence": "Scores still flag images with empty alt text on Women in Islam (1), Does God care about us? (1) and Prophet Muhammad (2, covered by B3).",
    "change": "Look at each image: if it adds meaning, give it a one-line alt text; if it is a low-quality or decorative leftover, remove it or replace it with a fitting public-domain/Pexels photo (no faces in worship, no images of prophets).",
    "steps": [
     "Women and original-sin pages",
@@ -219,27 +226,6 @@
    "snooze_until": null
   },
   {
-   "id": "B9",
-   "lens": "content",
-   "theme": "accessibility",
-   "title": "Tidy up the 'How do we find inner peace?' page",
-   "pages": [
-    "/qa/how-to-find-inner-peace/"
-   ],
-   "evidence": "Page starts mid-sentence ('and tranquility?'), H3 without H2, repeated word, empty alt text; page score 83. Suggested on 5 Dec, no answer yet.",
-   "change": "Remove the leftover fragment, make the step headings ## , fix 'the the', add alt text.",
-   "steps": [],
-   "next_step": 0,
-   "impact": 3,
-   "effort": "small",
-   "priority": "P2",
-   "needs_owner": false,
-   "status": "suggested",
-   "first_seen": "2026-12-05",
-   "last_suggested": "2026-12-05",
-   "snooze_until": null
-  },
-  {
    "id": "B10",
    "lens": "structure",
    "theme": "navigation",
@@ -247,7 +233,7 @@
    "pages": [
     "/learn/palestine/"
    ],
-   "evidence": "Third most common landing page (11 sessions) but 17 s reading time and 27% engaged; 19 videos on one page; not updated since June 2024. The older UX review lists this page as an open owner decision.",
+   "evidence": "Fourth landing page (11 sessions) but only 27% engaged, 31 s average session and 17 s reading time; 14 views from 11 visitors. Key points box is now at the top; 19 videos follow; not updated since June 2024. Under 30 views, so a signal, not a trend.",
    "change": "Keep the page's position and wording; only reorganise: key points first, then the written sections, then videos grouped under headings with jump links (the same approach the group adopted for the Stories page).",
    "steps": [
     "Owner confirms the page stays as it is in substance",
@@ -271,36 +257,9 @@
    "pages": [
     "/"
    ],
-   "evidence": "Only 1 answer (a 👍 on Free Quran) from 114 visitors in 28 days, so visitor feedback cannot steer the site yet.",
+   "evidence": "Still only 1 answer (a 👍 on Free Quran) from 156 visitors in 28 days.",
    "change": "Show the helpful question right after the article text (before next-step cards) on all article pages, with slightly larger buttons on phones.",
    "steps": [],
-   "next_step": 0,
-   "impact": 3,
-   "effort": "small",
-   "priority": "P2",
-   "needs_owner": false,
-   "status": "open",
-   "first_seen": "2026-12-05",
-   "last_suggested": null,
-   "snooze_until": null
-  },
-  {
-   "id": "B12",
-   "lens": "visitors",
-   "theme": "engagement",
-   "title": "Lead Jesus and Free Quran readers to a next step",
-   "pages": [
-    "/learn/jesus/",
-    "/resources/free-quran/",
-    "/become-muslim/",
-    "/contact/"
-   ],
-   "evidence": "Jesus page readers stay 107 s and Free Quran 58 s, but key pages get few visits: Become Muslim 2 views, Contact 4, New Muslims 5 (11 s).",
-   "change": "At the end of the Jesus page add a short 'Have a question?' box linking to Contact and Q&A; on the Free Quran page after the form, link to Quran 101 and the Quran page.",
-   "steps": [
-    "Jesus page closing box",
-    "Free Quran page follow-up links"
-   ],
    "next_step": 0,
    "impact": 3,
    "effort": "small",
@@ -319,7 +278,7 @@
    "pages": [
     "/learn/"
    ],
-   "evidence": "The site's message is 'the universal message of all prophets', and the Jesus page is the most-read article, but only Jesus and Muhammad have their own pages. Abraham, Moses and Noah have none.",
+   "evidence": "The site's theme is the message of all prophets; Jesus (52 views) and Muhammad (30) are the 2nd and 4th most-viewed pages, but there is no page on the other prophets.",
    "change": "New page 'The Prophets in Islam' (/learn/prophets/): 1. one message from Adam to Muhammad; 2. Abraham; 3. Moses; 4. Jesus (link to the Jesus page); 5. Muhammad (link); 6. what this means for Jews and Christians today. Link from Learn, the homepage hero and the Jesus page. An owner will choose the verses (with sources).",
    "steps": [
     "Owner chooses verses/sources",
@@ -338,34 +297,9 @@
    "snooze_until": null
   },
   {
-   "id": "B14",
-   "lens": "ux",
-   "theme": "trust",
-   "title": "Contact and Quran forms that work without an email app",
-   "pages": [
-    "/contact/",
-    "/resources/free-quran/"
-   ],
-   "evidence": "7 form starts by 6 visitors in 28 days. Forms open the visitor's email app; many visitors (especially on shared or work computers) have none, so messages may never be sent. The related email-service decision is waiting on an owner.",
-   "change": "Owner picks a free form service; then the contact and free-Quran forms send directly and show a thank-you message.",
-   "steps": [
-    "Owner chooses the form service",
-    "Connect both forms and test"
-   ],
-   "next_step": 0,
-   "impact": 4,
-   "effort": "medium",
-   "priority": "P2",
-   "needs_owner": true,
-   "status": "open",
-   "first_seen": "2026-12-05",
-   "last_suggested": null,
-   "snooze_until": null
-  },
-  {
    "id": "B15",
    "lens": "growth",
-   "theme": "engagement",
+   "theme": "seo",
    "title": "Better search titles and descriptions",
    "pages": [
     "/",
@@ -373,11 +307,12 @@
     "/learn/muhammad/",
     "/resources/free-quran/"
    ],
-   "evidence": "Google sends only 5 sessions in 28 days; ChatGPT already sends 6 (83% engaged). Search is almost unused as a way in.",
-   "change": "Rewrite the descriptions of the top 6 pages as one clear sentence answering what a searcher asks (e.g. 'What do Muslims believe about Jesus?'). Owners may also want to add the site to Google Search Console (owner action, outside the site).",
+   "evidence": "Google sends 14 sessions (5 visitors) and Bing 8 in 28 days; ChatGPT sends 13 sessions from 10 visitors, more people than Google. In the built pages: The Search for Truth has no description and a 79-character title (9 landings, 5.6 min sessions); the homepage description is 205 characters; About (52), Glossary (50), Bienvenido (48) and Handouts (62) are far below 140. Free Quran was fixed on 9 Dec.",
+   "change": "Give The Search for Truth a 140-160 character description and a search title under 60 characters, shorten the homepage description to about 155 characters, then lengthen the About and Handouts descriptions. Titles on the page itself stay as they are.",
    "steps": [
-    "Descriptions for the 6 most-viewed pages",
-    "Owner: Search Console (optional)"
+    "Search for Truth: description and shorter search title",
+    "Homepage: description of about 155 characters",
+    "About, Handouts and Glossary descriptions"
    ],
    "next_step": 0,
    "impact": 3,
@@ -397,11 +332,11 @@
    "pages": [
     "/new-muslims/"
    ],
-   "evidence": "5 views, 11 s reading time; 6 of 14 paragraphs are 1-4 words (WordPress leftovers), 1 sentence over 35 words. Key page for new Muslims.",
+   "evidence": "18 views, 93 s reading time, 83% engaged (the page is read), but 6 of 14 paragraphs are still 1-4 word WordPress fragments; 1 sentence over 35 words.",
    "change": "Join the stray fragments into proper sentences or list items so the roadmap reads cleanly.",
    "steps": [],
    "next_step": 0,
-   "impact": 2,
+   "impact": 3,
    "effort": "small",
    "priority": "P2",
    "needs_owner": false,
@@ -411,6 +346,129 @@
    "snooze_until": null
   },
   {
+   "id": "B22",
+   "lens": "growth",
+   "theme": "seo",
+   "title": "Register the site with Google and Bing search tools",
+   "pages": [
+    "/"
+   ],
+   "evidence": "Search brings very few visitors (Google 5, Bing 2 in 28 days) and the built homepage has no Search Console or Bing verification tag. A sitemap.xml and robots.txt already exist.",
+   "change": "An owner adds wisequest.org to Google Search Console and Bing Webmaster Tools (DNS or HTML-tag verification) and submits https://wisequest.org/sitemap.xml. If they choose the tag method, the verification tag is a small metadata change.",
+   "steps": [
+    "Owner verifies the site in Google Search Console and submits the sitemap",
+    "Owner does the same in Bing Webmaster Tools (it can import from Google)"
+   ],
+   "impact": 3,
+   "effort": "small",
+   "priority": "P2",
+   "needs_owner": true,
+   "status": "open",
+   "first_seen": "2026-12-11",
+   "last_suggested": null,
+   "snooze_until": null,
+   "next_step": 0
+  },
+  {
+   "id": "B23",
+   "lens": "growth",
+   "theme": "seo",
+   "title": "Link related pages to each other inside the text",
+   "pages": [
+    "/learn/jesus/",
+    "/qa/does-god-forgive-without-blood-sacrifice/",
+    "/qa/is-life-a-punishment-for-original-sin/",
+    "/learn/search-for-truth/",
+    "/start/"
+   ],
+   "evidence": "The Jesus page (52 views, 27 landings) does not link in its text to the two Q&A answers on the same subject (forgiveness without blood sacrifice, original sin); The Search for Truth (533 s per reader) is a strong reader page. Internal links help both readers and search engines.",
+   "change": "Add one short 'Related questions' line on the Jesus page linking to the two Q&A answers, and a link back to the Jesus page from each of those answers. Use descriptive link text; no religious text changes.",
+   "steps": [
+    "Jesus page: 'Related questions' line to the two Q&A answers",
+    "Each Q&A answer: link back to the Jesus page"
+   ],
+   "impact": 3,
+   "effort": "small",
+   "priority": "P2",
+   "needs_owner": false,
+   "status": "open",
+   "first_seen": "2026-12-11",
+   "last_suggested": null,
+   "snooze_until": null,
+   "next_step": 0
+  },
+  {
+   "id": "B24",
+   "lens": "ux",
+   "theme": "accessibility",
+   "title": "Show the file size on large downloads",
+   "pages": [
+    "/new-muslims/",
+    "/resources/",
+    "/learn/muhammad/"
+   ],
+   "evidence": "20 downloads in 28 days. Several linked PDFs are very large (46 MB, 40 MB, 37 MB, 22 MB) and the download cards show no size; engaged readers are mostly on phones (64% engaged vs 22% on desktop).",
+   "change": "Show the file size on each download card (e.g. 'PDF, 40 MB'), worked out at build time from public/, so phone visitors know before they tap.",
+   "steps": [],
+   "impact": 3,
+   "effort": "small",
+   "priority": "P2",
+   "needs_owner": false,
+   "status": "open",
+   "first_seen": "2026-12-11",
+   "last_suggested": null,
+   "snooze_until": null,
+   "next_step": 0
+  },
+  {
+   "id": "B25",
+   "lens": "videos",
+   "theme": "content",
+   "title": "A step-by-step prayer video for How to Pray",
+   "pages": [
+    "/new-muslims/how-to-pray/"
+   ],
+   "evidence": "Only 68 words and no video; 3 landing sessions with 3.7 min average, so new Muslims who arrive stay and look for help. Praying is easier to learn by watching.",
+   "change": "Ask the group to suggest one calm, short step-by-step prayer video for new Muslims (English, no music) for the How to Pray page.",
+   "steps": [],
+   "impact": 3,
+   "effort": "small",
+   "priority": "P2",
+   "needs_owner": false,
+   "needs_input": "video",
+   "status": "open",
+   "first_seen": "2026-12-11",
+   "last_suggested": null,
+   "snooze_until": null,
+   "next_step": 0
+  },
+  {
+   "id": "B26",
+   "lens": "missing-content",
+   "theme": "content",
+   "title": "More written Q&A answers for common questions",
+   "pages": [
+    "/qa/",
+    "/learn/jesus/"
+   ],
+   "evidence": "Only 6 written Q&A answers; the Q&A pages hold readers (124 s on /qa/, 4 landings on Inner Peace), and the Jesus page is the main way in. Questions Christians commonly ask are not answered in writing.",
+   "change": "Add one new written answer at a time, starting with a question Jesus-page readers ask (for example 'Do Muslims and Christians worship the same God?'). Each answer: a short plain answer, 3-4 points, and links to the Jesus page and Contact. An owner will choose the verses/hadith (with sources).",
+   "steps": [
+    "Owner picks the first question and the sources",
+    "Write the answer page from the outline",
+    "Link it from the Jesus page and the Q&A list"
+   ],
+   "impact": 3,
+   "effort": "large",
+   "priority": "P2",
+   "needs_owner": true,
+   "status": "open",
+   "first_seen": "2026-12-11",
+   "last_suggested": null,
+   "snooze_until": null,
+   "next_step": 0
+  },
+  {
    "id": "B17",
    "lens": "content",
    "theme": "clarity",
@@ -418,7 +476,7 @@
    "pages": [
     "/qa/is-this-life-like-a-dream/"
    ],
-   "evidence": "482 words with no ## heading (H3 only), 3 sentences over 35 words, 1 image with empty alt text; page score 85.",
+   "evidence": "Grammar fixed on 10 Dec, but still no ## heading (H3 only), 3 sentences over 35 words; page score 85.",
    "change": "Turn the existing sub-points into short ## headings and split the long non-quote sentences.",
    "steps": [],
    "next_step": 0,
@@ -439,7 +497,7 @@
    "pages": [
     "/learn/ai-insights/"
    ],
-   "evidence": "Only 84 words and 7 videos with ALL-CAPS clickbait titles (COMPILATION, SHOCKING, TRUTH); in the Learn menu but had 0 recorded views in 28 days. Open owner decision in the older UX review.",
+   "evidence": "84 words and 7 videos with ALL-CAPS clickbait titles; fewer than 5 views in 28 days. Owner decision still open.",
    "change": "Owner decides: remove it from the menu and redirect it to /learn/, or keep 3 videos with calm titles and a short introduction.",
    "steps": [
     "Owner decides",
@@ -463,7 +521,7 @@
    "pages": [
     "/learn/history/"
    ],
-   "evidence": "73 words and 4 videos; 3 views with 0 s reading time. A short introduction was suggested on 1 Dec and got a 👎, so not offered again before 29 Dec.",
+   "evidence": "75 words, 5 videos, title 'The Hundred Years War on PALESTINE' in capitals; 2 landing sessions with 0 s. Snoozed after a 👎 on 1 Dec.",
    "change": "After the snooze, ask an owner whether History should be merged into the Palestine page or Learn instead of adding text.",
    "steps": [],
    "next_step": 0,
@@ -484,7 +542,7 @@
    "pages": [
     "/stories/"
    ],
-   "evidence": "39 videos, about 16,000 px tall on a phone; 9 views, 33 s. The group already adopted grouping with jump links (27 Nov).",
+   "evidence": "39 videos, about 16,200 px tall on a phone; 17 views, 123 s reading time (read by those who come).",
    "change": "Show 3 featured stories at the top (owner picks which), then the grouped list.",
    "steps": [],
    "next_step": 0,
@@ -516,6 +574,95 @@
    "status": "open",
    "first_seen": "2026-12-05",
    "last_suggested": null,
+   "snooze_until": null
+  },
+  {
+   "id": "B27",
+   "lens": "visitors",
+   "theme": "navigation",
+   "title": "Dawah Toolkit: show what's inside at the top",
+   "pages": [
+    "/get-involved/dawah-toolkit/"
+   ],
+   "evidence": "6 landing sessions but only 17% engaged and 14 s average session; 7 views, 18 s reading time. Small numbers (likely shared links), so a signal only.",
+   "change": "Under the introduction add a short 'In this toolkit' list with jump links to each section (handbooks, signs, welcome notes), so a volunteer sees at once what is there.",
+   "steps": [],
+   "impact": 2,
+   "effort": "small",
+   "priority": "P3",
+   "needs_owner": false,
+   "status": "open",
+   "first_seen": "2026-12-11",
+   "last_suggested": null,
+   "snooze_until": null,
+   "next_step": 0
+  },
+  {
+   "id": "B4",
+   "lens": "content",
+   "theme": "trust",
+   "title": "Replace the dead Deen Show free-Quran link",
+   "pages": [
+    "/learn/quran/"
+   ],
+   "evidence": "Site-health check on 4 Dec: the Deen Show free Quran link returns 404 (content/pages/learn/quran.mdx line 108). The Quran page has 7 views and 42 s reading time; a dead order link loses people who want a Quran. Done 8 Dec (v01.45.01, link updated); 10 Dec site-health check: 0 dead links.",
+   "change": "Remove the dead link or point the line to the site's own /resources/free-quran/ page.",
+   "steps": [],
+   "next_step": 0,
+   "impact": 4,
+   "effort": "small",
+   "priority": "P1",
+   "needs_owner": false,
+   "status": "done",
+   "first_seen": "2026-12-05",
+   "last_suggested": "2026-12-08",
+   "snooze_until": null
+  },
+  {
+   "id": "B6",
+   "lens": "growth",
+   "theme": "engagement",
+   "title": "Show a picture when pages are shared",
+   "pages": [
+    "/",
+    "/learn/jesus/",
+    "/resources/free-quran/"
+   ],
+   "evidence": "88% of sessions are 'direct' (shared links in chats, typed addresses). The built pages have no og:image, so links shared in WhatsApp or Telegram show no picture. Done 7 Dec (v01.41.00): every page has og:image.",
+   "change": "Use each page's existing cover photo (lib/visuals.ts) as its share image, with a default for pages without one.",
+   "steps": [
+    "Add the share image to page metadata",
+    "Check a shared link preview for the homepage and the Jesus page"
+   ],
+   "next_step": 0,
+   "impact": 4,
+   "effort": "small",
+   "priority": "P2",
+   "needs_owner": false,
+   "status": "done",
+   "first_seen": "2026-12-05",
+   "last_suggested": "2026-12-07",
+   "snooze_until": null
+  },
+  {
+   "id": "B9",
+   "lens": "content",
+   "theme": "accessibility",
+   "title": "Tidy up the 'How do we find inner peace?' page",
+   "pages": [
+    "/qa/how-to-find-inner-peace/"
+   ],
+   "evidence": "Page starts mid-sentence ('and tranquility?'), H3 without H2, repeated word, empty alt text; page score 83. Suggested on 5 Dec, no answer yet. Adopted 5 Dec and done; the page no longer appears among the low scores.",
+   "change": "Remove the leftover fragment, make the step headings ## , fix 'the the', add alt text.",
+   "steps": [],
+   "next_step": 0,
+   "impact": 3,
+   "effort": "small",
+   "priority": "P2",
+   "needs_owner": false,
+   "status": "done",
+   "first_seen": "2026-12-05",
+   "last_suggested": "2026-12-05",
    "snooze_until": null
   }
  ]
