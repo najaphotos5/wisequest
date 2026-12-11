@@ -1,12 +1,15 @@
 # WiseQuest versions
 
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
-Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
+Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-11 16:02 UTC._
+_Updated 2026-12-11 17:01 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.56.00](https://github.com/najaphotos5/wisequest/commit/7392ee90a97bd1b460aa86ccd150a7969e367def) | 2026-12-11 | Bot: every command is a real Slack slash command (/todo, /progress, /queue, /stats…; /quiet and /helpful replace reserved names) |  |
+| [v01.55.00](https://github.com/najaphotos5/wisequest/commit/3bc78b3e7d615de790777b80791f2aa4e091b010) | 2026-12-11 | Bot: Slack slash commands /todo, /queue and /progress through the Google relay (jadnaja15); #status is now #progress |  |
+| [v01.54.00](https://github.com/najaphotos5/wisequest/commit/09655d697cfc3fff864b6f22e4dfa48a760be7cf) | 2026-12-11 | Bot: Telegram retired; Slack #main is the only place (skills, routine, scripts and the dev-mode request dialog) |  |
 | [v01.53.03](https://github.com/najaphotos5/wisequest/commit/303264c2140ea1f57193fb121e64080239b66587) | 2026-12-11 | Telegram bot: the one Slack channel is now #main |  |
 | [v01.53.02](https://github.com/najaphotos5/wisequest/commit/7e88eacf7f68ebeb4641949370b21cdc5166f5c9) | 2026-12-11 | Telegram bot: Slack posts no longer depend on Telegram (ideas, reports, stories and alerts still reach #requests while Telegram fails) |  |
 | [v01.53.01](https://github.com/najaphotos5/wisequest/commit/0f5e885a6ef2ddc5fe5b8ea0e7fc71f6eeda2f78) | 2026-12-11 | Telegram bot: Slack commands start with # (#todo, #status) |  |
@@ -54,6 +57,3 @@ _Updated 2026-12-11 16:02 UTC._
 | [v01.41.00](https://github.com/najaphotos5/wisequest/commit/83c536b8b094c655a063d0ce51870fc521a380ee) | 2026-12-07 | Telegram bot: one task per request unless there is a real reason, decide-then-undo instead of asking, exact website wording saved with each task so nobody is asked twice, clear requests queued without 'shall I add this?' |  |
 | [v01.40.02](https://github.com/najaphotos5/wisequest/commit/30a881cf73c361e7f8df6073c7d9bb8ebdaccc4a) | 2026-12-07 | Search for Truth page: new title (request #43) | [#43.1](REQUESTS.md#request-43) |
 | [v01.40.01](https://github.com/najaphotos5/wisequest/commit/5cda849ec7187ae7e3faf7b325515d2946129f4d) | 2026-12-07 | New page: The Search for Truth | [#41.1](REQUESTS.md#request-41) |
-| [v01.39.02](https://github.com/najaphotos5/wisequest/commit/f8eaeff954a1ccbc7b705f946273120672777c45) | 2026-12-06 | Telegram bot: every hourly run reads the voice, topics, commands, queue and nudges skills and checks Topics first, so the topic setup actually starts |  |
-| [v01.39.01](https://github.com/najaphotos5/wisequest/commit/35a8a7673566f16dba35280594583e1eed2a64c2) | 2026-12-06 | Quran page: exact title for the Instagram video | [#40.1](REQUESTS.md#request-40) |
-| [v01.39.00](https://github.com/najaphotos5/wisequest/commit/a0842138e568235ab7f3f4f0cbed05b77ba8db6c) | 2026-12-06 | Weekly report: a ~1 minute vertical highlights video (visitors, this week vs last, improvements, top pages, needs attention) sent with the Friday report; animated story charts |  |

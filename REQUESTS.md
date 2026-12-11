@@ -1,8 +1,8 @@
 # WiseQuest requests
 
-Every request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
+Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-11 16:02 UTC._
+_Updated 2026-12-11 17:01 UTC._
 
 ## Request 63
 
@@ -299,21 +299,17 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-07 | [v01.39.02](https://github.com/najaphotos5/wisequest/commit/f8eaeff954a1ccbc7b705f946273120672777c45) → [v01.40.01](https://github.com/najaphotos5/wisequest/commit/5cda849ec7187ae7e3faf7b325515d2946129f4d) | New page 'The Search for Truth' with the two talks and two photos, linked from the Learn menu and a homepage card. | [changes](https://github.com/najaphotos5/wisequest/compare/f8eaeff954a1...5cda849ec718) · [PR #44](https://github.com/najaphotos5/wisequest/pull/44) |
+| task 1 | 2026-12-07 | — → [v01.40.01](https://github.com/najaphotos5/wisequest/commit/5cda849ec7187ae7e3faf7b325515d2946129f4d) | New page 'The Search for Truth' with the two talks and two photos, linked from the Learn menu and a homepage card. | [changes](https://github.com/najaphotos5/wisequest/commit/5cda849ec7187ae7e3faf7b325515d2946129f4d) · [PR #44](https://github.com/najaphotos5/wisequest/pull/44) |
 
 ## Request 40
 
-**Quran page: exact title for the Instagram video**
+**Quran page: new Instagram video title**
 
 Status: ✅ Done
 
 **Asked:** Use the exact title for the Quran page's Instagram video.
 
 **Changed:** Quran page: the Instagram video retitled with the exact title.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-06 | [v01.39.00](https://github.com/najaphotos5/wisequest/commit/a0842138e568235ab7f3f4f0cbed05b77ba8db6c) → [v01.39.01](https://github.com/najaphotos5/wisequest/commit/35a8a7673566f16dba35280594583e1eed2a64c2) | Quran page: the Instagram video retitled with the exact title. | [changes](https://github.com/najaphotos5/wisequest/compare/a0842138e568...35a8a7673566) · [PR #43](https://github.com/najaphotos5/wisequest/pull/43) |
 
 ## Request 39
 
