@@ -943,7 +943,6 @@
       "pr": null,
       "summary": "Search for Truth page: new title, bold last paragraph, spell check",
       "theme": "content",
-      "topic_id": 293,
       "card_message_id": 297,
       "tasks": [
         {
@@ -980,7 +979,6 @@
       "pr": 48,
       "summary": "Search for Truth page: Start with the essentials card",
       "theme": "navigation",
-      "topic_id": 293,
       "tasks": [
         {
           "n": 1,
@@ -1106,7 +1104,6 @@
       "pr": 54,
       "summary": "About Us: new cover photo of a Muslim man in prayer (v01.45.02)",
       "theme": "photos",
-      "topic_id": 341,
       "todo": "On /about (content/pages/about.mdx, public/img/about.jpg, data/image-credits.json key 'about'): replace the cover photo with the Pexels photo the owner chooses: A pexels.com/photo/7129553, B 7129560, C 30890561, D 17003810. Download from images.pexels.com via Telegram getFile if hosts are blocked (resend by URL to topic 341 to get file_id). Resize to 1600px wide, update alt text and credit.",
       "merge_sha": "ea0a08ffa51010888622d880ef109d062c9af52f",
       "done_at": 1796753327
@@ -1160,7 +1157,6 @@
       "merge_sha": "aacb808506d3f2fc5d46e82c5006ddedd2bb2382",
       "summary": "Homepage: suffering card moved below Questions people ask (v01.45.05)",
       "theme": "navigation",
-      "topic_id": 389,
       "tasks": [
         {
           "n": 1,
@@ -1186,7 +1182,6 @@
       "merge_sha": "0c2275ca688396643a8a80ac3ac6f8bbb28f818c",
       "summary": "Homepage: suffering card moved inside Questions people ask (v01.45.06)",
       "theme": "navigation",
-      "topic_id": 389,
       "tasks": [
         {
           "n": 1,
@@ -1295,7 +1290,6 @@
       "pr": 62,
       "summary": "Instagram reel on homepage Five Pillars and New Muslims page (v01.47.03)",
       "theme": "content",
-      "topic_id": 413,
       "card_message_id": 415,
       "tasks": [
         {
@@ -2269,11 +2263,6 @@
     "requests": 464,
     "requests_guide": 465,
     "request_topics_deleted": "2026-12-10",
-    "request_topics_left": [
-      293,
-      341,
-      389,
-      413
-    ]
+    "request_topics_left": []
   }
 }
