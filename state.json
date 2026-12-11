@@ -2255,26 +2255,34 @@
   },
   "offers": [],
   "topics": {
-    "ideas": 271,
-    "ideas_guide": 272,
-    "reports": 273,
-    "reports_guide": 274,
-    "alerts": 275,
-    "alerts_guide": 276,
-    "checked_at": 1796961734,
-    "is_forum": true,
-    "can_manage": true,
-    "can_pin": true,
-    "requests": 464,
-    "requests_guide": 465,
-    "request_topics_deleted": "2026-12-10",
-    "request_topics_left": []
+    "off_since": "2026-12-10",
+    "old": {
+      "ideas": 271,
+      "ideas_guide": 272,
+      "reports": 273,
+      "reports_guide": 274,
+      "alerts": 275,
+      "alerts_guide": 276,
+      "checked_at": 1796961734,
+      "is_forum": true,
+      "can_manage": true,
+      "can_pin": true,
+      "requests": 464,
+      "requests_guide": 465,
+      "request_topics_deleted": "2026-12-10",
+      "request_topics_left": []
+    }
   },
   "channel": {
-    "id": -1005792559357,
-    "comments_id": -1005844438301,
-    "threads": {},
-    "guide_message_id": 3,
-    "started": "2026-12-11"
+    "id": -1005630460332,
+    "threads": {
+      "4": 474
+    },
+    "guide_message_id": 4,
+    "started": "2026-12-10",
+    "retired_trial": {
+      "id": -1005792559357,
+      "comments_id": -1005844438301
+    }
   }
 }
