@@ -2,7 +2,7 @@
 
 Every request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-11 08:02 UTC._
+_Updated 2026-12-11 16:02 UTC._
 
 ## Request 63
 
@@ -327,15 +327,11 @@ Status: ✅ Done
 
 ## Request 38
 
-**Stories page featured video title**
+**Stories page: remove 2 videos, rename section, add featured video**
 
 Status: ✅ Done
 
 **Asked:** On the Stories page: remove two videos, rename a section and feature one video at the top.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 4 | 2026-12-06 | [v01.37.02](https://github.com/najaphotos5/wisequest/commit/a8fad781a14d1ebb656fbdf5cbb9e1bc8fc652de) → [v01.37.03](https://github.com/najaphotos5/wisequest/commit/734a5246bd7c7775ae7837eb1059627c16f0d8ea) | Stories page: the featured video given its exact YouTube title. | [changes](https://github.com/najaphotos5/wisequest/compare/a8fad781a14d...734a5246bd7c) · [PR #42](https://github.com/najaphotos5/wisequest/pull/42) |
 
 - Task 2: 🙏 Declined. Not done: the section rename was dropped.
 

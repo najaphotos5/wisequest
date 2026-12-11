@@ -3,10 +3,14 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-11 08:02 UTC._
+_Updated 2026-12-11 16:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.53.03](https://github.com/najaphotos5/wisequest/commit/303264c2140ea1f57193fb121e64080239b66587) | 2026-12-11 | Telegram bot: the one Slack channel is now #main |  |
+| [v01.53.02](https://github.com/najaphotos5/wisequest/commit/7e88eacf7f68ebeb4641949370b21cdc5166f5c9) | 2026-12-11 | Telegram bot: Slack posts no longer depend on Telegram (ideas, reports, stories and alerts still reach #requests while Telegram fails) |  |
+| [v01.53.01](https://github.com/najaphotos5/wisequest/commit/0f5e885a6ef2ddc5fe5b8ea0e7fc71f6eeda2f78) | 2026-12-11 | Telegram bot: Slack commands start with # (#todo, #status) |  |
+| [v01.53.00](https://github.com/najaphotos5/wisequest/commit/91854870a66cfb0689394eba7f756a805e4b6016) | 2026-12-11 | Telegram bot: Slack uses one channel (#requests), each feature in its own thread with follow-ups there, ideas discussed in their threads, commands start with @WiseQuest |  |
 | [v01.52.01](https://github.com/najaphotos5/wisequest/commit/00187b2968904ca441764379026cb0eca1cded4b) | 2026-12-10 | Telegram bot: full help guide pinned in Slack #announcements |  |
 | [v01.52.00](https://github.com/najaphotos5/wisequest/commit/da25aad184e5bc25d0d05fbbffe6abab2dc535bd) | 2026-12-10 | Telegram bot: Slack trial alongside Telegram (#requests and #announcements, one card per request with progress in its thread, reactions instead of buttons; slack-send and slack-updates scripts) |  |
 | [v01.51.01](https://github.com/najaphotos5/wisequest/commit/3a1ca695524aea84d523c569d30ed26ea6263424) | 2026-12-10 | Telegram bot: the channel is now called Announcements; fuller pinned guide in the channel |  |
@@ -53,7 +57,3 @@ _Updated 2026-12-11 08:02 UTC._
 | [v01.39.02](https://github.com/najaphotos5/wisequest/commit/f8eaeff954a1ccbc7b705f946273120672777c45) | 2026-12-06 | Telegram bot: every hourly run reads the voice, topics, commands, queue and nudges skills and checks Topics first, so the topic setup actually starts |  |
 | [v01.39.01](https://github.com/najaphotos5/wisequest/commit/35a8a7673566f16dba35280594583e1eed2a64c2) | 2026-12-06 | Quran page: exact title for the Instagram video | [#40.1](REQUESTS.md#request-40) |
 | [v01.39.00](https://github.com/najaphotos5/wisequest/commit/a0842138e568235ab7f3f4f0cbed05b77ba8db6c) | 2026-12-06 | Weekly report: a ~1 minute vertical highlights video (visitors, this week vs last, improvements, top pages, needs attention) sent with the Friday report; animated story charts |  |
-| [v01.38.01](https://github.com/najaphotos5/wisequest/commit/56437d3ed74bea45d879cc30b03dff44796cda86) | 2026-12-06 | Instagram videos show their real cover image instead of a blank card (Jesus, Bible and Quran pages) |  |
-| [v01.38.00](https://github.com/najaphotos5/wisequest/commit/c6564a9b5802917832a42e3bf214bfc145e03568) | 2026-12-06 | Daily idea and weekly review: SEO ideas (search titles, descriptions, structured data, share previews, internal links, owner actions), at least 2 a week, to bring more visitors |  |
-| [v01.37.03](https://github.com/najaphotos5/wisequest/commit/734a5246bd7c7775ae7837eb1059627c16f0d8ea) | 2026-12-06 | Stories page featured video title | [#38.4](REQUESTS.md#request-38) |
-| [v01.37.02](https://github.com/najaphotos5/wisequest/commit/a8fad781a14d1ebb656fbdf5cbb9e1bc8fc652de) | 2026-12-06 | Telegram bot: pinned help trimmed |  |
