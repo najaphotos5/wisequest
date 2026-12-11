@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.47.08 — 2026-12-11 (patch)
+
+- Removed two videos from Who is God?
+
 ## v01.47.07 — 2026-12-10 (patch)
 
 - Added the 4500 Religions video to What is Islam? and From Doubt to Faith
