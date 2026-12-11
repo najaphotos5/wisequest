@@ -1,11 +1,11 @@
 ---
 name: bot-commands
-description: "Every command members can send to the WiseQuest bot in Slack #main (written with /, as real Slack slash commands) (/todo, /progress, /requests, /undo, /revert, /queue, /help, /idea, /report, /page, /plan, /check, /history, /quiet, statistics commands /stats /top /live /sources /where /devices /downloads /trend /compare /journey, and the owner-only /pause, /resume, /priority), plus requests written without /todo and requests in Arabic. Used by the hourly assistant when reading messages (Step 1). If you add or change a command, also update the pinned guide (slack skill section 7)."
+description: "Every command members can send to the WiseQuest bot in Slack #general (written with /, as real Slack slash commands) (/todo, /progress, /requests, /undo, /revert, /queue, /help, /idea, /report, /page, /plan, /check, /history, /quiet, statistics commands /stats /top /live /sources /where /devices /downloads /trend /compare /journey, and the owner-only /pause, /resume, /priority), plus requests written without /todo and requests in Arabic. Used by the hourly assistant when reading messages (Step 1). If you add or change a command, also update the pinned guide (slack skill section 7)."
 ---
 
 # Bot commands (Slack)
 
-**Where:** in Slack `#main` (top-level or in any thread) and in direct messages to the bot. Commands are Slack slash commands (`/progress 12`), which arrive as relay messages (slack skill 3a); typed text `#progress 12` or `@WiseQuest progress 12` works too, and in a direct message the bare word is enough (slack skill section 5). Answer every command as a **reply in that message's thread**.
+**Where:** in Slack `#general` (top-level or in any thread) and in direct messages to the bot. Commands are Slack slash commands (`/progress 12`), which arrive as relay messages (slack skill 3a); typed text `#progress 12` or `@WiseQuest progress 12` works too, and in a direct message the bare word is enough (slack skill section 5). Answer every command as a **reply in that message's thread**.
 
 Commands are handled by the hourly assistant at its next run, so replies arrive within about an hour. Follow `bot-voice` for wording: an Arabic opening and closing, and formal English for all information.
 
@@ -30,7 +30,7 @@ Commands are handled by the hourly assistant at its next run, so replies arrive 
 | `/history` | The last 10 published changes, newest first: "v01.20.12 · <title> · <link>", each version linked to its commit (`npx tsx scripts/version-log.ts links <sha>`, or the rows of VERSIONS.md). Use the requests and tasks in state, or `git log origin/main --pretty=%s -40` filtered to real changes (not skill, "Bot:" or "Telegram bot:" updates). |
 | `/requests` | Every request and the commit(s) behind it. First run `npx tsx scripts/version-log.ts publish` (refreshes the logs). Reply with the last 10 requests, newest first, one line each: `#<id> <title> · <BEFORE|vA> → <AFTER|vB> · <CHANGES|changes>` (from REQUESTS.md / `links <merge_sha>`; one line per task when there were several, ↩️ when reverted), then waiting ones from `state.json` as `#<id> <title> · ⏳ queued`. End with links to the full logs: `📜 <https://github.com/najaphotos5/wisequest/blob/claude/version-log/REQUESTS.md|All requests> · <https://github.com/najaphotos5/wisequest/blob/claude/version-log/VERSIONS.md|All versions>`. Older lines go in a second reply in the same thread. `/requests <N>` = same as `/progress <N>` plus its commit links. Each request line links to its thread. |
 | `/queue` | The queue order (task-queue section 3 format). |
-| `/help` | A link to the pinned guide in #main, plus its section 1 and 5 (slack skill section 7). |
+| `/help` | A link to the pinned guide in #general, plus its section 1 and 5 (slack skill section 7). |
 
 ## Website insights
 
@@ -109,7 +109,7 @@ A daily idea logged as `"kind": "input"` asks the channel for something (a video
 
 ## Requests without /todo
 
-If a member's top-level message in #main (not from a bot, not in an existing request's or idea's thread, and not a follow-up to their own unfinished request within 2 hours, which task-queue section 1 queues directly) **clearly asks for a change to the website**, the bot offers to queue it. For example: "can we add X to the homepage?", "the Ramadan page has a typo", "please change the photo on Stories", "ممكن نضيف صفحة عن رمضان؟".
+If a member's top-level message in #general (not from a bot, not in an existing request's or idea's thread, and not a follow-up to their own unfinished request within 2 hours, which task-queue section 1 queues directly) **clearly asks for a change to the website**, the bot offers to queue it. For example: "can we add X to the homepage?", "the Ramadan page has a typo", "please change the photo on Stories", "ممكن نضيف صفحة عن رمضان؟".
 - **If it clearly asks for a website change** (a specific page, photo, text, link or video to add, change or remove), from an owner or a member who has made requests before: **queue it directly** as a request, like a `/todo`. React 👀 and reply in its thread as for any request (task-queue 3), with one line: "Added from your message; reply 'cancel' if you didn't mean it as a request."
 - **Only if it may just be a remark** ("the homepage is a bit long", "I like the new photos"), or comes from someone new: reply once in its thread: Arabic opening + "Shall I add this to the queue? React 👍 to this reply = yes, please add it." Then save `state.offers.push({ts, ask_ts, summary, date})`. `summary` is a short, neutral description of the requested change, with no names; it becomes the request text.
 - On a 👍 (or a "yes" reply) on the ask message **from the person who wrote the original message, or an owner**: create a request from `summary`, whose thread is the original message's thread. Then queue it as usual and remove the offer.
@@ -117,4 +117,4 @@ If a member's top-level message in #main (not from a bot, not in an existing req
 - Offers expire after 48 hours. Remove them without a message.
 - **Don't offer** for general chat, questions about Islam, greetings, thanks, or anything that isn't a website change. If unsure, don't offer. At most 3 offers per run.
 
-When a command is added, removed or renamed, update the pinned guide in #main (slack skill section 7).
+When a command is added, removed or renamed, update the pinned guide in #general (slack skill section 7).

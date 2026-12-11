@@ -5,7 +5,7 @@ description: "How the hourly WiseQuest assistant turns requests into tasks (usua
 
 # Task queue: one task per hour
 
-**Slack:** every request lives in **its own thread in Slack `#main`**: the bot's replies, progress, questions and "✅ Live" all go there (slack skill section 3). Send everything with `node scripts/slack-send.cjs`.
+**Slack:** every request lives in **its own thread in Slack `#general`**: the bot's replies, progress, questions and "✅ Live" all go there (slack skill section 3). Send everything with `node scripts/slack-send.cjs`.
 
 Every website change waits in **one shared queue**. Each hourly run works on **exactly one task**, the first ready one in the queue, and publishes it. The next run takes the next task.
 
@@ -164,7 +164,7 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
 
 ## 3. Messages: one thread per request (owner rules, 2026-12-11)
 
-Each request lives in **one Slack thread** in `#main`: the person's `/todo` message (or the accepted idea, or the website-request post) starts it, and **every** bot message about the request is a reply in that thread (never `reply_broadcast`). The bot also shows the status with a **reaction on the thread's first message**.
+Each request lives in **one Slack thread** in `#general`: the person's `/todo` message (or the accepted idea, or the website-request post) starts it, and **every** bot message about the request is a reply in that thread (never `reply_broadcast`). The bot also shows the status with a **reaction on the thread's first message**.
 
 ### 3a. The first reply (queued)
 
@@ -178,7 +178,7 @@ Each request lives in **one Slack thread** in `#main`: the person's `/todo` mess
   🏷 <URL|v01.47.08> · 💬 No website change yet
   ```
   Add the whole queue order only when other requests are waiting too, and one line for any assumption you made.
-- Save `requests[<id>].slack = {channel: "C0CRG0VHDDK", ts: <thread ts>}` and `state.slack.threads[<thread ts>] = {kind: "request", id}`.
+- Save `requests[<id>].slack = {channel: "C0CRK8CL3QE", ts: <thread ts>}` and `state.slack.threads[<thread ts>] = {kind: "request", id}`.
 - **Status reactions** on the thread's first message (Slack names): `eyes` queued · `writing_hand` in progress · `thinking_face` waiting for an answer · `100` done · `pray` declined · `ok_hand` reverted. Remove the previous one (`reactions.remove`) when it changes.
 - Short progress replies in the thread, only at key moments: "✍ Working on it now" (no mention), a question (3c), done (3b), declined or reverted (one line why, mentioning the requester).
 
@@ -202,7 +202,7 @@ Questions are rare (section 1b). When one is truly needed:
 
 ## 4. Changing the order
 
-- People can reorder by replying in any request's or queue message's thread, or by writing in #main. For example: "move 3 to 1", "do task 3 first", "put the photo task last", "قدّم المهمة 3".
+- People can reorder by replying in any request's or queue message's thread, or by writing in #general. For example: "move 3 to 1", "do task 3 first", "put the photo task last", "قدّم المهمة 3".
   - Positions refer to the numbers in the latest queue message.
   - A clear description of a task also works ("the Local page one first").
 - **Who:** anyone can move their **own** request's tasks. Owners can move anything. Moving someone else's task ahead of yours needs an owner. If it isn't allowed or isn't clear, ask kindly.
@@ -221,7 +221,7 @@ Questions are rare (section 1b). When one is truly needed:
 
 ## Rules
 
-- If you change these rules (commands, ordering, reverts), also update the pinned guide in #main (slack skill section 7).
+- If you change these rules (commands, ordering, reverts), also update the pinned guide in #general (slack skill section 7).
 
 - Only one task is published per run. Reverts are extra, and needs-info questions are free.
 - The queue is first come, first served unless people reorder it.

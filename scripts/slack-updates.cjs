@@ -3,19 +3,21 @@
  *
  *   node scripts/slack-updates.cjs [--since <unix seconds>] [--days N] [--lookback-days N]
  *
- * Reads #main and every direct message to the bot: every message from --since (default: the last --days, default 3),
+ * Reads #general and every direct message to the bot: every message from --since (default: the last --days, default 3),
  * PLUS every post of the last --lookback-days (default 14) with its whole thread, so a new reply or reaction on an
  * OLDER post (yesterday's idea, a request from last week, a "✅ Live" reply someone reacts ↩️ to) is never missed.
  * Messages older than --since carry "old": true; their reactions are current. The routine compares everything with
  * state.slack (seen message ts, recorded reactions) to find what is new; nothing here changes Slack.
  *
- * Prints JSON { since, lookback, bot_user_id, channels: { requests: [...], dm: [...] }, counts } ("requests" = #main).
+ * Prints JSON { since, lookback, bot_user_id, channels: { requests: [...], dm: [...] }, counts } ("requests" = #general).
  * Each message: { ts, thread_ts?, user, bot?, text, reactions: [{name, users}], files: [{name, mimetype}], reply_count?, channel }.
  * Token: env SLACK_BOT_TOKEN (never printed).
  */
 const TOKEN = process.env.SLACK_BOT_TOKEN;
 if (!TOKEN) { console.error("SLACK_BOT_TOKEN is not set"); process.exit(1); }
-const CHANNELS = { requests: "C0CRG0VHDDK" }; // one channel since 2026-12-11 (#announcements retired)
+const CHANNELS = { requests: "C0CRK8CL3QE" }; // #general, the one channel since 2026-12-11
+// #main (the previous channel) is still read until 2026-12-25 so replies in its old threads are not missed (slack skill).
+if (Date.now() < Date.parse("2026-12-25T00:00:00Z")) CHANNELS.old_main = "C0CRG0VHDDK";
 
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? Number(args[i + 1]) : d; };
@@ -66,7 +68,10 @@ async function readChannel(id) {
 (async () => {
   const me = await get("auth.test", {});
   const channels = {};
-  for (const [name, id] of Object.entries(CHANNELS)) channels[name] = await readChannel(id);
+  for (const [name, id] of Object.entries(CHANNELS)) {
+    try { channels[name] = await readChannel(id); }
+    catch (e) { if (name === "requests") throw e; channels[name] = []; console.error(`slack-updates: skipped ${name} (${e.message})`); }
+  }
   const ims = await get("conversations.list", { types: "im", limit: "200" });
   channels.dm = [];
   for (const im of ims.channels) channels.dm.push(...(await readChannel(im.id)));

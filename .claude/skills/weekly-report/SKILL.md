@@ -1,13 +1,13 @@
 ---
 name: weekly-report
-description: "Build and post the weekly wisequest.org report in Slack #main. It covers visitors and engagement vs last week (Google Analytics), what is going well and what is not, quality-score changes and what was published, sent as ONE message with the PDF analysis attached, followed by a ~1 minute highlights video. It gives no suggestions. Used by the \"WiseQuest weekly report\" cloud routine every Friday (6 AM Pacific; there is no daily idea on Fridays). Edit the Lessons section to steer it."
+description: "Build and post the weekly wisequest.org report in Slack #general. It covers visitors and engagement vs last week (Google Analytics), what is going well and what is not, quality-score changes and what was published, sent as ONE message with the PDF analysis attached, followed by a ~1 minute highlights video. It gives no suggestions. Used by the \"WiseQuest weekly report\" cloud routine every Friday (6 AM Pacific; there is no daily idea on Fridays). Edit the Lessons section to steer it."
 ---
 
 # Weekly report: what went well, what didn't, compared with last week
 
-**Where and how (Slack, the only place since 2026-12-11):** post it as **one top-level message in Slack `#main`** (`C0CRG0VHDDK`) with `node scripts/slack-send.cjs` (slack skill section 4; it guarantees the version line), and save its `ts` as `slack_ts`. Discussion happens in its thread. Write in **Slack mrkdwn**: `*bold*` headline, `<URL|label>` links; details that don't fit go in a reply in the post's own thread. No buttons and no hashtag line.
+**Where and how (Slack, the only place since 2026-12-11):** post it as **one top-level message in Slack `#general`** (`C0CRK8CL3QE`) with `node scripts/slack-send.cjs` (slack skill section 4; it guarantees the version line), and save its `ts` as `slack_ts`. Discussion happens in its thread. Write in **Slack mrkdwn**: `*bold*` headline, `<URL|label>` links; details that don't fit go in a reply in the post's own thread. No buttons and no hashtag line.
 
-Every Friday, post **one** short report about the previous 7 days (last Friday – Thursday) in Slack `#main`. A busy volunteer should understand in 30 seconds how the site did this week compared with last week: what is going well and what is not.
+Every Friday, post **one** short report about the previous 7 days (last Friday – Thursday) in Slack `#general`. A busy volunteer should understand in 30 seconds how the site did this week compared with last week: what is going well and what is not.
 
 **The report gives no suggestions, no actions and nothing to approve.** Improvement ideas come only from the daily idea (which draws on the weekly site review). The report just states the facts clearly.
 
@@ -86,7 +86,7 @@ Rules for the text:
 ## 4. Post and save
 
 1. **Generate the detailed PDF first:** `npm run build && npm run report:pdf`. Follow `.claude/skills/website-report/SKILL.md`, and use its printed key numbers for the message.
-2. **Send one post: the PDF with the report as its comment.** `node scripts/slack-send.cjs upload <body.json> --file <pdf>` with `{"channel": "C0CRG0VHDDK", "filename": "WiseQuest-report-<YYYY-MM-DD>.pdf", "title": "WiseQuest report <YYYY-MM-DD>", "initial_comment": <the message>}`. It prints the post's `ts`: save it as `slack_ts`.
+2. **Send one post: the PDF with the report as its comment.** `node scripts/slack-send.cjs upload <body.json> --file <pdf>` with `{"channel": "C0CRK8CL3QE", "filename": "WiseQuest-report-<YYYY-MM-DD>.pdf", "title": "WiseQuest report <YYYY-MM-DD>", "initial_comment": <the message>}`. It prints the post's `ts`: save it as `slack_ts`.
    - If the PDF failed to generate, send the same text with `chat.postMessage` instead and add "The PDF could not be created this week." Note it in the run summary.
    - Exactly **one** post, not pinned. The hourly assistant is the only reader of replies and reactions.
 3. **The week in one minute (video).** Right after the report, make a ~1 minute vertical highlights video with `npx tsx scripts/report-video.ts <spec.json> --out /tmp/wisequest-week-<date>.mp4` (spec format: `scripts/story-cards.ts` plus per-slide `seconds`; ffmpeg and Chrome are preinstalled in the cloud). Use only this report's facts, in this order, about 7–9 seconds each:

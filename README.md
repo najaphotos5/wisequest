@@ -16,14 +16,14 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 | [update-site](.claude/skills/update-site/SKILL.md) | Any change to the repo (required) |
 | [bot-voice](.claude/skills/bot-voice/SKILL.md) | Any message written as the WiseQuest bot (Slack, GitHub issue comments): Arabic Islamic phrases plus formal English, never on the website |
 | [task-queue](.claude/skills/task-queue/SKILL.md) | Handling change requests: split into tasks, one high-quality task per hour, queue order, one Slack thread per request |
-| [slack](.claude/skills/slack/SKILL.md) | Slack #main, the only place the bot talks to people: a thread per feature, ideas, reports and stories, `#` commands, the pinned guide |
+| [slack](.claude/skills/slack/SKILL.md) | Slack #general, the only place the bot talks to people: a thread per feature, ideas, reports and stories, `/` commands, the pinned guide |
 | [bot-commands](.claude/skills/bot-commands/SKILL.md) | Every bot command (/status, /undo, /idea, /report, /page, /check, /history, /quiet, owner /pause /resume /priority), requests without /todo, Arabic requests |
 | [bot-operations](.claude/skills/bot-operations/SKILL.md) | Reliability: run lock, gaps, health alerts, health-check routine, daylight saving, pause |
 | [bot-nudges](.claude/skills/bot-nudges/SKILL.md) | Reminders when nobody answers, and the evening "waiting for you" note |
 | [islamic-reminders](.claude/skills/islamic-reminders/SKILL.md) | The verified verses, hadith and dhikr reminders the bot may use in its greetings |
 | [daily-suggestion](.claude/skills/daily-suggestion/SKILL.md) | The daily improvement idea |
 | [weekly-report](.claude/skills/weekly-report/SKILL.md) | The Friday weekly report |
-| [stories](.claude/skills/stories/SKILL.md) | Story images (1080×1920) celebrating visitors, records and improvements, three times a week (Tue, Thu, Sat) in Slack #main |
+| [stories](.claude/skills/stories/SKILL.md) | Story images (1080×1920) celebrating visitors, records and improvements, three times a week (Tue, Thu, Sat) in Slack #general |
 | [site-review](.claude/skills/site-review/SKILL.md) | The weekly big-picture review: a prioritized improvement backlog from visitors, feedback and the whole site, used by the daily idea |
 | [website-report](.claude/skills/website-report/SKILL.md) | The detailed analytics PDF (`npm run report:pdf`) attached to the Friday report and /report |
 | [analytics](.claude/skills/analytics/SKILL.md) | Reading Google Analytics |
@@ -71,7 +71,7 @@ npm run original -- --list                 # every old page and where it lives n
 | `npm run check-videos` | Find embedded videos that no longer exist |
 | `npm run check-external` | Find links to other websites whose page is gone (404/410) |
 | `node scripts/screenshot.cjs <url> <out.png> --text "<words>"` | Phone screenshot centred on (and highlighting) the changed part of a page, used for before/after replies |
-| `node scripts/slack-updates.cjs --since <unix>` | The only way the bot reads Slack (#main and direct messages: messages, thread replies, reactions) |
+| `node scripts/slack-updates.cjs --since <unix>` | The only way the bot reads Slack (#general and direct messages: messages, thread replies, reactions) |
 | `node scripts/slack-send.cjs <method> <body.json> [--file path]` | The only way the bot posts, reacts or uploads in Slack (adds the version line) |
 | `npm run original -- <path>` | Compare a page with the original WordPress site (branch `original-site`) |
 | `npm run report:pdf` | Detailed analytics report as a PDF (last 7 + 28 days) |

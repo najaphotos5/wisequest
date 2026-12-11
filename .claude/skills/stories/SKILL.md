@@ -1,15 +1,15 @@
 ---
 name: stories
-description: "Make and post \"story\" slides in Slack #main: tall 1080×1920 images (phone-story format) celebrating the site's progress, such as visitors this week or month, records and milestones, pages improved, the most-read pages and progress charts, ready for members to forward or post as their own WhatsApp or Instagram story. Posts three times a week (Tuesday, Thursday and Saturday, 10 AM Pacific; never fewer than two a week) in Slack #main; the first story after a month ends is a monthly recap. Rendered with `npx tsx scripts/story-cards.ts`. Used by the \"WiseQuest stories\" cloud routine. Edit the Lessons section to steer it."
+description: "Make and post \"story\" slides in Slack #general: tall 1080×1920 images (phone-story format) celebrating the site's progress, such as visitors this week or month, records and milestones, pages improved, the most-read pages and progress charts, ready for members to forward or post as their own WhatsApp or Instagram story. Posts three times a week (Tuesday, Thursday and Saturday, 10 AM Pacific; never fewer than two a week) in Slack #general; the first story after a month ends is a monthly recap. Rendered with `npx tsx scripts/story-cards.ts`. Used by the \"WiseQuest stories\" cloud routine. Edit the Lessons section to steer it."
 ---
 
 # Stories: progress worth sharing
 
-**Where and how (Slack, the only place since 2026-12-11):** post it as **one top-level message in Slack `#main`** (`C0CRG0VHDDK`) with `node scripts/slack-send.cjs` (slack skill section 4; it guarantees the version line), and save its `ts` as `slack_ts`. Discussion happens in its thread. Write in **Slack mrkdwn**: `*bold*` headline, `<URL|label>` links; details that don't fit go in a reply in the post's own thread. No buttons and no hashtag line.
+**Where and how (Slack, the only place since 2026-12-11):** post it as **one top-level message in Slack `#general`** (`C0CRK8CL3QE`) with `node scripts/slack-send.cjs` (slack skill section 4; it guarantees the version line), and save its `ts` as `slack_ts`. Discussion happens in its thread. Write in **Slack mrkdwn**: `*bold*` headline, `<URL|label>` links; details that don't fit go in a reply in the post's own thread. No buttons and no hashtag line.
 
-Three times a week (owner rule, 2026-12-10: at least 2–3 a week, posted where everyone sees it) the bot posts a short story: 3–6 tall slides with big numbers, a chart or two, the pages improved, a page worth reading, and a closing slide with the site's address. It goes to `#main`, so everyone sees it.
+Three times a week (owner rule, 2026-12-10: at least 2–3 a week, posted where everyone sees it) the bot posts a short story: 3–6 tall slides with big numbers, a chart or two, the pages improved, a page worth reading, and a closing slide with the site's address. It goes to `#general`, so everyone sees it.
 
-The slides are made for phone stories (WhatsApp, Instagram), which only people's own accounts can post. So the bot posts them in `#main` and the comment invites everyone to download and share them as their own story.
+The slides are made for phone stories (WhatsApp, Instagram), which only people's own accounts can post. So the bot posts them in `#general` and the comment invites everyone to download and share them as their own story.
 
 **Time guard (daylight saving):** this routine is scheduled at two UTC times (`bot-operations` section 5). If the current time in America/Los_Angeles is not between 10:00 and 10:59 AM on a Tuesday, Thursday or Saturday, stop immediately and do nothing, unless the routine prompt says this is a manual run. Also stop if `stories.json` already has an entry (posted or skipped) for today.
 
@@ -62,7 +62,7 @@ Always start with a **cover** and end with a **closing** slide. In between, pick
 
 ## 5. Post and log
 
-1. Upload the **first slide** as a top-level post in `#main` with `node scripts/slack-send.cjs upload <body.json> --file <png>` (`{"channel": "C0CRG0VHDDK", "initial_comment": <the text below>}`), save the printed `ts`, then upload the other slides, in order, **into its thread** (`thread_ts`).
+1. Upload the **first slide** as a top-level post in `#general` with `node scripts/slack-send.cjs upload <body.json> --file <png>` (`{"channel": "C0CRK8CL3QE", "initial_comment": <the text below>}`), save the printed `ts`, then upload the other slides, in order, **into its thread** (`thread_ts`).
 2. The **comment on the first slide** (short), following `bot-voice`, starting with the headline `*📸 Story · This week at WiseQuest*` (or "This month…"):
    - an Arabic opening (e.g. ما شاء الله، تبارك الله for good news), then
    - formal English: one line on what the story shows, then "The other slides are in the thread. Feel free to download them and share them as your own WhatsApp or Instagram story, so more people discover wisequest.org."

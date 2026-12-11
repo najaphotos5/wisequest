@@ -1,27 +1,27 @@
 ---
 name: slack
-description: "The WiseQuest Slack workspace: the ONLY place the bot talks to people (Telegram was retired on 2026-12-11). Commands are real Slack slash commands (/todo, /progress, /queue…) through the Google relay. ONE channel, #main, holds everything. A feature request gets its own thread (the person's message is the thread): the bot answers and reports progress there, says when the feature is live, and the person replies there for more changes to that feature. Ideas, reports and stories are posted in the channel and discussed in their threads. Ids, reading with scripts/slack-updates.cjs, sending with scripts/slack-send.cjs, mrkdwn formatting, reactions instead of buttons, /commands, and how owners are recognised. Used by every routine that sends or reads bot messages."
+description: "The WiseQuest Slack workspace: the ONLY place the bot talks to people (Telegram was retired on 2026-12-11). Commands are real Slack slash commands (/todo, /progress, /queue…) through the Google relay. ONE channel, #general, holds everything. A feature request gets its own thread (the person's message is the thread): the bot answers and reports progress there, says when the feature is live, and the person replies there for more changes to that feature. Ideas, reports and stories are posted in the channel and discussed in their threads. Ids, reading with scripts/slack-updates.cjs, sending with scripts/slack-send.cjs, mrkdwn formatting, reactions instead of buttons, /commands, and how owners are recognised. Used by every routine that sends or reads bot messages."
 ---
 
 # Slack: where the bot works
 
 **Slack is the only place the bot talks to people.** Telegram was retired on 2026-12-11 (owner's instruction): never call the Telegram API, never post there, and ignore `TELEGRAM_BOT_TOKEN` if it is still set.
 
-**One channel for everything: `#main`** (`C0CRG0VHDDK`, renamed from #requests on 2026-12-11; an old note saying "#requests channel" means this same channel). Every feature lives in **its own thread** there. #announcements, #random and #wisequestwebpage were deleted; #general exists (Slack cannot remove it) but the bot never posts there.
+**One channel for everything: `#general`** (`C0CRK8CL3QE`). Every feature lives in **its own thread** there. It moved here from `#main` (`C0CRG0VHDDK`) on 2026-12-11 because Slack's #general can never be removed and every member is always in it; older notes saying "#main" or "#requests" mean this channel. **Old #main threads:** until 2026-12-25 `slack-updates.cjs` still reads #main's posts and threads (each message has its `channel`), so a reply under an old request there is answered **in that same thread in #main**; never start anything new in #main. After that date #main is gone or archived and only #general is read.
 
-**Reference channel `#resources`** (`C0CRBUQBGF9`, created 2026-12-11): one pinned message by the bot (ts `1797011729.191949`) with the useful links: the website's main pages, dev mode, the pinned guide, GitHub, the changelog and version logs, Google Analytics and the owners' admin links. The bot does **not** read or answer there; everything interactive stays in `#main`. When a link in it changes (a page is renamed, a new log or tool is added), edit that message with `slack-send.cjs chat.update` (channel `C0CRBUQBGF9`, the ts above). Never post anything else there.
+**Reference channel `#resources`** (`C0CRBUQBGF9`, created 2026-12-11): one pinned message by the bot (ts `1797011729.191949`) with the useful links: the website's main pages, dev mode, the pinned guide, GitHub, the changelog and version logs, Google Analytics and the owners' admin links. The bot does **not** read or answer there; everything interactive stays in `#general`. When a link in it changes (a page is renamed, a new log or tool is added), edit that message with `slack-send.cjs chat.update` (channel `C0CRBUQBGF9`, the ts above). Never post anything else there.
 
 | What | Id |
 |---|---|
 | Workspace | Wisequest (`T0CRF0RC9GB`), wisequest.slack.com |
-| `#main` | `C0CRG0VHDDK`: requests, commands, ideas, reports, stories; each in its own thread |
+| `#general` | `C0CRK8CL3QE`: requests, commands, ideas, reports, stories; each in its own thread |
 | The bot | WiseQuest app, bot user `U0CSFMHLNKA` |
 
-- **Read** with `node scripts/slack-updates.cjs --since <state.slack.last_read - 3600>`. It also re-reads every post of the last 14 days with its full thread (`"old": true`), so replies and reactions on older posts are never missed. It is read-only (Slack has no "ack"): it returns every message, thread reply and reaction (with who reacted) in `#main` and the bot's direct messages. Compare with `state.slack` to find what is new, then set `state.slack.last_read` = now at the end of the run.
+- **Read** with `node scripts/slack-updates.cjs --since <state.slack.last_read - 3600>`. It also re-reads every post of the last 14 days with its full thread (`"old": true`), so replies and reactions on older posts are never missed. It is read-only (Slack has no "ack"): it returns every message, thread reply and reaction (with who reacted) in `#general` and the bot's direct messages. Compare with `state.slack` to find what is new, then set `state.slack.last_read` = now at the end of the run.
 - **Send** with `node scripts/slack-send.cjs <method> <body.json>` (`chat.postMessage`, `chat.update`, `reactions.add`/`remove`, `pins.add`, or `upload` with `--file`). It adds the version line when missing. Never use curl for writes. Write the JSON body to a file (zsh `echo` breaks `\n`).
 - Token: `SLACK_BOT_TOKEN` (cloud environment; locally `security find-generic-password -a wisequest -s slack-bot-token -w`). Never print it.
 - State lives in `state.slack` on `claude/telegram-state`: `{last_read, seen: {"<ts>": true}, owners: [user ids], guide_ts: {requests}, threads: {"<thread ts>": {kind: "request"|"idea"|"report"|"story"|"command", id}}}`.
-- Permalink to a message or thread: `https://wisequest.slack.com/archives/C0CRG0VHDDK/p<ts without the dot>`.
+- Permalink to a message or thread: `https://wisequest.slack.com/archives/C0CRK8CL3QE/p<ts without the dot>`.
 
 ## 1. Who is an owner
 
@@ -38,7 +38,7 @@ Slack user ids, saved in `state.slack.owners`. Start with the workspace owner an
 
 ## 3. Feature requests: one thread per feature
 
-**What counts as a new request:** a new top-level message in `#main` that starts with `/todo` (also accept `@WiseQuest todo` / `<@U0CSFMHLNKA> todo` and a plain `todo …`), or that clearly asks for a website change (bot-commands "Requests without /todo"); or a direct message to the bot that is a request (answer in the DM thread the same way). They join **the same queue and numbering** as all other requests (`task-queue`). Save in `requests[<id>]`: `source: "slack"`, `slack: {channel, ts}` (the message that starts the thread; for the relay, the relay message) and `slack_user` (the requester), and `state.slack.threads[ts] = {kind: "request", id}`.
+**What counts as a new request:** a new top-level message in `#general` that starts with `/todo` (also accept `@WiseQuest todo` / `<@U0CSFMHLNKA> todo` and a plain `todo …`), or that clearly asks for a website change (bot-commands "Requests without /todo"); or a direct message to the bot that is a request (answer in the DM thread the same way). They join **the same queue and numbering** as all other requests (`task-queue`). Save in `requests[<id>]`: `source: "slack"`, `slack: {channel, ts}` (the message that starts the thread; for the relay, the relay message) and `slack_user` (the requester), and `state.slack.threads[ts] = {kind: "request", id}`.
 
 **The thread is the request.** Everything about it happens in the thread of the person's message:
 1. React `:eyes:` on the person's message.
@@ -54,11 +54,11 @@ Slack user ids, saved in `state.slack.owners`. Start with the workspace owner an
 
 ### 3b. Website requests (dev mode → GitHub issue)
 
-The website's dev mode sends a request through its relay, which opens a GitHub issue labelled `todo` (hourly routine Step 1b). For each new one, post a top-level message in `#main`: `*📝 Website request #<id> · <title>*` with the request text quoted and the page link. **That message is the request's thread**: everything else follows section 3 (mention nobody unless the issue names a Slack user). Also comment on the GitHub issue as the routine says.
+The website's dev mode sends a request through its relay, which opens a GitHub issue labelled `todo` (hourly routine Step 1b). For each new one, post a top-level message in `#general`: `*📝 Website request #<id> · <title>*` with the request text quoted and the page link. **That message is the request's thread**: everything else follows section 3 (mention nobody unless the issue names a Slack user). Also comment on the GitHub issue as the routine says.
 
 ### 3a. Commands start with `/` (slash commands through the relay)
 
-Every bot command is a **real Slack slash command** (owner's decision, 2026-12-11): `/todo`, `/progress 12`, `/queue`… The Slack app registers all of them (the app manifest's `slash_commands`), each pointing at the Google Apps Script relay `scripts/slack-relay.gs` (deployed from the owner's jadnaja15 Google account). Slack needs an answer within 3 seconds and the bot runs hourly, so the relay answers the person privately at once and posts a **relay message as the bot** in `#main`:
+Every bot command is a **real Slack slash command** (owner's decision, 2026-12-11): `/todo`, `/progress 12`, `/queue`… The Slack app registers all of them (the app manifest's `slash_commands`), each pointing at the Google Apps Script relay `scripts/slack-relay.gs` (deployed from the owner's jadnaja15 Google account). Slack needs an answer within 3 seconds and the bot runs hourly, so the relay answers the person privately at once and posts a **relay message as the bot** in `#general`:
 - `📝 /todo from <@U123>:` followed by the request as a quote → treat it exactly like a request from **U123** (the requester is U123, not the bot; mention U123 in replies). The relay message is the request's thread.
 - `📝 <@U123> asked: /progress 12` → the `/progress 12` command from U123, answered in that message's thread.
 A `/todo` also wakes the hourly assistant at once (bot-operations, wake-up runs), so the bot usually starts within minutes. These two formats are the **only** bot messages the hourly run handles as input; never answer or react to any other bot message.
@@ -69,7 +69,7 @@ A `/todo` also wakes the hourly assistant at once (bot-operations, wake-up runs)
 
 ## 4. Ideas, reports and stories: posted in the channel, discussed in their threads
 
-- **Daily idea, Thursday site check, 🙋 input requests:** a top-level post in `#main` (save `slack_ts` in `suggestions.json` and `state.slack.threads[ts] = {kind: "idea", id}`). Last line: "React 👍 to do it, 👎 to skip, or reply in the thread with your suggestions."
+- **Daily idea, Thursday site check, 🙋 input requests:** a top-level post in `#general` (save `slack_ts` in `suggestions.json` and `state.slack.threads[ts] = {kind: "idea", id}`). Last line: "React 👍 to do it, 👎 to skip, or reply in the thread with your suggestions."
   - `+1` / `white_check_mark` = accept (accept) → it becomes a request: reply in the idea's thread "📌 Request #13 is in the queue", and from then on **the idea's thread is the request's thread** (progress and "✅ Live" there, as section 3).
   - `-1` = skip.
   - **Replies in the idea's thread** are suggestions: adjust the idea (an accepted adjustment = accepted idea, with the change), answer questions, and treat a further clear ask there as a follow-up task of that idea's request. A reply that is a new, different suggestion becomes its own request (say so in the thread).
@@ -81,7 +81,7 @@ A `/todo` also wakes the hourly assistant at once (bot-operations, wake-up runs)
 
 ## 5. Commands
 
-Commands work in `#main` and in direct messages to the bot, written **`/<command>`**, e.g. `/progress 12` (also accepted: `@WiseQuest status 12`, and in a direct message the bare word): `status`, `status 12`, `queue`, `history`, `requests`, `undo`, `revert 7`, `idea`, `plan`, `report`, `page <name>`, `check`, `stats` and the other statistics commands, `mute`, `help`; owners: `pause`, `resume`, `priority 12`. Only a message that **starts** with `#` + the command word (or `@WiseQuest` + the command word) counts. Bot messages are never commands (a reply in a request's thread needs no command: it is about that feature, section 3). Answer in that message's thread (bot-commands for content); `status 12` and `requests` link to each request's thread (permalink).
+Commands work in `#general` and in direct messages to the bot, written **`/<command>`**, e.g. `/progress 12` (also accepted: `@WiseQuest status 12`, and in a direct message the bare word): `status`, `status 12`, `queue`, `history`, `requests`, `undo`, `revert 7`, `idea`, `plan`, `report`, `page <name>`, `check`, `stats` and the other statistics commands, `mute`, `help`; owners: `pause`, `resume`, `priority 12`. Only a message that **starts** with `#` + the command word (or `@WiseQuest` + the command word) counts. Bot messages are never commands (a reply in a request's thread needs no command: it is about that feature, section 3). Answer in that message's thread (bot-commands for content); `status 12` and `requests` link to each request's thread (permalink).
 
 ## 6. What goes where
 
@@ -89,16 +89,16 @@ Commands work in `#main` and in direct messages to the bot, written **`/<command
 |---|---|
 | The one reply to a request, its progress, questions and "✅ Live" | the request's thread |
 | Follow-ups on a feature (more changes, questions) | the same thread |
-| Daily idea, site check, 🙋 input requests, Friday report, stories | top-level in `#main`; discussion in their threads |
+| Daily idea, site check, 🙋 input requests, Friday report, stories | top-level in `#general`; discussion in their threads |
 | Command answers | thread of the command message (or the DM) |
 | Reminders | the idea's thread |
-| 🕖 Waiting for you, 🚨 alerts | top-level in `#main` |
+| 🕖 Waiting for you, 🚨 alerts | top-level in `#general` |
 
 Top-level posts notify the channel; thread replies notify only the people in the thread plus anyone mentioned, so always mention the requester in progress replies.
 
 ## 7. Pinned guide
 
-`state.slack.guide_ts.requests` is the pinned bot message in `#main`. If it is missing, post and pin it (`pins.add`). Update it whenever commands or what people can do change (bot-commands).
+`state.slack.guide_ts.requests` is the pinned bot message in `#general`. If it is missing, post and pin it (`pins.add`). Update it whenever commands or what people can do change (bot-commands).
 
 ```
 *📌 How to use the WiseQuest bot*

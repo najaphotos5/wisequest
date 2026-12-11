@@ -212,8 +212,8 @@ function IssueDetail({ page, history, onRequest }: { page: PageScore; history: C
   );
 }
 
-// ---------- 2. Request a change (Slack #main) ----------
-const SLACK_MAIN = "https://wisequest.slack.com/archives/C0CRG0VHDDK";
+// ---------- 2. Request a change (Slack #general) ----------
+const SLACK_MAIN = "https://wisequest.slack.com/archives/C0CRK8CL3QE";
 
 /** Builds the message: always starts with /todo (added only if missing; #todo becomes /todo), then the request, then the page link. */
 export function buildTodo(input: string, pageUrl: string | null) {
@@ -300,7 +300,7 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
         setStatus(`✕ ${res.error ?? "Failed to send"}`);
       } else {
         localStorage.setItem(PASS_KEY, pass);
-        setSent(`✓ Sent${res.issue ? ` (website request #${res.issue})` : ""}. Within the hour the assistant posts it in Slack #main and replies in its thread.${res.warning ? ` Note: ${res.warning}` : ""}`);
+        setSent(`✓ Sent${res.issue ? ` (website request #${res.issue})` : ""}. Within the hour the assistant posts it in Slack #general and replies in its thread.${res.warning ? ` Note: ${res.warning}` : ""}`);
         setStatus("");
       }
     } catch {
@@ -315,7 +315,7 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
   useEffect(() => () => { if (image) URL.revokeObjectURL(image.url); }, [image]);
   const message = buildTodo(text, withPage ? pageUrl : null);
   const ready = text.replace(/^[#/]todo(@\w+)?/i, "").trim().length > 3;
-  // Slack can't pre-fill a message from a link, so "Open Slack" copies the text first; the person pastes it in #main.
+  // Slack can't pre-fill a message from a link, so "Open Slack" copies the text first; the person pastes it in #general.
   const copyText = () => navigator.clipboard?.writeText(message).catch(() => {});
 
   const takeImage = (file: File | Blob | null | undefined) => {
@@ -333,7 +333,7 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
     // Pass a Promise so the copy still counts as part of the click (required by Safari).
     navigator.clipboard
       .write([new ClipboardItem({ "image/png": toPng(image.blob) })])
-      .then(() => setStatus("✓ Image copied. In Slack #main, press ⌘V (Ctrl+V) to attach it, then paste the message too."))
+      .then(() => setStatus("✓ Image copied. In Slack #general, press ⌘V (Ctrl+V) to attach it, then paste the message too."))
       .catch(() => setStatus("Couldn't copy the image automatically. Use “Copy image” below, or attach the screenshot in Slack."));
     return true;
   };
@@ -391,7 +391,7 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
               if (image) copyImage();
               else {
                 copyText();
-                setStatus("✓ Message copied. In Slack #main, press ⌘V (Ctrl+V) and send.");
+                setStatus("✓ Message copied. In Slack #general, press ⌘V (Ctrl+V) and send.");
               }
             }}
           >
@@ -410,12 +410,12 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
         <p className="wq-dev-muted">
           {canRelay ? (
             <>
-              <b>Send now</b> files it as a website request (with the screenshot); within the hour the assistant posts it in Slack #main and replies
+              <b>Send now</b> files it as a website request (with the screenshot); within the hour the assistant posts it in Slack #general and replies
               in its thread. Or open Slack to send it from your own account.
             </>
           ) : (
             <>
-              The message is copied: in Slack <b>#main</b>, paste it (⌘V) and press Send{image ? " (paste the image first, then use “Copy message”)" : ""}. It is
+              The message is copied: in Slack <b>#general</b>, paste it (⌘V) and press Send{image ? " (paste the image first, then use “Copy message”)" : ""}. It is
               sent from your own account, and the hourly assistant replies in its thread.
             </>
           )}

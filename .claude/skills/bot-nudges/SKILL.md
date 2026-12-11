@@ -1,11 +1,11 @@
 ---
 name: bot-nudges
-description: "When and how the WiseQuest bot sends unprompted messages in Slack #main. (A) one gentle reminder when a question or idea gets no answer for 3 hours. (A3) one \"you may have missed it\" reminder about the Friday report until each owner has liked it. (A4) one evening \"waiting for you\" note in #main listing what still needs a person. Only /quiet pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4)."
+description: "When and how the WiseQuest bot sends unprompted messages in Slack #general. (A) one gentle reminder when a question or idea gets no answer for 3 hours. (A3) one \"you may have missed it\" reminder about the Friday report until each owner has liked it. (A4) one evening \"waiting for you\" note in #general listing what still needs a person. Only /quiet pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4)."
 ---
 
 # Nudges: reminders and the evening note
 
-**Where (slack skill):** everything is in Slack `#main`. A reminder about an idea or report is a **reply in that post's thread** (`thread_ts` = its `slack_ts`), mentioning the people it waits on (the owners for owner decisions). The evening note (A4) is a top-level message.
+**Where (slack skill):** everything is in Slack `#general`. A reminder about an idea or report is a **reply in that post's thread** (`thread_ts` = its `slack_ts`), mentioning the people it waits on (the owners for owner decisions). The evening note (A4) is a top-level message.
 
 The hourly assistant runs this **every run**, even when nothing else happened. All wording follows `.claude/skills/bot-voice/SKILL.md`: an Arabic opening and closing, and formal English for all information.
 
@@ -82,7 +82,7 @@ The weekly report (with the PDF analysis) is posted on Fridays at 6 AM Pacific a
 
 ## A4. Evening "waiting for you" note (once a day)
 
-On the first run at or after **18:00 America/Los_Angeles** (up to 21:00), post **one** short top-level note in **#main** listing everything that still needs a person, if anything does:
+On the first run at or after **18:00 America/Los_Angeles** (up to 21:00), post **one** short top-level note in **#general** listing everything that still needs a person, if anything does:
 - open `state.awaiting` entries (request questions, ideas, input requests, offers) that already had their one reminder, or that are older than 6 hours (request questions: from the first evening after they were asked), each linking to its thread
 - today's Friday report not yet read by an owner (after its A3 reminder)
 Skip it when nothing is waiting, when `/quiet` is active for everyone (`muted_all_until`), or when one was already sent today (`state.last_waiting_note_date`).
@@ -95,7 +95,7 @@ Format (Slack mrkdwn, mention the people each item waits on):
 • 🙋 Today's input request: a video for the Prayer page → <permalink|open>
 Please take your time; a reply in the thread or a reaction is all that is needed.
 ```
-- One line per item, at most 6 (then "…and N more"), each linking to its thread (permalink: `https://wisequest.slack.com/archives/C0CRG0VHDDK/p<ts without the dot>`).
+- One line per item, at most 6 (then "…and N more"), each linking to its thread (permalink: `https://wisequest.slack.com/archives/C0CRK8CL3QE/p<ts without the dot>`).
 - Items listed here get **no further reminders**. An item stays in the note on later evenings until it is answered, but never more than 3 evenings; after that, close its entry silently.
 - Set `state.last_waiting_note_date` = today.
 

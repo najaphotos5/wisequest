@@ -1,5 +1,5 @@
 /**
- * Story cards: tall 1080×1920 PNG slides (phone-story format) for WiseQuest's Slack #main, made from a small
+ * Story cards: tall 1080×1920 PNG slides (phone-story format) for WiseQuest's Slack #general, made from a small
  * JSON spec. Used by the `stories` skill (twice a week, only when there is something worth showing).
  *
  *   npx tsx scripts/story-cards.ts <spec.json> [--out <dir>] [--html] [--only <n>] [--progress <0..1>] [--suffix <s>]

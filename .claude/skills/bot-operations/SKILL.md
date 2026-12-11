@@ -27,20 +27,20 @@ Every run reads Slack the same way, so a missed message can always be traced:
 node scripts/slack-updates.cjs --since <state.slack.last_read - 3600> > /tmp/slack.json   # read-only; safe to repeat
 ```
 
-- It returns every message, thread reply and reaction (with who reacted) in `#main` and the bot's direct messages. Compare with `state.slack.seen` to find what is new; at the end of the run set `state.slack.last_read` = now.
+- It returns every message, thread reply and reaction (with who reacted) in `#general` and the bot's direct messages. Compare with `state.slack.seen` to find what is new; at the end of the run set `state.slack.last_read` = now.
 - Slack keeps history (90 days on the free plan), so nothing expires between runs: after a gap, just read from `last_read`.
 - Copy its summary line (counts) into the run summary.
 
 ## 1c. Every run: read these skills (after taking the lock)
 
 The routine prompt is short on purpose; the rules live in the skills. **Every hourly run reads all of these before sending anything:**
-- `.claude/skills/slack/SKILL.md`: where everything goes (one channel, #main; each request in its own thread; ideas, reports and stories discussed in their threads; reactions instead of buttons; `#` commands)
+- `.claude/skills/slack/SKILL.md`: where everything goes (one channel, #general; each request in its own thread; ideas, reports and stories discussed in their threads; reactions instead of buttons; `#` commands)
 - `.claude/skills/bot-voice/SKILL.md`: wording, the headline first line, mrkdwn, the version line
 - `.claude/skills/bot-commands/SKILL.md`, `.claude/skills/task-queue/SKILL.md` and `.claude/skills/bot-nudges/SKILL.md`
 
 **Sending (every routine):** send, edit, react and upload only with `node scripts/slack-send.cjs <method> <body.json> [--file path]`, never raw curl. It adds the live version line to any message that lacks one (bot-voice rule 5).
 
-**Pinned guide check (every run):** if the guide (`state.slack.guide_ts.requests`) is missing or unpinned in #main, post and pin it (slack skill section 7).
+**Pinned guide check (every run):** if the guide (`state.slack.guide_ts.requests`) is missing or unpinned in #general, post and pin it (slack skill section 7).
 
 ## 2. After a gap, and the version logs (every run)
 
@@ -53,7 +53,7 @@ The hourly run keeps `state.health = {failures, last_error_kind, alerted_at}`.
 - `last_error_kind` is one short label: `slack`, `build`, `deploy`, `merge`, `push`, `github`, `quota` or `other`. No error text. Use `quota` when the run hit a usage or rate limit, or ran out of time before finishing.
 - **A failed run** is one that could not finish its main work: the build or check-links failed on main itself, merging or deploying failed, the state push failed after retries, or GitHub was unreachable. Then add 1 to `failures` and set `last_error_kind`.
 - **A successful run** sets `failures = 0`.
-- **Alert** when `failures ≥ 2` and there has been no alert in the last 12 hours (`alerted_at`). Post one short top-level message in `#main`:
+- **Alert** when `failures ≥ 2` and there has been no alert in the last 12 hours (`alerted_at`). Post one short top-level message in `#general`:
   - mention the owners (`<@U…>` for each id in `state.slack.owners`)
   - add one formal English line per problem, e.g. "The last 2 runs could not publish: the website build is failing on main. Please take a look."
   - then set `alerted_at`
@@ -64,7 +64,7 @@ The hourly run keeps `state.health = {failures, last_error_kind, alerted_at}`.
 
 When a run can't finish because of usage or rate limits, there is usually nothing it can post at that moment.
 - Before stopping, if possible, record `last_error_kind: "quota"` and `quota_hit_at` in state, and release the lock.
-- **The next run that works** should mention the delay in its first message in #main, or in its first reply to whoever was waiting, with Arabic humour from the bot-voice "Out of quota" row (if `HUMOUR_LEVEL` is 1 or more; at 0, an apology phrase such as نعتذر منكم), e.g. "كلود خلّص بطاريته اليوم 🪫😅". Then explain in formal English: "Some requests were delayed because the assistant reached its usage limit. Everything is back to normal, and I am working through the queue now."
+- **The next run that works** should mention the delay in its first message in #general, or in its first reply to whoever was waiting, with Arabic humour from the bot-voice "Out of quota" row (if `HUMOUR_LEVEL` is 1 or more; at 0, an apology phrase such as نعتذر منكم), e.g. "كلود خلّص بطاريته اليوم 🪫😅". Then explain in formal English: "Some requests were delayed because the assistant reached its usage limit. Everything is back to normal, and I am working through the queue now."
 - Do this once per incident, then clear `quota_hit_at`.
 - The same applies when a run notices it is starting much later than expected (more than 2 hours since `last_run_at`).
 
@@ -72,7 +72,7 @@ When a run can't finish because of usage or rate limits, there is usually nothin
 
 A small separate routine, "WiseQuest health check", runs every 3 hours. It never changes the website.
 - It reads `state.json` from `claude/telegram-state`.
-- If `last_run_at` is more than **3 hours** old (the hourly assistant has stopped running or keeps failing before it finishes), it posts **one** top-level alert in `#main`, mentioning the owners as in section 3:
+- If `last_run_at` is more than **3 hours** old (the hourly assistant has stopped running or keeps failing before it finishes), it posts **one** top-level alert in `#general`, mentioning the owners as in section 3:
   - "The hourly assistant has not completed a run since <time> (Pacific). Requests are not being processed, so please check the routine at https://claude.ai/code/routines."
   - It then records `{alerted_at}` in `health-check.json` on the same branch. That is the only file it writes.
   - It alerts at most once per 12 hours.
@@ -84,7 +84,7 @@ Cron times are in UTC, and Pacific time shifts on the second Sunday of March and
 - **Daily idea (6 AM Pacific, every day except Friday) and weekly report (Friday 6 AM Pacific):** each routine is scheduled at **both** possible UTC hours, and its skill starts with a guard: "If the current hour in America/Los_Angeles is not <the target hour>, stop immediately without doing anything."
   - daily: crons at 13:00 and 14:00 UTC, Saturday–Thursday (`0 13,14 * * 0-4,6`); its skill also stops on Fridays
   - weekly: Fridays at 13:00 and 14:00 UTC (`0 13,14 * * 5`)
-  - stories (`stories` skill, Tuesday, Thursday and Saturday 10 AM Pacific, always posted, in #main): 17:00 and 18:00 UTC on Tuesdays, Thursdays and Saturdays (`0 17,18 * * 2,4,6`), guard 10:00–10:59 AM.
+  - stories (`stories` skill, Tuesday, Thursday and Saturday 10 AM Pacific, always posted, in #general): 17:00 and 18:00 UTC on Tuesdays, Thursdays and Saturdays (`0 17,18 * * 2,4,6`), guard 10:00–10:59 AM.
   - site review (`site-review` skill, Friday 12:30 AM Pacific, around midnight when no other routine is busy: the hourly assistant runs at :01 and finishes in ~10 minutes, the health check at :15): Fridays at 07:30 and 08:30 UTC (`30 7,8 * * 5`), guard 12:00–12:59 AM
   - 6 AM Pacific is 14:00 UTC in winter (PST) and 13:00 UTC in summer (PDT).
 - **The hourly assistant** runs every hour, so it needs no change. Its time-of-day rules (reminders, the evening note) always use America/Los_Angeles time.

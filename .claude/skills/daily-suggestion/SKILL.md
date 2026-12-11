@@ -1,13 +1,13 @@
 ---
 name: daily-suggestion
-description: "Pick and post ONE simple, detailed improvement idea for wisequest.org in Slack #main each morning at 6 AM Pacific except Fridays (the weekly report replaces it), learning from what people like, adopt and ask for. Used by the \"WiseQuest daily suggestion\" cloud routine. Edit the Lessons section to steer it."
+description: "Pick and post ONE simple, detailed improvement idea for wisequest.org in Slack #general each morning at 6 AM Pacific except Fridays (the weekly report replaces it), learning from what people like, adopt and ask for. Used by the \"WiseQuest daily suggestion\" cloud routine. Edit the Lessons section to steer it."
 ---
 
 # Daily suggestion: one improvement idea per day
 
-**Where and how (Slack, the only place since 2026-12-11):** post it as **one top-level message in Slack `#main`** (`C0CRG0VHDDK`) with `node scripts/slack-send.cjs` (slack skill section 4; it guarantees the version line), and save its `ts` as `slack_ts`. Discussion happens in its thread. Write in **Slack mrkdwn**: where a template below shows `<b>…</b>` use `*…*`, `<a href="URL">label</a>` becomes `<URL|label>`, and anything shown in `<blockquote expandable>` goes in a reply in the post's own thread instead. No buttons and no hashtag line: the last line says how to answer, e.g. "React 👍 to do it, 👎 to skip, or reply in the thread with your suggestions."
+**Where and how (Slack, the only place since 2026-12-11):** post it as **one top-level message in Slack `#general`** (`C0CRK8CL3QE`) with `node scripts/slack-send.cjs` (slack skill section 4; it guarantees the version line), and save its `ts` as `slack_ts`. Discussion happens in its thread. Write in **Slack mrkdwn**: where a template below shows `<b>…</b>` use `*…*`, `<a href="URL">label</a>` becomes `<URL|label>`, and anything shown in `<blockquote expandable>` goes in a reply in the post's own thread instead. No buttons and no hashtag line: the last line says how to answer, e.g. "React 👍 to do it, 👎 to skip, or reply in the thread with your suggestions."
 
-Each run posts **exactly one** improvement idea for https://wisequest.org in Slack `#main`. It should be easy for a non-technical volunteer to read in 30 seconds, and accepting it takes just a 👍.
+Each run posts **exactly one** improvement idea for https://wisequest.org in Slack `#general`. It should be easy for a non-technical volunteer to read in 30 seconds, and accepting it takes just a 👍.
 
 **Time guard (daylight saving):** this routine is scheduled at two UTC times. First check the time: if it is not between 6:00 and 6:59 AM in America/Los_Angeles, stop immediately and do nothing (see `bot-operations` section 5). **On Fridays (Pacific) there is no daily idea:** stop immediately, because the weekly report is the only morning post that day. Also stop if `suggestions.json` already has an entry dated today (Pacific) that was posted by this routine, i.e. one not marked `"via": "command"`. The hourly assistant marks the ideas it posts for `/idea`, `/page` and `/check` with `"via": "command"`. These guards do not apply when the hourly assistant runs these steps for `/idea` (which works on Fridays too).
 
@@ -170,7 +170,7 @@ Writing tips:
 
 ## 5. Post and log
 
-1. Send it: `node scripts/slack-send.cjs chat.postMessage <body.json>` with `{"channel": "C0CRG0VHDDK", "text": …}` (link previews are off by default). Exactly **one** top-level post per run (plus at most one detail reply in its thread). No pinning.
+1. Send it: `node scripts/slack-send.cjs chat.postMessage <body.json>` with `{"channel": "C0CRK8CL3QE", "text": …}` (link previews are off by default). Exactly **one** top-level post per run (plus at most one detail reply in its thread). No pinning.
 2. Append `{date, theme, page, title, slack_ts, sent_at, todo, reminder, backlog_id?}` to `suggestions.json` (`backlog_id` = the backlog item's id, when the idea came from the backlog) (`sent_at` = now in unix seconds, so the hourly assistant can send one gentle reminder if nobody answers within 3 hours) (`todo` = the full change description, starting with the page link, without names). The hourly assistant uses it when someone reacts 👍 or replies to approve, and write `preferences.json`. If the idea came from the backlog, also update that item in `backlog.json`: `status: "suggested"`, `last_suggested: <date>`. Commit these files to `claude/telegram-state` (use a separate worktree) and push. Don't touch the other files there; `state.json` and `feedback.json` belong to the hourly assistant.
 3. **Mondays only:** add 2–3 short plain-English lessons to the **Lessons** section below, based on the last 2–4 weeks of feedback, e.g. "Photo ideas get adopted most". Then publish via the normal flow: `npm run release -- patch "Daily suggestion: weekly lessons"`. Don't change any other file in that release.
 

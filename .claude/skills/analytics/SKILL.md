@@ -61,7 +61,7 @@ Never include personal data (GA4 doesn't give names; don't speculate about indiv
 
 - **Daily suggestion** (`.claude/skills/daily-suggestion/SKILL.md`): when credentials are available, prefer ideas for pages that get real traffic but low engagement.
 - **Weekly report** (`.claude/skills/weekly-report/SKILL.md`): the Friday Slack report — progress vs regression and one action. Use it for any recurring/weekly report so the format stays consistent.
-- **Slack**: for a one-off report in #main, post the short format above (one message).
+- **Slack**: for a one-off report in #general, post the short format above (one message).
 - **Slack commands:** members can ask the hourly assistant directly with `/stats`, `/top`, `/live`, `/sources`, `/where`, `/devices`, `/downloads`, `/trend`, `/compare`, `/journey`, `/report` and `/page <name>` (see `.claude/skills/bot-commands/SKILL.md`). Reports: `overview`, `pages`, `realtime`, `sources`, `geo`, `devices`, `downloads` (file_download events by file), `daily`, `landing`.
 
 ## Lessons

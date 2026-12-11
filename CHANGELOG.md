@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.57.00 — 2026-12-11 (minor)
+
+- Bot: moved from #main to #general (Slack's permanent channel); guide re-pinned, relay, scripts, skills and cloud tasks updated
+
 ## v01.56.03 — 2026-12-11 (patch)
 
 - Bot: new #resources channel with the pinned links message (website, guide, GitHub, logs, analytics, admin)

@@ -6,7 +6,7 @@
  * app manifest). Slack reserves /status, /mute and /feedback, so those are /progress, /quiet and /helpful.
  *
  * Slack needs an answer to a slash command within 3 seconds, but the bot only runs hourly. This script answers at once
- * (a private "got it" note to the person) and posts the command into #main as a relay message, which the hourly
+ * (a private "got it" note to the person) and posts the command into #general as a relay message, which the hourly
  * run then handles like any other message:
  *   📝 /todo from <@U123>:            (a request; the text follows as a quote)
  *   📝 <@U123> asked: /progress 12    (any other command)
@@ -20,7 +20,7 @@
  * The source of truth is this file in the repo; paste it into the Apps Script project after any change and redeploy
  * (Deploy → Manage deployments → edit → new version, so the URL stays the same).
  */
-const MAIN = "C0CRG0VHDDK"; // #main
+const MAIN = "C0CRK8CL3QE"; // #general
 const TEAM = "T0CRF0RC9GB";
 const REPO = "najaphotos5/wisequest";
 
@@ -58,7 +58,7 @@ function doPost(e) {
   } catch (err) {
     res = { ok: false };
   }
-  if (!res.ok) return reply_("Sorry, something went wrong. Please write your request in #main as a message instead.");
+  if (!res.ok) return reply_("Sorry, something went wrong. Please write your request in #general as a message instead.");
 
   // Wake the hourly assistant now: a comment on the locked "Slack wake-up" issue starts it through a GitHub trigger on
   // that cloud task. Only /todo does this. No request text goes to GitHub (the repo is public). Optional: needs the
@@ -67,8 +67,8 @@ function doPost(e) {
 
   const link = "https://wisequest.slack.com/archives/" + MAIN + "/p" + String(res.ts).replace(".", "");
   return reply_(cmd === "todo"
-    ? "📝 Thank you, your request is in <" + link + "|#main>. The bot " + (woke ? "starts on it in a few minutes" : "adds it to the queue within the hour") + " (👀 means it is queued) and tells you in its thread when it is live. Reply in that thread to add more."
-    : "📝 Thank you, the bot will answer <" + link + "|in #main> within the hour, in that message's thread.");
+    ? "📝 Thank you, your request is in <" + link + "|#general>. The bot " + (woke ? "starts on it in a few minutes" : "adds it to the queue within the hour") + " (👀 means it is queued) and tells you in its thread when it is live. Reply in that thread to add more."
+    : "📝 Thank you, the bot will answer <" + link + "|in #general> within the hour, in that message's thread.");
 }
 
 const WAKE_ISSUE = 70; // "Slack wake-up" (locked)

@@ -22,7 +22,7 @@ export const site = {
   formEndpoint: process.env.NEXT_PUBLIC_FORM_ENDPOINT ?? "",
   /** Google Analytics 4 measurement ID (G-XXXXXXXXXX). Empty → no analytics. */
   gaId: process.env.NEXT_PUBLIC_GA_ID ?? "G-NNLSSQ6TYM",
-  /** Dev-mode relay (Google Apps Script) that files change requests as GitHub issues (label todo); the hourly assistant posts them in Slack #main. Passcode-protected. */
+  /** Dev-mode relay (Google Apps Script) that files change requests as GitHub issues (label todo); the hourly assistant posts them in Slack #general. Passcode-protected. */
   devRelayUrl: "https://script.google.com/macros/s/AKfycbyw-oFJOmOcYUt8xfnBDRCviBxzYYvxTNSSKn2HXfw4dTpQ1B-9zBnVUF4qP2vEEelqmw/exec",
   donateUrl: "https://www.icnasac.org/donate",
   quran101SignupUrl: "https://forms.gle/aRnAffHYuXP8Fei97",
