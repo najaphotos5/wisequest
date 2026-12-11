@@ -60,5 +60,29 @@
     },
     "action": "Shorten long sentences on the Home page",
     "action_todo": "Page /: split each sentence over 35 words into two or three (visitors leave after about 10s, 15% engaged)."
+  },
+  {
+    "week_end": "2026-12-10",
+    "slack_ts": "1797005234.882989",
+    "pdf_sent": false,
+    "video_sent": false,
+    "totals": {
+      "visitors": 55,
+      "pageViews": 236,
+      "engagedSecPerVisitor": 173
+    },
+    "quality": {
+      "averageText": 9.1,
+      "averagePage": 92.1
+    },
+    "going_well": [
+      "Home 48→73 views, 10s→57s",
+      "Search for Truth 21 views, ~9 min each"
+    ],
+    "not_going_well": [
+      "Free Quran 23→11 views",
+      "Prophet Muhammad 12→4 views"
+    ],
+    "note": "posted manually from the owner's machine after the Telegram failure; no PDF (no GA key locally)"
   }
 ]
