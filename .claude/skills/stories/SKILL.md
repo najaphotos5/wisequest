@@ -5,6 +5,9 @@ description: Make and post "story" slides for the WiseQuest Telegram group: tall
 
 # Stories: progress worth sharing
 
+**Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
+
+
 Twice a week the bot looks at what happened on the site and, **if there is something worth celebrating**, posts a short story: 3–6 tall slides with big numbers, a chart or two, the pages improved, and a closing slide with the site's address. Members can save them and post them as their own story, so the site reaches more people.
 
 Telegram doesn't let bots post real Telegram Stories to a group, so the bot posts the slides as an album in the group and members share them.

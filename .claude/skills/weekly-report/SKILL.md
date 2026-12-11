@@ -5,6 +5,9 @@ description: Build and post the weekly wisequest.org report in the WiseQuest Tel
 
 # Weekly report: what went well, what didn't, compared with last week
 
+**Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
+
+
 Every Friday, post **one** short report about the previous 7 days (last Friday – Thursday) in the WiseQuest Telegram group (chat_id `-1004488348585`). A busy volunteer should understand in 30 seconds how the site did this week compared with last week: what is going well and what is not.
 
 **The report gives no suggestions, no actions and nothing to approve.** Improvement ideas come only from the daily idea (which draws on the weekly site review). The report just states the facts clearly.
@@ -98,7 +101,7 @@ Rules for the text:
    7. optionally one more `stat` or `trend` if the week has a clear story (e.g. the quality score, or visitors per week once 3+ weeks exist)
    8. `closing` "Explore more", `url` "wisequest.org", a photo (5 s)
    Then extract 4 frames (`ffmpeg -ss <t> -i <video> -frames:v 1 …`) and **look at them**: no overlapping or cut-off text, numbers match the report. Fix the spec and re-render if needed.
-   Send it with `sendVideo` (multipart, `video=@…`, `width` 1080, `height` 1920, `duration`, `supports_streaming: true`) as a **reply to the report message** (same topic, `message_thread_id` = `state.topics.reports` when Topics are on), `disable_notification: true`, `parse_mode: "HTML"`, caption: `<b>🎬 The week in one minute · <period></b>` plus one Arabic line and the tags `#report #video`. If the video fails at any step, skip it and say so in the run summary; never delay or block the report for it.
+   Send it with `sendVideo` (multipart, `video=@…`, `width` 1080, `height` 1920, `duration`, `supports_streaming: true`) as a **reply to the report message** (same topic, `message_thread_id` = `state.topics.reports` when Topics are on), `disable_notification: true`, `parse_mode: "HTML"`, caption: `<b>🎬 The week in one minute · <period></b>` plus one Arabic line and the tag `#report`. If the video fails at any step, skip it and say so in the run summary; never delay or block the report for it.
 4. Append this week's entry to `reports.json` on `claude/telegram-state` (separate worktree): `{week_end, message_id, video_message_id, pdf_sent, pdf_file_id (the `document.file_id` from the sendDocument response, so reminders can re-attach the PDF), totals, pages:{path:{views, engagedSec}}, quality:{averageText, averagePage, pages}, going_well:[…], not_going_well:[…]}`. If the push is rejected because the branch moved, fetch, re-apply and push again. Write **only** `reports.json`.
 
 ## 5. Keep improving (monthly)

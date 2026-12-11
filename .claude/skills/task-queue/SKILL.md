@@ -5,7 +5,7 @@ description: How the hourly WiseQuest Telegram assistant turns requests into tas
 
 # Task queue: one task per hour
 
-**Topics:** if the group has Topics turned on, every message goes to the right topic (`message_thread_id`) as `.claude/skills/telegram-topics/SKILL.md` says. Each new request gets its own topic, and all its questions, previews and done replies go there.
+**Topics:** every request card goes to the fixed **📋 Requests** topic (telegram-topics). There are no per-request topics any more. Send everything with `node scripts/telegram-send.cjs` (bot-operations 1c).
 
 Every website change waits in **one shared queue**. Each hourly run works on **exactly one task**, the first ready one in the queue, and publishes it. The next run takes the next task.
 
@@ -48,7 +48,7 @@ In the "done" reply, describe exactly what changed, so people can check it thems
 
 Do this for every new request: a `/todo`, an accepted idea or a website request. Also do it for a needs-info request once it has been answered.
 
-**Default: one request = one task.** Many small tasks and many messages confuse the group (owner feedback, 2026-12-07). A task can contain several changes; the done message lists them all. Splitting is the exception.
+**Default: one request = one task.** Many small tasks and many messages confuse the group (owner feedback, 2026-12-07). A task can contain several changes; the card lists them all. Splitting is the exception.
 
 - **Keep together in one task** (even if the person numbered or listed them):
   - all changes on the **same page** (e.g. "new title, bold the last paragraph, spell check" = 1 task; "remove 2 videos, rename the section, add a featured video and set its title" = 1 task)
@@ -63,7 +63,7 @@ Do this for every new request: a `/todo`, an accepted idea or a website request.
 - **Before asking anything, read the task's `details` and the request's other saved fields.** If the answer is there, use it.
 - Each task's instructions are the matching part of the request (or the idea's `todo`), complete and exact. **Save any wording meant for the website** (a new title, a sentence to add, a video title) word for word in the task in `state.json`: it will be public on the site anyway, and saving it means nobody is asked again. Never save names or other chat text. Quran/hadith wording is copied word for word, never split mid-quote.
 - Add the task(s) to the **back** of `queue`, in order.
-- Then react 👀. Post the status card (section 3a) only; don't post a separate "I have divided this into tasks" message. If you split, the card shows the parts and one short line says why.
+- Then react 👀. Add it to the request card (section 3a) only; don't post a separate "I have divided this into tasks" message. If you split, the card shows the parts and one short line says why.
 
 **Requests already split under the old rules:** at the start of a run, if a request has two or more `queued` tasks that section 1 would keep together (same page, or the same small change), merge them into one task (combine their `details`), update the queue and the status card. Don't post a message about it.
 
@@ -72,12 +72,12 @@ Do this for every new request: a `/todo`, an accepted idea or a website request.
 The owners prefer **a reasonable change they can undo over a question**: every change can be undone with `/revert` or the ↩️ Undo button. Each question delays the work by at least an hour and adds messages.
 
 **Before asking, use everything you have:**
-- the request itself, any screenshot or photo (do **everything** visible in it), the message it replies to, and the topic it was sent in
+- the request itself, any screenshot or photo (do **everything** visible in it), the message it replies to, and the card it belongs to
 - the person's earlier requests and the bot's recent work (e.g. "the page" = the page just changed or being discussed); never ask "which page?" when the context shows it
 - the wording saved in `state.json` for this request, the daily idea's `todo`, and the site itself (where similar things are, the site's style)
 - `npm run original -- <path>` for "put it back like before"
 
-**Then decide:** pick the most likely meaning, make the change, and say in the done message what you assumed, in one line: "I assumed you meant the Quran page; if you meant another page, reply here and I will move it (or press ↩️ Undo)."
+**Then decide:** pick the most likely meaning, make the change, and say in the card's details what you assumed, in one line: "I assumed you meant the Quran page; if you meant another page, reply here and I will move it (or press ↩️ Undo)."
 
 **Ask only when** one of these is true:
 1. **Only the person has the information** and it isn't anywhere you can find: the exact new wording they want shown but didn't give, a link/file/video/photo they mention but didn't attach, a phone number, a date or a time.
@@ -86,7 +86,7 @@ The owners prefer **a reasonable change they can undo over a question**: every c
 4. **Owner-only decisions** the request touches (e.g. removing a whole page, the Palestine page, collecting emails).
 
 **When you do ask:**
-- **One message, once**, with **every** question for that request in it, numbered, and options where possible ("A or B? Reply with a letter."). Never a second round unless the answer raised something new.
+- **In the request card, once** (section 3c), with **every** question for that request in it, numbered, and options where possible ("A or B? Reply with a letter."). Never a second round unless the answer raised something new.
 - Meanwhile, do the parts you can: only the unclear part waits (`needs-info`), the rest goes ahead.
 - If there is no answer after the reminder and the evening note (telegram-nudges), and a safe default exists, do the default and say so; otherwise leave it waiting.
 - Never ask for confirmation of a clear request, never ask "are you sure?" (except the Undo button), and never ask questions whose answer doesn't change what you do.
@@ -107,14 +107,14 @@ The owners prefer **a reasonable change they can undo over a question**: every c
 
 **Publish changes straight away, including the homepage, the menu, the footer, site-wide design and changes across many pages.** The owners prefer seeing the change live and undoing it if they don't like it over being asked first (owner feedback, 2026-12-07). Every change can be undone with `/revert` or the ↩️ Undo button.
 
-For a bigger change (homepage, menu, site-wide, 5+ pages, renaming or moving a page), the done message says so plainly, in one line after the changes: "This changes the homepage for every visitor. If you would prefer it differently, reply here with what to change, or press ↩️ Undo to put it back." Add screenshots only if section 2c says they help. Never ask for approval first. When a page is renamed or moved, always add the redirect from the old address in the same task.
+For a bigger change (homepage, menu, site-wide, 5+ pages, renaming or moving a page), the card's details say so plainly, in one line: "This changes the homepage for every visitor. If you would prefer it differently, reply here with what to change, or press ↩️ Undo to put it back." Add screenshots only if section 2c says they help. Never ask for approval first. When a page is renamed or moved, always add the redirect from the old address in the same task.
 
-**There are no previews: never ask whether to publish** (owner rule, 2026-12-10; this replaces any mention of previews in the routine prompt, e.g. "big or sensitive tasks get a preview"). This includes videos the bot cannot watch and long religious text. Make the change, publish it, and in the done message ask them to check it and say how to undo it:
+**There are no previews: never ask whether to publish** (owner rule, 2026-12-10; this replaces any mention of previews in the routine prompt, e.g. "big or sensitive tasks get a preview"). This includes videos the bot cannot watch and long religious text. Make the change, publish it, and in the card ask them to check it and say how to undo it:
 - **A video a member suggested** (the bot cannot watch it): "I cannot watch videos myself, so please take a look at it on the page. If it isn't right, reply with what to change, or press ↩️ Undo to remove it."
 - **More than ~300 words of religious content** (beliefs, verses, hadith; still copied word for word from the source, never invented): "Please read the new text on the page. If anything should be worded differently, reply here, or press ↩️ Undo to put it back."
-- When a video has no title from the person, use a plain neutral title and invite a better one in the same done message ("Reply with a title you prefer and I will use it"). That is not a question that blocks publishing.
+- When a video has no title from the person, use a plain neutral title and invite a better one in the card ("Reply with a title you prefer and I will use it"). That is not a question that blocks publishing.
 
-**Previews still waiting** from the old rules (status `preview`): publish them at the start of the next run (it counts as that run's one publish), delete the old preview message's buttons (`editMessageReplyMarkup` with an empty keyboard), and post the normal done message with the check-and-undo line.
+**Previews still waiting** from the old rules (status `preview`): publish them at the start of the next run (it counts as that run's one publish), delete the old preview message's buttons (`editMessageReplyMarkup` with an empty keyboard), and update the request card with the check-and-undo line.
 
 ## 2c. Screenshots (only when they help)
 
@@ -157,51 +157,52 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
 - **Every new or changed block counts:** include new headings and introductions too, not just the edited sentences.
 - **Tested cases (2026-11-25):** one paragraph · two paragraphs · tall section (long) · very tall (long-cut) · cells in each table column on a phone · text inside a collapsed chapter · text that also appears in the footer (the article wins) · text not on the page (exit 2, no image) · a new page (top) · a photo by selector · desktop width. Re-run these after changing the script.
 - **Desktop-only layout changes:** add `--width 1280 --height 800`.
-- **Check before sending:** open every PNG and look at it against the four conditions above. If any fails, send no screenshots (just the text done message) and note why in the run summary.
+- **Check before sending:** open every PNG and look at it against the four conditions above. If any fails, send no screenshots (the card alone) and note why in the run summary.
 - **Sending:** `sendMediaGroup` with `multipart/form-data` (attach://before, attach://after), or `sendPhoto` for a single "After". The done text is the caption (section 3b).
 - **Tools:** the script uses the preinstalled Chrome (the Playwright browser download is blocked in the cloud). Never add Playwright to the project's package.json.
 - **If anything fails:** skip the screenshots and mention it only in the run summary. Never let screenshots delay or block publishing.
 
-## 3. Messages (Telegram, following telegram-voice)
+## 3. Messages: ONE card per batch of requests (owner rule, 2026-12-10)
 
-- **New request:** no separate "I have divided this" message. The status card (section 3a) is the reply: it lists the task (or the few parts, with one line saying why it was split).
-- **When something is already waiting in the queue**, a new request is added to the back. The reply then also shows the **whole queue order**, marking the new tasks and the one in progress:
+Each batch of requests gets **exactly one bot message**, the **request card**, which is **edited** as the work goes on. Nothing else is posted about those requests: no "I opened a topic" pointer, no separate split or queue message, no done message, no "did you see it?" follow-up, no per-request reminder. People are notified by the bot's **reactions on their own `/todo`** (👀 seen → ✍ working → 💯 done, 🤔 a question for you), which Telegram notifies them about.
+
+### 3a. The request card
+
+- **Batch:** all new requests read in the same run **from the same person** share one card (e.g. three `/todo` messages sent at 2:28, 2:58 and 3:04). Requests from someone else, or from a later run, get their own card. Accepted daily ideas get their own card (one request each).
+- **Where:** in the fixed topic **📋 Requests** (`message_thread_id` = `state.topics.requests`, telegram-topics). Without Topics, it is a reply to the (first) request message. Not pinned. Save `card_message_id` on **each** request of the batch, and the batch's request ids as `requests[<id>].card_requests`.
+- **Content** (formal English, the Arabic line second, sent with `node scripts/telegram-send.cjs`):
   ```
-  📋 Queue order (one task per hour):
-  1. ✍ Add 'Jesus in Islam' section (request 9), now in progress
-  2. Fix photo captions on Stories (request 11)
-  3. 🆕 Add Friday times to the Local page (your request)
-  If you would prefer a different order, please reply, for example: move 3 to 1.
+  <b>📌 Requests #61–#63</b>            (one request: <b>📌 Request #61 · Remove two videos from Who is God</b>)
+  حيّاكم الله، وجزاكم الله خيرًا 🌿
+  ✅ #61 Remove two videos from Who is God · <a>v01.47.08</a> → <a>v01.47.09</a> · <a>changes</a> · <a>see it live</a>
+  ✍ #62 Move the What is Islam video (in progress)
+  ⏳ #63 Move the How to Become Muslim video (2nd in the queue)
+  🤔 #64: Which of the two videos should go first? A) … B) … Reply to this message with A or B.
+  <blockquote expandable>#61: what was asked (summary) · what changed · what you assumed, if anything · <a>the /todo</a>
+  #62: …
+  Whole queue: 1. … 2. … (only when other requests are waiting too)</blockquote>
+  Updated 6:48 AM
+  🏷 <a>v01.47.08</a> → <a>v01.47.09</a> · 🛠 Website changed       (the latest change in this card; otherwise the live version · 💬 No website change yet)
+  #request
   ```
-  Keep each line short. If more than 8 tasks are waiting, show the first 8 and "…and N more".
-- **After each task is done:** the usual "done" reply under the request. Its first line always starts with ✅, followed by "Task n of N done" when there are several tasks. Include what changed, the version line with the before → after versions linked to their commits (telegram-voice, rule 5: `npx tsx scripts/version-log.ts links <merge_sha>`), the live link and "If you would like this task undone, please reply /revert <id>.<n>." Don't add "Next up" (the status card shows it); add or the closing duʿāʾ when it was the last one.
-- Never post more than one queue message per request per run.
+  - A request with several tasks gets one line per task, indented under it ("#12.1 …", "#12.2 …").
+  - Statuses: ⏳ queued (with queue position) · ✍ in progress · 🤔 needs your answer · ✅ done (before → after versions) · 🙏 declined (with the reason) · ↩️ reverted.
+  - Version links from `npx tsx scripts/version-log.ts links <merge_sha>` (telegram-voice rule 5). Bigger changes add the undo line from section 2b, and an assumption you made adds one line in the details.
+  - Buttons: one `↩️ Undo #<id>` button per done request (callback `u:<id>`), plus `🔗 See it live` for the latest done one. At most 6 buttons; older done requests are undone with `/revert <id>`.
+  - When everything in the card is finished, add a closing duʿāʾ line above the version line.
+- **Edit it** (`node scripts/telegram-send.cjs editMessageText …`) every run in which anything about its requests changes: queued, started, done, reverted, waiting for an answer, or moved in the queue. Ignore "message is not modified". If the card is gone, post a new card and save its id.
+- **Keep the card under 4,000 characters:** fold older done lines into the details if needed.
+- **Reactions on the person's request message** (`setMessageReaction`): 👀 when queued, ✍ when its task starts, 💯 when its last task is done, 🤔 when there is a question for them, 🙏 when declined. Only one reaction at a time.
 
-### 3a. One live status card per request (edit it, don't re-post)
+### 3b. When a task is done
 
-Each request has **one status card**: a bot message that shows its progress and is **edited** as things change, so the chat isn't filled with "next up" and queue messages.
-- **Where:** the first message in the request's topic, pinned there (`pinChatMessage` with `disable_notification: true`) when Topics are on (telegram-topics). Without Topics, it is the bot's first reply under the request (not pinned). Save `requests[<id>].card_message_id`.
-- **Content** (formal English, no Arabic phrases except the first line, tags at the end):
-  ```
-  📌 Request 12 · Add a Ramadan page
-  ✅ 1. Create the page (v01.34.02)
-  ✍ 2. Add fasting times for Sacramento (in progress)
-  ⏳ 3. Link it from the menu (3rd in the queue)
-  🤔 Waiting for: your answer about the photo
-  Updated 2:01 PM
-  #request #r12
-  ```
-  Statuses: ⏳ queued (with queue position) · ✍ in progress · 👀 preview waiting · 🤔 needs your answer · ✅ done (version) · 🙏 declined · ↩️ reverted.
-- **Edit it** (`editMessageText`) every run in which anything about the request changes: a task starts, finishes, moves in the queue, waits for an answer, or is reverted. Ignore "message is not modified" errors. If editing fails because the card is gone, post a new card and save its id.
-- **These no longer get their own message:** the task split, queue position changes, "next up", "now working on it". They only update the card. (The whole-queue message in section 3 is still sent once when a new request joins a non-empty queue.)
-- **These still get a new message**, because a person needs to act or should be notified: questions (needs-info), each task's done message (3b) and the final "all done" closing.
+1. Update the card's line to ✅ with the before → after versions and links, and react 💯 on the request message. **No new message.**
+2. Screenshots: only when section 2c says they help, as **one** photo (`sendPhoto` replying to the card, with a one-line caption). That is the only extra message a request may get.
+3. Save `version_before` with the task, and update `request-log.json` on `claude/telegram-state` (same worktree and retry rules as `state.json`): `requests.<id>.asked` = one or two sentences summarising what was asked (written when the request is queued), and `requests.<id>.tasks.<n>` = one sentence on what this task changed on the site (or `changed` for a one-task request, `outcome` when it ends without a change: answered, declined, on hold). Summaries only: never a person's name, never their message word for word (the repo is public). Then run `npx tsx scripts/version-log.ts publish` (failures there never block the card).
 
-### 3b. Done message (with screenshots only when they help)
+### 3c. Questions
 
-Headline `<b>✅ Done · #<id> <title> (task n of N)</b>` first, then the Arabic line, then what changed (details folded in `<blockquote expandable>`), the live link, the revert line and the version line `🏷 vBEFORE → vAFTER · 🛠 Website changed · see changes` with each version linked to its commit (telegram-voice rule 5). Save `version_before` with the task. After a task is done (or reverted), update `request-log.json` on `claude/telegram-state` (same worktree and retry rules as `state.json`): `requests.<id>.asked` = one or two sentences summarising what was asked (written when the request is queued), and `requests.<id>.tasks.<n>` = one sentence on what this task changed on the site (or `changed` for a one-task request, `outcome` when it ends without a change: answered, declined, on hold). Summaries only: never a person's name, never their message word for word (the repo is public). Then run `npx tsx scripts/version-log.ts publish` so REQUESTS.md and VERSIONS.md include it (failures there never block the done message). Add `🔗 See it live` and `↩️ Undo` buttons when it is a single message (not an album).
-
-
-When section 2c says screenshots help, the done text is the **caption of the screenshot album**, not a separate message: `sendMediaGroup` with the caption on the first photo (the "before"), replying to the request (or in its topic). Telegram captions allow 1,024 characters (emoji count as 2): keep the done text under 1,000; if it is longer, shorten it rather than splitting. Without screenshots, send the done text alone with `sendMessage`. Save the album's first message id as the done message (for reactions, `/revert` replies and follow-ups).
+Questions are rare (section 1b). Put the question in the card, on the request's line (🤔), numbered with lettered options, and react 🤔 on the request message. A reply to the card, to the request message, or in the 📋 Requests topic that clearly answers it is the answer. A request waiting for an answer appears in the 6 PM "Waiting for you" note (telegram-nudges A4); there is no separate reminder.
 
 ## 4. Changing the order
 
@@ -220,6 +221,7 @@ When section 2c says screenshots help, the done text is the **caption of the scr
 - `/revert <id>` undoes every done task of that request, newest first, in one revert branch and PR.
 - Also remove that request's waiting tasks from the queue, if any.
 - Reverts are handled before the run's task and don't count as it.
+- **No new message for a revert:** the request's line in its card turns `↩️ #<id> … · <a>vA</a> → <a>vB</a> · reverted` (versions from `version-log.ts links <revert merge_sha>`), and the bot reacts 👍 on the `/revert` or `/undo` message (or answers the button tap). If the card can't be edited, post a new card for that request.
 
 ## Rules
 

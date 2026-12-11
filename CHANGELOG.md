@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.48.00 — 2026-12-11 (minor)
+
+- Telegram bot: one edited message per batch of requests in a single Requests topic (no per-request topics, done messages or follow-ups), one tag per message, version line enforced by scripts/telegram-send.cjs
+
 ## v01.47.10 — 2026-12-11 (patch)
 
 - Moved the How to Become Muslim video to the Become Muslim page and added it to What is Islam?

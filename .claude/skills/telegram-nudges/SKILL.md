@@ -1,11 +1,11 @@
 ---
 name: telegram-nudges
-description: When and how the WiseQuest bot sends unprompted messages in the Telegram group. (A) one gentle reminder when a question or idea gets no answer for 3 hours. (A2) one friendly "did you see it?" follow-up 3 hours after a change is published, if the requester has not responded. (A3) one "you may have missed it" reminder about the Friday report until each owner has liked it. (A4) one evening "waiting for you" note in General listing what still needs a person. (B) one playful Arabic check-in in the afternoon on quiet days. Only /mute pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4).
+description: When and how the WiseQuest bot sends unprompted messages in the Telegram group. (A) one gentle reminder when a question or idea gets no answer for 3 hours. (A3) one "you may have missed it" reminder about the Friday report until each owner has liked it. (A4) one evening "waiting for you" note in General listing what still needs a person. (B) one playful Arabic check-in in the afternoon on quiet days. Only /mute pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4).
 ---
 
 # Nudges: reminders and the quiet-day check-in
 
-**Topics:** if the group has Topics turned on, every message goes to the right topic (`message_thread_id`) as `.claude/skills/telegram-topics/SKILL.md` says. Reminders and follow-ups go in the same topic as the message they are about; check-ins go to General.
+**Topics:** if the group has Topics turned on, every message goes to the right topic (`message_thread_id`) as `.claude/skills/telegram-topics/SKILL.md` says. Reminders go in the same topic as the message they are about; check-ins go to General.
 
 The hourly assistant runs this **every run**, even when nothing else happened. All wording follows `.claude/skills/telegram-voice/SKILL.md`: an Arabic opening and closing, and formal English for all information.
 
@@ -38,7 +38,7 @@ The same applies to a reply rejecting an idea ("no", "skip", "لا"): it answers
 - `key` is `"r<request_id>"` or `"m<message_id>"`.
 
 **Add an entry** whenever a bot message is waiting for people's answer:
-- **A needs-info question you send:** key `"r<id>"`, using the newest question message. `sent_at` is the sendMessage response's `date`. If the request already has an entry, update `message_id`/`sent_at`, reset `reminders` to 0 and clear `reminded_at`.
+- **A question in a request card** (task-queue 3c): key `"r<id>"`, `message_id` = the card, `kind: "question"`, `sent_at` = when the question was added. **Request questions get no reminder message** (one message per request): they are listed only in the evening note (A4), from the first evening after they were asked.
 - **An idea message** in `suggestions.json` or `reports.json` (with an action) that has no entry yet:
   - `sent_at` is its `sent_at` if stored, otherwise 14:00 UTC on its date.
   - Ideas that share a `request_id` share the key `"r<request_id>"`, using the newest of those messages.
@@ -53,7 +53,7 @@ The same applies to a reply rejecting an idea ("no", "skip", "لا"): it answers
 - reminders are not paused
 - the person it waits on has not used `/mute` (their key in `state.muted` is missing or expired; see telegram-commands). Ideas waiting on the whole group are not affected by one person's mute.
 - the local time is between 8:00 and 21:00 America/Los_Angeles
-- the entry is open and has no reminder yet (`reminders` is 0)
+- the entry is open, is not a request question (`kind: "question"`), and has no reminder yet (`reminders` is 0)
 - the 3-hour timer since the later of `sent_at` and `reminded_at` is due (rounded down, see above)
 
 Then send **one** gentle reminder as a reply to its `message_id`, add 1 to `reminders` and set `reminded_at`.
@@ -68,31 +68,9 @@ Then send **one** gentle reminder as a reply to its `message_id`, add 1 to `remi
 - Use the singular when the message waits on one person (the requester) and the plural for the group.
 - Never mention the 3 hours.
 
-## A2. After a change is published: "did you see it?" follow-up
+## A2. (Removed 2026-12-10) No "did you see it?" follow-up
 
-When a request's task is published (the "done" reply), the bot waits for the **requester** to react to it. If they don't respond within 3 hours, the bot sends **one** friendly follow-up asking them to check the result.
-
-- **Add** `{key: "d<id>.<n>", kind: "done", message_id: <the done reply>, request_id, sent_at}` to `state.awaiting` when posting a done reply.
-  - Skip it for ideas nobody personally asked for, i.e. daily or weekly ideas accepted by a 👍 from someone other than the requester. In that case the person who accepted counts as the requester.
-  - Skip it for reverts.
-- **Close** it when the requester or an owner replies to it or reacts to it (any reaction), sends `/revert`/`/undo` for it, or asks for a further change.
-- **Send** it when all of these hold:
-  - nudges are not paused
-  - the requester hasn't used `/mute`
-  - the time is 8:00–21:00 America/Los_Angeles
-  - the 3-hour timer since `sent_at` is due (rounded down, see above)
-  
-  Only **one** follow-up per published task (never a second one). It counts toward the "at most 2 reminders per run" limit.
-- **Text:** a reply to the done message, addressed to the requester (singular, or plural for the group).
-  - Start with an Arabic line: a light joke (telegram-voice section 5) as often as the `HUMOUR_LEVEL` table gives for the follow-up, otherwise a warm, gentle line (e.g. أحسن الله إليك). Joke examples:
-    - شفت الشغل ولا لسا؟ 😄
-    - الموقع عم يستنى رأيك 😅
-    - خلصناها وقاعدين نستنى التصفيق 👏😄
-    - طبخنا الطبخة، دوقها وقلنا رأيك 😋
-    - عم نطّلع عالتلفون كل شوي ناطرين ردك 😅
-  - Then formal English: "Please take a look at the change when you have a moment: <live link>. If anything should be adjusted, simply reply here."
-  - End with an Arabic closing.
-  - **No humour** if the change involved religious or sensitive content (telegram-voice section 5, "Never joke…"). Use a warm, serious Arabic opening instead, e.g. أحسن الله إليك.
+Requests get one message only, their request card (task-queue 3). The 💯 reaction on the person's request tells them it is done. Close any old `kind: "done"` entries in `state.awaiting` silently.
 
 ## A3. Friday report: "you may have missed it" reminder
 
@@ -110,7 +88,7 @@ The weekly report (with the PDF analysis) is posted on Fridays at 6 AM Pacific a
 ## A4. Evening "waiting for you" note (once a day)
 
 On the first run at or after **18:00 America/Los_Angeles** (up to 21:00), post **one** short note in **General** listing everything that still needs a person, if anything does:
-- open `state.awaiting` entries (questions, ideas, input requests, offers) that already had their one reminder, or that are older than 6 hours
+- open `state.awaiting` entries (request-card questions, ideas, input requests, offers) that already had their one reminder, or that are older than 6 hours (request-card questions: from the first evening after they were asked), each linking to its card or message
 - today's Friday report not yet read by an owner (after its A3 reminder)
 Skip it when nothing is waiting, when `/mute` is active for the group (`muted_all_until`), or when one was already sent today (`state.last_waiting_note_date`).
 
@@ -118,7 +96,7 @@ Format (HTML, with a notification):
 ```
 <b>🕖 Waiting for you</b>
 مساء الخير، حياكم الله 🌙
-• ❓ #12 Ramadan page: a question about the photo → <link to the message>
+• 🤔 #12 Ramadan page: a question about the photo → <link to the request card>
 • 🙋 Today's input request: a video for the Prayer page → <link>
 Please take your time; a reply or a tap on the message is all that is needed.
 #waiting

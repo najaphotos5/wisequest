@@ -5,6 +5,9 @@ description: Pick and post ONE simple, detailed improvement idea for wisequest.o
 
 # Daily suggestion: one improvement idea per day
 
+**Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
+
+
 Each run posts **exactly one** improvement idea for https://wisequest.org in the WiseQuest Telegram group (chat_id `-1004488348585`). It should be easy for a non-technical volunteer to read in 30 seconds, and accepting it takes just a 👍.
 
 **Time guard (daylight saving):** this routine is scheduled at two UTC times. First check the time: if it is not between 6:00 and 6:59 AM in America/Los_Angeles, stop immediately and do nothing (see `bot-operations` section 5). **On Fridays (Pacific) there is no daily idea:** stop immediately, because the weekly report is the only morning post that day. Also stop if `suggestions.json` already has an entry dated today (Pacific) that was posted by this routine, i.e. one not marked `"via": "command"`. The hourly assistant marks the ideas it posts for `/idea`, `/page` and `/check` with `"via": "command"`. These guards do not apply when the hourly assistant runs these steps for `/idea` (which works on Fridays too).

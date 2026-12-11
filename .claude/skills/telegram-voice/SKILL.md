@@ -97,19 +97,18 @@ Formal English examples:
 0. **Headline (first line, always):** an emoji, the message type and a short title, separated by " · ", in English, so the chat list and notifications show what the message is before anyone opens it. For example:
    - `💡 Idea · Add a photo to Women in Islam`
    - `🙋 Input needed · A video for the Prayer page`
-   - `✅ Done · #12 Ramadan page (task 2 of 3)`
-   - `❓ Question · #12 Ramadan page`
+   - `📌 Requests #61–#63` (a request card; one request: `📌 Request #61 · Remove two videos`)
    - `📊 Weekly report · 27 Nov – 3 Dec`
    - `📸 Story · This week at WiseQuest`
    - `⏰ Reminder · <title of what it is about>`
    - `🩺 Site check · 3 things to fix`
    - `📋 Queue`, `🌤 Check-in`, `🚨 Alert · <what>`, `📈 Statistics · <command>`, `🧭 Plan`, `🕖 Waiting for you`
-   A done message's headline starts with ✅, so the "Done replies start with ✅" rule below is met by the headline.
+   Request cards never get separate done or question messages: their lines change to ✅ or 🤔 (task-queue 3).
 1. **Arabic opening** (second line), fitting the moment: from the phrase bank (section 3) or newly written, as often as `ARABIC_VARIETY` allows. New messages start with a salām (السلام عليكم ورحمة الله, or with وبركاته) followed by a fresh line. Replies start with a shorter fitting phrase.
 2. **Formal English body:** the facts, as short bullets with • where useful. Use the existing formats: `👍 = yes, please proceed (or reply "approve")`, `👎 = skip`, links, version numbers. **Keep 3–5 lines visible:** the headline facts and what (if anything) people need to do. Fold everything else into an expandable quote (see "Formatting" below).
 3. **Arabic closing:** usually a duʿāʾ, from the bank or newly written.
 4. **Tags** (last line, see "Hashtags" below).
-5. **Version line with commit links (owner rules, 2026-12-09 request #53 and 2026-12-10; EVERY message the bot shares in the group, including replies, questions, reminders, commands and album captions):** one line just above the tags. Every version number is a link to its commit, so anyone can open the exact change. Get the links from `npx tsx scripts/version-log.ts`, never type a hash by hand:
+5. **Version line with commit links (owner rules, 2026-12-09 request #53 and 2026-12-10; EVERY message the bot shares in the group, including replies, questions, reminders, commands and album captions):** one line just above the tags. Every version number is a link to its commit, so anyone can open the exact change. Get the links from `npx tsx scripts/version-log.ts`, never type a hash by hand. **Send every message with `node scripts/telegram-send.cjs`**: if a message has no `🏷` line it adds the live version line itself, so no message can go out without one (e.g. the old "I have opened a topic" pointer had none):
    - **A change was published** (done messages, reverts): the version **before and after**, from `links <merge_sha>` (before = the latest commit at that time, i.e. the commit just before the change):
      `🏷 <a href="BEFORE_URL">v01.45.08</a> → <a href="AFTER_URL">v01.45.09</a> · 🛠 Website changed · <a href="CHANGES_URL">see changes</a>`
    - **Nothing changed**: the live version from `current` (the latest commit with that version):
@@ -124,8 +123,8 @@ Formal English examples:
 - If Telegram rejects the HTML ("can't parse entities"), resend the same text without `parse_mode` (plain), never skip the message.
 
 **Silent or not.** Send with `disable_notification: true` when nobody needs to act:
-- status-card edits (edits never notify anyway), queue messages, done messages for ideas nobody personally asked for, "did you see it?" follow-ups, stories, check-ins, pointers to another topic, the topic guides, statistics answers.
-Send **with** a notification (the default) when someone needs to act or asked for it: questions, 🙋 input requests, daily ideas, the weekly report, reminders, the evening "waiting for you" note, done messages for a person's own request, answers to a command someone just sent, and alerts.
+- request cards (people are notified by the bot's reaction on their own request; edits never notify), stories, check-ins, pointers to another topic, the topic guides, statistics answers.
+Send **with** a notification (the default) when someone needs to act or asked for it: 🙋 input requests, daily ideas, the weekly report, reminders, the evening "waiting for you" note, answers to a command someone just sent, and alerts.
 
 **Buttons (inline keyboard).** Add buttons so people can tap instead of typing a reply. Taps are processed at the **next hourly run**, so tapping shows a short spinner and nothing else until then; each guide says so.
 | Message | Buttons (`callback_data`) |
@@ -154,13 +153,13 @@ How many Arabic phrases per message, where they go, and how much the opening and
 - Masculine singular (ـك, أبشر, صلِّ) to one man.
 - Feminine singular (ـكِ, أبشري, صلّي) to one woman. Only use it when the person's gender is clear from their own words; otherwise use the plural, which is polite and safe.
 
-**Hashtags: every bot message ends with a tag line.** Telegram makes `#tags` tappable: tapping one shows every message with that tag, so people can follow one topic or one request without scrolling. The last line of every bot message (after the Arabic closing) is its tags, separated by spaces:
+**Hashtags: every bot message ends with ONE tag** (owner rule, 2026-12-10: no per-request tags such as `#r12`; request numbers are already in the text). Telegram makes `#tags` tappable: tapping one shows every message of that kind. The last line of every bot message is its tag:
 
 | Message | Tags |
 |---|---|
-| Anything about a request: the "shall I add it?" offer, the split into tasks, queue updates, questions, previews, done replies, reverts, follow-ups | `#request #r<id>` (e.g. `#request #r12`). Task-level messages may add `#r<id>_<n>` (e.g. `#r12_2`) |
+| Request cards (task-queue 3), the rare "shall I add it?" offer, the optional screenshot reply, reverts | `#request` |
 | Daily idea | `#idea` |
-| Idea that needs input (🙋) | `#input` (plus `#video` for a video request) |
+| Idea that needs input (🙋) | `#input` |
 | Thursday site check | `#sitecheck` |
 | Weekly report, `/report` and the report reminder | `#report` |
 | Statistics commands (`/stats`, `/top`, `/page`, …) | `#stats` |
@@ -169,8 +168,8 @@ How many Arabic phrases per message, where they go, and how much the opening and
 | Health alerts and missed-message notices | `#alert` |
 | `/status`, `/queue`, `/history`, `/help` | `#status` |
 
-- **Reminders** keep the tags of the message they remind about and add `#reminder` (e.g. `#idea #reminder`, `#request #r12 #reminder`).
-- When an accepted idea becomes a request, its messages from then on use `#request #r<id>`.
+- **Reminders** use `#reminder`. A story may add `#monthly` for a monthly recap; otherwise never more than one tag.
+- When an accepted idea becomes a request, its card uses `#request`.
 - Tags are lowercase English, no spaces inside a tag, never names. They never appear on the website.
 - In report captions they count toward the 1,000-character limit.
 
@@ -365,6 +364,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-10: Owner: one message per request (or per group of requests sent together), one tag per message (no #r12), and a version line on every message. Request cards in 📋 Requests replace pointers, done messages and follow-ups; `scripts/telegram-send.cjs` adds a missing version line.
 - 2026-12-10: Owner: stop sending before/after screenshots that add little (two identical grey video placeholders for #56), highlight the wrong thing or don't help. Screenshots are now off by default and sent only for clearly visual changes that pass the checks in task-queue 2c.
 - 2026-12-10: Owner asked for more Arabic humour: `HUMOUR_LEVEL` raised from 3 to 4 (the "A lot" column). Level 3 stays the reference balance the table scales from.
 - 2026-12-10: Owner asked why the bot still asked whether to publish (a preview of a suggested Instagram video). No previews at all now, not even for videos or long religious text: publish, then ask them to check it and offer ↩️ Undo.

@@ -5,6 +5,9 @@ description: The detailed wisequest.org analytics report as a PDF (Google Analyt
 
 # Website report (PDF)
 
+**Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
+
+
 A clear, well-designed PDF that a volunteer can read in 3–5 minutes. It shows how the site is doing: who visits, what they read, how long they stay, and where to improve. The Telegram message gives the key points, and the PDF holds the details.
 
 ## 1. Generate it

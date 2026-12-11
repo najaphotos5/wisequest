@@ -27,9 +27,9 @@ Commands are handled by the hourly assistant at its next run, so replies arrive 
 | Command | Reply with |
 |---|---|
 | `/status` | • Whether publishing is paused (owners only can change that). • The task in progress, or "nothing in progress". • How many tasks are waiting, and the next 3 titles. • The last published change (title, version, link). • When the next check is: "within the hour". |
-| `/status <N>` | The full history of request N: its summary, each task with its status, version and live link, and whether any were reverted. If N doesn't exist, say so kindly. |
+| `/status <N>` | A link to request N's card in 📋 Requests, then the full history of request N: its summary, each task with its status, version and live link, and whether any were reverted. If N doesn't exist, say so kindly. |
 | `/history` | The last 10 published changes, newest first: "v01.20.12 · <title> · <link>", each version linked to its commit (`npx tsx scripts/version-log.ts links <sha>`, or the rows of VERSIONS.md). Use the requests and tasks in state, or `git log origin/main --pretty=%s -40` filtered to real changes (not skill or "Telegram bot:" updates). |
-| `/requests` | Every request and the commit(s) behind it. First run `npx tsx scripts/version-log.ts publish` (refreshes the logs). Reply with the last 10 requests, newest first, one line each: `#<id> <title> · <a href=BEFORE>vA</a> → <a href=AFTER>vB</a> · <a href=CHANGES>changes</a>` (from REQUESTS.md / `links <merge_sha>`; one line per task when there were several, ↩️ when reverted), then waiting ones from `state.json` as `#<id> <title> · ⏳ queued`. End with links to the full logs: `📜 <a href="https://github.com/najaphotos5/wisequest/blob/claude/version-log/REQUESTS.md">All requests</a> · <a href="https://github.com/najaphotos5/wisequest/blob/claude/version-log/VERSIONS.md">All versions</a>`. Older lines fold into `<blockquote expandable>`. `/requests <N>` = same as `/status <N>` plus its commit links. Goes to General (or the request's topic for `/requests <N>`). |
+| `/requests` | Every request and the commit(s) behind it. First run `npx tsx scripts/version-log.ts publish` (refreshes the logs). Reply with the last 10 requests, newest first, one line each: `#<id> <title> · <a href=BEFORE>vA</a> → <a href=AFTER>vB</a> · <a href=CHANGES>changes</a>` (from REQUESTS.md / `links <merge_sha>`; one line per task when there were several, ↩️ when reverted), then waiting ones from `state.json` as `#<id> <title> · ⏳ queued`. End with links to the full logs: `📜 <a href="https://github.com/najaphotos5/wisequest/blob/claude/version-log/REQUESTS.md">All requests</a> · <a href="https://github.com/najaphotos5/wisequest/blob/claude/version-log/VERSIONS.md">All versions</a>`. Older lines fold into `<blockquote expandable>`. `/requests <N>` = same as `/status <N>` plus its commit links. Each request line links to its card. Goes to the topic it was sent in. |
 | `/queue` | The queue order (task-queue section 3 format). |
 | `/help` | The short help text from `telegram-pinned` (section "Short help"), as is. |
 
@@ -75,7 +75,7 @@ All of these are read-only. Use `npm run ga -- <report> <days> --json` and follo
 | Command | What to do |
 |---|---|
 | `/revert <N>` or `/revert <N>.<n>` | As in the main prompt Step 2 and task-queue section 5. |
-| `/undo` | Revert the **most recently published** change, whatever its number. That is the newest `done` task or request by publish time, excluding reverts. Reply first with "Undoing: <title> (<version>)". Then do it exactly like `/revert` for that task or request. If the last published change is already reverted, say so and name the one before it, asking them to use `/revert <N>` for it. |
+| `/undo` | Revert the **most recently published** change, whatever its number. That is the newest `done` task or request by publish time, excluding reverts. React ✍ on the command, then do it exactly like `/revert` for that task or request. If the last published change is already reverted, say so and name the one before it, asking them to use `/revert <N>` for it. |
 
 ## Personal
 
@@ -97,10 +97,10 @@ If anyone else sends these, reply kindly that only the site owners can use the c
 
 The reader (`scripts/telegram-updates.cjs`) also returns taps on the bot's inline buttons as `callback_query` updates (`from.id`, `data`, `message`). Handle them in the same run, after messages and reactions, following the button table in `telegram-voice` ("Formatting, notifications and buttons"):
 - `i:<id>:y` / `i:<id>:n`: same as a 👍 / 👎 on idea `<id>`.
-- `p:<request>.<task>:y` / `:c` (buttons on old preview messages): `y` = publish it now if it is still waiting; `:c` = ask what to change, in the request's topic.
+- `p:<request>.<task>:y` / `:c` (buttons on old preview messages): `y` = publish it now if it is still waiting; `:c` = add a 🤔 "what would you like changed?" line to the request card.
 - `o:<ask_id>:y` / `:n`: same as 👍 / 👎 on the "Shall I add this?" offer.
 - `r:<id>:read`: the report counts as read by this owner (telegram-nudges A3).
-- `u:<request>.<task>`: ask "Are you sure you want to undo task <request>.<task>?" with buttons `Yes, undo` (`uy:<request>.<task>`) / `No` (`un:<request>.<task>`); `uy` = `/revert <request>.<task>`.
+- `u:<request>` or `u:<request>.<task>` (the ↩️ Undo button on a request card): **don't send a message**. Edit the card's buttons so that button becomes `Yes, undo #<request>` (`uy:…`) and `Keep it` (`un:…`). `uy` = `/revert` for it (the card's line turns ↩️ once done); `un` = put the Undo button back.
 - `x` or anything unknown: answer the tap and ignore it.
 Same permission rules as the matching reaction or command. Always `answerCallbackQuery` (ignore "too old" errors) and then replace the buttons as telegram-voice says.
 
@@ -115,7 +115,7 @@ A daily idea logged as `"kind": "input"` asks the group for something (a video, 
 ## Requests without /todo
 
 If a member's message (not from a bot, not a reply to an existing request or idea, and not a follow-up to their own unfinished request within 2 hours, which task-queue section 1 queues directly) **clearly asks for a change to the website**, the bot offers to queue it. For example: "can we add X to the homepage?", "the Ramadan page has a typo", "please change the photo on Stories", "ممكن نضيف صفحة عن رمضان؟".
-- **If it clearly asks for a website change** (a specific page, photo, text, link or video to add, change or remove), from an owner or a member who has made requests before: **queue it directly** as a request, like a `/todo`. React 👀 and post the status card with one line: "I have added this to the queue. If you didn't mean it as a request, reply 'cancel'."
+- **If it clearly asks for a website change** (a specific page, photo, text, link or video to add, change or remove), from an owner or a member who has made requests before: **queue it directly** as a request, like a `/todo`. React 👀 and add it to a request card (task-queue 3) with one line in its details: "Added from your message; reply 'cancel' if you didn't mean it as a request."
 - **Only if it may just be a remark** ("the homepage is a bit long", "I like the new photos"), or comes from someone new: reply once: Arabic opening + "Shall I add this to the queue? 👍 = yes, please add it." Then save `state.offers.push({message_id, ask_message_id, summary, date})`. `summary` is a short, neutral description of the requested change, with no names; it becomes the request text.
 - On a 👍 (or a "yes" reply) on the ask message **from the person who wrote the original message, or an owner**: create a request from `summary`, with `message_id` = the original message. Then queue it as usual and remove the offer.
 - On a 👎 or "no": remove the offer silently.
