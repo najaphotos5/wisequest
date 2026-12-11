@@ -3,10 +3,12 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-11 03:02 UTC._
+_Updated 2026-12-11 05:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.51.01](https://github.com/najaphotos5/wisequest/commit/3a1ca695524aea84d523c569d30ed26ea6263424) | 2026-12-10 | Telegram bot: the channel is now called Announcements; fuller pinned guide in the channel |  |
+| [v01.51.00](https://github.com/najaphotos5/wisequest/commit/8d841ce0ddae7221dfee9a1ecc38b675992d048f) | 2026-12-10 | Telegram bot: new WiseQuest channel for ideas, reports, stories and one post per request (progress in its comments); the group is for requests and commands and is the channel's comments group; Topics retired |  |
 | [v01.50.00](https://github.com/najaphotos5/wisequest/commit/a646acc2848819ba02afd0bf3f98bdbd0194d972) | 2026-12-10 | Telegram bot: WiseQuest channel trial alongside the group (ideas, reports, stories and request posts in the channel; requests from comments and private chats; comment threads) |  |
 | [v01.49.04](https://github.com/najaphotos5/wisequest/commit/ff42d130723fd9eaf092c5c03648245719385760) | 2026-12-10 | Telegram bot: request messages tagged #request #r<id> again (no topic per request) |  |
 | [v01.49.03](https://github.com/najaphotos5/wisequest/commit/a3e89a4584ba1cd29810f64a76aa11d8e7f5b1dc) | 2026-12-10 | Telegram bot: Requests topic guide matches one card per request |  |
@@ -56,4 +58,3 @@ _Updated 2026-12-11 03:02 UTC._
 | [v01.37.01](https://github.com/najaphotos5/wisequest/commit/1c08a0b805224dae7445028f20c52e0d5122c77a) | 2026-12-06 | Telegram bot: pinned help under 4,000 characters |  |
 | [v01.37.00](https://github.com/najaphotos5/wisequest/commit/ab94e697dccd63f0f6d473d43aca95d39917bb15) | 2026-12-06 | Telegram bot: headline first line on every message, details folded in expandable quotes, silent messages when nothing is needed, tap buttons (Do it / Skip / Publish / I've read it / Undo), one reminder plus an evening 'waiting for you' note |  |
 | [v01.36.00](https://github.com/najaphotos5/wisequest/commit/3245b17bc0724b6f21bfe8ca4d6af2eba75243a5) | 2026-12-06 | Stories: twice-weekly story images (1080×1920) of visitors, records, improvements and progress charts, posted only when there is something worth showing |  |
-| [v01.35.00](https://github.com/najaphotos5/wisequest/commit/889d4cd08a8f31d9e2ee207a3111694a50d81888) | 2026-12-06 | Telegram bot: one live status card per request (edited, pinned in its topic), done text as the screenshot album caption, pinned guides in the fixed topics, statistics answered in Reports, temporary notes tidied away |  |
