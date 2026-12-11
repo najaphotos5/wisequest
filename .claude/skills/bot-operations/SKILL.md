@@ -38,6 +38,7 @@ The routine prompt is short on purpose; the rules live in the skills. **Every ho
 - `.claude/skills/telegram-voice/SKILL.md`: wording, the headline first line, HTML formatting, expandable details, silent sends, buttons and hashtags
 - `.claude/skills/telegram-topics/SKILL.md`: where each message goes
 - `.claude/skills/telegram-commands/SKILL.md`, `.claude/skills/task-queue/SKILL.md` and `.claude/skills/telegram-nudges/SKILL.md`
+- `.claude/skills/telegram-channel/SKILL.md`: the channel trial (posting to the channel too, requests from comments and private chats, comment threads)
 
 **Sending (every routine):** send or edit every group message with `node scripts/telegram-send.cjs <method> <body.json> [--file field=path]`, never raw curl. It adds the live version line to any message that lacks one (telegram-voice rule 5), so no message goes out without a version, and resends as plain text if Telegram rejects the HTML.
 

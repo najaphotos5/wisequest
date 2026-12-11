@@ -7,6 +7,8 @@ description: Pick and post ONE simple, detailed improvement idea for wisequest.o
 
 **Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
 
+**Channel trial:** after posting in the group, also post the same in the WiseQuest channel as `.claude/skills/telegram-channel/SKILL.md` section 2 says (copyMessage with the same buttons), and save its `channel_message_id`.
+
 
 Each run posts **exactly one** improvement idea for https://wisequest.org in the WiseQuest Telegram group (chat_id `-1004488348585`). It should be easy for a non-technical volunteer to read in 30 seconds, and accepting it takes just a 👍.
 

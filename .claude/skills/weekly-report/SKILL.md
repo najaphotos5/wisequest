@@ -7,6 +7,8 @@ description: Build and post the weekly wisequest.org report in the WiseQuest Tel
 
 **Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
 
+**Channel trial:** after posting in the group, also post the same in the WiseQuest channel as `.claude/skills/telegram-channel/SKILL.md` section 2 says (copyMessage with the same buttons), and save its `channel_message_id`.
+
 
 Every Friday, post **one** short report about the previous 7 days (last Friday – Thursday) in the WiseQuest Telegram group (chat_id `-1004488348585`). A busy volunteer should understand in 30 seconds how the site did this week compared with last week: what is going well and what is not.
 

@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.50.00 — 2026-12-11 (minor)
+
+- Telegram bot: WiseQuest channel trial alongside the group (ideas, reports, stories and request posts in the channel; requests from comments and private chats; comment threads)
+
 ## v01.49.04 — 2026-12-11 (patch)
 
 - Telegram bot: request messages tagged #request #r<id> again (no topic per request)

@@ -19,7 +19,8 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 | [telegram-pinned](.claude/skills/telegram-pinned/SKILL.md) | Required after any change to how Telegram messages are processed or what users can do: update the pinned help message |
 | [telegram-commands](.claude/skills/telegram-commands/SKILL.md) | Every bot command (/status, /undo, /idea, /report, /page, /check, /history, /mute, owner /pause /resume /priority), requests without /todo, Arabic requests |
 | [bot-operations](.claude/skills/bot-operations/SKILL.md) | Reliability: run lock, missed messages, health alerts, health-check routine, daylight saving, pause |
-| [telegram-topics](.claude/skills/telegram-topics/SKILL.md) | Telegram Topics: one thread per request, plus Daily ideas, Reports and Bot alerts topics |
+| [telegram-channel](.claude/skills/telegram-channel/SKILL.md) | The WiseQuest channel (trial alongside the group): ideas, reports, stories and one post per request, with comment threads |
+| [telegram-topics](.claude/skills/telegram-topics/SKILL.md) | Telegram Topics: one Requests topic (one message per request), plus Daily ideas, Reports and Bot alerts topics |
 | [telegram-nudges](.claude/skills/telegram-nudges/SKILL.md) | Reminders when nobody answers, and the once-a-day quiet-day check-in |
 | [islamic-reminders](.claude/skills/islamic-reminders/SKILL.md) | The verified verses, hadith and dhikr reminders the bot may use in its greetings |
 | [daily-suggestion](.claude/skills/daily-suggestion/SKILL.md) | The daily improvement idea |

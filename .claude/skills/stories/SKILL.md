@@ -7,6 +7,8 @@ description: Make and post "story" slides for the WiseQuest Telegram group: tall
 
 **Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
 
+**Channel trial:** after posting in the group, also post the same in the WiseQuest channel as `.claude/skills/telegram-channel/SKILL.md` section 2 says (copyMessage with the same buttons), and save its `channel_message_id`.
+
 
 Three times a week (owner rule, 2026-12-10: at least 2–3 a week, visible to the whole group) the bot posts a short story: 3–6 tall slides with big numbers, a chart or two, the pages improved, a page worth reading, and a closing slide with the site's address. It goes to **General**, so everyone in the group sees it, not only those who open a topic.
 
