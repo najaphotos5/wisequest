@@ -15,9 +15,7 @@
  */
 const TOKEN = process.env.SLACK_BOT_TOKEN;
 if (!TOKEN) { console.error("SLACK_BOT_TOKEN is not set"); process.exit(1); }
-const CHANNELS = { requests: "C0CRK8CL3QE" }; // #general, the one channel since 2026-12-11
-// #main (the previous channel) is still read until 2026-12-25 so replies in its old threads are not missed (slack skill).
-if (Date.now() < Date.parse("2026-12-25T00:00:00Z")) CHANNELS.old_main = "C0CRG0VHDDK";
+const CHANNELS = { requests: "C0CRK8CL3QE" }; // #general, the one channel since 2026-12-11 (#main was deleted)
 
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? Number(args[i + 1]) : d; };

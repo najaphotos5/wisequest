@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.57.01 — 2026-12-11 (patch)
+
+- Bot: #main deleted; the bot reads and posts only in #general
+
 ## v01.57.00 — 2026-12-11 (minor)
 
 - Bot: moved from #main to #general (Slack's permanent channel); guide re-pinned, relay, scripts, skills and cloud tasks updated
