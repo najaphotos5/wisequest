@@ -96,14 +96,38 @@ Posts in `#announcements` notify; thread replies notify only the people in the t
 #help
 ```
 
-`#announcements` guide:
+`#announcements` guide (the full help, like the Telegram pinned message; keep the two in sync):
 ```
-*📌 Welcome to WiseQuest announcements*
+*📌 How to use the WiseQuest bot*
 السلام عليكم ورحمة الله وبركاته 🌿
-Here you will find one post for every change request, the daily improvement idea, the Friday report and stories.
-• Each request's post is updated as it goes: ⏳ queued → ✍ in progress → ✅ live, with the website version before → after. The progress is in its thread: reply there to follow up, or react ↩️ to undo.
-• Daily ideas (6 AM Pacific, except Fridays): react 👍 to do it, 👎 to skip, or reply in the thread to adjust.
-• New requests go in #requests.
+Requests and commands go in #requests. This channel has one post for every request, the daily improvement idea, the Friday report and stories.
+
+*1️⃣ Request a change to wisequest.org*
+Write `todo` and your request in #requests (or in a direct message to WiseQuest), in English or Arabic. Example: todo Add a page about Ramadan with fasting times for Sacramento
+• Which page? Paste the link, e.g. wisequest.org/learn/quran
+• What should change, and why? A screenshot helps.
+Clear requests without `todo` are queued too.
+
+*2️⃣ Follow a request*
+Each request gets ONE post here, updated as it goes: ⏳ queued → ✍ in progress → ✅ live, with the website version before → after, linked to the exact change. The bot writes the progress in the post's thread: reply there to ask or follow up. Every change goes live straight away; react ↩️ on the post to undo it.
+
+*3️⃣ Daily ideas, the weekly report and stories*
+Every morning at 6 AM Pacific (except Fridays) the bot posts one improvement idea; on Thursdays it is a site check. React 👍 to do it, 👎 to skip, or reply in the thread to adjust. 🙋 ideas need your input: just reply. On Fridays the weekly report arrives with the full PDF analysis; owners, react to it once read. Stories are shared on Tuesdays, Thursdays and Saturdays.
+
+*4️⃣ The queue*
+The bot completes one task each hour and checks it on computer and phone. New requests join the end of the queue. "move 3 to 1" = change the order (your own tasks; owners can move any) · `queue remove 3` = remove one of your waiting tasks.
+
+*5️⃣ Commands* (in #requests or a direct message, no slash needed)
+`status` · `status 12` · `queue` · `history` · `requests` · `undo` · `revert 7` / `revert 7.2` · `idea` · `report` · `page jesus` · `plan` · `check` · `mute` · `help`
+📊 `stats` · `top` · `live` · `sources` · `where` · `devices` · `downloads` · `trend` · `compare` · `journey` · `feedback` (add 7, 28 or 90 for days, e.g. top 28)
+Owners only: `pause` · `resume` · `priority 12`
+
+*6️⃣ Reactions from the bot*
+👀 seen · ✍ working on it · 💯 done and live · 🤔 a question for you · 🙏 cannot be done · 👌 undone
+
+*7️⃣ Reminders and problems*
+An idea with no answer gets one reminder in its thread after 3 hours (8 AM–9 PM); at 6 PM a 🕖 Waiting for you list in #requests shows anything still waiting. `mute` pauses reminders until the next morning. Owners are alerted if the bot stops; no reply within two hours? Please send it again.
+📖 For Quran verses or hadith, please include the source (e.g. Quran 2:255, Sahih Muslim 26). The bot never invents or rewords religious text.
 جزاكم الله خيرًا
 #help
 ```
