@@ -1,0 +1,88 @@
+/**
+ * WiseQuest Slack relay: a Google Apps Script web app that gives the bot real Slack slash commands (slack skill).
+ *
+ * NOT CONNECTED: since 2026-12-11 Slack commands start with @WiseQuest instead. Kept for if the owners want `/` later.
+ *
+ * Slack needs an answer to a slash command within 3 seconds, but the bot only runs hourly. This script answers at once
+ * (a private "got it" note to the person) and posts the command into #requests as a relay message, which the hourly
+ * run then handles like any other message:
+ *   📝 /todo from <@U123>:            (a request; the text follows as a quote)
+ *   📝 <@U123> asked: /status 12      (any other command)
+ *
+ * Setup (script.google.com, owner's Google account):
+ *   - Project Settings → Script Properties: SLACK_BOT_TOKEN (xoxb-…) and SLACK_VERIFICATION_TOKEN (Slack app →
+ *     Basic Information → Verification Token). Never put either in this file: the repo is public.
+ *   - Deploy → Web app, execute as me, access: anyone. The /exec URL is the Request URL of each Slack slash command.
+ * Apps Script cannot read request headers, so it checks the verification token and the workspace id in the body.
+ * The source of truth is this file in the repo; paste it into the Apps Script project after any change and redeploy
+ * (Deploy → Manage deployments → edit → new version, so the URL stays the same).
+ */
+const REQUESTS = "C0CRG0VHDDK";
+const TEAM = "T0CRF0RC9GB";
+const REPO = "najaphotos5/wisequest";
+
+function doGet() {
+  return ContentService.createTextOutput("WiseQuest Slack relay is running.");
+}
+
+function doPost(e) {
+  const p = (e && e.parameter) || {};
+  const props = PropertiesService.getScriptProperties();
+  const expected = props.getProperty("SLACK_VERIFICATION_TOKEN");
+  if (!expected || p.token !== expected || p.team_id !== TEAM) return reply_("Sorry, this request could not be verified.");
+
+  const cmd = String(p.command || "").replace(/^\//, "").toLowerCase();
+  const text = String(p.text || "").trim();
+  if (cmd === "todo" && !text) {
+    return reply_("Please write your request after /todo, for example: /todo Add fasting times to the Ramadan page");
+  }
+
+  const lines = cmd === "todo"
+    ? ["📝 /todo from <@" + p.user_id + ">:", text.split("\n").map(function (l) { return "> " + l; }).join("\n")]
+    : ["📝 <@" + p.user_id + "> asked: /" + cmd + (text ? " " + text : "")];
+  const version = versionLine_();
+  if (version) lines.push(version);
+  lines.push(cmd === "todo" ? "#request" : "#command");
+
+  let res;
+  try {
+    res = JSON.parse(UrlFetchApp.fetch("https://slack.com/api/chat.postMessage", {
+      method: "post",
+      contentType: "application/json; charset=utf-8",
+      headers: { Authorization: "Bearer " + props.getProperty("SLACK_BOT_TOKEN") },
+      payload: JSON.stringify({ channel: REQUESTS, text: lines.join("\n"), unfurl_links: false, unfurl_media: false }),
+      muteHttpExceptions: true,
+    }).getContentText());
+  } catch (err) {
+    res = { ok: false };
+  }
+  if (!res.ok) return reply_("Sorry, something went wrong. Please write it in #requests without the slash instead, e.g. todo …");
+
+  const link = "https://wisequest.slack.com/archives/" + REQUESTS + "/p" + String(res.ts).replace(".", "");
+  return reply_(cmd === "todo"
+    ? "📝 Thank you, your request is in <" + link + "|#requests>. The bot adds it to the queue within the hour (👀 means it is queued) and tells you in its thread when it is live. Reply in that thread to add more."
+    : "📝 Thank you, the bot will answer <" + link + "|in #requests> within the hour.");
+}
+
+function reply_(text) {
+  return ContentService.createTextOutput(JSON.stringify({ response_type: "ephemeral", text: text }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+/** "🏷 <commit|vXX.XX.XX> · 💬 No website change" for the live main commit, cached 10 minutes. Empty on failure. */
+function versionLine_() {
+  const cache = CacheService.getScriptCache();
+  const hit = cache.get("version_line");
+  if (hit) return hit;
+  try {
+    const feed = UrlFetchApp.fetch("https://github.com/" + REPO + "/commits/main.atom").getContentText();
+    const sha = (feed.match(/Grit::Commit\/([0-9a-f]{40})/) || [])[1];
+    if (!sha) return "";
+    const version = UrlFetchApp.fetch("https://raw.githubusercontent.com/" + REPO + "/" + sha + "/VERSION").getContentText().trim();
+    const line = "🏷 <https://github.com/" + REPO + "/commit/" + sha + "|" + version + "> · 💬 No website change";
+    cache.put("version_line", line, 600);
+    return line;
+  } catch (err) {
+    return "";
+  }
+}

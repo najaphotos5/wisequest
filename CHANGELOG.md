@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.53.00 — 2026-12-11 (minor)
+
+- Telegram bot: Slack uses one channel (#requests), each feature in its own thread with follow-ups there, ideas discussed in their threads, commands start with @WiseQuest
+
 ## v01.52.01 — 2026-12-11 (patch)
 
 - Telegram bot: full help guide pinned in Slack #announcements
