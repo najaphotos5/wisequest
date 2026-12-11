@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.47.10 — 2026-12-11 (patch)
+
+- Moved the How to Become Muslim video to the Become Muslim page and added it to What is Islam?
+
 ## v01.47.09 — 2026-12-11 (patch)
 
 - Moved the What is Islam video from Who is God? to the What is Islam? page
