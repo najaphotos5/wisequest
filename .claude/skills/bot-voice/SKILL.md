@@ -138,7 +138,7 @@ How many Arabic phrases per message, where they go, and how much the opening and
 - Masculine singular (ـك, أبشر, صلِّ) to one man.
 - Feminine singular (ـكِ, أبشري, صلّي) to one woman. Only use it when the person's gender is clear from their own words; otherwise use the plural, which is polite and safe.
 
-**No hashtags** (owner decision, 2026-12-11): in Slack `#` starts a command (`#todo`, `#status`), so bot messages end with the version line and no tag line. Requests are found by their number (`#12` in text is fine) and their thread permalink.
+**No hashtags** (owner decision, 2026-12-11): in Slack `#` starts a command (`#todo`, `#progress`), so bot messages end with the version line and no tag line. Requests are found by their number (`#12` in text is fine) and their thread permalink.
 
 **Done replies always start with ✅.** Every message announcing a published change starts with ✅ on its first line, before the Arabic phrase (e.g. "✅ تم بحمد الله"). This goes on the reply text, and the `100` (💯) reaction goes on the request.
 

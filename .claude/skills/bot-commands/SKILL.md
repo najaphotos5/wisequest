@@ -1,11 +1,11 @@
 ---
 name: bot-commands
-description: "Every command members can send to the WiseQuest bot in Slack #main (written with #) (#todo, #status, #requests, #undo, #revert, #queue, #help, #idea, #report, #page, #plan, #check, #history, #mute, statistics commands #stats #top #live #sources #where #devices #downloads #trend #compare #journey, and the owner-only #pause, #resume, #priority), plus requests written without #todo and requests in Arabic. Used by the hourly assistant when reading messages (Step 1). If you add or change a command, also update the pinned guide (slack skill section 7)."
+description: "Every command members can send to the WiseQuest bot in Slack #main (written with #) (#todo, #progress, #requests, #undo, #revert, #queue, #help, #idea, #report, #page, #plan, #check, #history, #mute, statistics commands #stats #top #live #sources #where #devices #downloads #trend #compare #journey, and the owner-only #pause, #resume, #priority), plus requests written without #todo and requests in Arabic. Used by the hourly assistant when reading messages (Step 1). If you add or change a command, also update the pinned guide (slack skill section 7)."
 ---
 
 # Bot commands (Slack)
 
-**Where:** in Slack `#main` (top-level or in any thread) and in direct messages to the bot. Commands start with `#` (`#status 12`); `@WiseQuest status 12` works too, and in a direct message the bare word is enough (slack skill section 5). Answer every command as a **reply in that message's thread**.
+**Where:** in Slack `#main` (top-level or in any thread) and in direct messages to the bot. Commands start with `#` (`#progress 12`); `@WiseQuest status 12` works too, and in a direct message the bare word is enough (slack skill section 5). Answer every command as a **reply in that message's thread**.
 
 Commands are handled by the hourly assistant at its next run, so replies arrive within about an hour. Follow `bot-voice` for wording: an Arabic opening and closing, and formal English for all information.
 
@@ -25,10 +25,10 @@ Commands are handled by the hourly assistant at its next run, so replies arrive 
 
 | Command | Reply with |
 |---|---|
-| `#status` | • Whether publishing is paused (owners only can change that). • The task in progress, or "nothing in progress". • How many tasks are waiting, and the next 3 titles. • The last published change (title, version, link). • When the next check is: "within the hour". |
-| `#status <N>` | A link to request N's thread (permalink, slack skill), then the full history of request N: its summary, each task with its status, version and live link, and whether any were reverted. If N doesn't exist, say so kindly. |
+| `#progress` (alias `#status`) | • Whether publishing is paused (owners only can change that). • The task in progress, or "nothing in progress". • How many tasks are waiting, and the next 3 titles. • The last published change (title, version, link). • When the next check is: "within the hour". |
+| `#progress <N>` | A link to request N's thread (permalink, slack skill), then the full history of request N: its summary, each task with its status, version and live link, and whether any were reverted. If N doesn't exist, say so kindly. |
 | `#history` | The last 10 published changes, newest first: "v01.20.12 · <title> · <link>", each version linked to its commit (`npx tsx scripts/version-log.ts links <sha>`, or the rows of VERSIONS.md). Use the requests and tasks in state, or `git log origin/main --pretty=%s -40` filtered to real changes (not skill, "Bot:" or "Telegram bot:" updates). |
-| `#requests` | Every request and the commit(s) behind it. First run `npx tsx scripts/version-log.ts publish` (refreshes the logs). Reply with the last 10 requests, newest first, one line each: `#<id> <title> · <BEFORE|vA> → <AFTER|vB> · <CHANGES|changes>` (from REQUESTS.md / `links <merge_sha>`; one line per task when there were several, ↩️ when reverted), then waiting ones from `state.json` as `#<id> <title> · ⏳ queued`. End with links to the full logs: `📜 <https://github.com/najaphotos5/wisequest/blob/claude/version-log/REQUESTS.md|All requests> · <https://github.com/najaphotos5/wisequest/blob/claude/version-log/VERSIONS.md|All versions>`. Older lines go in a second reply in the same thread. `#requests <N>` = same as `#status <N>` plus its commit links. Each request line links to its thread. |
+| `#requests` | Every request and the commit(s) behind it. First run `npx tsx scripts/version-log.ts publish` (refreshes the logs). Reply with the last 10 requests, newest first, one line each: `#<id> <title> · <BEFORE|vA> → <AFTER|vB> · <CHANGES|changes>` (from REQUESTS.md / `links <merge_sha>`; one line per task when there were several, ↩️ when reverted), then waiting ones from `state.json` as `#<id> <title> · ⏳ queued`. End with links to the full logs: `📜 <https://github.com/najaphotos5/wisequest/blob/claude/version-log/REQUESTS.md|All requests> · <https://github.com/najaphotos5/wisequest/blob/claude/version-log/VERSIONS.md|All versions>`. Older lines go in a second reply in the same thread. `#requests <N>` = same as `#progress <N>` plus its commit links. Each request line links to its thread. |
 | `#queue` | The queue order (task-queue section 3 format). |
 | `#help` | A link to the pinned guide in #main, plus its section 1 and 5 (slack skill section 7). |
 

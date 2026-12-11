@@ -1,13 +1,15 @@
 /**
  * WiseQuest Slack relay: a Google Apps Script web app that gives the bot real Slack slash commands (slack skill).
  *
- * NOT CONNECTED: since 2026-12-11 Slack commands start with # instead (#todo, #status…). Kept for if the owners want `/` later.
+ * CONNECTED (2026-12-11): deployed from the owner's jadnaja15 Google account (project "WiseQuest Slack relay"). Its /exec URL is the
+ * Request URL of the Slack app's slash commands /todo, /queue and /progress (Slack reserves /status, so the status
+ * command is called progress). `#` commands keep working too.
  *
  * Slack needs an answer to a slash command within 3 seconds, but the bot only runs hourly. This script answers at once
- * (a private "got it" note to the person) and posts the command into #requests as a relay message, which the hourly
+ * (a private "got it" note to the person) and posts the command into #main as a relay message, which the hourly
  * run then handles like any other message:
  *   📝 /todo from <@U123>:            (a request; the text follows as a quote)
- *   📝 <@U123> asked: /status 12      (any other command)
+ *   📝 <@U123> asked: #progress 12    (any other command, e.g. /progress 12)
  *
  * Setup (script.google.com, owner's Google account):
  *   - Project Settings → Script Properties: SLACK_BOT_TOKEN (xoxb-…) and SLACK_VERIFICATION_TOKEN (Slack app →
@@ -17,7 +19,7 @@
  * The source of truth is this file in the repo; paste it into the Apps Script project after any change and redeploy
  * (Deploy → Manage deployments → edit → new version, so the URL stays the same).
  */
-const REQUESTS = "C0CRG0VHDDK";
+const MAIN = "C0CRG0VHDDK"; // #main
 const TEAM = "T0CRF0RC9GB";
 const REPO = "najaphotos5/wisequest";
 
@@ -39,10 +41,9 @@ function doPost(e) {
 
   const lines = cmd === "todo"
     ? ["📝 /todo from <@" + p.user_id + ">:", text.split("\n").map(function (l) { return "> " + l; }).join("\n")]
-    : ["📝 <@" + p.user_id + "> asked: /" + cmd + (text ? " " + text : "")];
+    : ["📝 <@" + p.user_id + "> asked: #" + cmd + (text ? " " + text : "")];
   const version = versionLine_();
   if (version) lines.push(version);
-  lines.push(cmd === "todo" ? "#request" : "#command");
 
   let res;
   try {
@@ -50,18 +51,18 @@ function doPost(e) {
       method: "post",
       contentType: "application/json; charset=utf-8",
       headers: { Authorization: "Bearer " + props.getProperty("SLACK_BOT_TOKEN") },
-      payload: JSON.stringify({ channel: REQUESTS, text: lines.join("\n"), unfurl_links: false, unfurl_media: false }),
+      payload: JSON.stringify({ channel: MAIN, text: lines.join("\n"), unfurl_links: false, unfurl_media: false }),
       muteHttpExceptions: true,
     }).getContentText());
   } catch (err) {
     res = { ok: false };
   }
-  if (!res.ok) return reply_("Sorry, something went wrong. Please write it in #requests without the slash instead, e.g. todo …");
+  if (!res.ok) return reply_("Sorry, something went wrong. Please write it in #main with # instead, e.g. #todo …");
 
-  const link = "https://wisequest.slack.com/archives/" + REQUESTS + "/p" + String(res.ts).replace(".", "");
+  const link = "https://wisequest.slack.com/archives/" + MAIN + "/p" + String(res.ts).replace(".", "");
   return reply_(cmd === "todo"
-    ? "📝 Thank you, your request is in <" + link + "|#requests>. The bot adds it to the queue within the hour (👀 means it is queued) and tells you in its thread when it is live. Reply in that thread to add more."
-    : "📝 Thank you, the bot will answer <" + link + "|in #requests> within the hour.");
+    ? "📝 Thank you, your request is in <" + link + "|#main>. The bot adds it to the queue within the hour (👀 means it is queued) and tells you in its thread when it is live. Reply in that thread to add more."
+    : "📝 Thank you, the bot will answer <" + link + "|in #main> within the hour, in that message's thread.");
 }
 
 function reply_(text) {

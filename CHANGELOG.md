@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.55.00 — 2026-12-11 (minor)
+
+- Bot: Slack slash commands /todo, /queue and /progress through the Google relay (jadnaja15); #status is now #progress
+
 ## v01.54.00 — 2026-12-11 (minor)
 
 - Bot: Telegram retired; Slack #main is the only place (skills, routine, scripts and the dev-mode request dialog)

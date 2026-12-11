@@ -36,7 +36,7 @@ To accept idea post P: if its suggestions.json entry has `request_id`, use that 
 BEFORE anything else, follow `.claude/skills/bot-operations/SKILL.md`: take the run lock (section 1; if another run holds it, stop immediately and quietly), then handle any gap (section 2). Track failures and send health alerts as in section 3 (and 3b for usage limits). Respect `#pause` (section 6). Check the pinned guide (1c).
 
 ## Step 1: Read Slack
-Run `node scripts/slack-updates.cjs --since <state.slack.last_read - 3600>` and handle everything not yet in `state.slack.seen` (then add it). Ignore the bot's own messages (its `bot_user_id`) and other bots.
+Run `node scripts/slack-updates.cjs --since <state.slack.last_read - 3600>` and handle everything not yet in `state.slack.seen` (then add it). Ignore the bot's own messages (its `bot_user_id`) and other bots, **except relay messages** from slash commands (`📝 /todo from <@U…>:` and `📝 <@U…> asked: #cmd …`, slack skill section 3a): handle those as a top-level message from that user U….
 - **Reactions** (not by bots): record them in Feedback (below) and apply bot-nudges (any reaction closes that message's reminder). On an idea post, `+1` / `white_check_mark` (or ❤ 🔥 👏 💯) = accept the idea; `-1` = skip (record it; never pauses reminders). `leftwards_arrow_with_hook` (↩️) on a request's "✅ Live" reply from the requester or an owner = revert that task (Step 2). An owner's reaction on the Friday report = read (bot-nudges A3).
 - **Replies in a known thread** (`thread_ts` in `state.slack.threads`):
   - a request's thread → about that feature: answer questions there; a further change to the same feature = a follow-up task of the same request (task-queue, next task number), acknowledged in the thread; `undo` from the requester or an owner = revert; an answer to a needs-info question → set the request back to "seen".
@@ -46,7 +46,7 @@ Run `node scripts/slack-updates.cjs --since <state.slack.last_read - 3600>` and 
 - **New top-level messages in #main or direct messages** (not from bots):
   - starts with `#todo` (or `@WiseQuest todo`, or `todo`) with a description → new request: id = state.next_id (then increment), slack = {channel, ts}, slack_user = the author, status "seen", react `eyes`. Attached files (screenshots): download them (`url_private` with the bot token) and look at them, since they may be part of the request. `#todo` with nothing after it → ignore.
   - `#queue`, `#queue remove N`, or a request to change the queue order ("move 3 to 1") → task-queue sections 3–4.
-  - any other command in bot-commands (`#status`, `#history`, `#help`, `#undo`, `#idea`, `#report`, `#page`, `#check`, `#mute`, statistics, owner-only `#pause`, `#resume`, `#priority`) → exactly as that skill says, answered in the message's thread. Requests may be in Arabic or any language.
+  - any other command in bot-commands (`#progress`, `#history`, `#help`, `#undo`, `#idea`, `#report`, `#page`, `#check`, `#mute`, statistics, owner-only `#pause`, `#resume`, `#priority`) → exactly as that skill says, answered in the message's thread. Requests may be in Arabic or any language.
   - `#revert N` or `#revert N.n` (from anyone) → queue it for Step 2.
   - a message that clearly asks for a website change without `#todo` → bot-commands "Requests without #todo". Anything else → ignore.
 - Slack keeps history, so nothing is lost between runs; still save in state everything a task needs (task-queue).
