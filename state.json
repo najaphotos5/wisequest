@@ -1,5 +1,5 @@
 {
-  "offset": 109084653,
+  "offset": 109084655,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 64,
@@ -1457,7 +1457,8 @@
       "status": "done",
       "bot_message_ids": [
         452,
-        456
+        456,
+        473
       ],
       "summary": "Move the How to Become Muslim video",
       "theme": "content",
@@ -1475,7 +1476,11 @@
         }
       ],
       "merge_sha": "96c8ce203dfd439f46bdd59e681da09e09de9634",
-      "pr": 69
+      "pr": 69,
+      "answered_message_ids": [
+        471,
+        472
+      ]
     }
   ],
   "awaiting": [
@@ -2244,7 +2249,7 @@
     "human_events": 11
   },
   "lock": null,
-  "last_run_at": 1796958124,
+  "last_run_at": 1796961734,
   "health": {
     "failures": 0
   },
@@ -2256,7 +2261,7 @@
     "reports_guide": 274,
     "alerts": 275,
     "alerts_guide": 276,
-    "checked_at": 1796958124,
+    "checked_at": 1796961734,
     "is_forum": true,
     "can_manage": true,
     "can_pin": true,
