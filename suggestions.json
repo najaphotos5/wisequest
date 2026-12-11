@@ -176,5 +176,16 @@
   "sent_at": 1796911889,
   "reminder": "D3",
   "todo": "Fix these 4 grammar slips (do not touch Quran verses, hadith, Arabic or names): (1) https://wisequest.org/qa/is-this-life-like-a-dream/ (content/qa/is-this-life-like-a-dream.mdx line 23): change 'the little bit of water we pull out of it almost nothing compared to the entire sea' to 'the little bit of water we pull out of it is almost nothing compared to the entire sea'; (2) https://wisequest.org/qa/how-to-find-inner-peace/ (content/qa/how-to-find-inner-peace.mdx line 23): change 'One of the advice of the Prophet Muhammad (peace be upon him) was:' to 'One piece of advice from the Prophet Muhammad (peace be upon him) was:'; (3) https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx line 30): change 'our both humble origins' to 'both our humble origins'; (4) https://wisequest.org/qa/does-god-care-about-us/ (content/qa/does-god-care-about-us.mdx line 96): change 'The all mighty God, is the most Merciful' to 'The all-mighty God is the most Merciful'."
+ },
+ {
+  "date": "2026-12-11",
+  "theme": "clarity",
+  "page": "/learn/muhammad/",
+  "title": "Clearer titles and picture descriptions on the Prophet Muhammad page (Step 1 of 3)",
+  "slack_ts": "1797014769.483779",
+  "sent_at": 1797014776,
+  "todo": "On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx) change only these titles and alt texts, no other change (Step 1 of 3 of backlog B3). (1) Download titles: line 71 'muhammad bible eng' -> 'Prophet Muhammad ﷺ in the Bible (English, PDF)'; line 79 '300 authentic miracles of muhammad pbuh eng' -> '300 Authentic Miracles of Prophet Muhammad ﷺ (English, PDF)'; line 75 'Noor Book.com 200 حديث ذهبي 2' -> '200 حديث ذهبي (200 Golden Hadith, Arabic, PDF)'; line 26 'When the Moon Split PDF' -> 'When the Moon Split (PDF)'. Keep every href unchanged. (2) Alt text: look at each image and write a short accurate description (under 125 characters, starting with what is shown): line 69 /wp/2025-03-prophet-mohammad-sample-teachings-1.jpg and line 85 /wp/2022-08-chinese-emperor-poem-about-prophet-mohammad.jpeg. Do not describe text you cannot read, and do not alter or add any Quran or hadith wording.",
+  "reminder": "Q4",
+  "backlog_id": "B3"
  }
 ]
