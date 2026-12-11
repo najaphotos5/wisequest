@@ -17,7 +17,7 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 | [bot-voice](.claude/skills/bot-voice/SKILL.md) | Any message written as the WiseQuest bot (Slack, GitHub issue comments): Arabic Islamic phrases plus formal English, never on the website |
 | [task-queue](.claude/skills/task-queue/SKILL.md) | Handling change requests: split into tasks, one high-quality task per hour, queue order, one Slack thread per request |
 | [slack](.claude/skills/slack/SKILL.md) | Slack #main, the only place the bot talks to people: a thread per feature, ideas, reports and stories, `#` commands, the pinned guide |
-| [bot-commands](.claude/skills/bot-commands/SKILL.md) | Every bot command (#status, #undo, #idea, #report, #page, #check, #history, #mute, owner #pause #resume #priority), requests without #todo, Arabic requests |
+| [bot-commands](.claude/skills/bot-commands/SKILL.md) | Every bot command (/status, /undo, /idea, /report, /page, /check, /history, /quiet, owner /pause /resume /priority), requests without /todo, Arabic requests |
 | [bot-operations](.claude/skills/bot-operations/SKILL.md) | Reliability: run lock, gaps, health alerts, health-check routine, daylight saving, pause |
 | [bot-nudges](.claude/skills/bot-nudges/SKILL.md) | Reminders when nobody answers, and the evening "waiting for you" note |
 | [islamic-reminders](.claude/skills/islamic-reminders/SKILL.md) | The verified verses, hadith and dhikr reminders the bot may use in its greetings |
@@ -25,7 +25,7 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 | [weekly-report](.claude/skills/weekly-report/SKILL.md) | The Friday weekly report |
 | [stories](.claude/skills/stories/SKILL.md) | Story images (1080×1920) celebrating visitors, records and improvements, three times a week (Tue, Thu, Sat) in Slack #main |
 | [site-review](.claude/skills/site-review/SKILL.md) | The weekly big-picture review: a prioritized improvement backlog from visitors, feedback and the whole site, used by the daily idea |
-| [website-report](.claude/skills/website-report/SKILL.md) | The detailed analytics PDF (`npm run report:pdf`) attached to the Friday report and #report |
+| [website-report](.claude/skills/website-report/SKILL.md) | The detailed analytics PDF (`npm run report:pdf`) attached to the Friday report and /report |
 | [analytics](.claude/skills/analytics/SKILL.md) | Reading Google Analytics |
 
 **Automations** (Claude cloud routines; their prompts defer to the skills above):
@@ -105,7 +105,7 @@ GitHub Actions:
 - `data/mosques.json`, `data/sessions.json` — area mosques and Quran 101 locations/times.
 - `lib/site.ts` — site name, nav menus, contact details, form endpoint, donate link.
 - `lib/redirects.ts` — old WordPress URLs → new URLs (generates `public/_redirects` and `vercel.json`).
-- `components/PageFeedback.tsx` — "Was this page helpful?" on every page (after the article on article and Q&A pages, otherwise above the footer). Sends GA events `feedback_yes`, `feedback_no`, `feedback_no_<reason>`; see them with `npm run ga -- feedback 28` or `/feedback` in Telegram.
+- `components/PageFeedback.tsx` — "Was this page helpful?" on every page (after the article on article and Q&A pages, otherwise above the footer). Sends GA events `feedback_yes`, `feedback_no`, `feedback_no_<reason>`; see them with `npm run ga -- feedback 28` or `/helpful` in Slack.
 - MDX components available in content: `<Verse cite>`, `<Callout title>`, `<Steps>/<Step title>`, `<Download href title note>`, `<YouTube id title>`, `<VideoGrid>`, `<ButtonLink href>`.
 
 After hand-editing a migrated page, add `curated: true` to its front matter so `npm run migrate` never overwrites it.

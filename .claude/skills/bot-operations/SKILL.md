@@ -89,6 +89,6 @@ Cron times are in UTC, and Pacific time shifts on the second Sunday of March and
 
 ## 6. Pause
 
-When owners send `#pause`, `state.paused = {since}`; `#resume` clears it (see bot-commands).
+When owners send `/pause`, `state.paused = {since}`; `/resume` clears it (see bot-commands).
 - **While paused:** keep reading and recording requests, splitting and queueing them, and replying (with a note that publishing is paused). Do **not** work on or publish queued tasks.
-- **Still allowed while paused:** reverts (`#revert`, `#undo`), which restore the site, and the read-only commands.
+- **Still allowed while paused:** reverts (`/revert`, `/undo`), which restore the site, and the read-only commands.

@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.56.00 — 2026-12-11 (minor)
+
+- Bot: every command is a real Slack slash command (/todo, /progress, /queue, /stats…; /quiet and /helpful replace reserved names)
+
 ## v01.55.00 — 2026-12-11 (minor)
 
 - Bot: Slack slash commands /todo, /queue and /progress through the Google relay (jadnaja15); #status is now #progress

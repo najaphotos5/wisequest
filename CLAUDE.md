@@ -22,7 +22,7 @@ Every person and agent working on this repo, Claude or not, must follow these fi
 | [`bot-voice`](.claude/skills/bot-voice/SKILL.md) | write **any** message as the WiseQuest bot (Slack or GitHub issue comments). Arabic Islamic phrases plus formal English. Never used for website text. |
 | [`task-queue`](.claude/skills/task-queue/SKILL.md) | handle change requests: split them into tasks, keep the queue, do one high-quality task per hourly run, one Slack thread per request. |
 | [`slack`](.claude/skills/slack/SKILL.md) | send or read **anything** as the bot. Slack is the only place (Telegram was retired on 2026-12-11): one channel (#main), each feature in its own thread, ideas, reports and stories discussed in their threads, reactions instead of buttons, `#` commands, the pinned guide. Changing what users can do means updating the pinned guide (section 7). |
-| [`bot-commands`](.claude/skills/bot-commands/SKILL.md) | handle any command members send the bot (#status, #undo, #idea, #check…), requests without #todo, and Arabic requests. |
+| [`bot-commands`](.claude/skills/bot-commands/SKILL.md) | handle any command members send the bot (/status, /undo, /idea, /check…), requests without /todo, and Arabic requests. |
 | [`bot-operations`](.claude/skills/bot-operations/SKILL.md) | run or change the bot routines: run lock, gaps, health alerts, the health-check routine, daylight-saving-proof schedules, pause. |
 | [`bot-nudges`](.claude/skills/bot-nudges/SKILL.md) | send unprompted bot messages: reminders when nobody answers, and the evening "waiting for you" note. |
 | [`islamic-reminders`](.claude/skills/islamic-reminders/SKILL.md) | quote a Quran verse, hadith or dhikr reminder in a bot message (only from its verified lists), or change those lists. |

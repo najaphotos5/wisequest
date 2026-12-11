@@ -1,6 +1,6 @@
 ---
 name: website-report
-description: "The detailed wisequest.org analytics report as a PDF (Google Analytics + quality scores) and how to share it. Generate it with `npm run report:pdf`, summarise the key points in the Slack message, and attach the PDF. Used by the Friday weekly report and the #report command. Keep improving it through the Lessons section and the checklist below."
+description: "The detailed wisequest.org analytics report as a PDF (Google Analytics + quality scores) and how to share it. Generate it with `npm run report:pdf`, summarise the key points in the Slack message, and attach the PDF. Used by the Friday weekly report and the /report command. Keep improving it through the Lessons section and the checklist below."
 ---
 
 # Website report (PDF)
@@ -55,13 +55,13 @@ The script does this automatically, and prints `visitors28: null` and `daysOfDat
 - No personal data: Google Analytics doesn't provide any, and never guess at individuals.
 - Round all numbers.
 
-## 3. Share it (Friday weekly report and #report)
+## 3. Share it (Friday weekly report and /report)
 
 Send **one post: the PDF with the summary as its comment**, so the numbers and the full analysis arrive together.
 1. Write the summary following `weekly-report` section 3 (✅ going well, ⚠️ not going well, each compared with the previous period; **no suggestions or actions**), in the `bot-voice` style, under 1,000 characters.
-2. Upload it with `node scripts/slack-send.cjs upload <body.json> --file /tmp/wisequest-report-<date>.pdf` (`filename` `WiseQuest-report-<YYYY-MM-DD>.pdf`, `initial_comment` = the summary, `channel` `C0CRG0VHDDK`; for `#report`, also `thread_ts` = the command's thread).
+2. Upload it with `node scripts/slack-send.cjs upload <body.json> --file /tmp/wisequest-report-<date>.pdf` (`filename` `WiseQuest-report-<YYYY-MM-DD>.pdf`, `initial_comment` = the summary, `channel` `C0CRG0VHDDK`; for `/report`, also `thread_ts` = the command's thread).
 3. If the PDF fails to generate or send, send the summary alone with `chat.postMessage`, say the PDF could not be created, and note it in the run summary. Never block the report on the PDF.
-4. Log in `reports.json` (weekly routine) or in the run summary (#report): `pdf_sent: true/false`.
+4. Log in `reports.json` (weekly routine) or in the run summary (/report): `pdf_sent: true/false`.
 
 ## 4. Improving the report
 

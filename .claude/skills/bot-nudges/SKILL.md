@@ -1,6 +1,6 @@
 ---
 name: bot-nudges
-description: "When and how the WiseQuest bot sends unprompted messages in Slack #main. (A) one gentle reminder when a question or idea gets no answer for 3 hours. (A3) one \"you may have missed it\" reminder about the Friday report until each owner has liked it. (A4) one evening \"waiting for you\" note in #main listing what still needs a person. Only #mute pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4)."
+description: "When and how the WiseQuest bot sends unprompted messages in Slack #main. (A) one gentle reminder when a question or idea gets no answer for 3 hours. (A3) one \"you may have missed it\" reminder about the Friday report until each owner has liked it. (A4) one evening \"waiting for you\" note in #main listing what still needs a person. Only /quiet pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4)."
 ---
 
 # Nudges: reminders and the evening note
@@ -17,7 +17,7 @@ The bot only runs once an hour, so "after 3 hours" means **the run closest to th
 
 For example, a message sent at 3:11 PM is due at the run around 5:50 PM, not the one around 6:50 PM. The same applies to every 3-hour timer in this file: the reminder, and the follow-up after publishing.
 
-## Shared: only #mute pauses nudges
+## Shared: only /quiet pauses nudges
 
 **A 👎 never pauses reminders.** 👎 on an idea, report or other bot message just means "skip this one" (as every idea says: "👎 = skip"). It answers that message, so:
 - close that message's reminder entry (no more reminders about it), and record the 👎 as feedback as usual
@@ -25,7 +25,7 @@ For example, a message sent at 3:11 PM is due at the run around 5:50 PM, not the
 
 The same applies to a reply rejecting an idea ("no", "skip", "لا"): it answers and closes that one message.
 
-**Only `#mute` pauses nudges** (`bot-commands`): until 8:00 AM Pacific the next morning, no reminders or follow-ups about that person's requests, **and** no idea reminders or follow-ups to the channel (`state.muted_all_until` = that time). If someone writes "stop", "no reminders", "كفى" or similar instead, close that message's reminders and reply kindly in one line: "If you would prefer no reminders until tomorrow morning, please send #mute."
+**Only `/quiet` pauses nudges** (`bot-commands`): until 8:00 AM Pacific the next morning, no reminders or follow-ups about that person's requests, **and** no idea reminders or follow-ups to the channel (`state.muted_all_until` = that time). If someone writes "stop", "no reminders", "كفى" or similar instead, close that message's reminders and reply kindly in one line: "If you would prefer no reminders until tomorrow morning, please send /quiet."
 
 **Old pauses:** if `state.reminders_paused_until` exists, delete it at the start of the run (it came from the old rule that a 👎 paused everything for 7 days). In that same run, close (without sending) any reminder or follow-up whose message is more than 24 hours old, so the channel doesn't get a burst of stale reminders. Today's items continue normally.
 
@@ -51,7 +51,7 @@ The same applies to a reply rejecting an idea ("no", "skip", "لا"): it answers
 
 **Send** a reminder when all of these hold:
 - reminders are not paused
-- the person it waits on has not used `#mute` (their key in `state.muted` is missing or expired; see bot-commands). Ideas waiting on everyone are not affected by one person's mute.
+- the person it waits on has not used `/quiet` (their key in `state.muted` is missing or expired; see bot-commands). Ideas waiting on everyone are not affected by one person's mute.
 - the local time is between 8:00 and 21:00 America/Los_Angeles
 - the entry is open, is not a request question (`kind: "question"`), and has no reminder yet (`reminders` is 0)
 - the 3-hour timer since the later of `sent_at` and `reminded_at` is due (rounded down, see above)
@@ -72,7 +72,7 @@ Then send **one** gentle reminder as a reply in its thread, add 1 to `reminders`
 The weekly report (with the PDF analysis) is posted on Fridays at 6 AM Pacific and asks for nothing, so people can easily scroll past it. Send **one** friendly reminder about it.
 - **Find it:** the latest entry in `reports.json` (branch `claude/telegram-state`, written by the weekly report; read it, never write it) whose `slack_ts` was posted today (Pacific). Track it in `state.awaiting` as `{key: "w<slack_ts>", kind: "report", ts, sent_at}` the first time you see it.
 - **Read:** the report counts as read by an owner when that owner reacts to it or replies in its thread (Slack says who). Record it as `read_by` on the awaiting entry, using the owners' Slack user ids (`state.slack.owners`; ids only, no names). **Close** the entry once every owner has read it, or on a 👎 (see "Never remind about a disliked message"). Reactions from other members are welcome but don't close it.
-- **Send** it when all of these hold: not muted (`#mute`), 8:00–21:00 America/Los_Angeles, and the 3-hour timer since the report is due (rounded down, so around 8:30–9:00 AM). If that time passes on Friday with the bot unable to send, send it on the first run up to 21:00 the same day; never on another day.
+- **Send** it when all of these hold: not muted (`/quiet`), 8:00–21:00 America/Los_Angeles, and the 3-hour timer since the report is due (rounded down, so around 8:30–9:00 AM). If that time passes on Friday with the bot unable to send, send it on the first run up to 21:00 the same day; never on another day.
 - Only **one** reminder per report, never a second one. It counts toward the "at most 2 reminders per run" limit.
 - **Where:** a reply in the report's thread, mentioning the owners who have not read it yet (`<@U…>`), so they are notified. The PDF is right above in the report itself, so don't attach it again.
 - **Text**, plural, short:
@@ -85,7 +85,7 @@ The weekly report (with the PDF analysis) is posted on Fridays at 6 AM Pacific a
 On the first run at or after **18:00 America/Los_Angeles** (up to 21:00), post **one** short top-level note in **#main** listing everything that still needs a person, if anything does:
 - open `state.awaiting` entries (request questions, ideas, input requests, offers) that already had their one reminder, or that are older than 6 hours (request questions: from the first evening after they were asked), each linking to its thread
 - today's Friday report not yet read by an owner (after its A3 reminder)
-Skip it when nothing is waiting, when `#mute` is active for everyone (`muted_all_until`), or when one was already sent today (`state.last_waiting_note_date`).
+Skip it when nothing is waiting, when `/quiet` is active for everyone (`muted_all_until`), or when one was already sent today (`state.last_waiting_note_date`).
 
 Format (Slack mrkdwn, mention the people each item waits on):
 ```

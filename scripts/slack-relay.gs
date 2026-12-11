@@ -2,14 +2,14 @@
  * WiseQuest Slack relay: a Google Apps Script web app that gives the bot real Slack slash commands (slack skill).
  *
  * CONNECTED (2026-12-11): deployed from the owner's jadnaja15 Google account (project "WiseQuest Slack relay"). Its /exec URL is the
- * Request URL of the Slack app's slash commands /todo, /queue and /progress (Slack reserves /status, so the status
- * command is called progress). `#` commands keep working too.
+ * Request URL of EVERY slash command of the Slack app (all bot commands: /todo, /progress, /queue, /stats…; see the
+ * app manifest). Slack reserves /status, /mute and /feedback, so those are /progress, /quiet and /helpful.
  *
  * Slack needs an answer to a slash command within 3 seconds, but the bot only runs hourly. This script answers at once
  * (a private "got it" note to the person) and posts the command into #main as a relay message, which the hourly
  * run then handles like any other message:
  *   📝 /todo from <@U123>:            (a request; the text follows as a quote)
- *   📝 <@U123> asked: #progress 12    (any other command, e.g. /progress 12)
+ *   📝 <@U123> asked: /progress 12    (any other command)
  *
  * Setup (script.google.com, owner's Google account):
  *   - Project Settings → Script Properties: SLACK_BOT_TOKEN (xoxb-…) and SLACK_VERIFICATION_TOKEN (Slack app →
@@ -41,7 +41,7 @@ function doPost(e) {
 
   const lines = cmd === "todo"
     ? ["📝 /todo from <@" + p.user_id + ">:", text.split("\n").map(function (l) { return "> " + l; }).join("\n")]
-    : ["📝 <@" + p.user_id + "> asked: #" + cmd + (text ? " " + text : "")];
+    : ["📝 <@" + p.user_id + "> asked: /" + cmd + (text ? " " + text : "")];
   const version = versionLine_();
   if (version) lines.push(version);
 
@@ -57,7 +57,7 @@ function doPost(e) {
   } catch (err) {
     res = { ok: false };
   }
-  if (!res.ok) return reply_("Sorry, something went wrong. Please write it in #main with # instead, e.g. #todo …");
+  if (!res.ok) return reply_("Sorry, something went wrong. Please write your request in #main as a message instead.");
 
   const link = "https://wisequest.slack.com/archives/" + MAIN + "/p" + String(res.ts).replace(".", "");
   return reply_(cmd === "todo"

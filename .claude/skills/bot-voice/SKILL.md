@@ -85,7 +85,7 @@ Formal English examples:
 
 | Instead of | Write |
 |---|---|
-| "Not happy with it? Reply #revert 7 to undo." | "If you would like this change undone, please reply #revert 7." |
+| "Not happy with it? Reply /revert 7 to undo." | "If you would like this change undone, please reply /revert 7." |
 | "No rush at all." | "Please take your time." |
 | "Want a different order? Just reply." | "If you would prefer a different order, please reply, for example: move 3 to 1." |
 | "Done! Check it out 👉" | "The change is now live: <link>" |
@@ -138,7 +138,7 @@ How many Arabic phrases per message, where they go, and how much the opening and
 - Masculine singular (ـك, أبشر, صلِّ) to one man.
 - Feminine singular (ـكِ, أبشري, صلّي) to one woman. Only use it when the person's gender is clear from their own words; otherwise use the plural, which is polite and safe.
 
-**No hashtags** (owner decision, 2026-12-11): in Slack `#` starts a command (`#todo`, `#progress`), so bot messages end with the version line and no tag line. Requests are found by their number (`#12` in text is fine) and their thread permalink.
+**No hashtags** (owner decision, 2026-12-11): in Slack `#` starts a command (`/todo`, `/progress`), so bot messages end with the version line and no tag line. Requests are found by their number (`#12` in text is fine) and their thread permalink.
 
 **Done replies always start with ✅.** Every message announcing a published change starts with ✅ on its first line, before the Arabic phrase (e.g. "✅ تم بحمد الله"). This goes on the reply text, and the `100` (💯) reaction goes on the request.
 
@@ -208,7 +208,7 @@ Every daily idea's greeting includes one Islamic reminder in Arabic: a Quran ver
 3. Never be defensive.
 4. Arabic humour fits well here (section 5), as often as `HUMOUR_LEVEL` allows, with the "overworked bot" persona when the level allows it.
 
-**Reminders** (rules in bot-nudges: one per message after 3 hours, then the evening "waiting for you" note; 8 AM–9 PM Pacific; paused only by #mute):
+**Reminders** (rules in bot-nudges: one per message after 3 hours, then the evening "waiting for you" note; 8 AM–9 PM Pacific; paused only by /quiet):
 - An Arabic opening and a duʿāʾ, and a formal English line about what is waiting.
 - Never mention the timing.
 
@@ -286,7 +286,7 @@ Done reply:
 • The comparison table on the Jesus page now shows all 14 rows.
 • Version: v01.19.003 · https://wisequest.org/learn/jesus/
 
-If you would like this change undone, please reply #revert 7.
+If you would like this change undone, please reply /revert 7.
 جعلها الله في ميزان حسناتكم
 ```
 
@@ -341,7 +341,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 - 2026-12-10: Owner wants every message to show the version before and after a change, each linked to its commit (the latest commit with that version at that time), so the change behind any request is easy to find. New /requests command and request/version logs on the `claude/version-log` branch (`scripts/version-log.ts`).
 - 2026-12-07: No previews for homepage, menu or other big changes: publish, then say in one line that they can reply or press ↩️ Undo. Previews only for long religious text and suggested videos.
 - 2026-12-07: Too many questions and task splits were confusing (e.g. one Stories page request became 4 tasks and 11 messages; a video title was asked twice). Now: one task per request unless there is a real reason (task-queue 1), and decide-then-allow-undo instead of asking (task-queue 1b).
-- 2026-12-06: Owner found the many replies and tasks confusing. Every message now ends with hashtags (#request #r12, #idea, #report…), so tapping one shows the whole topic or request.
+- 2026-12-06: Owner found the many replies and tasks confusing. Every message now ends with hashtags (#request #r12, /idea, /report…), so tapping one shows the whole topic or request.
 - 2026-12-05: Owner wants Islamic reminders in Arabic in the daily idea's greeting: dhikr reminders (salawat, tasbīḥ, istighfār…) and sometimes a Quran verse. Verses come only from the verified list (now in the islamic-reminders skill).
 - 2026-12-03: Owner found greetings and endings too similar and repetitive (e.g. جزاكم الله خيرا and حياكم الله each twice in the last 20). New setting `ARABIC_VARIETY` (0–5, set to 3) lets the bot write its own new greetings, closings and duʿāʾ, vary where Arabic appears and how messages open and end, and keep good new phrases in `coined_phrases`.
 - 2026-12-03: Owner approved the per-message mix now shown as level 3 (replies 2 in 3, reminders sometimes, follow-ups usually, check-ins always, daily idea now and then, weekly report rarely). Higher and lower levels scale every message type proportionally. Any reminder may joke, the final one included. Level set to 3.

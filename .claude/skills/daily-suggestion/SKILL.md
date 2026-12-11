@@ -9,7 +9,7 @@ description: "Pick and post ONE simple, detailed improvement idea for wisequest.
 
 Each run posts **exactly one** improvement idea for https://wisequest.org in Slack `#main`. It should be easy for a non-technical volunteer to read in 30 seconds, and accepting it takes just a 👍.
 
-**Time guard (daylight saving):** this routine is scheduled at two UTC times. First check the time: if it is not between 6:00 and 6:59 AM in America/Los_Angeles, stop immediately and do nothing (see `bot-operations` section 5). **On Fridays (Pacific) there is no daily idea:** stop immediately, because the weekly report is the only morning post that day. Also stop if `suggestions.json` already has an entry dated today (Pacific) that was posted by this routine, i.e. one not marked `"via": "command"`. The hourly assistant marks the ideas it posts for `#idea`, `#page` and `#check` with `"via": "command"`. These guards do not apply when the hourly assistant runs these steps for `#idea` (which works on Fridays too).
+**Time guard (daylight saving):** this routine is scheduled at two UTC times. First check the time: if it is not between 6:00 and 6:59 AM in America/Los_Angeles, stop immediately and do nothing (see `bot-operations` section 5). **On Fridays (Pacific) there is no daily idea:** stop immediately, because the weekly report is the only morning post that day. Also stop if `suggestions.json` already has an entry dated today (Pacific) that was posted by this routine, i.e. one not marked `"via": "command"`. The hourly assistant marks the ideas it posts for `/idea`, `/page` and `/check` with `"via": "command"`. These guards do not apply when the hourly assistant runs these steps for `/idea` (which works on Fridays too).
 
 **You only suggest. Never edit the website in this run.** The hourly assistant does the work when someone reacts 👍 or replies "approve" / "go ahead".
 
@@ -64,7 +64,7 @@ Themes: `clarity` (shorter sentences, plain words) · `photos` (carousel, page h
 Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes: [..]}`. Start every theme at 1.0, then:
 - +0.5 for each suggestion in that theme that got ❤ 🔥 🎉 reactions (count once per suggestion; 👍 counts as adoption below)
 - +1.0 for each suggestion in that theme that was **adopted** (someone reacted 👍 or replied to approve it)
-- +0.3 for each `#todo` people sent themselves in that theme in the last 30 days (shows what they care about)
+- +0.3 for each `/todo` people sent themselves in that theme in the last 30 days (shows what they care about)
 - −0.5 for each suggestion with 👎 (or more 👎 than 👍)
 - −0.3 for each suggestion ignored for 7+ days (no reactions, not adopted)
 - −0.7 for each adopted change in that theme that was later reverted
@@ -100,7 +100,7 @@ Recompute `preferences.json` = `{weights: {theme: number}, updated: date, notes:
   - **Share previews:** a fitting `og:image` and description so links shared in WhatsApp and social media look inviting.
   - **Structured data:** FAQ structured data on Q&A pages, `Organization`/`WebSite` on the homepage, `Event` for Quran 101 times on the Local page.
   - **Image alt text and file names** that describe the image.
-  - **Speed:** pages over 2 MB (`#check` lists them): compress photos, lazy-load videos.
+  - **Speed:** pages over 2 MB (`/check` lists them): compress photos, lazy-load videos.
   - **New pages for common searches** with no page yet (from the backlog's missing-content items).
   - **Owner actions** (as 🙋 input requests, at most one a week): submit the site to Google Search Console and Bing Webmaster Tools, create a Google Business Profile for Quran 101, ask local mosques and partners to link to wisequest.org.
   - Never stuff keywords, never write misleading titles, never change religious text for SEO, and never change a page's address without the preview rule (task-queue 2b) and a redirect.
@@ -157,7 +157,7 @@ The Arabic greeting and closing lines in the templates here are only examples: p
 
 **Every daily idea includes one Islamic reminder in its greeting:** a verse, hadith or dhikr reminder, following `.claude/skills/islamic-reminders/SKILL.md` (verses and hadith only from its verified lists, copied exactly). Log its id as `reminder` in the `suggestions.json` entry so it isn't repeated too soon. A message with a verse or hadith gets no joke. The Thursday site-check message gets one too.
 
-Never put a `#todo` line in the message. People accept with 👍 or a short reply; the full change description lives only in `suggestions.json` (`todo` field), where the hourly assistant reads it.
+Never put a `/todo` line in the message. People accept with 👍 or a short reply; the full change description lives only in `suggestions.json` (`todo` field), where the hourly assistant reads it.
 
 Writing tips:
 - Follow `.claude/skills/bot-voice/SKILL.md` for everything about wording: Arabic greetings and Islamic phrases (e.g. جمعة مباركة on Fridays), and **formal English** for all the information. Include an Arabic joke only as often as the `HUMOUR_LEVEL` table in bot-voice gives for the daily idea.

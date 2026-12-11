@@ -1,6 +1,6 @@
 ---
 name: task-queue
-description: "How the hourly WiseQuest assistant turns requests into tasks (usually one task per request; split only for a real reason), decides instead of asking (questions only when truly needed), keeps ONE shared queue, works on exactly one task per hourly run, tells people the queue order, and lets them reorder it. Used by the hourly #todo routine (Step 3)."
+description: "How the hourly WiseQuest assistant turns requests into tasks (usually one task per request; split only for a real reason), decides instead of asking (questions only when truly needed), keeps ONE shared queue, works on exactly one task per hourly run, tells people the queue order, and lets them reorder it. Used by the hourly /todo routine (Step 3)."
 ---
 
 # Task queue: one task per hour
@@ -46,7 +46,7 @@ In the "done" reply, describe exactly what changed, so people can check it thems
 
 ## 1. Turn a request into tasks: usually ONE
 
-Do this for every new request: a `#todo`, an accepted idea or a website request. Also do it for a needs-info request once it has been answered.
+Do this for every new request: a `/todo`, an accepted idea or a website request. Also do it for a needs-info request once it has been answered.
 
 **Default: one request = one task.** Many small tasks and many messages confuse people (owner feedback, 2026-12-07). A task can contain several changes; the thread reply lists them all. Splitting is the exception.
 
@@ -58,7 +58,7 @@ Do this for every new request: a `#todo`, an accepted idea or a website request.
 - **Split only when there is a real reason**, and then into as few tasks as possible (**at most 3**):
   - one part is **waiting for an answer** (see 1b) and the others can go ahead
   - the work is genuinely **too big to do really well in one run** (e.g. writing a whole new long page **and** redesigning another page), or it is on **unrelated pages with substantial work on each**
-- A **separate request** sent with `#todo` is its own request, as usual. A follow-up without `#todo` from the same person about the same request (a reply, or within 2 hours while it isn't finished) **joins the existing task** if that task hasn't started, or becomes **one** new task at the back of the queue if it has.
+- A **separate request** sent with `/todo` is its own request, as usual. A follow-up without `/todo` from the same person about the same request (a reply, or within 2 hours while it isn't finished) **joins the existing task** if that task hasn't started, or becomes **one** new task at the back of the queue if it has.
 - **Save everything the task needs, when the request arrives** (save it in state when the request arrives, so later runs never need to ask again; this happened with requests #40 and #43). Each task in `state.json` gets a `details` field with the full instructions: the page link, every change, and **word for word** any text meant for the website (new titles, sentences to add or bold, captions, video titles). Website text is public anyway, so saving it is allowed; never save names or other chat. Answers to the bot's questions are added to `details` the same way, the run they arrive.
 - **Before asking anything, read the task's `details` and the request's other saved fields.** If the answer is there, use it.
 - Each task's instructions are the matching part of the request (or the idea's `todo`), complete and exact. **Save any wording meant for the website** (a new title, a sentence to add, a video title) word for word in the task in `state.json`: it will be public on the site anyway, and saving it means nobody is asked again. Never save names or other chat text. Quran/hadith wording is copied word for word, never split mid-quote.
@@ -69,7 +69,7 @@ Do this for every new request: a `#todo`, an accepted idea or a website request.
 
 ## 1b. Decide, don't ask (questions are the exception)
 
-The owners prefer **a reasonable change they can undo over a question**: every change can be undone with `#revert`, or a reply `undo` in its thread. Each question delays the work by at least an hour and adds messages.
+The owners prefer **a reasonable change they can undo over a question**: every change can be undone with `/revert`, or a reply `undo` in its thread. Each question delays the work by at least an hour and adds messages.
 
 **Before asking, use everything you have:**
 - the request itself, any screenshot or photo (do **everything** visible in it), and everything else in its thread
@@ -94,7 +94,7 @@ The owners prefer **a reasonable change they can undo over a question**: every c
 ## 2. Each hourly run: one task
 
 1. First handle reverts, commands and reorder requests (sections 4–5 and the bot-commands skill). Answering questions doesn't count as the run's task.
-   - **If publishing is paused** (`state.paused`, set by an owner with `#pause`): stop here. Keep recording, splitting and queueing new requests, and mention in replies that publishing is paused, but don't work on or publish tasks.
+   - **If publishing is paused** (`state.paused`, set by an owner with `/pause`): stop here. Keep recording, splitting and queueing new requests, and mention in replies that publishing is paused, but don't work on or publish tasks.
    - **Old previews first:** any task still in `preview` (section 2b) is published now, whether or not anyone answered. Publishing it counts as this run's one publish.
 2. Take the **first task in `queue` whose status is `queued`**.
    - Skip tasks that are `needs-info`: they keep their place, and the next ready task goes ahead.
@@ -105,7 +105,7 @@ The owners prefer **a reasonable change they can undo over a question**: every c
 
 ## 2b. Publish first, undo if needed (no previews)
 
-**Publish changes straight away, including the homepage, the menu, the footer, site-wide design and changes across many pages.** The owners prefer seeing the change live and undoing it if they don't like it over being asked first (owner feedback, 2026-12-07). Every change can be undone with `#revert` or the ↩️ Undo button.
+**Publish changes straight away, including the homepage, the menu, the footer, site-wide design and changes across many pages.** The owners prefer seeing the change live and undoing it if they don't like it over being asked first (owner feedback, 2026-12-07). Every change can be undone with `/revert` or the ↩️ Undo button.
 
 For a bigger change (homepage, menu, site-wide, 5+ pages, renaming or moving a page), the "✅ Live" reply says so plainly, in one line: "This changes the homepage for every visitor. If you would prefer it differently, reply here with what to change, or reply `undo` to put it back." Add screenshots only if section 2c says they help. Never ask for approval first. When a page is renamed or moved, always add the redirect from the old address in the same task.
 
@@ -164,7 +164,7 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
 
 ## 3. Messages: one thread per request (owner rules, 2026-12-11)
 
-Each request lives in **one Slack thread** in `#main`: the person's `#todo` message (or the accepted idea, or the website-request post) starts it, and **every** bot message about the request is a reply in that thread (never `reply_broadcast`). The bot also shows the status with a **reaction on the thread's first message**.
+Each request lives in **one Slack thread** in `#main`: the person's `/todo` message (or the accepted idea, or the website-request post) starts it, and **every** bot message about the request is a reply in that thread (never `reply_broadcast`). The bot also shows the status with a **reaction on the thread's first message**.
 
 ### 3a. The first reply (queued)
 
@@ -208,16 +208,16 @@ Questions are rare (section 1b). When one is truly needed:
 - **Who:** anyone can move their **own** request's tasks. Owners can move anything. Moving someone else's task ahead of yours needs an owner. If it isn't allowed or isn't clear, ask kindly.
 - A task already in progress stays where it is.
 - After reordering, reply with the new queue order (same format) and a short friendly line.
-- `#queue` from anyone shows the current queue order (same format). If nothing is waiting, say the queue is empty with a fitting phrase.
-- `#queue remove N`: the requester (for their own task) or an owner removes a waiting task. Set it to `declined` and say so.
+- `/queue` from anyone shows the current queue order (same format). If nothing is waiting, say the queue is empty with a fitting phrase.
+- `/queue remove N`: the requester (for their own task) or an owner removes a waiting task. Set it to `declined` and say so.
 
 ## 5. Reverts
 
-- `#revert <id>.<n>` undoes one task (its `merge_sha`).
-- `#revert <id>` undoes every done task of that request, newest first, in one revert branch and PR.
+- `/revert <id>.<n>` undoes one task (its `merge_sha`).
+- `/revert <id>` undoes every done task of that request, newest first, in one revert branch and PR.
 - Also remove that request's waiting tasks from the queue, if any.
 - Reverts are handled before the run's task and don't count as it.
-- **For a revert:** reply in the request's thread: `↩️ #<id> … · <vA> → <vB> · reverted` (versions from `version-log.ts links <revert merge_sha>`), set the `ok_hand` reaction, and react `+1` on the `#revert` / `undo` message.
+- **For a revert:** reply in the request's thread: `↩️ #<id> … · <vA> → <vB> · reverted` (versions from `version-log.ts links <revert merge_sha>`), set the `ok_hand` reaction, and react `+1` on the `/revert` / `undo` message.
 
 ## Rules
 

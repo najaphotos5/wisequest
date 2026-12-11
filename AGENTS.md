@@ -8,7 +8,7 @@ This file is for agents that read `AGENTS.md` (Codex, Cursor, Copilot, Gemini an
 - [`bot-voice`](.claude/skills/bot-voice/SKILL.md): required for **any** message written as the WiseQuest bot. Arabic Islamic phrases plus formal English, never on the website.
 - [`slack`](.claude/skills/slack/SKILL.md): Slack #main is the only place the bot talks to people (one thread per feature, `#` commands). Update its pinned guide after changing what users can do.
 - [`task-queue`](.claude/skills/task-queue/SKILL.md): how change requests are split and queued, one high-quality task per hour.
-- [`bot-commands`](.claude/skills/bot-commands/SKILL.md): every bot command, requests without #todo, Arabic requests.
+- [`bot-commands`](.claude/skills/bot-commands/SKILL.md): every bot command, requests without /todo, Arabic requests.
 - [`bot-operations`](.claude/skills/bot-operations/SKILL.md): run lock, gaps, health alerts, schedules, pause.
 - [`bot-nudges`](.claude/skills/bot-nudges/SKILL.md): reminders and the evening note.
 - [`daily-suggestion`](.claude/skills/daily-suggestion/SKILL.md), [`weekly-report`](.claude/skills/weekly-report/SKILL.md), [`stories`](.claude/skills/stories/SKILL.md), [`analytics`](.claude/skills/analytics/SKILL.md): the recurring Slack posts and site statistics.

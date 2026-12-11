@@ -215,10 +215,10 @@ function IssueDetail({ page, history, onRequest }: { page: PageScore; history: C
 // ---------- 2. Request a change (Slack #main) ----------
 const SLACK_MAIN = "https://wisequest.slack.com/archives/C0CRG0VHDDK";
 
-/** Builds the message: always starts with #todo (added only if missing; an old /todo becomes #todo), then the request, then the page link. */
+/** Builds the message: always starts with /todo (added only if missing; #todo becomes /todo), then the request, then the page link. */
 export function buildTodo(input: string, pageUrl: string | null) {
   const text = input.trim();
-  const body = /^[#/]todo\b/i.test(text) ? text.replace(/^\/todo(@\w+)?/i, "#todo") : `#todo ${text}`;
+  const body = /^[#/]todo\b/i.test(text) ? text.replace(/^[#/]todo(@\w+)?/i, "/todo") : `/todo ${text}`;
   return pageUrl ? `${body}\n(page: ${pageUrl})` : body;
 }
 
@@ -347,7 +347,7 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
           ref={ref}
           rows={initialText ? 8 : 4}
           value={text}
-          placeholder={'e.g. "Fix the typo in the second paragraph" (you can start with #todo or not).\nPaste (⌘V) or drop a screenshot here to include it.'}
+          placeholder={'e.g. "Fix the typo in the second paragraph" (you can start with /todo or not).\nPaste (⌘V) or drop a screenshot here to include it.'}
           onChange={(e) => setText(e.target.value)}
         />
         <div className="wq-dev-image-row">

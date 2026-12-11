@@ -1,11 +1,11 @@
 ---
 name: bot-commands
-description: "Every command members can send to the WiseQuest bot in Slack #main (written with #) (#todo, #progress, #requests, #undo, #revert, #queue, #help, #idea, #report, #page, #plan, #check, #history, #mute, statistics commands #stats #top #live #sources #where #devices #downloads #trend #compare #journey, and the owner-only #pause, #resume, #priority), plus requests written without #todo and requests in Arabic. Used by the hourly assistant when reading messages (Step 1). If you add or change a command, also update the pinned guide (slack skill section 7)."
+description: "Every command members can send to the WiseQuest bot in Slack #main (written with /, as real Slack slash commands) (/todo, /progress, /requests, /undo, /revert, /queue, /help, /idea, /report, /page, /plan, /check, /history, /quiet, statistics commands /stats /top /live /sources /where /devices /downloads /trend /compare /journey, and the owner-only /pause, /resume, /priority), plus requests written without /todo and requests in Arabic. Used by the hourly assistant when reading messages (Step 1). If you add or change a command, also update the pinned guide (slack skill section 7)."
 ---
 
 # Bot commands (Slack)
 
-**Where:** in Slack `#main` (top-level or in any thread) and in direct messages to the bot. Commands start with `#` (`#progress 12`); `@WiseQuest status 12` works too, and in a direct message the bare word is enough (slack skill section 5). Answer every command as a **reply in that message's thread**.
+**Where:** in Slack `#main` (top-level or in any thread) and in direct messages to the bot. Commands are Slack slash commands (`/progress 12`), which arrive as relay messages (slack skill 3a); typed text `#progress 12` or `@WiseQuest progress 12` works too, and in a direct message the bare word is enough (slack skill section 5). Answer every command as a **reply in that message's thread**.
 
 Commands are handled by the hourly assistant at its next run, so replies arrive within about an hour. Follow `bot-voice` for wording: an Arabic opening and closing, and formal English for all information.
 
@@ -17,20 +17,20 @@ Commands are handled by the hourly assistant at its next run, so replies arrive 
 
 | Command | What to do |
 |---|---|
-| `#todo <request>` | A new request (main prompt Step 1 and task-queue). Files attached to the message (screenshots) are part of the request: download them with the bot token (`url_private`, header `Authorization: Bearer $SLACK_BOT_TOKEN`) and look at them. |
-| A request written **without** `#todo` (section "Requests without #todo") | Ask once whether to add it to the queue. |
+| `/todo <request>` | A new request (main prompt Step 1 and task-queue). Files attached to the message (screenshots) are part of the request: download them with the bot token (`url_private`, header `Authorization: Bearer $SLACK_BOT_TOKEN`) and look at them. |
+| A request written **without** `/todo` (section "Requests without /todo") | Ask once whether to add it to the queue. |
 | Requests in **Arabic** (or any language) | Fully supported. Understand them, ask in formal English (with Arabic warmth) if anything is unclear, and write website text in the site's English unless they ask for Arabic text on the page. |
 
 ## Information
 
 | Command | Reply with |
 |---|---|
-| `#progress` (alias `#status`) | • Whether publishing is paused (owners only can change that). • The task in progress, or "nothing in progress". • How many tasks are waiting, and the next 3 titles. • The last published change (title, version, link). • When the next check is: "within the hour". |
-| `#progress <N>` | A link to request N's thread (permalink, slack skill), then the full history of request N: its summary, each task with its status, version and live link, and whether any were reverted. If N doesn't exist, say so kindly. |
-| `#history` | The last 10 published changes, newest first: "v01.20.12 · <title> · <link>", each version linked to its commit (`npx tsx scripts/version-log.ts links <sha>`, or the rows of VERSIONS.md). Use the requests and tasks in state, or `git log origin/main --pretty=%s -40` filtered to real changes (not skill, "Bot:" or "Telegram bot:" updates). |
-| `#requests` | Every request and the commit(s) behind it. First run `npx tsx scripts/version-log.ts publish` (refreshes the logs). Reply with the last 10 requests, newest first, one line each: `#<id> <title> · <BEFORE|vA> → <AFTER|vB> · <CHANGES|changes>` (from REQUESTS.md / `links <merge_sha>`; one line per task when there were several, ↩️ when reverted), then waiting ones from `state.json` as `#<id> <title> · ⏳ queued`. End with links to the full logs: `📜 <https://github.com/najaphotos5/wisequest/blob/claude/version-log/REQUESTS.md|All requests> · <https://github.com/najaphotos5/wisequest/blob/claude/version-log/VERSIONS.md|All versions>`. Older lines go in a second reply in the same thread. `#requests <N>` = same as `#progress <N>` plus its commit links. Each request line links to its thread. |
-| `#queue` | The queue order (task-queue section 3 format). |
-| `#help` | A link to the pinned guide in #main, plus its section 1 and 5 (slack skill section 7). |
+| `/progress` (alias `/status`) | • Whether publishing is paused (owners only can change that). • The task in progress, or "nothing in progress". • How many tasks are waiting, and the next 3 titles. • The last published change (title, version, link). • When the next check is: "within the hour". |
+| `/progress <N>` | A link to request N's thread (permalink, slack skill), then the full history of request N: its summary, each task with its status, version and live link, and whether any were reverted. If N doesn't exist, say so kindly. |
+| `/history` | The last 10 published changes, newest first: "v01.20.12 · <title> · <link>", each version linked to its commit (`npx tsx scripts/version-log.ts links <sha>`, or the rows of VERSIONS.md). Use the requests and tasks in state, or `git log origin/main --pretty=%s -40` filtered to real changes (not skill, "Bot:" or "Telegram bot:" updates). |
+| `/requests` | Every request and the commit(s) behind it. First run `npx tsx scripts/version-log.ts publish` (refreshes the logs). Reply with the last 10 requests, newest first, one line each: `#<id> <title> · <BEFORE|vA> → <AFTER|vB> · <CHANGES|changes>` (from REQUESTS.md / `links <merge_sha>`; one line per task when there were several, ↩️ when reverted), then waiting ones from `state.json` as `#<id> <title> · ⏳ queued`. End with links to the full logs: `📜 <https://github.com/najaphotos5/wisequest/blob/claude/version-log/REQUESTS.md|All requests> · <https://github.com/najaphotos5/wisequest/blob/claude/version-log/VERSIONS.md|All versions>`. Older lines go in a second reply in the same thread. `/requests <N>` = same as `/progress <N>` plus its commit links. Each request line links to its thread. |
+| `/queue` | The queue order (task-queue section 3 format). |
+| `/help` | A link to the pinned guide in #main, plus its section 1 and 5 (slack skill section 7). |
 
 ## Website insights
 
@@ -38,11 +38,11 @@ These are heavier, so answer at most 3 of them per run. Reply "I will answer thi
 
 | Command | What to do |
 |---|---|
-| `#idea` | Post **one** improvement idea now. Follow `daily-suggestion` steps 1–5, as a reply in the command's thread. It is logged in `suggestions.json` like any idea, so 👍 accepts it. This is the only kind of case where the hourly assistant may append to `suggestions.json`. Mark entries it adds (for `#idea`, `#page` and `#check`) with `"via": "command"`. At most 3 `#idea` per day. After that, say politely that the next idea will come in the morning. |
-| `#report` (or `#report 28`) | The detailed PDF report plus a short summary. Generate it with `npm run report:pdf` (`-- --days 28` for a month), send the key points (website-report section 3) with the PDF attached, in the command's thread (`slack-send.cjs upload … --file`). If Google Analytics credentials are missing or fail, say statistics are unavailable right now. At most 2 `#report` per day. |
-| `#page <name>` | Find the page by URL, path or a word in its title (e.g. `#page jesus` → /learn/jesus/). If several match, list them and ask which one. Reply with: • views, visitors and average engaged time for the last 28 days (`npm run ga -- pages 28 --json`, filtered to that path) • the quality scores from `out/dev-data/scores.json` after `npm run build` (`textScore`, `pageScore`, top issues) • the single most useful improvement, with "👍 = yes, please proceed". Log that suggestion in `suggestions.json` (with `todo`), so a 👍 queues it. |
-| `#plan` | The big picture: read `backlog.json` from `claude/telegram-state` (written by the Friday site review). Reply with its `summary`, then the top 5 open items in priority order: "P1 · <title> · <page link> (step n of N)", and "Updated <date>". Offer nothing to approve; the daily idea will bring them one at a time. If an owner replies asking to move or drop an item, update that item (`priority`, or `status: "dropped"` with the reason) and confirm. If the file is missing, say the first review runs on Friday. |
-| `#check` | Run `npm run build && npm run check-links` (internal links). For dead videos and dead outside links, **don't run the checkers** (the sandbox can't reach those sites): read `site-health.json` from `claude/telegram-state`, written weekly by the Site health GitHub Action (format in `daily-suggestion` section 1b), and say when it was checked ("Videos and outside links were last checked on <date>"). Confirm each dead item is still in the current file before reporting it. Also list the 5 heaviest pages: total size of each `out/**/index.html` plus the images it references, flagging anything over 2 MB as slow on phones. Reply with a short summary: what is fine, what is broken (page, item) and the slow pages. Offer the fixes as one idea message (logged in `suggestions.json` with a full `todo`) so a 👍 queues them. If a check couldn't reach most sites (`unknown` > half) or has `error`, say so instead of reporting false problems. |
+| `/idea` | Post **one** improvement idea now. Follow `daily-suggestion` steps 1–5, as a reply in the command's thread. It is logged in `suggestions.json` like any idea, so 👍 accepts it. This is the only kind of case where the hourly assistant may append to `suggestions.json`. Mark entries it adds (for `/idea`, `/page` and `/check`) with `"via": "command"`. At most 3 `/idea` per day. After that, say politely that the next idea will come in the morning. |
+| `/report` (or `/report 28`) | The detailed PDF report plus a short summary. Generate it with `npm run report:pdf` (`-- --days 28` for a month), send the key points (website-report section 3) with the PDF attached, in the command's thread (`slack-send.cjs upload … --file`). If Google Analytics credentials are missing or fail, say statistics are unavailable right now. At most 2 `/report` per day. |
+| `/page <name>` | Find the page by URL, path or a word in its title (e.g. `/page jesus` → /learn/jesus/). If several match, list them and ask which one. Reply with: • views, visitors and average engaged time for the last 28 days (`npm run ga -- pages 28 --json`, filtered to that path) • the quality scores from `out/dev-data/scores.json` after `npm run build` (`textScore`, `pageScore`, top issues) • the single most useful improvement, with "👍 = yes, please proceed". Log that suggestion in `suggestions.json` (with `todo`), so a 👍 queues it. |
+| `/plan` | The big picture: read `backlog.json` from `claude/telegram-state` (written by the Friday site review). Reply with its `summary`, then the top 5 open items in priority order: "P1 · <title> · <page link> (step n of N)", and "Updated <date>". Offer nothing to approve; the daily idea will bring them one at a time. If an owner replies asking to move or drop an item, update that item (`priority`, or `status: "dropped"` with the reason) and confirm. If the file is missing, say the first review runs on Friday. |
+| `/check` | Run `npm run build && npm run check-links` (internal links). For dead videos and dead outside links, **don't run the checkers** (the sandbox can't reach those sites): read `site-health.json` from `claude/telegram-state`, written weekly by the Site health GitHub Action (format in `daily-suggestion` section 1b), and say when it was checked ("Videos and outside links were last checked on <date>"). Confirm each dead item is still in the current file before reporting it. Also list the 5 heaviest pages: total size of each `out/**/index.html` plus the images it references, flagging anything over 2 MB as slow on phones. Reply with a short summary: what is fine, what is broken (page, item) and the slow pages. Offer the fixes as one idea message (logged in `suggestions.json` with a full `todo`) so a 👍 queues them. If a check couldn't reach most sites (`unknown` > half) or has `error`, say so instead of reporting false problems. |
 
 ## Website statistics (Google Analytics)
 
@@ -55,32 +55,32 @@ All of these are read-only. Use `npm run ga -- <report> <days> --json` and follo
 
 | Command | Report | Reply with |
 |---|---|---|
-| `#stats [days]` | `overview` | Visitors, new visitors, page views, average engaged time and engagement rate, each with ▲/▼ vs the previous period of the same length. |
-| `#top [days]` | `pages` | The 10 most viewed pages: "1. /learn/jesus/: 120 views · 45 s engaged". Mark pages people leave quickly (under 15 s). |
-| `#live` | `realtime` | How many people are on the site right now (last 30 minutes) and which pages. If none: "No one is on the site at the moment." |
-| `#sources [days]` | `sources` | Where visitors come from: Google search, direct, social (which networks), other websites (top 5 referrers), with shares. |
-| `#where [days]` | `geo` | Top 10 countries and top 5 cities, plus the share from the Sacramento area / California (important for Quran 101 and local pages). |
-| `#devices [days]` | `devices` | Mobile, desktop and tablet shares, with engaged time for each. If most are mobile, say so. |
-| `#downloads [days]` | `downloads` (default 28) | The most downloaded files (PDFs), with counts. If none: say no downloads were recorded in that period. |
-| `#trend [days]` | `daily` (default 14) | Visitors per day as a simple text bar chart, one line per day, e.g. "Nov 24 ▇▇▇▇▇ 12". Then the best day and the overall direction (up, down, steady). |
-| `#compare` | `pages 7 --compare` | This week vs last week: the 3 pages that grew most and the 3 that dropped most (views), plus total visitors ▲/▼. |
-| `#feedback [days]` | `feedback` (default 28) | Answers to "Was this page helpful?": 👍/👎 totals and % helpful, the pages with the most votes, any page where 👎 outweighs 👍 with its most common reason (Hard to understand, Missing information, Something looks wrong, Something else), and one improvement idea for the worst page (logged in `suggestions.json` with `"via": "command"`, so a 👍 queues it). If there are no votes yet, say so. |
-| `#journey [days]` | `pages` + `landing` (default 28) | How many visitors reached the key pages: /become-muslim/, /new-muslims/, /contact/, /resources/free-quran/, /local/. Also the top 5 landing pages (where visits start), and one idea to guide more people to those pages. |
+| `/stats [days]` | `overview` | Visitors, new visitors, page views, average engaged time and engagement rate, each with ▲/▼ vs the previous period of the same length. |
+| `/top [days]` | `pages` | The 10 most viewed pages: "1. /learn/jesus/: 120 views · 45 s engaged". Mark pages people leave quickly (under 15 s). |
+| `/live` | `realtime` | How many people are on the site right now (last 30 minutes) and which pages. If none: "No one is on the site at the moment." |
+| `/sources [days]` | `sources` | Where visitors come from: Google search, direct, social (which networks), other websites (top 5 referrers), with shares. |
+| `/where [days]` | `geo` | Top 10 countries and top 5 cities, plus the share from the Sacramento area / California (important for Quran 101 and local pages). |
+| `/devices [days]` | `devices` | Mobile, desktop and tablet shares, with engaged time for each. If most are mobile, say so. |
+| `/downloads [days]` | `downloads` (default 28) | The most downloaded files (PDFs), with counts. If none: say no downloads were recorded in that period. |
+| `/trend [days]` | `daily` (default 14) | Visitors per day as a simple text bar chart, one line per day, e.g. "Nov 24 ▇▇▇▇▇ 12". Then the best day and the overall direction (up, down, steady). |
+| `/compare` | `pages 7 --compare` | This week vs last week: the 3 pages that grew most and the 3 that dropped most (views), plus total visitors ▲/▼. |
+| `/helpful [days]` | `feedback` (default 28) | Answers to "Was this page helpful?": 👍/👎 totals and % helpful, the pages with the most votes, any page where 👎 outweighs 👍 with its most common reason (Hard to understand, Missing information, Something looks wrong, Something else), and one improvement idea for the worst page (logged in `suggestions.json` with `"via": "command"`, so a 👍 queues it). If there are no votes yet, say so. |
+| `/journey [days]` | `pages` + `landing` (default 28) | How many visitors reached the key pages: /become-muslim/, /new-muslims/, /contact/, /resources/free-quran/, /local/. Also the top 5 landing pages (where visits start), and one idea to guide more people to those pages. |
 
-`#report` stays the all-in-one weekly summary (analytics skill section 3). `#page <name>` gives the statistics for one page.
+`/report` stays the all-in-one weekly summary (analytics skill section 3). `/page <name>` gives the statistics for one page.
 
 ## Undo
 
 | Command | What to do |
 |---|---|
-| `#revert <N>` or `#revert <N>.<n>` | As in the main prompt Step 2 and task-queue section 5. |
-| `#undo` | Revert the **most recently published** change, whatever its number. That is the newest `done` task or request by publish time, excluding reverts. React ✍ on the command, then do it exactly like `#revert` for that task or request. If the last published change is already reverted, say so and name the one before it, asking them to use `#revert <N>` for it. |
+| `/revert <N>` or `/revert <N>.<n>` | As in the main prompt Step 2 and task-queue section 5. |
+| `/undo` | Revert the **most recently published** change, whatever its number. That is the newest `done` task or request by publish time, excluding reverts. React ✍ on the command, then do it exactly like `/revert` for that task or request. If the last published change is already reverted, say so and name the one before it, asking them to use `/revert <N>` for it. |
 
 ## Personal
 
 | Command | What to do |
 |---|---|
-| `#mute` | Until **8:00 AM tomorrow (America/Los_Angeles)**, no reminders or follow-ups about **this person's** requests or questions, **and** no idea reminders or follow-ups to the channel (`state.muted_all_until` = the same time). This is the **only** way to pause reminders; a 👎 never pauses them (bot-nudges). Store `state.muted[<key>] = until` (unix seconds of tomorrow 8:00 AM Pacific), where `<key>` is the first 12 hex characters of sha256("wq:" + Slack user id). Reply, e.g.: "Understood. You will not receive reminders until tomorrow morning." (an Arabic touch such as نوم العوافي 😴 fits here when it is late). Nudges are not paused for others. `#mute off` ends it early. |
+| `/quiet` | Until **8:00 AM tomorrow (America/Los_Angeles)**, no reminders or follow-ups about **this person's** requests or questions, **and** no idea reminders or follow-ups to the channel (`state.muted_all_until` = the same time). This is the **only** way to pause reminders; a 👎 never pauses them (bot-nudges). Store `state.muted[<key>] = until` (unix seconds of tomorrow 8:00 AM Pacific), where `<key>` is the first 12 hex characters of sha256("wq:" + Slack user id). Reply, e.g.: "Understood. You will not receive reminders until tomorrow morning." (an Arabic touch such as نوم العوافي 😴 fits here when it is late). Nudges are not paused for others. `/quiet off` ends it early. |
 
 ## Owners only
 
@@ -88,29 +88,29 @@ If anyone else sends these, reply kindly that only the site owners can use the c
 
 | Command | What to do |
 |---|---|
-| `#pause` | Set `state.paused = {since: now}`. Reply: "Publishing is paused. Requests will still be recorded and queued." While paused, follow `bot-operations` section 6. |
-| `#resume` | Clear `state.paused`. Reply with the queue order and "Publishing has resumed." |
-| `#priority <N>` | Move all waiting tasks of request N to the front of the queue, keeping their order. A task already in progress stays first. Reply with the new queue order. |
+| `/pause` | Set `state.paused = {since: now}`. Reply: "Publishing is paused. Requests will still be recorded and queued." While paused, follow `bot-operations` section 6. |
+| `/resume` | Clear `state.paused`. Reply with the queue order and "Publishing has resumed." |
+| `/priority <N>` | Move all waiting tasks of request N to the front of the queue, keeping their order. A task already in progress stays first. Reply with the new queue order. |
 
 ## Reactions (instead of buttons)
 
 Slack has no buttons here (the bot runs hourly), so reactions do their job (slack skill section 4), with the same rules about **who** may decide:
 - `+1` / `white_check_mark` on an idea, a 🙋 input request or a "Shall I add this?" offer = yes; `-1` = no / skip.
 - Any reaction by an owner on the Friday report = read (bot-nudges A3).
-- `leftwards_arrow_with_hook` (↩️) on a request's "✅ Live" reply, or a reply `undo` in its thread, from the requester or an owner = `#revert` for that task (ask once in the thread before reverting a large change).
+- `leftwards_arrow_with_hook` (↩️) on a request's "✅ Live" reply, or a reply `undo` in its thread, from the requester or an owner = `/revert` for that task (ask once in the thread before reverting a large change).
 
 ## Replies to an input request (🙋 ideas)
 
 A daily idea logged as `"kind": "input"` asks the channel for something (a video, a decision, a photo or a fact). A reply in its thread **is** the answer: react 👀, thank them warmly, and act on it without asking "shall I add it?":
-- **A clear answer:** queue it straight away like a `#todo`, using the idea's `todo` with the answer filled in. Decisions marked as owner decisions count only from an owner; if someone else answers, thank them and wait for an owner.
+- **A clear answer:** queue it straight away like a `/todo`, using the idea's `todo` with the answer filled in. Decisions marked as owner decisions count only from an owner; if someone else answers, thank them and wait for an owner.
 - **An unclear or partial answer:** ask **one** short follow-up question.
 - **Video links** (`input_type: "video"`): one task per video, in the order sent. If the page already has about 3 videos, the task replaces the weakest one named in the idea, or asks the owners which to replace. Embed it with `<YouTube id title>` (update-site), with a clear, plain English title written by you (never the channel's clickbait title, no ALL CAPS), placed where the person said or in the most relevant section. **Publish it straight away** (task-queue section 2b: no previews), with a screenshot showing the video, and say in the done message: "I cannot watch videos myself, so please take a look at it on the page. If it isn't right, reply with what to change, or reply `undo` in this thread to remove it." A playlist or channel link: ask kindly for a single video link.
 - If the idea came from the backlog, update that item (`needs_owner` answered, next step, or done).
 
-## Requests without #todo
+## Requests without /todo
 
 If a member's top-level message in #main (not from a bot, not in an existing request's or idea's thread, and not a follow-up to their own unfinished request within 2 hours, which task-queue section 1 queues directly) **clearly asks for a change to the website**, the bot offers to queue it. For example: "can we add X to the homepage?", "the Ramadan page has a typo", "please change the photo on Stories", "ممكن نضيف صفحة عن رمضان؟".
-- **If it clearly asks for a website change** (a specific page, photo, text, link or video to add, change or remove), from an owner or a member who has made requests before: **queue it directly** as a request, like a `#todo`. React 👀 and reply in its thread as for any request (task-queue 3), with one line: "Added from your message; reply 'cancel' if you didn't mean it as a request."
+- **If it clearly asks for a website change** (a specific page, photo, text, link or video to add, change or remove), from an owner or a member who has made requests before: **queue it directly** as a request, like a `/todo`. React 👀 and reply in its thread as for any request (task-queue 3), with one line: "Added from your message; reply 'cancel' if you didn't mean it as a request."
 - **Only if it may just be a remark** ("the homepage is a bit long", "I like the new photos"), or comes from someone new: reply once in its thread: Arabic opening + "Shall I add this to the queue? React 👍 to this reply = yes, please add it." Then save `state.offers.push({ts, ask_ts, summary, date})`. `summary` is a short, neutral description of the requested change, with no names; it becomes the request text.
 - On a 👍 (or a "yes" reply) on the ask message **from the person who wrote the original message, or an owner**: create a request from `summary`, whose thread is the original message's thread. Then queue it as usual and remove the offer.
 - On a 👎 or "no": remove the offer silently.
