@@ -2264,5 +2264,12 @@
     "requests_guide": 465,
     "request_topics_deleted": "2026-12-10",
     "request_topics_left": []
+  },
+  "channel": {
+    "id": -1005792559357,
+    "comments_id": -1005844438301,
+    "threads": {},
+    "guide_message_id": 3,
+    "started": "2026-12-11"
   }
 }
