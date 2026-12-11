@@ -9,6 +9,8 @@ description: Pick and post ONE simple, detailed improvement idea for wisequest.o
 
 **Where:** post it in **WiseQuest - Channel** (`-1005630460332`), not in the group, as `.claude/skills/telegram-channel/SKILL.md` section 2 says. Use the same `node scripts/telegram-send.cjs` call, with `chat_id` set to the channel and no `message_thread_id`, and save the post id as `channel_message_id`. Discussion happens in its comments. Wherever this file says to send to `-1004488348585` or to a topic, use the channel instead.
 
+**Slack trial:** also post the same content in Slack `#announcements` as `.claude/skills/slack/SKILL.md` section 6 says (mrkdwn instead of HTML, reactions instead of buttons: end with "React 👍 to do it, 👎 to skip, or reply in the thread"), with `node scripts/slack-send.cjs`, and save its `slack_ts`. If Slack fails, note it in the summary; never let it block the Telegram post.
+
 
 Each run posts **exactly one** improvement idea for https://wisequest.org in the WiseQuest Telegram group (chat_id `-1004488348585`). It should be easy for a non-technical volunteer to read in 30 seconds, and accepting it takes just a 👍.
 

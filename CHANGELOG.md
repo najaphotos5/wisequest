@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.52.00 — 2026-12-11 (minor)
+
+- Telegram bot: Slack trial alongside Telegram (#requests and #announcements, one card per request with progress in its thread, reactions instead of buttons; slack-send and slack-updates scripts)
+
 ## v01.51.01 — 2026-12-11 (patch)
 
 - Telegram bot: the channel is now called Announcements; fuller pinned guide in the channel
