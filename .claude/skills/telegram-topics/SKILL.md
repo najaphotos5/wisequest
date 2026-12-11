@@ -58,6 +58,7 @@ Keep their ids in `state.topics` (on `claude/telegram-state`): `{requests, ideas
   2. For requests still open (queued, in progress, needs-info or preview), post request cards there, one card per original batch (same person, sent within the same hour), and set the reactions on their request messages.
   3. `deleteForumTopic` every topic in `state.requests[].topic_id` (the owners asked for this, knowing it deletes their messages; the history is in REQUESTS.md), then remove `topic_id` from those requests. Ignore "topic not found". Record `state.topics.request_topics_deleted = <date>`.
   4. No announcement message: the pinned guide in 📋 Requests explains it.
+  5. Done on 2026-12-10 (📋 Requests = 464). Four topics could not be deleted because they contain members' messages and the bot lacks the **Delete messages** admin right: `state.topics.request_topics_left`. Each run, retry `deleteForumTopic` for them; remove each from the list once deleted (or "topic not found"). Never post about it.
 - Never create a topic per request again.
 
 ## 3b. Tidy up the bot's temporary notes

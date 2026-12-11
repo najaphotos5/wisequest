@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.49.01 — 2026-12-11 (patch)
+
+- Telegram bot: Requests topic created and old request topics deleted; Topics check runs every run; send helper prints non-message results
+
 ## v01.49.00 — 2026-12-11 (minor)
 
 - Stories: three times a week (Tue, Thu, Sat), always posted in General with a rotating theme, ready for owners to post as the group's story

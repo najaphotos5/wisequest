@@ -41,7 +41,7 @@ The routine prompt is short on purpose; the rules live in the skills. **Every ho
 
 **Sending (every routine):** send or edit every group message with `node scripts/telegram-send.cjs <method> <body.json> [--file field=path]`, never raw curl. It adds the live version line to any message that lacks one (telegram-voice rule 5), so no message goes out without a version, and resends as plain text if Telegram rejects the HTML.
 
-**Topics check (every run, before processing updates):** follow `telegram-topics` section 1:
+**Topics check (EVERY run, before processing updates, even when nothing new arrived; never skip it or rely on the saved state, owner rule 2026-12-10):** follow `telegram-topics` section 1:
 - `getChat` to see whether `is_forum` is on, and `getChatMember` for the bot's own rights (`can_manage_topics`, `can_pin_messages`).
 - If Topics are on and the bot can manage them, make sure the fixed topics (📋 Requests, 💡 Daily ideas, 📊 Reports, 🚨 Bot alerts) exist, do the one-time move from per-request topics (telegram-topics section 3) if `state.topics.request_topics_deleted` is not set, and have their pinned guides (`telegram-topics` section 2), creating any that are missing and saving the ids in `state.topics`.
 - Record the result as `state.topics.checked_at`, `is_forum`, `can_manage`, `can_pin`, and put one line in the run summary: "Topics: on/off · manage: yes/no · pin: yes/no · fixed topics: ok/created/missing".

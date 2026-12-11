@@ -113,6 +113,7 @@ const stripHtml = (t) => (typeof t === "string" ? t.replace(/<a href="([^"]+)">(
   }
   const r = j.result;
   const message_id = Array.isArray(r) ? r[0]?.message_id : r?.message_id;
-  console.log(JSON.stringify({ ok: j.ok, message_id, ...(Array.isArray(r) ? { message_ids: r.map((m) => m.message_id) } : {}), ...(j.ok ? {} : { error: j.description }), version_line_added: added }));
+  const extra = Array.isArray(r) ? { message_ids: r.map((m) => m.message_id) } : r && typeof r === "object" && message_id === undefined ? { result: r } : r === true ? {} : {};
+  console.log(JSON.stringify({ ok: j.ok, message_id, ...extra, ...(j.ok ? {} : { error: j.description }), version_line_added: added }));
   process.exit(j.ok ? 0 : 1);
 })();
