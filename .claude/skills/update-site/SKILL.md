@@ -11,8 +11,8 @@ Several people and agents update this site, sometimes at the same time. Follow t
 **Repo:** https://github.com/najaphotos5/wisequest
 
 **Other guidelines:** the full list of skills is in [`CLAUDE.md`](../../../CLAUDE.md) and the README. In particular:
-- Any message written as the WiseQuest bot follows [`telegram-voice`](../telegram-voice/SKILL.md).
-- Requests from the Telegram group follow [`task-queue`](../task-queue/SKILL.md).
+- Any message written as the WiseQuest bot follows [`bot-voice`](../bot-voice/SKILL.md).
+- Requests from Slack follow [`task-queue`](../task-queue/SKILL.md).
 - Website text never uses the bot's Arabic phrases, humour or sarcasm. It stays clear, plain English.
 
 **The original site:** the old WordPress site (wisequest.home.blog) is the first commit of the history (main was rebased onto it once, on 2026-11-25; the old history is on `backup/main-before-original-rebase`) and is also on branch `original-site` (HTML, Markdown, screenshots, old → new URL index). When someone asks what changed since the old site, or wants something "back like it was", use `npm run original -- <path>` (add `--full` for the text diff), and `git show original-site:screenshots/<slug>.jpg` for how it looked. Never merge or edit that branch.

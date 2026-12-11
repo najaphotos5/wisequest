@@ -1,14 +1,14 @@
 ---
 name: website-report
-description: The detailed wisequest.org analytics report as a PDF (Google Analytics + quality scores) and how to share it. Generate it with `npm run report:pdf`, summarise the key points in the Telegram message, and attach the PDF. Used by the Friday weekly report and the /report command. Keep improving it through the Lessons section and the checklist below.
+description: "The detailed wisequest.org analytics report as a PDF (Google Analytics + quality scores) and how to share it. Generate it with `npm run report:pdf`, summarise the key points in the Slack message, and attach the PDF. Used by the Friday weekly report and the #report command. Keep improving it through the Lessons section and the checklist below."
 ---
 
 # Website report (PDF)
 
-**Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
+**Sending:** post in Slack `#main` with `node scripts/slack-send.cjs` (it guarantees the version line).
 
 
-A clear, well-designed PDF that a volunteer can read in 3–5 minutes. It shows how the site is doing: who visits, what they read, how long they stay, and where to improve. The Telegram message gives the key points, and the PDF holds the details.
+A clear, well-designed PDF that a volunteer can read in 3–5 minutes. It shows how the site is doing: who visits, what they read, how long they stay, and where to improve. The Slack message gives the key points, and the PDF holds the details.
 
 ## 1. Generate it
 
@@ -20,7 +20,7 @@ npm run report:pdf -- --days 28 --out /tmp/report.pdf --html /tmp/report.html   
 ```
 
 - **Inputs:** Google Analytics comes through `scripts/ga-report.ts`, which is read-only and uses the credentials described in the `analytics` skill. Quality scores come from `out/dev-data/scores.json`, and page titles from the content front matter.
-- **Output:** the command prints JSON with the PDF path and everything the Telegram message needs: `visitors`, `pageViews`, `engagedSecPerVisitor`, `engagementRate`, `visitors28`, `top`, `quality` (averageText, averagePage, prevText, prevPage), `attention` (top 5 pages with reasons and the fix) and `improvements` (count and groups by topic).
+- **Output:** the command prints JSON with the PDF path and everything the Slack message needs: `visitors`, `pageViews`, `engagedSecPerVisitor`, `engagementRate`, `visitors28`, `top`, `quality` (averageText, averagePage, prevText, prevPage), `attention` (top 5 pages with reasons and the fix) and `improvements` (count and groups by topic).
 - **Rendering:** the preinstalled Chrome (`/usr/bin/google-chrome` in the cloud, or Chrome.app on macOS) prints the HTML to PDF. There are no extra packages, and none may be added.
 - **Checking the layout:** whenever you change the design, keep the HTML (`--html`) and take a screenshot of it with headless Chrome, then look at it.
 - **If Google Analytics fails:** don't send a PDF. Say "visitor statistics are unavailable this week" in the message.
@@ -32,7 +32,7 @@ npm run report:pdf -- --days 28 --out /tmp/report.pdf --html /tmp/report.html   
 - label every other section "last 7 days"
 - add a short note that the 28-day figures will appear later
 
-The script does this automatically, and prints `visitors28: null` and `daysOfData`. In the Telegram message, mention the 28-day numbers only when `visitors28` is not null.
+The script does this automatically, and prints `visitors28: null` and `daysOfData`. In the Slack message, mention the 28-day numbers only when `visitors28` is not null.
 
 
 1. **Cover:** both periods (dates) and the generation date. Below it, a "small numbers" note while weekly page views are under 300.
@@ -55,13 +55,13 @@ The script does this automatically, and prints `visitors28: null` and `daysOfDat
 - No personal data: Google Analytics doesn't provide any, and never guess at individuals.
 - Round all numbers.
 
-## 3. Share it (Friday weekly report and /report)
+## 3. Share it (Friday weekly report and #report)
 
-Send **one message: the PDF with the summary as its caption**, so the numbers and the full analysis arrive together.
-1. Write the summary following `weekly-report` section 3 (✅ going well, ⚠️ not going well, each compared with the previous period; **no suggestions or actions**), in the `telegram-voice` style, under 1,000 characters (Telegram's caption limit is 1,024).
-2. Send it with `sendDocument` (multipart/form-data, `document=@/tmp/wisequest-report-<date>.pdf`, `caption=<summary>`). The file name is `WiseQuest-report-<YYYY-MM-DD>.pdf`. For `/report`, add `reply_parameters` to the command message.
-3. If the PDF fails to generate or send, send the summary alone with `sendMessage`, say the PDF could not be created, and note it in the run summary. Never block the report on the PDF.
-4. Log in `reports.json` (weekly routine) or in the run summary (/report): `pdf_sent: true/false`.
+Send **one post: the PDF with the summary as its comment**, so the numbers and the full analysis arrive together.
+1. Write the summary following `weekly-report` section 3 (✅ going well, ⚠️ not going well, each compared with the previous period; **no suggestions or actions**), in the `bot-voice` style, under 1,000 characters.
+2. Upload it with `node scripts/slack-send.cjs upload <body.json> --file /tmp/wisequest-report-<date>.pdf` (`filename` `WiseQuest-report-<YYYY-MM-DD>.pdf`, `initial_comment` = the summary, `channel` `C0CRG0VHDDK`; for `#report`, also `thread_ts` = the command's thread).
+3. If the PDF fails to generate or send, send the summary alone with `chat.postMessage`, say the PDF could not be created, and note it in the run summary. Never block the report on the PDF.
+4. Log in `reports.json` (weekly routine) or in the run summary (#report): `pdf_sent: true/false`.
 
 ## 4. Improving the report
 

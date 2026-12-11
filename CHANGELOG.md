@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.54.00 — 2026-12-11 (minor)
+
+- Bot: Telegram retired; Slack #main is the only place (skills, routine, scripts and the dev-mode request dialog)
+
 ## v01.53.03 — 2026-12-11 (patch)
 
 - Telegram bot: the one Slack channel is now #main

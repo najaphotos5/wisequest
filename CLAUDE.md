@@ -19,15 +19,12 @@ Every person and agent working on this repo, Claude or not, must follow these fi
 | Skill | Follow it when you… |
 |---|---|
 | [`update-site`](.claude/skills/update-site/SKILL.md) | change **anything** in the repo: content, pages, photos, design, scripts. Required. |
-| [`telegram-voice`](.claude/skills/telegram-voice/SKILL.md) | write **any** message as the WiseQuest bot (Telegram group or GitHub issue comments). Arabic Islamic phrases plus formal English. Never used for website text. |
-| [`task-queue`](.claude/skills/task-queue/SKILL.md) | handle change requests from the group: split them into tasks, keep the queue, do one high-quality task per hourly run. |
-| [`telegram-pinned`](.claude/skills/telegram-pinned/SKILL.md) | change **how Telegram messages are processed or what users can do** (commands, queue, reminders, schedule, routines). You must then update the pinned help message. |
-| [`telegram-commands`](.claude/skills/telegram-commands/SKILL.md) | handle any command members send the bot (/status, /undo, /idea, /check…), requests without /todo, and Arabic requests. |
-| [`bot-operations`](.claude/skills/bot-operations/SKILL.md) | run or change the Telegram routines: run lock, missed-message gaps, health alerts, the health-check routine, daylight-saving-proof schedules, pause. |
-| [`telegram-channel`](.claude/skills/telegram-channel/SKILL.md) | send **any** bot message or handle any update: where each message goes. The channel has ideas, reports, stories and one post per request, with progress in its comments; the group is for requests and commands, and is the channel's comments group. |
-| [`slack`](.claude/skills/slack/SKILL.md) | send or read anything in the WiseQuest Slack (trial alongside Telegram): one channel (#main), each feature in its own thread (progress, "live" and follow-ups there), ideas discussed in their threads, reactions instead of buttons. |
-| [`telegram-topics`](.claude/skills/telegram-topics/SKILL.md) | Topics are off since the channel split: never recreate them; tidying the bot's temporary notes. |
-| [`telegram-nudges`](.claude/skills/telegram-nudges/SKILL.md) | send unprompted bot messages: reminders when nobody answers, and the quiet-day check-in. |
+| [`bot-voice`](.claude/skills/bot-voice/SKILL.md) | write **any** message as the WiseQuest bot (Slack or GitHub issue comments). Arabic Islamic phrases plus formal English. Never used for website text. |
+| [`task-queue`](.claude/skills/task-queue/SKILL.md) | handle change requests: split them into tasks, keep the queue, do one high-quality task per hourly run, one Slack thread per request. |
+| [`slack`](.claude/skills/slack/SKILL.md) | send or read **anything** as the bot. Slack is the only place (Telegram was retired on 2026-12-11): one channel (#main), each feature in its own thread, ideas, reports and stories discussed in their threads, reactions instead of buttons, `#` commands, the pinned guide. Changing what users can do means updating the pinned guide (section 7). |
+| [`bot-commands`](.claude/skills/bot-commands/SKILL.md) | handle any command members send the bot (#status, #undo, #idea, #check…), requests without #todo, and Arabic requests. |
+| [`bot-operations`](.claude/skills/bot-operations/SKILL.md) | run or change the bot routines: run lock, gaps, health alerts, the health-check routine, daylight-saving-proof schedules, pause. |
+| [`bot-nudges`](.claude/skills/bot-nudges/SKILL.md) | send unprompted bot messages: reminders when nobody answers, and the evening "waiting for you" note. |
 | [`islamic-reminders`](.claude/skills/islamic-reminders/SKILL.md) | quote a Quran verse, hadith or dhikr reminder in a bot message (only from its verified lists), or change those lists. |
 | [`daily-suggestion`](.claude/skills/daily-suggestion/SKILL.md) | post the daily improvement idea. |
 | [`weekly-report`](.claude/skills/weekly-report/SKILL.md) | post the Friday weekly report. |
@@ -38,6 +35,6 @@ Every person and agent working on this repo, Claude or not, must follow these fi
 
 The original WordPress site (wisequest.home.blog) is the first commit in the history and is also on the branch `original-site`. Compare any page with `npm run original -- <path>`. On 2026-11-25 `main` was rebased once, at the owner's request, onto that snapshot. The old history is kept on `backup/main-before-original-rebase`. The never-force-push rule still applies.
 
-The hourly Telegram assistant's full routine instructions are in [`.claude/routines/hourly-assistant.md`](.claude/routines/hourly-assistant.md) (its cloud prompt just points there).
+The hourly assistant's full routine instructions are in [`.claude/routines/hourly-assistant.md`](.claude/routines/hourly-assistant.md) (its cloud prompt just points there).
 
-Working state for the Telegram routines lives on the `claude/telegram-state` branch (never merge it into `main`). The version logs (REQUESTS.md: each Telegram request with its before → after versions and commits; VERSIONS.md: every version and its commit) live on the `claude/version-log` branch, regenerated from main's history by `npm run version-log -- publish` (never edit them by hand, never merge that branch). The repo is public: never commit names, messages, tokens or keys.
+Working state for the bot routines lives on the `claude/telegram-state` branch (old name, kept) (never merge it into `main`). The version logs (REQUESTS.md: each request with its before → after versions and commits; VERSIONS.md: every version and its commit) live on the `claude/version-log` branch, regenerated from main's history by `npm run version-log -- publish` (never edit them by hand, never merge that branch). The repo is public: never commit names, messages, tokens or keys.

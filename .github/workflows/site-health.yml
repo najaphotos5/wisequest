@@ -1,7 +1,7 @@
 # Weekly check for embedded videos that no longer exist and links to other websites that are gone.
 # These checks need the open internet, which the bot's cloud sandbox doesn't have, so they run here.
 # Results go to site-health.json on the claude/telegram-state branch, where Thursday's 6 AM site
-# check (daily-suggestion skill, section 1b) and /check (telegram-commands) read them.
+# check (daily-suggestion skill, section 1b) and #check (bot-commands) read them.
 name: Site health
 
 on:

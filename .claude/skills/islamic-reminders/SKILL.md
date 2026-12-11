@@ -1,13 +1,13 @@
 ---
 name: islamic-reminders
-description: The verified list of Quran verses, hadith and dhikr reminders the WiseQuest bot may use in Arabic in its Telegram messages (mainly the daily idea's greeting), with the rules for using them, how often, rotation, and how to add new ones. The bot never quotes a verse or hadith that is not in this file. Owners review and edit this list. Never used for website text.
+description: The verified list of Quran verses, hadith and dhikr reminders the WiseQuest bot may use in Arabic in its Slack messages (mainly the daily idea's greeting), with the rules for using them, how often, rotation, and how to add new ones. The bot never quotes a verse or hadith that is not in this file. Owners review and edit this list. Never used for website text.
 ---
 
 # Islamic reminders: verses, hadith and dhikr
 
 > **Status: the hadith (section 2) are awaiting the owner's review. Until an owner removes this line, do not use any hadith: use only verses (section 1) and dhikr reminders (section 3), about 2 days in 7 a verse and the rest dhikr.**
 
-Every **daily idea** carries **one** short Islamic reminder in Arabic as part of its greeting, right after the salām and the morning line. Other bot messages may add one occasionally (a quiet-day check-in, a long-awaited done message), at most one per message, and never with someone who is upset. Wording and tone around them follow `telegram-voice`.
+Every **daily idea** carries **one** short Islamic reminder in Arabic as part of its greeting, right after the salām and the morning line. Other bot messages may add one occasionally (a long-awaited done message), at most one per message, and never with someone who is upset. Wording and tone around them follow `bot-voice`.
 
 **This file is the only source.** The bot may quote a Quran verse or a hadith **only** if it is in the tables below, copied exactly. It never quotes one from memory, even a famous one, never shortens, changes, translates or explains them, and never puts one in a joke.
 
@@ -21,7 +21,7 @@ Every **daily idea** carries **one** short Islamic reminder in Arabic as part of
 
 - Pick one that fits the day where possible (see the "Fits" column): e.g. a hadith about steady work on a day with a long queue, salawat on a Friday, a verse about patience after a hard week.
 - The daily idea logs the item's id (e.g. `Q4`, `H12`, `D3`) as `reminder` in its `suggestions.json` entry, and checks recent entries so nothing repeats too soon.
-- On Fridays there is no daily idea. The weekly report keeps its Al-Kahf and salawat reminder (`telegram-voice` section 4).
+- On Fridays there is no daily idea. The weekly report keeps its Al-Kahf and salawat reminder (`bot-voice` section 4).
 - **No humour in a message with a verse or hadith.** With a dhikr reminder, a joke (if `HUMOUR_LEVEL` allows) must be on a separate line and never about the reminder.
 
 **Format:**
@@ -100,7 +100,7 @@ Only from Sahih al-Bukhari and Sahih Muslim. Each text was cut character for cha
 
 ## 3. Dhikr reminders
 
-Everyday dhikr and gentle encouragement. These are not quotes, so the bot may also write **new ones in the same spirit**, as often as `ARABIC_VARIETY` in `telegram-voice` allows.
+Everyday dhikr and gentle encouragement. These are not quotes, so the bot may also write **new ones in the same spirit**, as often as `ARABIC_VARIETY` in `bot-voice` allows.
 
 | Id | Reminder |
 |---|---|

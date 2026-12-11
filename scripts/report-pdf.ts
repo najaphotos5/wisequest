@@ -8,7 +8,7 @@
  * Reads Google Analytics through scripts/ga-report.ts (read-only) and, if present, page quality scores from
  * out/dev-data/scores.json (run `npm run build` first to include them). Renders with the Chrome that is already
  * installed (cloud: /usr/bin/google-chrome; macOS: Google Chrome.app), so no extra packages are needed.
- * Prints the PDF path and a JSON summary of the key numbers (for the Telegram message).
+ * Prints the PDF path and a JSON summary of the key numbers (for the Slack message).
  */
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
@@ -124,7 +124,7 @@ const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 function siteChanges(days: number) {
   const ref = git("rev-parse", "--verify", "-q", "origin/main").trim() ? "origin/main" : "HEAD";
   const log = git("log", ref, `--since=${days} days ago`, "--format=%cs|%s", "--", "content", "app", "components", "public", "lib", "data");
-  const SKIP = /(dev mode|^telegram bot|^guidelines|^website report|^version format|^daily suggestion|^weekly report|^reverted request)/i;
+  const SKIP = /(dev mode|^telegram bot|^bot:|^guidelines|^website report|^version format|^daily suggestion|^weekly report|^reverted request)/i;
   const items = log
     .split("\n")
     .filter(Boolean)

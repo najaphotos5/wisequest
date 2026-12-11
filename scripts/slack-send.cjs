@@ -1,6 +1,5 @@
 /**
- * The ONE way any WiseQuest routine posts, edits or reacts in Slack (slack skill). Same idea as telegram-send.cjs:
- * it guarantees the version line on every message and never prints the token.
+ * The ONE way any WiseQuest routine posts, edits or reacts in Slack (slack skill). It guarantees the version line on every message and never prints the token.
  *
  *   node scripts/slack-send.cjs <method> <body.json | -> [--file path] [--dry-run]
  *
@@ -15,6 +14,7 @@
  * write their own before → after line with `npx tsx scripts/version-log.ts links <sha>`; this is only the safety net.
  *
  * Token: env SLACK_BOT_TOKEN (never printed). Prints JSON { ok, ts?, channel?, file_id?, error?, version_line_added }.
+ * For upload, ts is the message that carries the file (save it as slack_ts; reply in its thread with thread_ts).
  */
 const fs = require("node:fs");
 const path = require("node:path");
@@ -96,6 +96,18 @@ const api = (m, payload, form = false) =>
       ...(body.initial_comment ? { initial_comment: body.initial_comment } : {}),
     });
     out = { ok: done.ok, file_id: u.file_id, ...(done.ok ? {} : { error: done.error }) };
+    // The message ts of the shared file (so a routine can save it as slack_ts or reply in its thread).
+    // Slack fills in "shares" a moment after the upload, so ask a few times.
+    if (done.ok) {
+      for (let i = 0; i < 6 && !out.ts; i++) {
+        await new Promise((r) => setTimeout(r, 1500));
+        const info = await fetch(`https://slack.com/api/files.info?file=${u.file_id}`, { headers: { Authorization: `Bearer ${TOKEN}` } }).then((r) => r.json());
+        const shares = { ...(info.file?.shares?.public || {}), ...(info.file?.shares?.private || {}) };
+        const share = (shares[body.channel] || [])[0];
+        if (share) out.ts = share.ts;
+      }
+      out.channel = body.channel;
+    }
   } else {
     const j = await api(method, body);
     out = { ok: j.ok, ...(j.ts ? { ts: j.ts } : {}), ...(j.channel ? { channel: j.channel } : {}), ...(j.ok ? {} : { error: j.error }) };

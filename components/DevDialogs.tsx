@@ -212,11 +212,13 @@ function IssueDetail({ page, history, onRequest }: { page: PageScore; history: C
   );
 }
 
-// ---------- 2. Request a change via Telegram ----------
-/** Builds the message: always starts with /todo (added only if missing), then the request, then the page link. */
+// ---------- 2. Request a change (Slack #main) ----------
+const SLACK_MAIN = "https://wisequest.slack.com/archives/C0CRG0VHDDK";
+
+/** Builds the message: always starts with #todo (added only if missing; an old /todo becomes #todo), then the request, then the page link. */
 export function buildTodo(input: string, pageUrl: string | null) {
   const text = input.trim();
-  const body = /^\/todo(@\w+)?\b/i.test(text) ? text : `/todo ${text}`;
+  const body = /^[#/]todo\b/i.test(text) ? text.replace(/^\/todo(@\w+)?/i, "#todo") : `#todo ${text}`;
   return pageUrl ? `${body}\n(page: ${pageUrl})` : body;
 }
 
@@ -298,11 +300,11 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
         setStatus(`✕ ${res.error ?? "Failed to send"}`);
       } else {
         localStorage.setItem(PASS_KEY, pass);
-        setSent(`✓ Sent to the Wisequest group${res.issue ? ` (request queued as #${res.issue})` : ""}. The hourly assistant will react 👀 and reply there.${res.warning ? ` Note: ${res.warning}` : ""}`);
+        setSent(`✓ Sent${res.issue ? ` (website request #${res.issue})` : ""}. Within the hour the assistant posts it in Slack #main and replies in its thread.${res.warning ? ` Note: ${res.warning}` : ""}`);
         setStatus("");
       }
     } catch {
-      setStatus("✕ Couldn't reach the relay. Use “Open Telegram” instead.");
+      setStatus("✕ Couldn't reach the relay. Use “Open Slack” instead.");
     } finally {
       setSending(false);
     }
@@ -312,9 +314,9 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
   useEffect(() => ref.current?.focus(), []);
   useEffect(() => () => { if (image) URL.revokeObjectURL(image.url); }, [image]);
   const message = buildTodo(text, withPage ? pageUrl : null);
-  const ready = text.replace(/^\/todo(@\w+)?/i, "").trim().length > 3;
-  // Telegram share puts the "url" field first, so the whole message goes there to keep /todo at the start.
-  const share = `https://t.me/share/url?url=${encodeURIComponent(message)}`;
+  const ready = text.replace(/^[#/]todo(@\w+)?/i, "").trim().length > 3;
+  // Slack can't pre-fill a message from a link, so "Open Slack" copies the text first; the person pastes it in #main.
+  const copyText = () => navigator.clipboard?.writeText(message).catch(() => {});
 
   const takeImage = (file: File | Blob | null | undefined) => {
     if (!file || !file.type.startsWith("image/")) return false;
@@ -331,8 +333,8 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
     // Pass a Promise so the copy still counts as part of the click (required by Safari).
     navigator.clipboard
       .write([new ClipboardItem({ "image/png": toPng(image.blob) })])
-      .then(() => setStatus("✓ Image copied. In Telegram, choose the Wisequest group, then press ⌘V (Ctrl+V) to attach it before sending."))
-      .catch(() => setStatus("Couldn't copy the image automatically. Use “Copy image” below, or attach the screenshot in Telegram."));
+      .then(() => setStatus("✓ Image copied. In Slack #main, press ⌘V (Ctrl+V) to attach it, then paste the message too."))
+      .catch(() => setStatus("Couldn't copy the image automatically. Use “Copy image” below, or attach the screenshot in Slack."));
     return true;
   };
 
@@ -345,7 +347,7 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
           ref={ref}
           rows={initialText ? 8 : 4}
           value={text}
-          placeholder={'e.g. "Fix the typo in the second paragraph" (you can start with /todo or not).\nPaste (⌘V) or drop a screenshot here to include it.'}
+          placeholder={'e.g. "Fix the typo in the second paragraph" (you can start with #todo or not).\nPaste (⌘V) or drop a screenshot here to include it.'}
           onChange={(e) => setText(e.target.value)}
         />
         <div className="wq-dev-image-row">
@@ -363,7 +365,7 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
         <label className="wq-dev-check">
           <input type="checkbox" checked={withPage} onChange={(e) => setWithPage(e.target.checked)} /> Include a link to this page
         </label>
-        <p className="wq-dev-muted">Message that will be sent{image ? " (as the image caption)" : ""}:</p>
+        <p className="wq-dev-muted">Message that will be sent:</p>
         <pre className="wq-dev-preview">{message}</pre>
         {canRelay && !sent && (
           <label className="wq-dev-pass">
@@ -379,17 +381,21 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
             </button>
           )}
           <a
-            href={ready ? share : undefined}
+            href={ready ? SLACK_MAIN : undefined}
             aria-disabled={!ready}
             target="_blank"
             rel="noreferrer"
             className={`wq-dev-primary${canRelay ? " wq-dev-secondary" : ""}${ready ? "" : " wq-dev-disabled"}`}
             onClick={(e) => {
               if (!ready) return e.preventDefault();
-              if (!copyImage()) setTimeout(onClose, 300);
+              if (image) copyImage();
+              else {
+                copyText();
+                setStatus("✓ Message copied. In Slack #main, press ⌘V (Ctrl+V) and send.");
+              }
             }}
           >
-            {canRelay ? "or open Telegram" : "Open Telegram to send →"}
+            {canRelay ? "or open Slack" : "Open Slack to send →"}
           </a>
           <button type="button" onClick={() => navigator.clipboard?.writeText(message)} disabled={!ready}>
             Copy message
@@ -404,13 +410,13 @@ export function RequestDialog({ pageUrl, initialText = "", onClose }: { pageUrl:
         <p className="wq-dev-muted">
           {canRelay ? (
             <>
-              <b>Send now</b> posts it in the Wisequest group as the bot (with the screenshot) and queues it for the hourly assistant. Or open Telegram to send it
-              from your own account.
+              <b>Send now</b> files it as a website request (with the screenshot); within the hour the assistant posts it in Slack #main and replies
+              in its thread. Or open Slack to send it from your own account.
             </>
           ) : (
             <>
-              Telegram opens with the message ready: choose the <b>Wisequest</b> group and press Send{image ? " (after pasting the image with ⌘V)" : ""}. It is sent
-              from your own account, so the hourly assistant picks it up.
+              The message is copied: in Slack <b>#main</b>, paste it (⌘V) and press Send{image ? " (paste the image first, then use “Copy message”)" : ""}. It is
+              sent from your own account, and the hourly assistant replies in its thread.
             </>
           )}
         </p>

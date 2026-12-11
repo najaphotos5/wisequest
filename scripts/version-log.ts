@@ -1,10 +1,10 @@
 /**
- * Version links and version logs, so anyone can find the exact change behind a version or a Telegram request.
+ * Version links and version logs, so anyone can find the exact change behind a version or a request.
  *
  *   npx tsx scripts/version-log.ts current            → JSON {version, sha, url} of the live version (latest commit on origin/main)
  *   npx tsx scripts/version-log.ts links <merge_sha>  → JSON {before, after}: the version before and after that commit, each with
  *                                                       the commit it links to (before = the latest commit at that time = its parent)
- *   npx tsx scripts/version-log.ts build [--out dir]  → writes VERSIONS.md (every version) and REQUESTS.md (Telegram requests) to dir
+ *   npx tsx scripts/version-log.ts build [--out dir]  → writes VERSIONS.md (every version) and REQUESTS.md (requests) to dir
  *   npx tsx scripts/version-log.ts publish            → builds both files and pushes them to the `claude/version-log` branch
  *
  * The version of a commit is the VERSION file in that commit (commit subjects are not trusted: some say "vv…" or a stale number).
@@ -158,7 +158,7 @@ function build(dir: string) {
   fs.writeFileSync(path.join(dir, "VERSIONS.md"),
     `# WiseQuest versions\n\nEvery version of wisequest.org, newest first. Each version links to its commit (the exact change). ` +
     `When several commits share a version, the first row is the latest one, which is the one the bot links to.\n` +
-    `Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).\n\n_Updated ${updated}._\n\n` +
+    `Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).\n\n_Updated ${updated}._\n\n` +
     `| Version | Date | Change | Request |\n|---|---|---|---|\n${vrows.join("\n")}\n`);
 
   // REQUESTS.md: every request, newest first. "Before" = the parent commit (the latest commit at that time).
@@ -200,7 +200,7 @@ function build(dir: string) {
     return parts.join("\n");
   });
   fs.writeFileSync(path.join(dir, "REQUESTS.md"),
-    `# WiseQuest requests\n\nEvery request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, ` +
+    `# WiseQuest requests\n\nEvery request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, ` +
     `each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. ` +
     `All versions: [VERSIONS.md](VERSIONS.md).\n\n_Updated ${updated}._\n\n${sections.join("\n")}`);
   return { versions: vrows.length, requests: ids.length };

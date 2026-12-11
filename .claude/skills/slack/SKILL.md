@@ -1,11 +1,11 @@
 ---
 name: slack
-description: The WiseQuest Slack workspace (trial alongside Telegram). Commands start with # (#todo, #status…; no slash commands). ONE channel, #main, holds everything. A feature request gets its own thread (the person's message is the thread): the bot answers and reports progress there, says when the feature is live, and the person replies there for more changes to that feature. Ideas, reports and stories are posted in the channel and discussed in their threads. Ids, reading with scripts/slack-updates.cjs, sending with scripts/slack-send.cjs, mrkdwn formatting, reactions instead of buttons, #commands, and how owners are recognised. Used by every routine that sends bot messages while the Slack trial is on.
+description: "The WiseQuest Slack workspace: the ONLY place the bot talks to people (Telegram was retired on 2026-12-11). Commands start with # (#todo, #status…; no slash commands). ONE channel, #main, holds everything. A feature request gets its own thread (the person's message is the thread): the bot answers and reports progress there, says when the feature is live, and the person replies there for more changes to that feature. Ideas, reports and stories are posted in the channel and discussed in their threads. Ids, reading with scripts/slack-updates.cjs, sending with scripts/slack-send.cjs, mrkdwn formatting, reactions instead of buttons, #commands, and how owners are recognised. Used by every routine that sends or reads bot messages."
 ---
 
-# Slack (trial, running alongside Telegram)
+# Slack: where the bot works
 
-The owners are moving the bot from Telegram to Slack. **During the trial, Telegram keeps working exactly as before**; everything below is done **in addition**. When an owner says Slack is good ("switch to Slack"), Telegram is retired (section 8).
+**Slack is the only place the bot talks to people.** Telegram was retired on 2026-12-11 (owner's instruction): never call the Telegram API, never post there, and ignore `TELEGRAM_BOT_TOKEN` if it is still set.
 
 **One channel for everything: `#main`** (`C0CRG0VHDDK`, renamed from #requests on 2026-12-11; anything that still says "#requests" means this same channel). Every feature lives in **its own thread** there. #announcements, #random and #wisequestwebpage were deleted; #general exists (Slack cannot remove it) but the bot never posts there.
 
@@ -23,7 +23,7 @@ The owners are moving the bot from Telegram to Slack. **During the trial, Telegr
 
 ## 1. Who is an owner
 
-Slack user ids, saved in `state.slack.owners`. Start with the workspace owner and admins: `users.info` → `is_owner` or `is_admin`. A Telegram owner id never applies in Slack. Owner-only decisions (pause/resume, priority, reverting someone else's change) need an owner's message or reaction.
+Slack user ids, saved in `state.slack.owners`. Start with the workspace owner and admins: `users.info` → `is_owner` or `is_admin`. Owner-only decisions (pause/resume, priority, reverting someone else's change) need an owner's message or reaction.
 
 ## 2. Formatting (Slack mrkdwn, not HTML)
 
@@ -31,12 +31,12 @@ Slack user ids, saved in `state.slack.owners`. Start with the workspace owner an
 - Escape `&`, `<`, `>` in text you didn't write as `&amp;`, `&lt;`, `&gt;`.
 - Mentions: `<@U123>`.
 - No expandable blocks: long details go in the thread.
-- `telegram-voice` applies unchanged (Arabic opening and closing, formal English, humour level, Islamic phrases, version line rule 5 with Slack links `<URL|v01.50.00>`, the tag line). Hashtags are plain text in Slack, but keep one tag line for consistency.
+- `bot-voice` applies (Arabic opening and closing, formal English, humour level, Islamic phrases, version line rule 5 with Slack links `<URL|v01.50.00>`, no hashtags: `#` starts a command).
 - **Thread replies never use `reply_broadcast`**, so the channel stays a clean list of features, ideas and reports.
 
 ## 3. Feature requests: one thread per feature
 
-**What counts as a new request:** a new top-level message in `#main` that starts with `#todo` (also accept `@WiseQuest todo` / `<@U0CSFMHLNKA> todo` and a plain `todo …`), or that clearly asks for a website change (telegram-commands "Requests without /todo"); or a direct message to the bot that is a request (answer in the DM thread the same way). They join **the same queue and numbering** as Telegram requests (`task-queue`). Save in `requests[<id>]`: `source: "slack"`, `slack: {channel, ts}` (the message that starts the thread; for the relay, the relay message) and `slack_user` (the requester), and `state.slack.threads[ts] = {kind: "request", id}`.
+**What counts as a new request:** a new top-level message in `#main` that starts with `#todo` (also accept `@WiseQuest todo` / `<@U0CSFMHLNKA> todo` and a plain `todo …`), or that clearly asks for a website change (bot-commands "Requests without /todo"); or a direct message to the bot that is a request (answer in the DM thread the same way). They join **the same queue and numbering** as all other requests (`task-queue`). Save in `requests[<id>]`: `source: "slack"`, `slack: {channel, ts}` (the message that starts the thread; for the relay, the relay message) and `slack_user` (the requester), and `state.slack.threads[ts] = {kind: "request", id}`.
 
 **The thread is the request.** Everything about it happens in the thread of the person's message:
 1. React `:eyes:` on the person's message.
@@ -50,6 +50,10 @@ Slack user ids, saved in `state.slack.owners`. Start with the workspace owner an
 - Something unrelated: answer in the thread that it is a new request, and treat it as one (its own thread: ask the person to post it in the channel, or, if clear, queue it and keep its progress in this thread, saying so).
 - A reply `undo` (or a ↩️ `leftwards_arrow_with_hook` reaction on the done reply) from the requester or an owner: revert that change (ask once before reverting a large change).
 
+### 3b. Website requests (dev mode → GitHub issue)
+
+The website's dev mode sends a request through its relay, which opens a GitHub issue labelled `todo` (hourly routine Step 1b). For each new one, post a top-level message in `#main`: `*📝 Website request #<id> · <title>*` with the request text quoted and the page link. **That message is the request's thread**: everything else follows section 3 (mention nobody unless the issue names a Slack user). Also comment on the GitHub issue as the routine says.
+
 ### 3a. Why `#` and not `/`
 
 Slack refuses unknown `/` commands, and real slash commands need a server that answers within 3 seconds (the bot only runs hourly). So **every command starts with `#`**: `#todo`, `#status 12`… (owner's decision, 2026-12-11; there is no channel with a command's name, so Slack leaves `#todo` as plain text. Never create a channel named like a command.) `@WiseQuest <command>` is accepted too. A Google Apps Script relay for `/todo` exists in the repo (`scripts/slack-relay.gs`) but is **not connected**; if an owner later wants `/` commands, deploy it as its header says. Never answer or react to other bot messages.
@@ -57,18 +61,18 @@ Slack refuses unknown `/` commands, and real slash commands need a server that a
 ## 4. Ideas, reports and stories: posted in the channel, discussed in their threads
 
 - **Daily idea, Thursday site check, 🙋 input requests:** a top-level post in `#main` (save `slack_ts` in `suggestions.json` and `state.slack.threads[ts] = {kind: "idea", id}`). Last line: "React 👍 to do it, 👎 to skip, or reply in the thread with your suggestions."
-  - `+1` / `white_check_mark` = accept (like the Telegram 👍) → it becomes a request: reply in the idea's thread "📌 Request #13 is in the queue", and from then on **the idea's thread is the request's thread** (progress and "✅ Live" there, as section 3).
+  - `+1` / `white_check_mark` = accept (accept) → it becomes a request: reply in the idea's thread "📌 Request #13 is in the queue", and from then on **the idea's thread is the request's thread** (progress and "✅ Live" there, as section 3).
   - `-1` = skip.
   - **Replies in the idea's thread** are suggestions: adjust the idea (an accepted adjustment = accepted idea, with the change), answer questions, and treat a further clear ask there as a follow-up task of that idea's request. A reply that is a new, different suggestion becomes its own request (say so in the thread).
-- **Friday report:** `upload` the PDF with the report as `initial_comment`, the video in its thread. Owners react to it once read (any reaction by an owner = read, telegram-nudges A3). Replies in its thread are answered there; clear asks become requests in that thread.
+- **Friday report:** `upload` the PDF with the report as `initial_comment`, the video in its thread. Owners react to it once read (any reaction by an owner = read, bot-nudges A3). Replies in its thread are answered there; clear asks become requests in that thread.
 - **Stories:** upload the first slide with the caption, the rest in its thread.
-- **Reminders** about an unanswered idea: one reply in that idea's thread (telegram-nudges), mentioning the owners.
+- **Reminders** about an unanswered idea: one reply in that idea's thread (bot-nudges), mentioning the owners.
 - **🕖 Waiting for you (6 PM):** one top-level message with permalinks to the threads that wait for someone.
 - **🚨 Bot alerts:** top-level, mentioning the owners.
 
 ## 5. Commands
 
-Commands work in `#main` (top-level or in any thread) and in direct messages, written **`#<command>`**, e.g. `#status 12` (also accepted: `@WiseQuest status 12`, and in a direct message the bare word): `status`, `status 12`, `queue`, `history`, `requests`, `undo`, `revert 7`, `idea`, `plan`, `report`, `page <name>`, `check`, `stats` and the other statistics commands, `mute`, `help`; owners: `pause`, `resume`, `priority 12`. Only a message that **starts** with `#` + the command word (or `@WiseQuest` + the command word) counts. The bot's own tag lines (`#help`, `#request`) are never commands (a reply in a request's thread needs no command: it is about that feature, section 3). Answer in that message's thread (telegram-commands for content); `status 12` and `requests` link to each request's thread (permalink).
+Commands work in `#main` (top-level or in any thread) and in direct messages, written **`#<command>`**, e.g. `#status 12` (also accepted: `@WiseQuest status 12`, and in a direct message the bare word): `status`, `status 12`, `queue`, `history`, `requests`, `undo`, `revert 7`, `idea`, `plan`, `report`, `page <name>`, `check`, `stats` and the other statistics commands, `mute`, `help`; owners: `pause`, `resume`, `priority 12`. Only a message that **starts** with `#` + the command word (or `@WiseQuest` + the command word) counts. Bot messages are never commands (a reply in a request's thread needs no command: it is about that feature, section 3). Answer in that message's thread (bot-commands for content); `status 12` and `requests` link to each request's thread (permalink).
 
 ## 6. What goes where
 
@@ -85,7 +89,7 @@ Top-level posts notify the channel; thread replies notify only the people in the
 
 ## 7. Pinned guide
 
-`state.slack.guide_ts.requests` is the pinned bot message in `#main`. If it is missing, post and pin it (`pins.add`). Keep it in sync with telegram-pinned when features change.
+`state.slack.guide_ts.requests` is the pinned bot message in `#main`. If it is missing, post and pin it (`pins.add`). Update it whenever commands or what people can do change (bot-commands).
 
 ```
 *📌 How to use the WiseQuest bot*
@@ -119,18 +123,16 @@ Owners only: `#pause` · `#resume` · `#priority 12`
 An idea with no answer gets one reminder in its thread after 3 hours (8 AM–9 PM); at 6 PM a 🕖 Waiting for you note lists anything still waiting. `mute` pauses reminders until the next morning. No reply within two hours? Please send it again.
 📖 For Quran verses or hadith, please include the source (e.g. Quran 2:255, Sahih Muslim 26). The bot never invents or rewords religious text.
 جزاكم الله خيرًا
-#help
 ```
 
-## 8. Trial and switch-over
+## 8. Run summary
 
-- During the trial, every routine that posts to Telegram also posts the same content to Slack as above. A request is handled once, wherever it came from; in Slack its progress is written in its thread; in Telegram as telegram-channel says.
-- Add to each hourly run summary: "Slack: n new messages, n requests, n reactions".
-- When an owner says "switch to Slack": stop posting to Telegram, post one message in the Telegram group and channel with the Slack invite (the owners provide the link; never put it in this public repo), keep reading Telegram for 7 days and answer requests there with the Slack link, then update the skills to make Slack the only place. Never do this without an owner's clear instruction.
+Add to each hourly run summary: "Slack: n new messages, n requests, n reactions".
 
 ## Lessons
 
 <!-- Newest first. -->
+- 2026-12-11: Owner: "Remove telegram and telegram logic." Slack is now the only place; the Telegram skills and scripts were deleted (the state branch keeps its old name `claude/telegram-state`).
 - 2026-12-11: Owner asked for only one channel: #requests renamed #main; #announcements, #random and #wisequestwebpage deleted. Slack posting made independent of Telegram (the weekly report of 2026-12-11 was lost because Telegram failed and the routine stopped before Slack).
 - 2026-12-11: Owner asked for ONE Slack channel: each feature gets its own thread (reply there when done; the person replies there for more on the same feature), and ideas are discussed in their threads. #announcements retired; commands start with # (#todo, #status; first @WiseQuest, then # the same day; a `/todo` relay was built but left unconnected).
 - 2026-12-11: Owner asked to move from Telegram to Slack; workspace, #requests, #announcements and the WiseQuest app were set up, running alongside Telegram as a trial.

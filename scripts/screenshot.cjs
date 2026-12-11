@@ -1,5 +1,5 @@
 /**
- * Screenshot of the part of a page that changed, for the Telegram before/after replies (task-queue skill, 2c).
+ * Screenshot of the part of a page that changed, for the before/after replies in Slack (task-queue skill, 2c).
  *
  *   node scripts/screenshot.cjs <url> <out.png> --text "<words from changed block 1>" [--text "<block 2>" …] --label Before|After
  *   node scripts/screenshot.cjs <url> <out.png> --selector "<css selector>" --label After       (images, buttons, other non-text changes)

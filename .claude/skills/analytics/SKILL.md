@@ -52,7 +52,7 @@ Default format (adapt length to the request):
 • Mostly on: mobile N% · From: <top city/country>
 • Worth fixing: <page> gets visits but people leave quickly (Xs) — <one concrete idea>
 • Good news: <something that's working>
-Next step: <one action, phrased as a /todo line when useful>
+Next step: <one action, phrased as a #todo line when useful>
 ```
 
 Never include personal data (GA4 doesn't give names; don't speculate about individuals). Keep numbers rounded and caveat small samples.
@@ -60,9 +60,9 @@ Never include personal data (GA4 doesn't give names; don't speculate about indiv
 ## 4. Use elsewhere
 
 - **Daily suggestion** (`.claude/skills/daily-suggestion/SKILL.md`): when credentials are available, prefer ideas for pages that get real traffic but low engagement.
-- **Weekly report** (`.claude/skills/weekly-report/SKILL.md`): the Friday Telegram report — progress vs regression and one action. Use it for any recurring/weekly report so the format stays consistent.
-- **Telegram**: for a one-off report in the group, post the short format above (one message).
-- **Telegram commands:** members can ask the hourly assistant directly with `/stats`, `/top`, `/live`, `/sources`, `/where`, `/devices`, `/downloads`, `/trend`, `/compare`, `/journey`, `/report` and `/page <name>` (see `.claude/skills/telegram-commands/SKILL.md`). Reports: `overview`, `pages`, `realtime`, `sources`, `geo`, `devices`, `downloads` (file_download events by file), `daily`, `landing`.
+- **Weekly report** (`.claude/skills/weekly-report/SKILL.md`): the Friday Slack report — progress vs regression and one action. Use it for any recurring/weekly report so the format stays consistent.
+- **Slack**: for a one-off report in #main, post the short format above (one message).
+- **Slack commands:** members can ask the hourly assistant directly with `#stats`, `#top`, `#live`, `#sources`, `#where`, `#devices`, `#downloads`, `#trend`, `#compare`, `#journey`, `#report` and `#page <name>` (see `.claude/skills/bot-commands/SKILL.md`). Reports: `overview`, `pages`, `realtime`, `sources`, `geo`, `devices`, `downloads` (file_download events by file), `daily`, `landing`.
 
 ## Lessons
 

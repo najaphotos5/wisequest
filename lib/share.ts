@@ -4,7 +4,7 @@ import { site } from "./site";
 
 /**
  * Link-preview metadata (Open Graph + Twitter card) so links shared in
- * WhatsApp, Telegram and social media show a picture. Each page uses its own
+ * WhatsApp, Slack and social media show a picture. Each page uses its own
  * cover photo (resized copies in public/img/share, under 300 KB); pages
  * without one use the default WiseQuest photo.
  *
