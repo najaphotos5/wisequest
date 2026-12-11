@@ -2,7 +2,7 @@
 
 Every request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-11 02:16 UTC._
+_Updated 2026-12-11 03:02 UTC._
 
 ## Request 63
 
@@ -317,7 +317,7 @@ Status: ✅ Done
 
 ## Request 39
 
-**History page: updated the Instagram video title**
+**History page: new Instagram video title**
 
 Status: ✅ Done
 
@@ -325,13 +325,9 @@ Status: ✅ Done
 
 **Changed:** History page: the Instagram video retitled as requested.
 
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-06 | [v01.32.05](https://github.com/najaphotos5/wisequest/commit/b494b52d136af1d3135f9afe5648171cd57dd289) → [v01.32.06](https://github.com/najaphotos5/wisequest/commit/fd59e9b86946e7aa4ea9ca84e17cc21f526ef2ab) | History page: the Instagram video retitled as requested. | [changes](https://github.com/najaphotos5/wisequest/compare/b494b52d136a...fd59e9b86946) · [PR #41](https://github.com/najaphotos5/wisequest/pull/41) |
-
 ## Request 38
 
-**Stories page: removed two videos**
+**Stories page featured video title**
 
 Status: ✅ Done
 
@@ -339,25 +335,19 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-06 | [v01.32.03](https://github.com/najaphotos5/wisequest/commit/3548949517aa83c403012847f3a7d0602815defa) → [v01.32.04](https://github.com/najaphotos5/wisequest/commit/d6bf7ccccdfb7e6841eaa9cfc9099861c014d746) | Stories page: the two videos removed. | [changes](https://github.com/najaphotos5/wisequest/compare/3548949517aa...d6bf7ccccdfb) · [PR #39](https://github.com/najaphotos5/wisequest/pull/39) |
-| task 3 | 2026-12-06 | [v01.32.04](https://github.com/najaphotos5/wisequest/commit/d6bf7ccccdfb7e6841eaa9cfc9099861c014d746) → [v01.32.05](https://github.com/najaphotos5/wisequest/commit/b494b52d136af1d3135f9afe5648171cd57dd289) | Stories page: the featured video added at the top, under the introduction. | [changes](https://github.com/najaphotos5/wisequest/compare/d6bf7ccccdfb...b494b52d136a) · [PR #40](https://github.com/najaphotos5/wisequest/pull/40) |
 | task 4 | 2026-12-06 | [v01.37.02](https://github.com/najaphotos5/wisequest/commit/a8fad781a14d1ebb656fbdf5cbb9e1bc8fc652de) → [v01.37.03](https://github.com/najaphotos5/wisequest/commit/734a5246bd7c7775ae7837eb1059627c16f0d8ea) | Stories page: the featured video given its exact YouTube title. | [changes](https://github.com/najaphotos5/wisequest/compare/a8fad781a14d...734a5246bd7c) · [PR #42](https://github.com/najaphotos5/wisequest/pull/42) |
 
 - Task 2: 🙏 Declined. Not done: the section rename was dropped.
 
 ## Request 37
 
-**Tidied the inner peace Q&A page**
+**Tidied inner peace Q&A page**
 
 Status: ✅ Done
 
 **Asked:** Tidy the inner peace Q&A page (accepted idea).
 
 **Changed:** Inner peace Q&A: a leftover first line removed, the intro heading made a paragraph, the five steps given proper headings and alt text added to the last image.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-05 | — → [v01.32.03](https://github.com/najaphotos5/wisequest/commit/3548949517aa83c403012847f3a7d0602815defa) | Inner peace Q&A: a leftover first line removed, the intro heading made a paragraph, the five steps given proper headings and alt text added to the last image. | [changes](https://github.com/najaphotos5/wisequest/commit/3548949517aa83c403012847f3a7d0602815defa) · [PR #38](https://github.com/najaphotos5/wisequest/pull/38) |
 
 ## Request 36
 

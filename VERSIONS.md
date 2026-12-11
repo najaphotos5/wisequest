@@ -3,10 +3,16 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-11 02:16 UTC._
+_Updated 2026-12-11 03:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.50.00](https://github.com/najaphotos5/wisequest/commit/a646acc2848819ba02afd0bf3f98bdbd0194d972) | 2026-12-10 | Telegram bot: WiseQuest channel trial alongside the group (ideas, reports, stories and request posts in the channel; requests from comments and private chats; comment threads) |  |
+| [v01.49.04](https://github.com/najaphotos5/wisequest/commit/ff42d130723fd9eaf092c5c03648245719385760) | 2026-12-10 | Telegram bot: request messages tagged #request #r<id> again (no topic per request) |  |
+| [v01.49.03](https://github.com/najaphotos5/wisequest/commit/a3e89a4584ba1cd29810f64a76aa11d8e7f5b1dc) | 2026-12-10 | Telegram bot: Requests topic guide matches one card per request |  |
+| [v01.49.02](https://github.com/najaphotos5/wisequest/commit/a47636ce30ef41f6cea7ab632e4ba2a3730e9b74) | 2026-12-10 | Telegram bot: one card per request with status reactions on the card; a question is the only extra message |  |
+| [v01.49.01](https://github.com/najaphotos5/wisequest/commit/219a06dc4ddc134e27d825e3d3c2af9c4aea0374) | 2026-12-10 | Telegram bot: Requests topic created and old request topics deleted; Topics check runs every run; send helper prints non-message results |  |
+| [v01.49.00](https://github.com/najaphotos5/wisequest/commit/06a9283d68ebbcd5be4ab294fc7ae8ef2521983a) | 2026-12-10 | Stories: three times a week (Tue, Thu, Sat), always posted in General with a rotating theme, ready for owners to post as the group's story |  |
 | [v01.48.00](https://github.com/najaphotos5/wisequest/commit/6fbbd771bb30cd6f0b14622f04edf6cbb8ed409f) | 2026-12-10 | Telegram bot: one edited message per batch of requests in a single Requests topic (no per-request topics, done messages or follow-ups), one tag per message, version line enforced by scripts/telegram-send.cjs |  |
 | [v01.47.10](https://github.com/najaphotos5/wisequest/commit/96c8ce203dfd439f46bdd59e681da09e09de9634) | 2026-12-11 | Moved the How to Become Muslim video to the Become Muslim page and added it to What is Islam? | [#63.1](REQUESTS.md#request-63) |
 | [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) | 2026-12-11 | Moved the What is Islam video to the What is Islam? page | [#62.1](REQUESTS.md#request-62) |
@@ -51,9 +57,3 @@ _Updated 2026-12-11 02:16 UTC._
 | [v01.37.00](https://github.com/najaphotos5/wisequest/commit/ab94e697dccd63f0f6d473d43aca95d39917bb15) | 2026-12-06 | Telegram bot: headline first line on every message, details folded in expandable quotes, silent messages when nothing is needed, tap buttons (Do it / Skip / Publish / I've read it / Undo), one reminder plus an evening 'waiting for you' note |  |
 | [v01.36.00](https://github.com/najaphotos5/wisequest/commit/3245b17bc0724b6f21bfe8ca4d6af2eba75243a5) | 2026-12-06 | Stories: twice-weekly story images (1080×1920) of visitors, records, improvements and progress charts, posted only when there is something worth showing |  |
 | [v01.35.00](https://github.com/najaphotos5/wisequest/commit/889d4cd08a8f31d9e2ee207a3111694a50d81888) | 2026-12-06 | Telegram bot: one live status card per request (edited, pinned in its topic), done text as the screenshot album caption, pinned guides in the fixed topics, statistics answered in Reports, temporary notes tidied away |  |
-| [v01.34.00](https://github.com/najaphotos5/wisequest/commit/30423ff54f4334c756b81156ac4ba63ce820861e) | 2026-12-06 | Telegram bot: Topics support — one topic per request (closed when done) plus Daily ideas, Reports and Bot alerts topics; switches on automatically once owners enable Topics |  |
-| [v01.33.00](https://github.com/najaphotos5/wisequest/commit/cd1033da2fcb820d9e84acf11ae2a63fdec1785f) | 2026-12-06 | Telegram bot: every message ends with hashtags (#request #r12, #idea, #input, #report…) so a tap shows one topic or request |  |
-| [v01.32.06](https://github.com/najaphotos5/wisequest/commit/fd59e9b86946e7aa4ea9ca84e17cc21f526ef2ab) | 2026-12-06 | History page: updated the Instagram video title | [#39.1](REQUESTS.md#request-39) |
-| [v01.32.05](https://github.com/najaphotos5/wisequest/commit/b494b52d136af1d3135f9afe5648171cd57dd289) | 2026-12-06 | Stories page: added a featured video at the top | [#38.3](REQUESTS.md#request-38) |
-| [v01.32.04](https://github.com/najaphotos5/wisequest/commit/d6bf7ccccdfb7e6841eaa9cfc9099861c014d746) | 2026-12-06 | Stories page: removed two videos | [#38.1](REQUESTS.md#request-38) |
-| [v01.32.03](https://github.com/najaphotos5/wisequest/commit/3548949517aa83c403012847f3a7d0602815defa) | 2026-12-05 | Tidied the inner peace Q&A page | [#37.1](REQUESTS.md#request-37) |
