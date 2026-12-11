@@ -1,5 +1,5 @@
 {
-  "offset": 109084648,
+  "offset": 109084653,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 64,
@@ -2243,11 +2243,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1796957357,
-    "run": "2026-12-11T02:49Z"
-  },
-  "last_run_at": 1796955417,
+  "lock": null,
+  "last_run_at": 1796957367,
   "health": {
     "failures": 0
   },
@@ -2259,7 +2256,7 @@
     "reports_guide": 274,
     "alerts": 275,
     "alerts_guide": 276,
-    "checked_at": 1796947859,
+    "checked_at": 1796957367,
     "is_forum": true,
     "can_manage": true,
     "can_pin": true,
