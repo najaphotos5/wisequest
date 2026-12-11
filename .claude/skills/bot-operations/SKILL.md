@@ -27,25 +27,27 @@ node scripts/telegram-updates.cjs fetch <state.offset> > /tmp/updates.json   # d
 node scripts/telegram-updates.cjs ack <nextOffset from the JSON>             # only after processing, and after saving state.offset
 ```
 
-- `fetch` always asks for `message`, `message_reaction` and `callback_query` (button taps).
+- `fetch` always asks for `message`, `message_reaction`, `callback_query` (button taps), `channel_post` and `message_reaction_count` (anonymous channel reaction totals). Each update has `where` (`group`, `channel`, `private`, `other`), and a comment under a channel post also has `post_thread` (telegram-channel).
 - It cross-checks with Telegram's pending count and retries up to 3 times when Telegram says messages are waiting but returns none.
 - It prints a summary line (number of updates, ids, age of the oldest). **Copy that line into the run summary.**
 - If a message turns out to be much older than the previous run, say so in the run summary ("arrived late from Telegram: sent HH:MM, first seen HH:MM"). That makes delivery delays visible.
 
-## 1c. Every run: read these skills and check Topics (after taking the lock)
+## 1c. Every run: read these skills and check the chats (after taking the lock)
 
 The routine prompt is short on purpose; the rules live in the skills. **Every hourly run reads all of these before sending anything**, because each one changes how messages look or where they go:
 - `.claude/skills/telegram-voice/SKILL.md`: wording, the headline first line, HTML formatting, expandable details, silent sends, buttons and hashtags
-- `.claude/skills/telegram-topics/SKILL.md`: where each message goes
+- `.claude/skills/telegram-channel/SKILL.md`: **where each message goes** (channel posts, comment threads, the group), requests and their progress comments
+- `.claude/skills/telegram-topics/SKILL.md`: Topics are off; never recreate them; tidying temporary notes
 - `.claude/skills/telegram-commands/SKILL.md`, `.claude/skills/task-queue/SKILL.md` and `.claude/skills/telegram-nudges/SKILL.md`
-- `.claude/skills/telegram-channel/SKILL.md`: the channel trial (posting to the channel too, requests from comments and private chats, comment threads)
 
-**Sending (every routine):** send or edit every group message with `node scripts/telegram-send.cjs <method> <body.json> [--file field=path]`, never raw curl. It adds the live version line to any message that lacks one (telegram-voice rule 5), so no message goes out without a version, and resends as plain text if Telegram rejects the HTML.
+**Sending (every routine):** send or edit every group or channel message with `node scripts/telegram-send.cjs <method> <body.json> [--file field=path]`, never raw curl. It adds the live version line to any message that lacks one (telegram-voice rule 5), so no message goes out without a version, and resends as plain text if Telegram rejects the HTML.
 
-**Topics check (EVERY run, before processing updates, even when nothing new arrived; never skip it or rely on the saved state, owner rule 2026-12-10):** follow `telegram-topics` section 1:
-- `getChat` to see whether `is_forum` is on, and `getChatMember` for the bot's own rights (`can_manage_topics`, `can_pin_messages`).
-- If Topics are on and the bot can manage them, make sure the fixed topics (📋 Requests, 💡 Daily ideas, 📊 Reports, 🚨 Bot alerts) exist, do the one-time move from per-request topics (telegram-topics section 3) if `state.topics.request_topics_deleted` is not set, and have their pinned guides (`telegram-topics` section 2), creating any that are missing and saving the ids in `state.topics`.
-- Record the result as `state.topics.checked_at`, `is_forum`, `can_manage`, `can_pin`, and put one line in the run summary: "Topics: on/off · manage: yes/no · pin: yes/no · fixed topics: ok/created/missing".
+**Chats check (EVERY run, before processing updates, even when nothing new arrived):**
+- `getChat(-1004488348585)`: the group's `linked_chat_id` should be the channel `-1005630460332`, and `is_forum` should be off.
+- `getChatMember` on the channel for the bot: it should be an administrator that can post, edit and delete.
+- If something is wrong, post one `#alert` to the owners in the group, at most once a day (telegram-topics section 1).
+- If `state.channel.guide_message_id` is missing, post and pin the channel guide (telegram-channel section 6).
+- Put one line in the run summary: "Chats: channel linked yes/no · bot admin yes/no · channel: n posts, n comments, n reactions".
 
 ## 2. Missed messages (start of every run, after taking the lock)
 
@@ -63,7 +65,7 @@ The hourly run keeps `state.health = {failures, last_error_kind, alerted_at}`.
 - **A failed run** is one that could not finish its main work: the build or check-links failed on main itself, merging or deploying failed, the state push failed after retries, or GitHub was unreachable. Then add 1 to `failures` and set `last_error_kind`.
 - **A successful run** sets `failures = 0`.
 - **Alert** when `failures ≥ 2` and there has been no alert in the last 12 hours (`alerted_at`). Post one short message to the group:
-  - send it in the 🚨 Bot alerts topic (`message_thread_id` = `state.topics.alerts`) when Topics are on (telegram-topics), otherwise in the chat
+  - send it in the group (telegram-channel section 2), never in the channel
   - mention both owners as `<a href="tg://user?id=5763295123">owner</a>` and `<a href="tg://user?id=5186537636">owner</a>`, with `parse_mode: HTML`
   - add one formal English line per problem, e.g. "The last 2 runs could not publish: the website build is failing on main. Please take a look."
   - then set `alerted_at`
@@ -94,10 +96,10 @@ Cron times are in UTC, and Pacific time shifts on the second Sunday of March and
 - **Daily idea (6 AM Pacific, every day except Friday) and weekly report (Friday 6 AM Pacific):** each routine is scheduled at **both** possible UTC hours, and its skill starts with a guard: "If the current hour in America/Los_Angeles is not <the target hour>, stop immediately without doing anything."
   - daily: crons at 13:00 and 14:00 UTC, Saturday–Thursday (`0 13,14 * * 0-4,6`); its skill also stops on Fridays
   - weekly: Fridays at 13:00 and 14:00 UTC (`0 13,14 * * 5`)
-  - stories (`stories` skill, Tuesday, Thursday and Saturday 10 AM Pacific, always posted, in General): 17:00 and 18:00 UTC on Tuesdays, Thursdays and Saturdays (`0 17,18 * * 2,4,6`), guard 10:00–10:59 AM.
+  - stories (`stories` skill, Tuesday, Thursday and Saturday 10 AM Pacific, always posted, in the channel): 17:00 and 18:00 UTC on Tuesdays, Thursdays and Saturdays (`0 17,18 * * 2,4,6`), guard 10:00–10:59 AM.
   - site review (`site-review` skill, Friday 12:30 AM Pacific, around midnight when no other routine is busy: the hourly assistant runs at :01 and finishes in ~10 minutes, the health check at :15): Fridays at 07:30 and 08:30 UTC (`30 7,8 * * 5`), guard 12:00–12:59 AM
   - 6 AM Pacific is 14:00 UTC in winter (PST) and 13:00 UTC in summer (PDT).
-- **The hourly assistant** runs every hour, so it needs no change. Its time-of-day rules (reminders, the check-in) always use America/Los_Angeles time.
+- **The hourly assistant** runs every hour, so it needs no change. Its time-of-day rules (reminders, the evening note) always use America/Los_Angeles time.
 
 ## 6. Pause
 

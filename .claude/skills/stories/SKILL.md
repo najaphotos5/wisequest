@@ -1,18 +1,18 @@
 ---
 name: stories
-description: Make and post "story" slides for the WiseQuest Telegram group: tall 1080×1920 images (phone-story format) celebrating the site's progress, such as visitors this week or month, records and milestones, pages improved, the most-read pages and progress charts, ready for members to forward or post as their own Telegram, WhatsApp or Instagram story. Posts three times a week (Tuesday, Thursday and Saturday, 10 AM Pacific; never fewer than two a week) in the group's General chat; the first story after a month ends is a monthly recap. Rendered with `npx tsx scripts/story-cards.ts`. Used by the "WiseQuest stories" cloud routine. Edit the Lessons section to steer it.
+description: Make and post "story" slides for the WiseQuest Telegram group: tall 1080×1920 images (phone-story format) celebrating the site's progress, such as visitors this week or month, records and milestones, pages improved, the most-read pages and progress charts, ready for members to forward or post as their own Telegram, WhatsApp or Instagram story. Posts three times a week (Tuesday, Thursday and Saturday, 10 AM Pacific; never fewer than two a week) in WiseQuest - Channel; the first story after a month ends is a monthly recap. Rendered with `npx tsx scripts/story-cards.ts`. Used by the "WiseQuest stories" cloud routine. Edit the Lessons section to steer it.
 ---
 
 # Stories: progress worth sharing
 
 **Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
 
-**Channel trial:** after posting in the group, also post the same in the WiseQuest channel as `.claude/skills/telegram-channel/SKILL.md` section 2 says (copyMessage with the same buttons), and save its `channel_message_id`.
+**Where:** post it in **WiseQuest - Channel** (`-1005630460332`), not in the group, as `.claude/skills/telegram-channel/SKILL.md` section 2 says. Use the same `node scripts/telegram-send.cjs` call, with `chat_id` set to the channel and no `message_thread_id`, and save the post id as `channel_message_id`. Discussion happens in its comments. Wherever this file says to send to `-1004488348585` or to a topic, use the channel instead.
 
 
-Three times a week (owner rule, 2026-12-10: at least 2–3 a week, visible to the whole group) the bot posts a short story: 3–6 tall slides with big numbers, a chart or two, the pages improved, a page worth reading, and a closing slide with the site's address. It goes to **General**, so everyone in the group sees it, not only those who open a topic.
+Three times a week (owner rule, 2026-12-10: at least 2–3 a week, posted in the channel so everyone sees it) the bot posts a short story: 3–6 tall slides with big numbers, a chart or two, the pages improved, a page worth reading, and a closing slide with the site's address. It goes to **General**, so everyone in the group sees it, not only those who open a topic.
 
-Telegram doesn't let bots post real Stories for a group (only an admin's own account can, and the group needs enough boosts). So the bot posts the slides as an album in General, and the caption invites an owner to post them as **the group's story** (group profile → add a story, choose the images) and members to share them as their own.
+Telegram doesn't let bots post real Stories for a group (only an admin's own account can, and the group needs enough boosts). So the bot posts the slides as an album in **WiseQuest - Channel**. The caption invites an owner to post them as **the channel's story** (channel profile → add a story, choose the images), and members to share them as their own.
 
 **Time guard (daylight saving):** this routine is scheduled at two UTC times (`bot-operations` section 5). If the current time in America/Los_Angeles is not between 10:00 and 10:59 AM on a Tuesday, Thursday or Saturday, stop immediately and do nothing, unless the routine prompt says this is a manual run. Also stop if `stories.json` already has an entry (posted or skipped) for today.
 
@@ -65,7 +65,7 @@ Always start with a **cover** and end with a **closing** slide. In between, pick
 
 ## 5. Post and log
 
-1. `sendMediaGroup` to `-1004488348585` with the PNGs as photos, in order, in **General** (no `message_thread_id`), so the whole group sees it. Send with `node scripts/telegram-send.cjs sendMediaGroup … --file …`.
+1. `sendMediaGroup` to the channel `-1005630460332` with the PNGs as photos, in order (no `message_thread_id`), so everyone sees it. Send with `node scripts/telegram-send.cjs sendMediaGroup … --file …`.
 2. The **caption on the first photo** (under 1,000 characters, `parse_mode: "HTML"`, `disable_notification: true`), following `telegram-voice`, starting with the headline `<b>📸 Story · This week at WiseQuest</b>` (or "This month…"):
    - an Arabic opening (e.g. ما شاء الله، تبارك الله for good news), then
    - formal English: one line on what the story shows, then "Owners: please post these as the group's story (open the group's profile and add a story with these images). Everyone: feel free to share them as your own story, so more people discover wisequest.org."

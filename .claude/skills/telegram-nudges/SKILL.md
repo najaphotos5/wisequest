@@ -1,11 +1,15 @@
 ---
 name: telegram-nudges
-description: When and how the WiseQuest bot sends unprompted messages in the Telegram group. (A) one gentle reminder when a question or idea gets no answer for 3 hours. (A3) one "you may have missed it" reminder about the Friday report until each owner has liked it. (A4) one evening "waiting for you" note in General listing what still needs a person. (B) one playful Arabic check-in in the afternoon on quiet days. Only /mute pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4).
+description: When and how the WiseQuest bot sends unprompted messages in the Telegram group. (A) one gentle reminder when a question or idea gets no answer for 3 hours. (A3) one "you may have missed it" reminder about the Friday report until each owner has liked it. (A4) one evening "waiting for you" note in the group listing what still needs a person. (B was the quiet-day check-in, removed 2026-12-10.) Only /mute pauses them; a 👎 never does. Used every run by the hourly assistant (its Step 4).
 ---
 
-# Nudges: reminders and the quiet-day check-in
+# Nudges: reminders and the evening note
 
-**Topics:** if the group has Topics turned on, every message goes to the right topic (`message_thread_id`) as `.claude/skills/telegram-topics/SKILL.md` says. Reminders go in the same topic as the message they are about; check-ins go to General.
+**Where (telegram-channel):**
+- Ideas and reports are channel posts. A reminder about one is a **comment under that post**: a reply to its copy in the group, `state.channel.threads[<channel_message_id>]`.
+  - If the copy isn't known, skip the reminder and let the item appear in A4.
+- The evening note (A4) goes in the group.
+- The quiet-day check-in (B) is removed.
 
 The hourly assistant runs this **every run**, even when nothing else happened. All wording follows `.claude/skills/telegram-voice/SKILL.md`: an Arabic opening and closing, and formal English for all information.
 
@@ -76,10 +80,13 @@ Requests get one message only, their request card (task-queue 3). The 💯 react
 
 The weekly report (with the PDF analysis) is posted on Fridays at 6 AM Pacific and asks for nothing, so people can easily scroll past it. Send **one** friendly reminder about it.
 - **Find it:** the latest entry in `reports.json` (branch `claude/telegram-state`, written by the weekly report; read it, never write it) whose `message_id` was posted today (Pacific). Track it in `state.awaiting` as `{key: "w<message_id>", kind: "report", message_id, sent_at}` the first time you see it.
-- **Read = a like:** the report counts as read by an owner when that owner reacts to it (👍 or any reaction) or replies to it. Record it as `read_by` on the awaiting entry, using the owners' Telegram ids (telegram-commands: 5763295123 and 5186537636; ids only, no names). **Close** the entry once every owner has read it, or on a 👎 (see "Never remind about a disliked message"). Reactions from other members are welcome but don't close it.
+- **Read:** the report counts as read by an owner when that owner does any of these:
+  - taps its `✅ I've read it` button;
+  - reacts to its copy in the group (channel reactions are anonymous and don't count);
+  - comments under it. Record it as `read_by` on the awaiting entry, using the owners' Telegram ids (telegram-commands: 5763295123 and 5186537636; ids only, no names). **Close** the entry once every owner has read it, or on a 👎 (see "Never remind about a disliked message"). Reactions from other members are welcome but don't close it.
 - **Send** it when all of these hold: not muted (`/mute`), 8:00–21:00 America/Los_Angeles, and the 3-hour timer since the report is due (rounded down, so around 8:30–9:00 AM). If that time passes on Friday with the bot unable to send, send it on the first run up to 21:00 the same day; never on another day.
 - Only **one** reminder per report, never a second one. It counts toward the "at most 2 reminders per run" limit.
-- **Attach the PDF again:** send the reminder with `sendDocument` (`document` = the report's `pdf_file_id` from `reports.json`, `caption` = the text below, `reply_parameters` to the report), so the analysis is right there. If there is no `pdf_file_id`, send the text alone with `sendMessage`.
+- **Attach the PDF again:** send the reminder as a comment under the report with `sendDocument` (`chat_id` = the group, `document` = the report's `pdf_file_id` from `reports.json`, `caption` = the text below, `reply_parameters` to the report's copy in the group), so the analysis is right there. If there is no `pdf_file_id`, send the text alone with `sendMessage`.
 - **Text** (the caption), to the group (plural), short:
   - an Arabic opening (a light joke only as often as the `HUMOUR_LEVEL` table gives for reminders; Friday touch, e.g. جمعة مباركة)
   - formal English: "In case you missed it, this week's website report is above, with the full analysis attached here as well. It shows what went well and what did not compared with last week, and takes about a minute to read. Once you have read it, please react 👍 to the report so we know it has been seen."
@@ -87,7 +94,7 @@ The weekly report (with the PDF analysis) is posted on Fridays at 6 AM Pacific a
 
 ## A4. Evening "waiting for you" note (once a day)
 
-On the first run at or after **18:00 America/Los_Angeles** (up to 21:00), post **one** short note in **General** listing everything that still needs a person, if anything does:
+On the first run at or after **18:00 America/Los_Angeles** (up to 21:00), post **one** short note in the **group** listing everything that still needs a person, if anything does:
 - open `state.awaiting` entries (request-card questions, ideas, input requests, offers) that already had their one reminder, or that are older than 6 hours (request-card questions: from the first evening after they were asked), each linking to its card or message
 - today's Friday report not yet read by an owner (after its A3 reminder)
 Skip it when nothing is waiting, when `/mute` is active for the group (`muted_all_until`), or when one was already sent today (`state.last_waiting_note_date`).
@@ -101,62 +108,16 @@ Format (HTML, with a notification):
 Please take your time; a reply or a tap on the message is all that is needed.
 #waiting
 ```
-- One line per item, at most 6 (then "…and N more"), each linking to the exact message (`https://t.me/c/4488348585/<message_id>`, or with the topic id when Topics are on: telegram-topics section 4).
+- One line per item, at most 6 (then "…and N more"), each linking to the exact post (a channel post: `https://t.me/c/5630460332/<post id>`; a group message: `https://t.me/c/4488348585/<message_id>`).
 - Items listed here get **no further reminders**. An item stays in the note on later evenings until it is answered, but never more than 3 evenings; after that, close its entry silently.
 - Set `state.last_waiting_note_date` = today.
 
-## B. Quiet-day check-in (once a day, ~3 PM Pacific)
+## B. (Removed 2026-12-10) No quiet-day check-in
 
-On a day when people haven't engaged much, the bot posts **one** friendly check-in to the **whole group** (plural forms) and offers help.
-
-**Track activity:**
-- `state.activity` = `{date: "<YYYY-MM-DD in America/Los_Angeles>", human_events: n}`.
-- Every run, add the number of non-bot group messages and reactions from that run's updates.
-- When the Pacific date changes, reset it to `{date: today, human_events: 0}`.
-
-**Send** on the first run at or after **15:00 America/Los_Angeles** (or later the same day, up to 21:00, if that run was missed), when all of these hold:
-- `state.activity.human_events` today is **≤ 1**
-- `state.last_checkin_date` is not today
-- nudges are not muted (`muted_all_until` is in the past or missing)
-- the bot sent fewer than 2 reminders today
-- nobody was frustrated or upset in the group today
-- the "ignored" rule below doesn't apply
-
-Then send one message (not a reply), set `state.last_checkin_date` = today and append `{date, message_id}` to `state.checkins` (keep the last 14).
-
-**Message (keep it short: 3 lines at most, and different from the last 5 check-ins):** one Arabic line (playful as often as `HUMOUR_LEVEL` allows, otherwise warm, e.g. حياكم الله، طابت أوقاتكم), then formal English, then an Arabic closing:
-```
-شبيك لبيك، كلود بين إيديكم 🧞
-It has been a quiet day. Is there anything I can help with? You can send /todo with a request at any time, or reply here with an idea.
-دمتم في حفظ الله
-```
-
-**Arabic lines** (plural; rotate, never one that is in `recent_phrases` or was used in the last 5 check-ins; new lines in the same spirit are welcome, as often as `ARABIC_VARIETY` in telegram-voice allows):
-- شبيك لبيك، كلود بين إيديكم 🧞
-- وينكم يا جماعة؟ اشتقنالكم 😄
-- الهدوء هاد بخوّف 😅
-- قاعد لحالي هون من الصبح 🥲
-- طول النهار ناطركم 😏
-- ما حدا محتاج شي؟ ولا حتى تعديل فاصلة؟ 😏
-- يا جماعة أنا موجود ترى 😄
-- الموقع عم يسأل عنكم 😅
-- صرت أحكي مع حالي 🥲
-- خلصت شغلي وقاعد بتفرج على السقف 😅
-- حدا يعطيني شغلة قبل ما أنام 😴
-- لا تخلوني عاطل عن العمل 😏
-
-Vary the English line too, always formally. For example:
-- "If there is anything you would like changed on the website, please let me know."
-- "I am available if anyone has a request or an idea."
-- "Is there anything on the website you would like me to improve today?"
-
-**Rules:**
-- **Once a day at most.** Never a second check-in on the same Pacific date, whatever happens.
-- **If ignored:** if the last 3 check-ins got no reaction and no reply, skip the next 3 days. It should never become noise.
-- **Humour:** a check-in jokes as often as the `HUMOUR_LEVEL` table gives for check-ins, even though nobody asked for a change. All of telegram-voice section 5's other limits still apply: Arabic only, never والله or any religious phrase in the joke, never on a day someone was upset.
-- **Replies:** a reply or reaction to the check-in counts as engagement; a 👎 only means they didn't like that check-in (vary the next one), it pauses nothing. A request in reply is handled like any `/todo`.
+The group is now for requests and commands only (telegram-channel), so the bot no longer posts an afternoon check-in. Keep tracking `state.activity` only if another rule uses it.
 
 ## Lessons
 
 <!-- Newest first. -->
+- 2026-12-10: The channel split ended the quiet-day check-in. Idea and report reminders are now comments under their channel posts.
 - 2026-11-25: Owner asked for one playful check-in on quiet days, around 3 PM, to the whole group.

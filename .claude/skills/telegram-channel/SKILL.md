@@ -1,88 +1,158 @@
 ---
 name: telegram-channel
-description: The WiseQuest Telegram CHANNEL (trial, alongside the group): its ids, what the bot posts there, how requests arrive from channel comments or private messages, one channel post per request with its comment thread, reactions and buttons on channel posts, and how the trial ends. Used by every routine that sends Telegram messages (hourly assistant, daily idea, weekly report, stories) while the trial is on.
+description: The WiseQuest Telegram CHANNEL and how it splits work with the group. The channel shows everything (daily ideas, reports, stories and ONE post per request, with progress in that post's comments); the group, which is the channel's linked discussion group, is where people send requests and commands and where comments live. Ids, comment threads, where every kind of message goes, reactions, buttons and the channel guide. Used by every routine that sends Telegram messages (hourly assistant, daily idea, weekly report, stories, health check).
 ---
 
-# The WiseQuest channel (trial, running alongside the group)
+# The WiseQuest channel and group
 
-The owners are trying a **channel** with comments as the future home of the bot, because every post there gets its own comment thread. **During the trial the group keeps working exactly as before**: nothing in the other skills changes for the group. This skill adds the channel on top. When the owners are happy, they will say so, and the group is retired (section 7).
-
-| Chat | Id | What it is |
+| Chat | Id | What it is for |
 |---|---|---|
-| WiseQuest group | `-1004488348585` | the current group with Topics (unchanged) |
-| **Wisequest** channel | `-1005792559357` | only admins (and the bot) post; everyone reads, reacts and comments |
-| **Wisequest Chat** | `-1005844438301` | the channel's linked discussion group: every channel post is copied here automatically and its comments are replies to that copy |
+| **WiseQuest - Channel** | `-1005630460332` | everything people read: daily ideas, site checks, the Friday report, stories, and **one post per request**. Only admins and the bot post; everyone reads, reacts and comments |
+| **WiseQuest group** | `-1004488348585` | where people **send requests** (`/todo` or a clear ask) and **commands**. It is also the channel's linked discussion group: every comment under a channel post is a message here |
 
-The bot is an admin of both the channel (post, edit, delete) and Wisequest Chat. `scripts/telegram-updates.cjs` labels every update with `where`: `group`, `channel`, `comments` (Wisequest Chat), `private` (someone's private chat with the bot) or `other` (ignore). State for the channel lives in `state.channel` on `claude/telegram-state`:
-`{id, comments_id, threads: {"<channel post id>": <Wisequest Chat message id>}, guide_message_id, started: "2026-12-11"}`.
+- Topics are **off** in the group (a discussion group cannot have them). Never create topics or ask to turn them on.
+- The bot is an admin of both.
+- **Retired:** the trial channel "Wisequest" (`-1005792559357`) and its "Wisequest Chat" (`-1005844438301`). Never post there, and ignore any updates from them.
 
-## 1. Comment threads (how replies work)
+`scripts/telegram-updates.cjs` labels every update with `where`:
+- `channel`: a channel post, or channel reaction totals
+- `group`: a group message or comment, a reaction, or a button tap
+- `private`: someone's private chat with the bot
+- `other`: ignore
 
-- When the bot (or an admin) posts in the channel, Telegram copies the post into Wisequest Chat. That copy arrives as a `message` update with `where: "comments"`, `is_automatic_forward: true` and `forward_origin: {type: "channel", message_id: <channel post id>}`. **Save** `state.channel.threads[<channel post id>] = <its message_id>`.
-- A comment under a post is a message in Wisequest Chat whose `message_thread_id` (or `reply_to_message`) is that copy's id. Use `threads` to know which channel post (idea, report, request card…) it is about.
-- **To reply in a post's comments** (e.g. a question about a request): `sendMessage` to `-1005844438301` with `reply_parameters: {message_id: <the copy's id, or the comment you answer>}`. If the copy's id isn't known yet (the post was made this run), wait for the next run.
+Channel state lives in `state.channel` on `claude/telegram-state`:
+`{id, threads: {"<channel post id>": <group copy id>}, guide_message_id, started}`
 
-## 2. What the bot posts in the channel
+## 1. Comment threads
 
-Everything people should see, **in addition to** the group during the trial:
-- **Daily idea, Thursday site check, 🙋 input requests:** after sending to the group, send the same message to the channel with `copyMessage` (from the group message to `-1005792559357`, passing the same `reply_markup` so the buttons work there too). Save it as `channel_message_id` in the same `suggestions.json` entry.
-- **Weekly report** (PDF with caption) and its highlights video: `copyMessage` each to the channel; save `channel_message_id` / `channel_video_message_id` in `reports.json`.
-- **Stories:** `copyMessages` of the album to the channel; save `channel_message_id` in `stories.json`.
-- **Request cards** for requests that came from the channel side (section 3).
-- **Not in the channel:** reminders, the evening "Waiting for you" note, quiet-day check-ins, statistics answers, `/status`-type answers and alerts. Those stay in the group (or are answered where they were asked, section 5), to keep the channel calm.
-- Every post follows `telegram-voice` (headline, Arabic opening and closing, version line, tags) and is sent with `node scripts/telegram-send.cjs`. Channel posts are silent (`disable_notification: true`) except daily ideas, the weekly report and request cards.
+- **Saving a thread.** When anything is posted in the channel, Telegram copies it into the group. The copy arrives as a group `message` with:
+  - `is_automatic_forward: true`
+  - `forward_origin.message_id` = the channel post id
+  - `post_thread` = the copy's id (set by the fetch script)
 
-## 3. Requests from the channel side
+  **Save** `state.channel.threads[<channel post id>] = <copy id>`. Never answer or react to the copy itself.
+- **Recognising a comment.** A comment under a post is a group message that:
+  - has `post_thread` (a direct comment), or
+  - has a `message_thread_id` that is one of the copy ids in `threads` (a reply to another comment).
 
-A request can come from:
-- a **comment** in Wisequest Chat that is a `/todo`, or clearly asks for a website change (telegram-commands "Requests without /todo"), including a reply under an idea that adjusts it;
-- a **private message** to the bot (`where: "private"`) that is a `/todo` or a clear request;
-- a **channel post by an owner** starting with `/todo` (only admins can post in the channel).
+  Use `threads` to know which post it is about (a request card, an idea, a report…).
 
-It joins the same queue and numbering as group requests, with `requests[<id>].source = "channel"` (or `"private"`), plus `request_chat_id` and the request's `message_id` in that chat.
+  A group message in no such thread is ordinary group chat, usually a new request or a command.
+- **Replying in a post's comments.** Use `sendMessage` to the group (`-1004488348585`) with `reply_parameters: {message_id: <the copy id, or the comment you answer>}`.
+  - If the copy id isn't known yet because the post was made this run, fetch updates once more (read-only) before the run ends, to pick up the copy.
+  - Otherwise comment at the next run.
+- **Links:**
+  - a channel post: `https://t.me/c/5630460332/<post id>`
+  - its comments: `https://t.me/c/5630460332/<post id>?thread=<copy id>`
 
-**One message per request:** its **request card** (task-queue section 3, same content, same `#request #r<id>` tags) is a **post in the channel**, edited on every change. Save `card_chat_id: -1005792559357` and `card_message_id`.
-- **Status reactions** on the card post and on the person's comment or message: 👀 queued · ✍ in progress · 🤔 waiting for an answer · 💯 done · 🙏 declined · 👌 reverted.
-- **A question** (the only extra message, task-queue 3c) goes into the **card's comment thread** (section 1), mentioning the requester (`<a href="tg://user?id=…">`). Delete it once answered.
-- **Done:** edit the card (✅, before → after versions linked, `🔗 See it live` and `↩️ Undo` buttons). No new message.
-- For a private request, the card is still posted in the channel; in the private chat, reply once with a link to the card (`https://t.me/c/5792559357/<card_message_id>`) and nothing else.
+## 2. Where every message goes
 
-## 4. Reactions and buttons on channel posts
+| Message | Where |
+|---|---|
+| Daily idea, Thursday site check, 🙋 input requests | **channel**, with their buttons. Save `channel_message_id` in `suggestions.json`. Adjustments come as comments |
+| Friday report (PDF + caption) and its video | **channel**. Save `channel_message_id` / `channel_video_message_id` in `reports.json` |
+| Stories, monthly recap | **channel** (album). Save `channel_message_id` in `stories.json` |
+| Request card (one per request) | **channel** post (section 3) |
+| Progress on a request | a **comment** under its card (section 3) |
+| The bot's single reply to a `/todo` | group, as a reply to the request |
+| Answers to commands | where the command was asked: as a reply in the group chat, or in that post's comments |
+| A reminder about an unanswered idea | a **comment** under that idea's post (telegram-nudges) |
+| 🕖 Waiting for you (6 PM) | group: one short list, each item linked to its post |
+| 🚨 Bot alerts and missed-message notices | group |
 
-- Channel reactions are **anonymous**: they arrive as `message_reaction_count` (totals per emoji, no person). Use them only as signals:
-  - **Daily idea or 🙋 input request:** a 👍 total of 1 or more = accepted (like a 👍 in the group); a 👎 total = skipped. Record it in `feedback.json` with `source: "channel"`.
-  - **Weekly report:** cannot count as an owner's "read" (no person). Owners mark it read with the report's `✅ I've read it` button.
-- **Buttons work in the channel** and say who tapped (`callback_query.from.id`): treat them exactly like in the group (telegram-commands "Button taps"). Decisions only owners may make still need an owner's tap.
-- A 👍 on both the group copy and the channel copy of the same idea is one acceptance, never two requests.
+**Rules for every send:**
+- Every message follows `telegram-voice`: headline, Arabic opening and closing, version line, tags.
+- Send with `node scripts/telegram-send.cjs`. The version line is added automatically to both chats.
+- Channel posts are silent (`disable_notification: true`), except:
+  - daily ideas
+  - the Friday report
+  - a **new** request card
+- Comments are silent unless they ask someone a question or say the change is live.
 
-## 5. Commands on the channel side
+## 3. Requests
 
-- In **Wisequest Chat** (comments) and in **private chats**, all commands work as in the group (telegram-commands) and are answered as a reply in the same place.
-- Commands in channel posts (by admins): answer in that post's comment thread, then delete the command post if it is only a command.
-- `/help` in a private chat sends the short help; in Wisequest Chat too.
+**Where requests come from:**
+- a group message that is a `/todo` or clearly asks for a website change (telegram-commands "Requests without /todo"). Comments count too: a comment under an idea that adjusts it, or a comment under a card asking for a further change.
+- a private message to the bot (`where: "private"`)
+- an owner's channel post starting with `/todo`
 
-## 6. Pinned guide in the channel
+They join one queue with one numbering. Save in `requests[<id>]`:
+- `request_chat_id` and `request_message_id`
+- `source`: `group`, `comment`, `private` or `channel`
+- `card_chat_id: -1005630460332`, `card_message_id`, `card_thread_id` (the copy id, once known)
 
-`state.channel.guide_message_id` is a pinned channel post explaining it (keep it in sync with telegram-pinned when features change). If it is missing, post and pin it:
+**The request card: one channel post per request.**
+- Its content is as in task-queue section 3, with the `#request #r<id>` tags.
+- **Edit it on every change:** ⏳ queued → ✍ in progress → ✅ done (version before → after, linked) / 🙏 / ↩️.
+  - Buttons: `🔗 See it live` and `↩️ Undo`.
+- **Status reactions** go on the card and on the person's request:
+  - 👀 queued
+  - ✍ in progress
+  - 🤔 waiting for an answer
+  - 💯 done
+  - 🙏 declined
+  - 👌 reverted
 
-```
-<b>📌 How the WiseQuest channel works</b>
-السلام عليكم ورحمة الله وبركاته 🌿
-This channel shares the daily improvement idea for wisequest.org, the Friday report, stories, and one post for every change request, updated as the work goes on.
-• Request a change: leave a comment under any post starting with /todo, or send /todo to @wisequest_bot in a private chat.
-• Ideas: 👍 = do it · 👎 = skip · or tap the buttons · comment to adjust.
-• Questions and follow-ups happen in each post's comments.
-جزاكم الله خيرًا
-#help
-```
+**The person's request:**
+- The bot reacts 👀.
+- The bot replies **once**: "📌 Request #r12 is in the queue (2nd). Follow it here: <link to the card>".
+- If the request was itself a comment under the card, skip the reply: the reaction is enough.
 
-## 7. Trial and switch-over
+**Progress comments under the card.** These are short replies to the card's copy. They are the only messages about a request besides the card and the one reply.
 
-- During the trial: group unchanged; channel as above. Report channel activity in each hourly run summary ("Channel: n comments, n requests, n reactions").
-- When an owner says the channel is good (e.g. "switch to the channel"): the channel becomes the only place for ideas, reports, stories and request cards; the group gets one pinned post with the channel link; the bot keeps reading the group for 7 days and answers new requests there with the channel link; then this skill's trial notes and the group parts of the other skills are updated. **Never** do this without an owner's clear instruction.
-- If the owners drop the channel: stop posting there, leave it as it is.
+| Moment | Comment |
+|---|---|
+| Work starts | ✍ Working on it now. |
+| A question is needed (task-queue 3c) | 🤔 the question, mentioning the requester (`<a href="tg://user?id=…">`). Keep it after it is answered |
+| Done | ✅ Live in vX → vY, with the before → after version line, a `see it live` link and, rarely, one screenshot (task-queue 2c) |
+| Declined or reverted | 🙏 / ↩️ with one line why |
+
+- **Follow-ups:** anyone can comment under the card. A comment there is about that request: answer it there.
+  - A new change is a new request (with its own card), linked from the comment.
+  - A small fix to the just-done change continues the same request.
+- **Private requests:** in the private chat, reply once with the card link, and nothing else.
+
+## 4. Reactions and buttons
+
+- **Channel reactions are anonymous.** They arrive as `message_reaction_count`: totals per emoji, with no person.
+  - **Daily idea or 🙋 input request:** a 👍 total of 1 or more = accepted, exactly like a 👍 in the old group flow. A 👎 total = skipped.
+    - Record it in `feedback.json` with `source: "channel"`.
+    - A 👍 on the idea's copy in the group (a `message_reaction` with a person) counts too. Both together are one acceptance.
+  - **Weekly report:** a reaction cannot count as an owner's "read". Owners use the report's `✅ I've read it` button.
+- **Buttons work in the channel**, and a tap says who tapped (`callback_query.from.id`). Treat taps exactly as in telegram-commands "Button taps". Owner-only decisions need an owner's tap.
+
+## 5. Commands
+
+- **Commands work everywhere in the group:** the main chat, and comments under any channel post. They work in private chats too.
+- Answer as a reply in the same place (telegram-commands).
+- **A command in a channel post** (only admins can post there): answer in that post's comments, then delete the post if it was only a command.
+- The command menu is set for the group (`scope: chat`), so it shows in comments too. It is also set for private chats.
+
+## 6. Pinned guides
+
+- **The channel guide.** `state.channel.guide_message_id` is a pinned channel post. If it is missing, post and pin it:
+
+  ```
+  <b>📌 How the WiseQuest channel works</b>
+  السلام عليكم ورحمة الله وبركاته 🌿
+  Here you will find the daily improvement idea for wisequest.org, the Friday report, stories, and one post for every change request, updated as the work goes on.
+  • Request a change: send /todo and your request in the WiseQuest group (or in any post's comments).
+  • Follow a request: open its post's comments; the bot writes the progress there, and you can reply.
+  • Ideas: 👍 = do it · 👎 = skip · or tap the buttons · comment to adjust.
+  • Commands (/status, /queue, /stats…) work in the group and in comments.
+  جزاكم الله خيرًا
+  #help
+  ```
+
+- **The group guide** is message 5 (telegram-pinned). Keep both guides in sync when features change.
 
 ## Lessons
 
 <!-- Newest first. -->
-- 2026-12-11: Owner set up the channel and its comments group and asked for both the channel and the group to work during a trial, then retire the group if all is good.
+- 2026-12-10: The owner made "WiseQuest - Channel" and linked the existing group as its discussion group, so Topics are off. The agreed split:
+  - the group is for requests and commands;
+  - each request gets a channel post with progress in its comments;
+  - the channel also carries ideas, reports and stories.
+
+  The first trial channel was retired.
+- Before that, a short trial used a new channel with its own new comments group ("Wisequest Chat"), retired the same day.

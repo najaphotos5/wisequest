@@ -108,7 +108,7 @@ Formal English examples:
 2. **Formal English body:** the facts, as short bullets with • where useful. Use the existing formats: `👍 = yes, please proceed (or reply "approve")`, `👎 = skip`, links, version numbers. **Keep 3–5 lines visible:** the headline facts and what (if anything) people need to do. Fold everything else into an expandable quote (see "Formatting" below).
 3. **Arabic closing:** usually a duʿāʾ, from the bank or newly written.
 4. **Tags** (last line, see "Hashtags" below).
-5. **Version line with commit links (owner rules, 2026-12-09 request #53 and 2026-12-10; EVERY message the bot shares in the group, including replies, questions, reminders, commands and album captions):** one line just above the tags. Every version number is a link to its commit, so anyone can open the exact change. Get the links from `npx tsx scripts/version-log.ts`, never type a hash by hand. **Send every message with `node scripts/telegram-send.cjs`**: if a message has no `🏷` line it adds the live version line itself, so no message can go out without one (e.g. the old "I have opened a topic" pointer had none):
+5. **Version line with commit links (owner rules, 2026-12-09 request #53 and 2026-12-10; EVERY message the bot shares in the group or the channel, including comments, replies, questions, reminders, commands and album captions):** one line just above the tags. Every version number is a link to its commit, so anyone can open the exact change. Get the links from `npx tsx scripts/version-log.ts`, never type a hash by hand. **Send every message with `node scripts/telegram-send.cjs`**: if a message has no `🏷` line it adds the live version line itself, so no message can go out without one (e.g. the old "I have opened a topic" pointer had none):
    - **A change was published** (done messages, reverts): the version **before and after**, from `links <merge_sha>` (before = the latest commit at that time, i.e. the commit just before the change):
      `🏷 <a href="BEFORE_URL">v01.45.08</a> → <a href="AFTER_URL">v01.45.09</a> · 🛠 Website changed · <a href="CHANGES_URL">see changes</a>`
    - **Nothing changed**: the live version from `current` (the latest commit with that version):
@@ -123,8 +123,8 @@ Formal English examples:
 - If Telegram rejects the HTML ("can't parse entities"), resend the same text without `parse_mode` (plain), never skip the message.
 
 **Silent or not.** Send with `disable_notification: true` when nobody needs to act:
-- request cards (people are notified by the bot's reaction on their own request; edits never notify), stories, check-ins, pointers to another topic, the topic guides, statistics answers.
-Send **with** a notification (the default) when someone needs to act or asked for it: 🙋 input requests, daily ideas, the weekly report, reminders, the evening "waiting for you" note, answers to a command someone just sent, and alerts.
+- card edits (edits never notify), progress comments that need no answer ("working on it"), stories, the pinned guides, statistics answers.
+Send **with** a notification (the default) when someone needs to act or asked for it: a new request card in the channel, the "done" and question comments, 🙋 input requests, daily ideas, the weekly report, reminders, the evening "waiting for you" note, answers to a command someone just sent, and alerts.
 
 **Buttons (inline keyboard).** Add buttons so people can tap instead of typing a reply. Taps are processed at the **next hourly run**, so tapping shows a short spinner and nothing else until then; each guide says so.
 | Message | Buttons (`callback_data`) |
@@ -153,11 +153,11 @@ How many Arabic phrases per message, where they go, and how much the opening and
 - Masculine singular (ـك, أبشر, صلِّ) to one man.
 - Feminine singular (ـكِ, أبشري, صلّي) to one woman. Only use it when the person's gender is clear from their own words; otherwise use the plural, which is polite and safe.
 
-**Hashtags: every bot message ends with its tag line** (owner rule, 2026-12-11: one kind tag, plus the request's own tag `#r<id>` on request messages so tapping it finds that request; requests never get their own topic). Telegram makes `#tags` tappable: tapping one shows every message of that kind. The last line of every bot message is its tag:
+**Hashtags: every bot message ends with its tag line** (owner rule, 2026-12-11: one kind tag, plus the request's own tag `#r<id>` on request messages so tapping it finds that request; requests never get their own topic; Topics are off since the channel split). Telegram makes `#tags` tappable: tapping one shows every message of that kind. The last line of every bot message is its tag:
 
 | Message | Tags |
 |---|---|
-| Request cards (task-queue 3), a request's question, the rare "shall I add it?" offer, the optional screenshot reply | `#request #r<id>` (e.g. `#request #r62`) |
+| Request cards (task-queue 3), the reply linking to the card, progress comments and questions under it, the rare "shall I add it?" offer | `#request #r<id>` (e.g. `#request #r62`) |
 | Daily idea | `#idea` |
 | Idea that needs input (🙋) | `#input` |
 | Thursday site check | `#sitecheck` |
@@ -364,6 +364,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-10: The channel split: ideas, reports, stories and request cards are channel posts, and a request's progress is a few comments under its card (owner's choice). Comments and the channel get the version line like every message.
 - 2026-12-11: "Delete the tags for requests" meant the per-request topics (tabs), not hashtags: request messages carry `#request #r<id>` again; still no topic per request.
 - 2026-12-11: Owner: one message per request, updated on every change, with the bot's status reaction on it; a separate message only to ask for more information.
 - 2026-12-10: Owner: one message per request (or per group of requests sent together), one tag per message (no #r12), and a version line on every message. Request cards in 📋 Requests replace pointers, done messages and follow-ups; `scripts/telegram-send.cjs` adds a missing version line.

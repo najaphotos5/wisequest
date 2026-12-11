@@ -5,15 +5,14 @@
  *   node scripts/telegram-updates.cjs ack <nextOffset> → tells Telegram the updates before <nextOffset> were processed
  *
  * fetch never confirms anything (safe to repeat). It asks for messages, reactions, button taps, channel posts and channel reaction totals
- * (allowed_updates is always the same), labels each update with `where` (group | channel | comments | private | other),
+ * (allowed_updates is always the same), labels each update with `where` (group | channel | private | other) and, for comments under channel posts, `post_thread`,
  * compares the result with Telegram's own pending count (getWebhookInfo) and retries up to 3 times, 5 s apart,
  * when Telegram says updates are waiting but none came back. A summary line goes to stderr for the run log.
  * Token: env TELEGRAM_BOT_TOKEN (never printed).
  */
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN;
-const CHAT = -1004488348585; // the WiseQuest group (Topics)
-const CHANNEL = -1005792559357; // the WiseQuest channel (trial, telegram-channel skill)
-const COMMENTS = -1005844438301; // "Wisequest Chat", the channel's linked discussion group: comment threads under channel posts
+const CHAT = -1004488348585; // the WiseQuest group: requests and commands, and the channel's linked discussion group (comment threads)
+const CHANNEL = -1005630460332; // "WiseQuest - Channel": ideas, reports, stories and one post per request (telegram-channel skill)
 // callback_query = taps on the bot's inline buttons; channel_post = posts in the channel; message_reaction_count = anonymous reaction totals on channel posts
 const ALLOWED = ["message", "message_reaction", "callback_query", "channel_post", "message_reaction_count"];
 if (!TOKEN) {
@@ -57,7 +56,14 @@ async function main() {
   // Label every update with where it came from, so the routine can route it (telegram-channel skill).
   for (const u of updates) {
     const c = chatOf(u);
-    u.where = c === CHAT ? "group" : c === CHANNEL ? "channel" : c === COMMENTS ? "comments" : u.message?.chat?.type === "private" ? "private" : "other";
+    u.where = c === CHAT ? "group" : c === CHANNEL ? "channel" : u.message?.chat?.type === "private" ? "private" : "other";
+    // A channel post's automatic copy in the group, or a direct comment under it: post_thread = the copy's message id.
+    // Deeper replies only carry message_thread_id (any reply chain has one): the routine checks it against state.channel.threads.
+    const m = u.message;
+    if (u.where === "group" && m) {
+      if (m.is_automatic_forward) u.post_thread = m.message_id;
+      else if (m.reply_to_message?.is_automatic_forward) u.post_thread = m.reply_to_message.message_id;
+    }
   }
   const inChat = updates.filter((u) => chatOf(u) === CHAT);
   const count = (w) => updates.filter((u) => u.where === w).length;
@@ -66,7 +72,7 @@ async function main() {
     count: updates.length,
     countInGroup: inChat.length,
     countInChannel: count("channel"),
-    countInComments: count("comments"),
+    countComments: updates.filter((u) => u.post_thread && !u.message?.is_automatic_forward).length,
     countPrivate: count("private"),
     firstId: ids.length ? Math.min(...ids) : null,
     lastId: ids.length ? Math.max(...ids) : null,

@@ -19,7 +19,7 @@ Changes that only affect the bot's wording or tone (`telegram-voice`) don't need
 
 ## How to update it
 
-1. Edit the text in **Current text** below, so the repo is the source of truth. Keep it formal English, plain and short, and under 4,000 characters. Use no markdown, because it is sent as plain text.
+1. Edit the text in **Current text** below, so the repo is the source of truth. Keep it formal English, plain and short, and under 4,000 characters. Never put the channel's invite link in it (this repo is public). Use no markdown, because it is sent as plain text.
 2. Edit the pinned message itself. Don't post a new message, so the pin stays:
    ```bash
    python3 - <<'PY'
@@ -41,23 +41,25 @@ Changes that only affect the bot's wording or tone (`telegram-voice`) don't need
 ```
 📌 How to use the WiseQuest bot
 
+This group is for requests and commands. Ideas, reports, stories and one post per request are in the WiseQuest channel (open it from the group's info page).
+
 1️⃣ Request a change to wisequest.org
-Type /todo followed by your request in the same message, in English or Arabic.
+Type /todo followed by your request in the same message, in English or Arabic, here or in the comments under any channel post.
 Example: /todo Add a page about Ramadan with fasting times for Sacramento
 • Which page? Paste the link, e.g. wisequest.org/learn/quran
 • What should change, and why?
 • A screenshot helps: attach it and put /todo in the caption.
 Clear requests without /todo are queued too.
 
-2️⃣ Daily ideas and the weekly report
-Every morning at 6 AM Pacific the bot suggests one improvement from its weekly plan. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it: what went well and what did not vs last week, with the PDF. Three times a week (Tue, Thu, Sat) it shares 📸 story images in General: owners, please post them as the group's story.
+2️⃣ Daily ideas and the weekly report (in the channel)
+Every morning at 6 AM Pacific the bot posts one improvement from its weekly plan. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it: what went well and what did not vs last week, with the PDF. Three times a week (Tue, Thu, Sat) it shares 📸 story images: owners, please post them as the channel's story.
 👍, the Do it button or "approve" = do it
 👎 or reply "no" = skip it
-To adjust an idea, reply with the change. 🙋 ideas need your input: just reply.
+To adjust an idea, comment under it. 🙋 ideas need your input: just comment.
 
 3️⃣ The queue: one task per hour
-The bot completes one task each hour and checks it on computer and phone. Each request gets ONE message in 📋 Requests, updated as it goes and marked with a status reaction: ⏳ → ✍ → ✅ with the version before → after, linked to the exact change.
-Every change goes live straight away, with no approval step; reply or press ↩️ Undo if you don't like one.
+The bot completes one task each hour and checks it on computer and phone. Each request gets ONE post in the channel, updated as it goes: ⏳ → ✍ → ✅ with the version before → after, linked to the exact change. The bot writes the progress in that post's comments; comment there to follow up.
+Every change goes live straight away, with no approval step; comment or press ↩️ Undo if you don't like one.
 New requests join the end of the queue.
 Reply "move 3 to 1" = change the order (your own tasks; owners can move any task)
 /queue remove 3 = remove one of your waiting tasks
@@ -93,16 +95,16 @@ Owners only: /pause and /resume publishing · /priority 12 = move request 12 to 
 /feedback = what visitors answered to "Was this page helpful?"
 
 5️⃣ What the bot's reactions mean
-The bot checks the group every hour, day and night, and answers commands at the next check.
-Reactions on your request and its card: 👀 Seen · ✍ Working on it · 💯 Done and live · 🤔 A question for you · 🙏 Cannot be done · 👌 Undone
+The bot checks every hour, day and night, and answers commands at the next check (here, in comments or in a private chat).
+Reactions on your request and its post: 👀 Seen · ✍ Working on it · 💯 Done and live · 🤔 A question for you · 🙏 Cannot be done · 👌 Undone
 
-6️⃣ Reminders and check-ins
-If an idea gets no answer, the bot sends one gentle reminder after 3 hours (8 AM–9 PM); at 6 PM a 🕖 Waiting for you list shows anything still waiting, including questions about requests. On quiet days, the bot may post one friendly check-in in the afternoon. To pause all reminders and check-ins until the next morning, send /mute; a 👎 only skips that one message.
+6️⃣ Reminders
+If an idea gets no answer, the bot adds one gentle reminder in its comments after 3 hours (8 AM–9 PM); at 6 PM a 🕖 Waiting for you list here shows anything still waiting, including questions about requests. To pause reminders until the next morning, send /mute; a 👎 only skips that one message.
 
 7️⃣ If something goes wrong
-Owners are alerted if the bot stops. No reply to a request within two hours? Please send it again.
+Owners are alerted if the bot stops. No reply within two hours? Please send it again.
 
-🔎 Topics: 📋 Requests · 💡 Daily ideas · 📊 Reports · 🚨 Bot alerts. Tap a tag (#r12, #request, #idea) to find messages.
+🔎 Tap a tag (#r12, #request, #idea) to find messages.
 📖 For Quran verses or hadith, please include the source (e.g. Quran 2:255, Sahih Muslim 26). The bot never invents or rewords religious text.
 For questions not about the website, please use wisequest.org/contact
 ```

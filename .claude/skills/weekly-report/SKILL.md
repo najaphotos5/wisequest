@@ -7,7 +7,7 @@ description: Build and post the weekly wisequest.org report in the WiseQuest Tel
 
 **Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
 
-**Channel trial:** after posting in the group, also post the same in the WiseQuest channel as `.claude/skills/telegram-channel/SKILL.md` section 2 says (copyMessage with the same buttons), and save its `channel_message_id`.
+**Where:** post it in **WiseQuest - Channel** (`-1005630460332`), not in the group, as `.claude/skills/telegram-channel/SKILL.md` section 2 says. Use the same `node scripts/telegram-send.cjs` call, with `chat_id` set to the channel and no `message_thread_id`, and save the post id as `channel_message_id`. Discussion happens in its comments. Wherever this file says to send to `-1004488348585` or to a topic, use the channel instead.
 
 
 Every Friday, post **one** short report about the previous 7 days (last Friday – Thursday) in the WiseQuest Telegram group (chat_id `-1004488348585`). A busy volunteer should understand in 30 seconds how the site did this week compared with last week: what is going well and what is not.
@@ -90,7 +90,7 @@ Rules for the text:
 ## 4. Post and save
 
 1. **Generate the detailed PDF first:** `npm run build && npm run report:pdf`. Follow `.claude/skills/website-report/SKILL.md`, and use its printed key numbers for the message.
-2. **Send one message: the PDF with the report as its caption.** `sendDocument` to `-1004488348585` (in the 📊 Reports topic, `message_thread_id` = `state.topics.reports` from `state.json`, when Topics are on: telegram-topics) (multipart/form-data, `document=@<pdf>` named `WiseQuest-report-<YYYY-MM-DD>.pdf`, `caption=<the message>`). Count the caption first: if it is over 1,000 characters, shorten it (fewer ✅/⚠️ lines) rather than splitting it.
+2. **Send one message: the PDF with the report as its caption.** `sendDocument` to the channel `-1005630460332` (telegram-channel; formerly the group's 📊 Reports topic: telegram-topics) (multipart/form-data, `document=@<pdf>` named `WiseQuest-report-<YYYY-MM-DD>.pdf`, `caption=<the message>`). Count the caption first: if it is over 1,000 characters, shorten it (fewer ✅/⚠️ lines) rather than splitting it.
    - If the PDF failed to generate, send the same text with `sendMessage` instead (with `link_preview_options={"is_disabled":true}`) and add "The PDF could not be created this week." Note it in the run summary.
    - Exactly **one** message, not pinned. **Never call getUpdates.** The hourly assistant is the only reader.
 3. **The week in one minute (video).** Right after the report, make a ~1 minute vertical highlights video with `npx tsx scripts/report-video.ts <spec.json> --out /tmp/wisequest-week-<date>.mp4` (spec format: `scripts/story-cards.ts` plus per-slide `seconds`; ffmpeg and Chrome are preinstalled in the cloud). Use only this report's facts, in this order, about 7–9 seconds each:
@@ -103,7 +103,7 @@ Rules for the text:
    7. optionally one more `stat` or `trend` if the week has a clear story (e.g. the quality score, or visitors per week once 3+ weeks exist)
    8. `closing` "Explore more", `url` "wisequest.org", a photo (5 s)
    Then extract 4 frames (`ffmpeg -ss <t> -i <video> -frames:v 1 …`) and **look at them**: no overlapping or cut-off text, numbers match the report. Fix the spec and re-render if needed.
-   Send it with `sendVideo` (multipart, `video=@…`, `width` 1080, `height` 1920, `duration`, `supports_streaming: true`) as a **reply to the report message** (same topic, `message_thread_id` = `state.topics.reports` when Topics are on), `disable_notification: true`, `parse_mode: "HTML"`, caption: `<b>🎬 The week in one minute · <period></b>` plus one Arabic line and the tag `#report`. If the video fails at any step, skip it and say so in the run summary; never delay or block the report for it.
+   Send it with `sendVideo` (multipart, `video=@…`, `width` 1080, `height` 1920, `duration`, `supports_streaming: true`) as a **reply to the report post** in the channel, `disable_notification: true`, `parse_mode: "HTML"`, caption: `<b>🎬 The week in one minute · <period></b>` plus one Arabic line and the tag `#report`. If the video fails at any step, skip it and say so in the run summary; never delay or block the report for it.
 4. Append this week's entry to `reports.json` on `claude/telegram-state` (separate worktree): `{week_end, message_id, video_message_id, pdf_sent, pdf_file_id (the `document.file_id` from the sendDocument response, so reminders can re-attach the PDF), totals, pages:{path:{views, engagedSec}}, quality:{averageText, averagePage, pages}, going_well:[…], not_going_well:[…]}`. If the push is rejected because the branch moved, fetch, re-apply and push again. Write **only** `reports.json`.
 
 ## 5. Keep improving (monthly)

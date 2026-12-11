@@ -5,7 +5,7 @@ description: Every command members can send to the WiseQuest bot in the Telegram
 
 # Telegram commands
 
-**Topics:** if the group has Topics turned on, every message goes to the right topic (`message_thread_id`) as `.claude/skills/telegram-topics/SKILL.md` says. Answer every command in the topic it was sent from.
+**Where:** commands work everywhere in the group: in the main chat, and in comments under any channel post (comments are group messages, telegram-channel section 1). They also work in private chats with the bot. Answer every command as a reply where it was sent, in the same comment thread when it came from one. Topics are off.
 
 Commands are handled by the hourly assistant at its next run, so replies arrive within about an hour. Follow `telegram-voice` for wording: an Arabic opening and closing, and formal English for all information. Reply under the command message (`reply_parameters`).
 
@@ -27,7 +27,7 @@ Commands are handled by the hourly assistant at its next run, so replies arrive 
 | Command | Reply with |
 |---|---|
 | `/status` | • Whether publishing is paused (owners only can change that). • The task in progress, or "nothing in progress". • How many tasks are waiting, and the next 3 titles. • The last published change (title, version, link). • When the next check is: "within the hour". |
-| `/status <N>` | A link to request N's card in 📋 Requests, then the full history of request N: its summary, each task with its status, version and live link, and whether any were reverted. If N doesn't exist, say so kindly. |
+| `/status <N>` | A link to request N's card in the channel (`https://t.me/c/5630460332/<card_message_id>`), then the full history of request N: its summary, each task with its status, version and live link, and whether any were reverted. If N doesn't exist, say so kindly. |
 | `/history` | The last 10 published changes, newest first: "v01.20.12 · <title> · <link>", each version linked to its commit (`npx tsx scripts/version-log.ts links <sha>`, or the rows of VERSIONS.md). Use the requests and tasks in state, or `git log origin/main --pretty=%s -40` filtered to real changes (not skill or "Telegram bot:" updates). |
 | `/requests` | Every request and the commit(s) behind it. First run `npx tsx scripts/version-log.ts publish` (refreshes the logs). Reply with the last 10 requests, newest first, one line each: `#<id> <title> · <a href=BEFORE>vA</a> → <a href=AFTER>vB</a> · <a href=CHANGES>changes</a>` (from REQUESTS.md / `links <merge_sha>`; one line per task when there were several, ↩️ when reverted), then waiting ones from `state.json` as `#<id> <title> · ⏳ queued`. End with links to the full logs: `📜 <a href="https://github.com/najaphotos5/wisequest/blob/claude/version-log/REQUESTS.md">All requests</a> · <a href="https://github.com/najaphotos5/wisequest/blob/claude/version-log/VERSIONS.md">All versions</a>`. Older lines fold into `<blockquote expandable>`. `/requests <N>` = same as `/status <N>` plus its commit links. Each request line links to its card. Goes to the topic it was sent in. |
 | `/queue` | The queue order (task-queue section 3 format). |

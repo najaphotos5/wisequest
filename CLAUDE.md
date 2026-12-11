@@ -24,8 +24,8 @@ Every person and agent working on this repo, Claude or not, must follow these fi
 | [`telegram-pinned`](.claude/skills/telegram-pinned/SKILL.md) | change **how Telegram messages are processed or what users can do** (commands, queue, reminders, schedule, routines). You must then update the pinned help message. |
 | [`telegram-commands`](.claude/skills/telegram-commands/SKILL.md) | handle any command members send the bot (/status, /undo, /idea, /check…), requests without /todo, and Arabic requests. |
 | [`bot-operations`](.claude/skills/bot-operations/SKILL.md) | run or change the Telegram routines: run lock, missed-message gaps, health alerts, the health-check routine, daylight-saving-proof schedules, pause. |
-| [`telegram-channel`](.claude/skills/telegram-channel/SKILL.md) | send anything to, or handle anything from, the WiseQuest channel or its comments (trial alongside the group). |
-| [`telegram-topics`](.claude/skills/telegram-topics/SKILL.md) | send any bot message once the group has Topics: one topic per request, fixed topics for ideas, reports and alerts. |
+| [`telegram-channel`](.claude/skills/telegram-channel/SKILL.md) | send **any** bot message or handle any update: where each message goes. The channel has ideas, reports, stories and one post per request, with progress in its comments; the group is for requests and commands, and is the channel's comments group. |
+| [`telegram-topics`](.claude/skills/telegram-topics/SKILL.md) | Topics are off since the channel split: never recreate them; tidying the bot's temporary notes. |
 | [`telegram-nudges`](.claude/skills/telegram-nudges/SKILL.md) | send unprompted bot messages: reminders when nobody answers, and the quiet-day check-in. |
 | [`islamic-reminders`](.claude/skills/islamic-reminders/SKILL.md) | quote a Quran verse, hadith or dhikr reminder in a bot message (only from its verified lists), or change those lists. |
 | [`daily-suggestion`](.claude/skills/daily-suggestion/SKILL.md) | post the daily improvement idea. |

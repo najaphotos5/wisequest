@@ -7,7 +7,7 @@ description: Pick and post ONE simple, detailed improvement idea for wisequest.o
 
 **Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
 
-**Channel trial:** after posting in the group, also post the same in the WiseQuest channel as `.claude/skills/telegram-channel/SKILL.md` section 2 says (copyMessage with the same buttons), and save its `channel_message_id`.
+**Where:** post it in **WiseQuest - Channel** (`-1005630460332`), not in the group, as `.claude/skills/telegram-channel/SKILL.md` section 2 says. Use the same `node scripts/telegram-send.cjs` call, with `chat_id` set to the channel and no `message_thread_id`, and save the post id as `channel_message_id`. Discussion happens in its comments. Wherever this file says to send to `-1004488348585` or to a topic, use the channel instead.
 
 
 Each run posts **exactly one** improvement idea for https://wisequest.org in the WiseQuest Telegram group (chat_id `-1004488348585`). It should be easy for a non-technical volunteer to read in 30 seconds, and accepting it takes just a 👍.
@@ -175,7 +175,7 @@ Writing tips:
 
 ## 5. Post and log
 
-1. Send it: `sendMessage` to chat `-1004488348585` (in the 💡 Daily ideas topic, `message_thread_id` = `state.topics.ideas` from `state.json`, when Topics are on: telegram-topics) with `link_preview_options={"is_disabled": true}`. Send exactly **one** message per run. No pinning, no extra messages.
+1. Send it: `sendMessage` to the channel `-1005630460332` (telegram-channel section 2; no `message_thread_id`) with `link_preview_options={"is_disabled": true}`. Send exactly **one** message per run. No pinning, no extra messages.
 2. Append `{date, theme, page, title, message_id, sent_at, todo, reminder, backlog_id?}` to `suggestions.json` (`backlog_id` = the backlog item's id, when the idea came from the backlog) (`sent_at` = the `date` field of the sendMessage response, so the hourly assistant can send one gentle reminder if nobody answers within 3 hours) (`todo` = the full change description, starting with the page link, without names). The hourly assistant uses it when someone reacts 👍 or replies to approve, and write `preferences.json`. If the idea came from the backlog, also update that item in `backlog.json`: `status: "suggested"`, `last_suggested: <date>`. Commit these files to `claude/telegram-state` (use a separate worktree) and push. Don't touch the other files there; `state.json` and `feedback.json` belong to the hourly assistant.
 3. **Mondays only:** add 2–3 short plain-English lessons to the **Lessons** section below, based on the last 2–4 weeks of feedback, e.g. "Photo ideas get adopted most". Then publish via the normal flow: `npm run release -- patch "Daily suggestion: weekly lessons"`. Don't change any other file in that release.
 

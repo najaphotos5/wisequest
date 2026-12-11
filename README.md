@@ -19,13 +19,13 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 | [telegram-pinned](.claude/skills/telegram-pinned/SKILL.md) | Required after any change to how Telegram messages are processed or what users can do: update the pinned help message |
 | [telegram-commands](.claude/skills/telegram-commands/SKILL.md) | Every bot command (/status, /undo, /idea, /report, /page, /check, /history, /mute, owner /pause /resume /priority), requests without /todo, Arabic requests |
 | [bot-operations](.claude/skills/bot-operations/SKILL.md) | Reliability: run lock, missed messages, health alerts, health-check routine, daylight saving, pause |
-| [telegram-channel](.claude/skills/telegram-channel/SKILL.md) | The WiseQuest channel (trial alongside the group): ideas, reports, stories and one post per request, with comment threads |
-| [telegram-topics](.claude/skills/telegram-topics/SKILL.md) | Telegram Topics: one Requests topic (one message per request), plus Daily ideas, Reports and Bot alerts topics |
+| [telegram-channel](.claude/skills/telegram-channel/SKILL.md) | WiseQuest - Channel: ideas, reports, stories and one post per request (progress in its comments); the group is for requests and commands |
+| [telegram-topics](.claude/skills/telegram-topics/SKILL.md) | Topics are retired (the group is the channel's comments group); tidying temporary notes |
 | [telegram-nudges](.claude/skills/telegram-nudges/SKILL.md) | Reminders when nobody answers, and the once-a-day quiet-day check-in |
 | [islamic-reminders](.claude/skills/islamic-reminders/SKILL.md) | The verified verses, hadith and dhikr reminders the bot may use in its greetings |
 | [daily-suggestion](.claude/skills/daily-suggestion/SKILL.md) | The daily improvement idea |
 | [weekly-report](.claude/skills/weekly-report/SKILL.md) | The Friday weekly report |
-| [stories](.claude/skills/stories/SKILL.md) | Story images (1080×1920) celebrating visitors, records and improvements, three times a week (Tue, Thu, Sat) in General |
+| [stories](.claude/skills/stories/SKILL.md) | Story images (1080×1920) celebrating visitors, records and improvements, three times a week (Tue, Thu, Sat) in the channel |
 | [site-review](.claude/skills/site-review/SKILL.md) | The weekly big-picture review: a prioritized improvement backlog from visitors, feedback and the whole site, used by the daily idea |
 | [website-report](.claude/skills/website-report/SKILL.md) | The detailed analytics PDF (`npm run report:pdf`) attached to the Friday report and /report |
 | [analytics](.claude/skills/analytics/SKILL.md) | Reading Google Analytics |
@@ -34,7 +34,7 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 - hourly Telegram assistant (every hour, around the clock): requests, queue, publishing, reminders, quiet-day check-in
 - health check: every 3 hours, alerts the owners if the hourly assistant stops
 - daily suggestion: 6 AM Pacific, Saturday–Thursday (Thursdays: site-health sweep)
-- stories: Tuesdays, Thursdays and Saturdays at 10 AM Pacific, story images of the site's progress, posted in General for owners to repost as the group's story
+- stories: Tuesdays, Thursdays and Saturdays at 10 AM Pacific, story images of the site's progress, posted in the channel for owners to repost as its story
 - site review: Fridays at 12:30 AM Pacific, writes the improvement backlog used by the daily idea (no message)
 - weekly report: Fridays at 6 AM Pacific (replaces the daily suggestion): what went well and what didn't vs last week, with the PDF in the same message and a ~1 minute highlights video (`scripts/report-video.ts`), no suggestions
 

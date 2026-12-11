@@ -5,7 +5,7 @@ description: How the hourly WiseQuest Telegram assistant turns requests into tas
 
 # Task queue: one task per hour
 
-**Topics:** every request card goes to the fixed **📋 Requests** topic (telegram-topics). There are no per-request topics any more. Send everything with `node scripts/telegram-send.cjs` (bot-operations 1c).
+**Channel:** every request card is a **post in WiseQuest - Channel**, and its progress goes in that post's comments (telegram-channel section 3). Topics are off. Send everything with `node scripts/telegram-send.cjs` (bot-operations 1c).
 
 Every website change waits in **one shared queue**. Each hourly run works on **exactly one task**, the first ready one in the queue, and publishes it. The next run takes the next task.
 
@@ -162,14 +162,20 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
 - **Tools:** the script uses the preinstalled Chrome (the Playwright browser download is blocked in the cloud). Never add Playwright to the project's package.json.
 - **If anything fails:** skip the screenshots and mention it only in the run summary. Never let screenshots delay or block publishing.
 
-## 3. Messages: ONE card per request (owner rule, 2026-12-10, updated 2026-12-11)
+## 3. Messages: ONE card per request, progress in its comments (owner rules, 2026-12-10)
 
-Each request gets **exactly one bot message**, its **request card**, which is **edited** whenever something changes, and the bot **reacts on the card** to show its status at a glance. Nothing else is posted about the request, except a question when more information is truly needed (section 3c): no "I opened a topic" pointer, no separate split or queue message, no done message, no "did you see it?" follow-up, no reminder. The bot also reacts on the person's own `/todo` with the same status, which is what notifies them.
+Each request gets **one channel post**, its **request card**, which is **edited** whenever something changes. The bot **reacts on the card** to show its status at a glance.
+
+All other messages about the request are limited to:
+- **one reply** to the person's request in the group, linking to the card;
+- **short progress comments** under the card: started, a question, done, declined or reverted (telegram-channel section 3).
+
+There is no separate split or queue message, no "did you see it?" follow-up, and no reminder. The bot also reacts on the person's own request with the same status.
 
 ### 3a. The request card
 
 - **One card per request.** Several changes asked in one message are one request (its tasks are lines in the card). Separate `/todo` messages are separate requests, each with its own card. Accepted daily ideas get their own card.
-- **Where:** in the fixed topic **📋 Requests** (`message_thread_id` = `state.topics.requests`, telegram-topics). Without Topics, it is a reply to the (first) request message. Not pinned. Save `requests[<id>].card_message_id`.
+- **Where:** a post in **WiseQuest - Channel** (`-1005630460332`), sent with a notification when new. Not pinned. Save `requests[<id>].card_chat_id`, `card_message_id`, and `card_thread_id` (its copy in the group, telegram-channel section 1).
 - **Content** (formal English, the Arabic line second, sent with `node scripts/telegram-send.cjs`):
   ```
   <b>📌 Request #61 · Remove two videos from Who is God</b>
@@ -193,16 +199,22 @@ Each request gets **exactly one bot message**, its **request card**, which is **
 
 ### 3b. When a task is done
 
-1. Update the card's line to ✅ with the before → after versions and links, and set the 💯 reaction on the card and on the request message. **No new message.**
-2. Screenshots: only when section 2c says they help, as **one** photo (`sendPhoto` replying to the card, with a one-line caption). That is the only extra message a request may get.
+1. Update the card's line to ✅ with the before → after versions and links, and set the 💯 reaction on the card and on the request message.
+2. Post the **done comment** under the card, as a reply to its copy in the group:
+   - "✅ Live in vX → vY", with the version line and a `see it live` link;
+   - screenshots only when section 2c says they help, as one photo with that text as its caption;
+   - mention the requester, so they are notified.
 3. Save `version_before` with the task, and update `request-log.json` on `claude/telegram-state` (same worktree and retry rules as `state.json`): `requests.<id>.asked` = one or two sentences summarising what was asked (written when the request is queued), and `requests.<id>.tasks.<n>` = one sentence on what this task changed on the site (or `changed` for a one-task request, `outcome` when it ends without a change: answered, declined, on hold). Summaries only: never a person's name, never their message word for word (the repo is public). Then run `npx tsx scripts/version-log.ts publish` (failures there never block the card).
 
 ### 3c. Questions (the one exception)
 
-Questions are rare (section 1b). When one is truly needed, it is the **only** extra message a request may get:
-- **One message**, a reply to the card (in 📋 Requests), sent **with** a notification, headline `<b>🤔 Question · #<id> <title></b>`, with **every** question numbered and lettered options ("Reply with A or B"). Mention the requester by name link (`<a href="tg://user?id=<id>">…</a>`) so they are notified even if they don't follow the topic.
+Questions are rare (section 1b). When one is truly needed:
+- **Format:** **one comment** under the card (a reply to its copy in the group), sent **with** a notification.
+  - Headline: `<b>🤔 Question · #<id> <title></b>`.
+  - **Every** question is numbered, with lettered options ("Reply with A or B").
+- **Mention the requester** with a name link (`<a href="tg://user?id=<id>">…</a>`), so they are notified even if they don't follow the post.
 - The card shows `🤔 Waiting for your answer` linking to it, and both reactions (card and request message) become 🤔.
-- A reply to the question, the card or the request message that answers it is the answer. Then **delete the question message** (the bot's own message; the answer stays) and continue with the card alone.
+- A reply that answers it, under the card or to the request message, is the answer. Keep the question in the thread, so the conversation reads in order, and continue.
 - No reminder message: an open question appears in the 6 PM "Waiting for you" note (telegram-nudges A4).
 
 ## 4. Changing the order
@@ -222,7 +234,7 @@ Questions are rare (section 1b). When one is truly needed, it is the **only** ex
 - `/revert <id>` undoes every done task of that request, newest first, in one revert branch and PR.
 - Also remove that request's waiting tasks from the queue, if any.
 - Reverts are handled before the run's task and don't count as it.
-- **No new message for a revert:** the request's line in its card turns `↩️ #<id> … · <a>vA</a> → <a>vB</a> · reverted` (versions from `version-log.ts links <revert merge_sha>`), and the bot reacts 👍 on the `/revert` or `/undo` message (or answers the button tap). If the card can't be edited, post a new card for that request.
+- **For a revert:** post a short ↩️ comment under the card. The request's line in its card turns `↩️ #<id> … · <a>vA</a> → <a>vB</a> · reverted` (versions from `version-log.ts links <revert merge_sha>`), and the bot reacts 👍 on the `/revert` or `/undo` message (or answers the button tap). If the card can't be edited, post a new card for that request.
 
 ## Rules
 
