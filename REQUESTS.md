@@ -2,19 +2,41 @@
 
 Every request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-11 00:10 UTC._
+_Updated 2026-12-11 01:08 UTC._
+
+## Request 63
+
+**Move the How to Become Muslim video**
+
+Status: ⏳ Waiting
+
+**Asked:** Move the How to Become Muslim video to its own page and copy it to What is Islam?.
+
+- Task 1: ⏳ Waiting.
+
+## Request 62
+
+**Moved the What is Islam video to the What is Islam? page**
+
+Status: ✅ Done
+
+**Asked:** Move the What is Islam video from the Who is God? page to the What is Islam? page, after the next-step box.
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-11 | [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) → [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) | changed | [changes](https://github.com/najaphotos5/wisequest/compare/7cab3bbafd2a...46b4db9687b0) · [PR #68](https://github.com/najaphotos5/wisequest/pull/68) |
 
 ## Request 61
 
 **Removed two videos from Who is God?**
 
-Status: ⏳ Waiting
+Status: ✅ Done
+
+**Asked:** Remove two videos from the Who is God? page.
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-11 | [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) → [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) | Removed two videos from Who is God? | [changes](https://github.com/najaphotos5/wisequest/compare/bc06425a0759...7cab3bbafd2a) · [PR #67](https://github.com/najaphotos5/wisequest/pull/67) |
-
-- Task 1: ⏳ Waiting.
+| task 1 | 2026-12-11 | [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) → [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) | changed | [changes](https://github.com/najaphotos5/wisequest/compare/bc06425a0759...7cab3bbafd2a) · [PR #67](https://github.com/najaphotos5/wisequest/pull/67) |
 
 ## Request 60
 
