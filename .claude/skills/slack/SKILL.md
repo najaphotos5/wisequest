@@ -7,7 +7,7 @@ description: "The WiseQuest Slack workspace: the ONLY place the bot talks to peo
 
 **Slack is the only place the bot talks to people.** Telegram was retired on 2026-12-11 (owner's instruction): never call the Telegram API, never post there, and ignore `TELEGRAM_BOT_TOKEN` if it is still set.
 
-**One channel for everything: `#main`** (`C0CRG0VHDDK`, renamed from /requests on 2026-12-11; anything that still says "/requests" means this same channel). Every feature lives in **its own thread** there. #announcements, #random and #wisequestwebpage were deleted; #general exists (Slack cannot remove it) but the bot never posts there.
+**One channel for everything: `#main`** (`C0CRG0VHDDK`, renamed from #requests on 2026-12-11; an old note saying "#requests channel" means this same channel). Every feature lives in **its own thread** there. #announcements, #random and #wisequestwebpage were deleted; #general exists (Slack cannot remove it) but the bot never posts there.
 
 | What | Id |
 |---|---|
@@ -15,7 +15,7 @@ description: "The WiseQuest Slack workspace: the ONLY place the bot talks to peo
 | `#main` | `C0CRG0VHDDK`: requests, commands, ideas, reports, stories; each in its own thread |
 | The bot | WiseQuest app, bot user `U0CSFMHLNKA` |
 
-- **Read** with `node scripts/slack-updates.cjs --since <state.slack.last_read - 3600>`. It is read-only (Slack has no "ack"): it returns every message, thread reply and reaction (with who reacted) in `#main` and the bot's direct messages. Compare with `state.slack` to find what is new, then set `state.slack.last_read` = now at the end of the run.
+- **Read** with `node scripts/slack-updates.cjs --since <state.slack.last_read - 3600>`. It also re-reads every post of the last 14 days with its full thread (`"old": true`), so replies and reactions on older posts are never missed. It is read-only (Slack has no "ack"): it returns every message, thread reply and reaction (with who reacted) in `#main` and the bot's direct messages. Compare with `state.slack` to find what is new, then set `state.slack.last_read` = now at the end of the run.
 - **Send** with `node scripts/slack-send.cjs <method> <body.json>` (`chat.postMessage`, `chat.update`, `reactions.add`/`remove`, `pins.add`, or `upload` with `--file`). It adds the version line when missing. Never use curl for writes. Write the JSON body to a file (zsh `echo` breaks `\n`).
 - Token: `SLACK_BOT_TOKEN` (cloud environment; locally `security find-generic-password -a wisequest -s slack-bot-token -w`). Never print it.
 - State lives in `state.slack` on `claude/telegram-state`: `{last_read, seen: {"<ts>": true}, owners: [user ids], guide_ts: {requests}, threads: {"<thread ts>": {kind: "request"|"idea"|"report"|"story"|"command", id}}}`.
@@ -140,6 +140,6 @@ Add to each hourly run summary: "Slack: n new messages, n requests, n reactions"
 
 <!-- Newest first. -->
 - 2026-12-11: Owner: "Remove telegram and telegram logic." Slack is now the only place; the Telegram skills and scripts were deleted (the state branch keeps its old name `claude/telegram-state`).
-- 2026-12-11: Owner asked for only one channel: /requests renamed #main; #announcements, #random and #wisequestwebpage deleted. Slack posting made independent of Telegram (the weekly report of 2026-12-11 was lost because Telegram failed and the routine stopped before Slack).
+- 2026-12-11: Owner asked for only one channel: #requests renamed #main; #announcements, #random and #wisequestwebpage deleted. Slack posting made independent of Telegram (the weekly report of 2026-12-11 was lost because Telegram failed and the routine stopped before Slack).
 - 2026-12-11: Owner asked for ONE Slack channel: each feature gets its own thread (reply there when done; the person replies there for more on the same feature), and ideas are discussed in their threads. #announcements retired; commands start with # (/todo, /progress; first @WiseQuest, then # the same day; a `/todo` relay was built but left unconnected).
-- 2026-12-11: Owner asked to move from Telegram to Slack; workspace, /requests, #announcements and the WiseQuest app were set up, running alongside Telegram as a trial.
+- 2026-12-11: Owner asked to move from Telegram to Slack; workspace, #requests, #announcements and the WiseQuest app were set up, running alongside Telegram as a trial.

@@ -1,13 +1,15 @@
 /**
  * The ONE way the hourly assistant reads Slack (slack skill). Read-only: Slack has no "ack", so it is always safe to repeat.
  *
- *   node scripts/slack-updates.cjs [--since <unix seconds>] [--days N]
+ *   node scripts/slack-updates.cjs [--since <unix seconds>] [--days N] [--lookback-days N]
  *
- * Reads #requests and every direct message to the bot, from --since (default: the last --days, default 3),
- * including thread replies and the reactions on every message (with WHO reacted). The routine compares this with
+ * Reads #main and every direct message to the bot: every message from --since (default: the last --days, default 3),
+ * PLUS every post of the last --lookback-days (default 14) with its whole thread, so a new reply or reaction on an
+ * OLDER post (yesterday's idea, a request from last week, a "✅ Live" reply someone reacts ↩️ to) is never missed.
+ * Messages older than --since carry "old": true; their reactions are current. The routine compares everything with
  * state.slack (seen message ts, recorded reactions) to find what is new; nothing here changes Slack.
  *
- * Prints JSON { since, bot_user_id, channels: { requests: [...], dm: [...] }, counts }.
+ * Prints JSON { since, lookback, bot_user_id, channels: { requests: [...], dm: [...] }, counts } ("requests" = #main).
  * Each message: { ts, thread_ts?, user, bot?, text, reactions: [{name, users}], files: [{name, mimetype}], reply_count?, channel }.
  * Token: env SLACK_BOT_TOKEN (never printed).
  */
@@ -18,6 +20,7 @@ const CHANNELS = { requests: "C0CRG0VHDDK" }; // one channel since 2026-12-11 (#
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? Number(args[i + 1]) : d; };
 const since = opt("--since", Math.floor(Date.now() / 1000) - opt("--days", 3) * 86400);
+const lookback = Math.min(since, Math.floor(Date.now() / 1000) - opt("--lookback-days", 14) * 86400);
 
 const get = async (m, params) => {
   for (let attempt = 1; ; attempt++) {
@@ -32,6 +35,7 @@ const get = async (m, params) => {
 const slim = (m, channel) => ({
   channel,
   ts: m.ts,
+  ...(Number(m.ts) < since ? { old: true } : {}),
   ...(m.thread_ts && m.thread_ts !== m.ts ? { thread_ts: m.thread_ts } : {}),
   user: m.user ?? null,
   ...(m.bot_id ? { bot: true } : {}),
@@ -46,7 +50,7 @@ async function readChannel(id) {
   const out = [];
   let cursor;
   do {
-    const j = await get("conversations.history", { channel: id, oldest: String(since), limit: "200", ...(cursor ? { cursor } : {}) });
+    const j = await get("conversations.history", { channel: id, oldest: String(lookback), limit: "200", ...(cursor ? { cursor } : {}) });
     for (const m of j.messages) {
       out.push(slim(m, id));
       if (m.reply_count) {
@@ -66,7 +70,8 @@ async function readChannel(id) {
   const ims = await get("conversations.list", { types: "im", limit: "200" });
   channels.dm = [];
   for (const im of ims.channels) channels.dm.push(...(await readChannel(im.id)));
-  const counts = Object.fromEntries(Object.entries(channels).map(([k, v]) => [k, v.length]));
+  const counts = Object.fromEntries(Object.entries(channels).map(([k, v]) => [k, v.filter((m) => !m.old).length]));
+  counts.older_posts_checked = Object.values(channels).flat().filter((m) => m.old).length;
   console.error(`slack-updates: since ${new Date(since * 1000).toISOString()} · ${JSON.stringify(counts)}`);
-  console.log(JSON.stringify({ since, bot_user_id: me.user_id, channels, counts }, null, 2));
+  console.log(JSON.stringify({ since, lookback, bot_user_id: me.user_id, channels, counts }, null, 2));
 })().catch((e) => { console.error(`slack-updates failed: ${e.message}`); process.exit(1); });

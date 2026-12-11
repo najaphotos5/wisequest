@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.56.02 — 2026-12-11 (patch)
+
+- Bot: the hourly run also checks replies and reactions on posts from the last 14 days; old channel name restored in notes
+
 ## v01.56.01 — 2026-12-11 (patch)
 
 - Bot: Slack /todo wakes the hourly assistant at once (comment on the locked wake-up issue #70 fires its GitHub trigger)
