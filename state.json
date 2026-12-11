@@ -1,5 +1,5 @@
 {
-  "offset": 109084645,
+  "offset": 109084648,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
   "next_id": 64,
@@ -1446,11 +1446,12 @@
     {
       "id": 62,
       "message_id": 440,
-      "status": "queued",
+      "status": "done",
       "bot_message_ids": [
-        449
+        449,
+        455
       ],
-      "summary": "Move the What is Islam video",
+      "summary": "What is Islam video moved to /start (v01.47.09)",
       "theme": "content",
       "topic_id": 448,
       "card_message_id": 449,
@@ -1458,10 +1459,16 @@
         {
           "n": 1,
           "title": "Move the What is Islam video",
-          "status": "queued",
-          "details": "Move the video “What is Islam? Explained in 2 Minutes!” (id ZbnfqgdXS9M) off /start/god (Who is God?) and onto the What is Islam? page (/start), placed just after the “Ready to take the next step?” box."
+          "status": "done",
+          "details": "Move the video “What is Islam? Explained in 2 Minutes!” (id ZbnfqgdXS9M) off /start/god (Who is God?) and onto the What is Islam? page (/start), placed just after the “Ready to take the next step?” box.",
+          "pr": 68,
+          "merge_sha": "46b4db9687b04285e0b055f74445571642218d22",
+          "version": "v01.47.09",
+          "version_before": "v01.47.08"
         }
-      ]
+      ],
+      "sent_at": 1796951289,
+      "closed": false
     },
     {
       "id": 63,
@@ -2174,11 +2181,18 @@
       "message_id": 454,
       "request_id": 61,
       "sent_at": 1796947847,
+      "closed": true
+    },
+    {
+      "key": "d62.1",
+      "kind": "done",
+      "message_id": 455,
+      "request_id": 62,
+      "sent_at": 1796951289,
       "closed": false
     }
   ],
   "queue": [
-    "62.1",
     "63.1"
   ],
   "recent_phrases": [
@@ -2211,7 +2225,9 @@
     "أحسن الله إليكم",
     "جزاكم الله خيرًا",
     "تم بحمد الله، وبارك الله فيكم على هذه الإضافة الطيبة",
-    "اللهم انفع به كل من يشاهده"
+    "اللهم انفع به كل من يشاهده",
+    "تم بفضل الله ومنّه، وأسعد الله أوقاتكم",
+    "نفع الله بكم الإسلام والمسلمين"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -2232,11 +2248,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1796950906,
-    "run": "2026-12-11T01:01"
-  },
-  "last_run_at": 1796947859,
+  "lock": null,
+  "last_run_at": 1796951289,
   "health": {
     "failures": 0
   },

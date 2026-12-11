@@ -2,41 +2,41 @@
   "reactions": {
     "58": {},
     "60": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "105": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "131": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "143": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "176": {
-      "\ud83d\udc4e": 1
+      "👎": 1
     },
     "177": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "181": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "198": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "222": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "289": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "317": {},
     "400": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     },
     "425": {
-      "\ud83d\udc4d": 1
+      "👍": 1
     }
   },
   "adoptions": [
@@ -522,6 +522,13 @@
       "date": "2026-12-10",
       "theme": "content",
       "page": "/start/god",
+      "reverted": false
+    },
+    {
+      "request_id": 62,
+      "date": "2026-12-11",
+      "theme": "content",
+      "page": "/start",
       "reverted": false
     }
   ]
