@@ -17,6 +17,8 @@ All state lives in `state.json` on branch `claude/telegram-state`. It holds ids,
    - If the push is rejected because the branch moved, fetch again and go back to step 2. Another run may have just taken it.
 4. At the **end** of the run, write `state.lock = null` in the same final state commit. Also do this when the run stops early because of an error, if at all possible.
 
+**Wake-up runs:** besides the hourly schedule, every Slack `/todo` starts a run at once (the relay comments on the locked GitHub issue #70 "Slack wake-up", and a GitHub trigger on the hourly task fires). A wake-up run is a normal run: same lock (if a run is active it stops quietly, and the next one picks the request up), same steps. Never reply to or close issue #70; its comments carry no request text.
+
 ## 1b. Reading Slack: always through the script
 
 Every run reads Slack the same way, so a missed message can always be traced:

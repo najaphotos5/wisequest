@@ -12,6 +12,7 @@
  *   📝 <@U123> asked: /progress 12    (any other command)
  *
  * Setup (script.google.com, owner's Google account):
+ *   - Optional script property GITHUB_TOKEN: /todo then wakes the hourly assistant at once (see wake_).
  *   - Project Settings → Script Properties: SLACK_BOT_TOKEN (xoxb-…) and SLACK_VERIFICATION_TOKEN (Slack app →
  *     Basic Information → Verification Token). Never put either in this file: the repo is public.
  *   - Deploy → Web app, execute as me, access: anyone. The /exec URL is the Request URL of each Slack slash command.
@@ -59,10 +60,33 @@ function doPost(e) {
   }
   if (!res.ok) return reply_("Sorry, something went wrong. Please write your request in #main as a message instead.");
 
+  // Wake the hourly assistant now: a comment on the locked "Slack wake-up" issue starts it through a GitHub trigger on
+  // that cloud task. Only /todo does this. No request text goes to GitHub (the repo is public). Optional: needs the
+  // script property GITHUB_TOKEN (fine-grained, this repo only, Issues: read and write); without it the hourly run picks it up.
+  const woke = cmd === "todo" && wake_(props.getProperty("GITHUB_TOKEN"), res.ts);
+
   const link = "https://wisequest.slack.com/archives/" + MAIN + "/p" + String(res.ts).replace(".", "");
   return reply_(cmd === "todo"
-    ? "📝 Thank you, your request is in <" + link + "|#main>. The bot adds it to the queue within the hour (👀 means it is queued) and tells you in its thread when it is live. Reply in that thread to add more."
+    ? "📝 Thank you, your request is in <" + link + "|#main>. The bot " + (woke ? "starts on it in a few minutes" : "adds it to the queue within the hour") + " (👀 means it is queued) and tells you in its thread when it is live. Reply in that thread to add more."
     : "📝 Thank you, the bot will answer <" + link + "|in #main> within the hour, in that message's thread.");
+}
+
+const WAKE_ISSUE = 70; // "Slack wake-up" (locked)
+
+function wake_(token, ts) {
+  if (!token) return false;
+  try {
+    const r = UrlFetchApp.fetch("https://api.github.com/repos/" + REPO + "/issues/" + WAKE_ISSUE + "/comments", {
+      method: "post",
+      contentType: "application/json",
+      headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" },
+      payload: JSON.stringify({ body: "wake " + ts }),
+      muteHttpExceptions: true,
+    });
+    return r.getResponseCode() === 201;
+  } catch (err) {
+    return false;
+  }
 }
 
 function reply_(text) {
