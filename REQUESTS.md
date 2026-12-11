@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-11 17:01 UTC._
+_Updated 2026-12-11 19:01 UTC._
 
 ## Request 63
 
@@ -249,7 +249,7 @@ Status: ✅ Done
 
 ## Request 44
 
-**Search for Truth page: card linking to Start with the essentials**
+**Search for Truth page: essentials card first, Have a question last**
 
 Status: ✅ Done
 
@@ -257,25 +257,19 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-08 | [v01.42.01](https://github.com/najaphotos5/wisequest/commit/713053a1d4ab6ea2db4158953738706f6743a2a6) → [v01.42.02](https://github.com/najaphotos5/wisequest/commit/8078960b05d016edcf1658dc02e27c7d8fda4f4a) | Search for Truth page: a card under 'Your next step' linking to 'Start with the essentials'. | [changes](https://github.com/najaphotos5/wisequest/compare/713053a1d4ab...8078960b05d0) · [PR #48](https://github.com/najaphotos5/wisequest/pull/48) |
-| task 2 | 2026-12-08 | [v01.42.02](https://github.com/najaphotos5/wisequest/commit/8078960b05d016edcf1658dc02e27c7d8fda4f4a) → [v01.42.03](https://github.com/najaphotos5/wisequest/commit/cd82a6d5c9a42001ae21fa853b25e9c0582a6de1) | Search for Truth page: the essentials card moved first and 'Have a question?' last. | [changes](https://github.com/najaphotos5/wisequest/compare/8078960b05d0...cd82a6d5c9a4) · [PR #49](https://github.com/najaphotos5/wisequest/pull/49) |
+| task 2 | 2026-12-08 | — → [v01.42.03](https://github.com/najaphotos5/wisequest/commit/cd82a6d5c9a42001ae21fa853b25e9c0582a6de1) | Search for Truth page: the essentials card moved first and 'Have a question?' last. | [changes](https://github.com/najaphotos5/wisequest/commit/cd82a6d5c9a42001ae21fa853b25e9c0582a6de1) · [PR #49](https://github.com/najaphotos5/wisequest/pull/49) |
 
 ## Request 43
 
-**Search for Truth page: new title (request #43)**
+**Search for Truth page: new title, bold last paragraph, spell check**
 
 Status: ✅ Done
 
 **Asked:** On the Search for Truth page: a new title, the last paragraph in bold, no subtitle and a spelling check.
 
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-07 | [v01.40.01](https://github.com/najaphotos5/wisequest/commit/5cda849ec7187ae7e3faf7b325515d2946129f4d) → [v01.40.02](https://github.com/najaphotos5/wisequest/commit/30a881cf73c361e7f8df6073c7d9bb8ebdaccc4a) | Search for Truth page: the new title (the duplicate heading removed). | [changes](https://github.com/najaphotos5/wisequest/compare/5cda849ec718...30a881cf73c3) · [PR #46](https://github.com/najaphotos5/wisequest/pull/46) |
-| task 2 | 2026-12-08 | [v01.42.00](https://github.com/najaphotos5/wisequest/commit/65416276d2539bc3aa47417f802d85a8e11439c9) → [v01.42.01](https://github.com/najaphotos5/wisequest/commit/713053a1d4ab6ea2db4158953738706f6743a2a6) | Search for Truth page: subtitle removed, last paragraph bold, spelling checked (no errors found). | [changes](https://github.com/najaphotos5/wisequest/compare/65416276d253...713053a1d4ab) · [PR #47](https://github.com/najaphotos5/wisequest/pull/47) |
-
 ## Request 42
 
-**Link previews: every page shows its own picture when shared**
+**Link previews: share images on every page**
 
 Status: ✅ Done
 
@@ -283,23 +277,15 @@ Status: ✅ Done
 
 **Changed:** Every page now has its own share image (its cover photo, or the WiseQuest default); no visible change on the pages.
 
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-07 | [v01.41.00](https://github.com/najaphotos5/wisequest/commit/83c536b8b094c655a063d0ce51870fc521a380ee) → [v01.42.00](https://github.com/najaphotos5/wisequest/commit/65416276d2539bc3aa47417f802d85a8e11439c9) | Every page now has its own share image (its cover photo, or the WiseQuest default); no visible change on the pages. | [changes](https://github.com/najaphotos5/wisequest/compare/83c536b8b094...65416276d253) · [PR #45](https://github.com/najaphotos5/wisequest/pull/45) |
-
 ## Request 41
 
-**New page: The Search for Truth**
+**New Search for Truth page + homepage card**
 
 Status: ✅ Done
 
 **Asked:** A new page about searching for the truth, with two Yaqeen Institute talks.
 
 **Changed:** New page 'The Search for Truth' with the two talks and two photos, linked from the Learn menu and a homepage card.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-07 | — → [v01.40.01](https://github.com/najaphotos5/wisequest/commit/5cda849ec7187ae7e3faf7b325515d2946129f4d) | New page 'The Search for Truth' with the two talks and two photos, linked from the Learn menu and a homepage card. | [changes](https://github.com/najaphotos5/wisequest/commit/5cda849ec7187ae7e3faf7b325515d2946129f4d) · [PR #44](https://github.com/najaphotos5/wisequest/pull/44) |
 
 ## Request 40
 

@@ -3,10 +3,16 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-11 17:01 UTC._
+_Updated 2026-12-11 19:01 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.58.00](https://github.com/najaphotos5/wisequest/commit/86bc1bc14cf5991eefd01228dfa15fa87ff48b2f) | 2026-12-11 | Bot: new #reports channel for the weekly report and /report PDFs (read like #general) |  |
+| [v01.57.01](https://github.com/najaphotos5/wisequest/commit/7a72d0fd8a80e5afb09ff66d0dfee2dc841ad234) | 2026-12-11 | Bot: #main deleted; the bot reads and posts only in #general |  |
+| [v01.57.00](https://github.com/najaphotos5/wisequest/commit/355d4faab50b3c393c8549e8939e4d8bb0af1d29) | 2026-12-11 | Bot: moved from #main to #general (Slack's permanent channel); guide re-pinned, relay, scripts, skills and cloud tasks updated |  |
+| [v01.56.03](https://github.com/najaphotos5/wisequest/commit/f6747ec8438cae0966f1afda72740319d776ece0) | 2026-12-11 | Bot: new #resources channel with the pinned links message (website, guide, GitHub, logs, analytics, admin) |  |
+| [v01.56.02](https://github.com/najaphotos5/wisequest/commit/de7b00a031f1ae4444af1cf991c4ae011fbe1ca3) | 2026-12-11 | Bot: the hourly run also checks replies and reactions on posts from the last 14 days; old channel name restored in notes |  |
+| [v01.56.01](https://github.com/najaphotos5/wisequest/commit/118d11d74dce2806595a807535cf0ee23377538e) | 2026-12-11 | Bot: Slack /todo wakes the hourly assistant at once (comment on the locked wake-up issue #70 fires its GitHub trigger) |  |
 | [v01.56.00](https://github.com/najaphotos5/wisequest/commit/7392ee90a97bd1b460aa86ccd150a7969e367def) | 2026-12-11 | Bot: every command is a real Slack slash command (/todo, /progress, /queue, /stats…; /quiet and /helpful replace reserved names) |  |
 | [v01.55.00](https://github.com/najaphotos5/wisequest/commit/3bc78b3e7d615de790777b80791f2aa4e091b010) | 2026-12-11 | Bot: Slack slash commands /todo, /queue and /progress through the Google relay (jadnaja15); #status is now #progress |  |
 | [v01.54.00](https://github.com/najaphotos5/wisequest/commit/09655d697cfc3fff864b6f22e4dfa48a760be7cf) | 2026-12-11 | Bot: Telegram retired; Slack #main is the only place (skills, routine, scripts and the dev-mode request dialog) |  |
@@ -51,9 +57,3 @@ _Updated 2026-12-11 17:01 UTC._
 | [v01.44.00](https://github.com/najaphotos5/wisequest/commit/65d8363a811411ec145be6eb1c426edc52e3ecb4) | 2026-12-08 | Home page: Prophet Muhammad card under Who is God | [#45.1](REQUESTS.md#request-45) |
 | [v01.43.00](https://github.com/najaphotos5/wisequest/commit/8ba9f1e0408814f89b0e97ef3889c28c39fad410) | 2026-12-07 | Telegram bot: changes go live straight away, including the homepage and menu, with an undo line instead of a preview; previews only for long religious text and suggested videos |  |
 | [v01.42.03](https://github.com/najaphotos5/wisequest/commit/cd82a6d5c9a42001ae21fa853b25e9c0582a6de1) | 2026-12-08 | Search for Truth page: essentials card first, Have a question last | [#44.2](REQUESTS.md#request-44) |
-| [v01.42.02](https://github.com/najaphotos5/wisequest/commit/8078960b05d016edcf1658dc02e27c7d8fda4f4a) | 2026-12-08 | Search for Truth page: card linking to Start with the essentials | [#44.1](REQUESTS.md#request-44) |
-| [v01.42.01](https://github.com/najaphotos5/wisequest/commit/713053a1d4ab6ea2db4158953738706f6743a2a6) | 2026-12-08 | Search for Truth page: subtitle removed, last paragraph bold | [#43.2](REQUESTS.md#request-43) |
-| [v01.42.00](https://github.com/najaphotos5/wisequest/commit/65416276d2539bc3aa47417f802d85a8e11439c9) | 2026-12-07 | Link previews: every page shows its own picture when shared | [#42.1](REQUESTS.md#request-42) |
-| [v01.41.00](https://github.com/najaphotos5/wisequest/commit/83c536b8b094c655a063d0ce51870fc521a380ee) | 2026-12-07 | Telegram bot: one task per request unless there is a real reason, decide-then-undo instead of asking, exact website wording saved with each task so nobody is asked twice, clear requests queued without 'shall I add this?' |  |
-| [v01.40.02](https://github.com/najaphotos5/wisequest/commit/30a881cf73c361e7f8df6073c7d9bb8ebdaccc4a) | 2026-12-07 | Search for Truth page: new title (request #43) | [#43.1](REQUESTS.md#request-43) |
-| [v01.40.01](https://github.com/najaphotos5/wisequest/commit/5cda849ec7187ae7e3faf7b325515d2946129f4d) | 2026-12-07 | New page: The Search for Truth | [#41.1](REQUESTS.md#request-41) |
