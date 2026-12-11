@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.49.00 — 2026-12-11 (minor)
+
+- Stories: three times a week (Tue, Thu, Sat), always posted in General with a rotating theme, ready for owners to post as the group's story
+
 ## v01.48.00 — 2026-12-11 (minor)
 
 - Telegram bot: one edited message per batch of requests in a single Requests topic (no per-request topics, done messages or follow-ups), one tag per message, version line enforced by scripts/telegram-send.cjs

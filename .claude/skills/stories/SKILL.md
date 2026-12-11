@@ -1,6 +1,6 @@
 ---
 name: stories
-description: Make and post "story" slides for the WiseQuest Telegram group: tall 1080×1920 images (phone-story format) celebrating the site's progress, such as visitors this week or month, records and milestones, pages improved, the most-read pages and progress charts, ready for members to forward or post as their own Telegram, WhatsApp or Instagram story. Targets twice a week (Tuesday and Saturday, 10 AM Pacific) but posts only when there is something worth showing; the first story after a month ends is a monthly recap. Rendered with `npx tsx scripts/story-cards.ts`. Used by the "WiseQuest stories" cloud routine. Edit the Lessons section to steer it.
+description: Make and post "story" slides for the WiseQuest Telegram group: tall 1080×1920 images (phone-story format) celebrating the site's progress, such as visitors this week or month, records and milestones, pages improved, the most-read pages and progress charts, ready for members to forward or post as their own Telegram, WhatsApp or Instagram story. Posts three times a week (Tuesday, Thursday and Saturday, 10 AM Pacific; never fewer than two a week) in the group's General chat; the first story after a month ends is a monthly recap. Rendered with `npx tsx scripts/story-cards.ts`. Used by the "WiseQuest stories" cloud routine. Edit the Lessons section to steer it.
 ---
 
 # Stories: progress worth sharing
@@ -8,25 +8,25 @@ description: Make and post "story" slides for the WiseQuest Telegram group: tall
 **Sending:** send every Telegram message with `node scripts/telegram-send.cjs` (bot-operations 1c); it guarantees the version line.
 
 
-Twice a week the bot looks at what happened on the site and, **if there is something worth celebrating**, posts a short story: 3–6 tall slides with big numbers, a chart or two, the pages improved, and a closing slide with the site's address. Members can save them and post them as their own story, so the site reaches more people.
+Three times a week (owner rule, 2026-12-10: at least 2–3 a week, visible to the whole group) the bot posts a short story: 3–6 tall slides with big numbers, a chart or two, the pages improved, a page worth reading, and a closing slide with the site's address. It goes to **General**, so everyone in the group sees it, not only those who open a topic.
 
-Telegram doesn't let bots post real Telegram Stories to a group, so the bot posts the slides as an album in the group and members share them.
+Telegram doesn't let bots post real Stories for a group (only an admin's own account can, and the group needs enough boosts). So the bot posts the slides as an album in General, and the caption invites an owner to post them as **the group's story** (group profile → add a story, choose the images) and members to share them as their own.
 
-**Time guard (daylight saving):** this routine is scheduled at two UTC times (`bot-operations` section 5). If the current time in America/Los_Angeles is not between 10:00 and 10:59 AM on a Tuesday or Saturday, stop immediately and do nothing, unless the routine prompt says this is a manual run. Also stop if `stories.json` already has an entry (posted or skipped) for today.
+**Time guard (daylight saving):** this routine is scheduled at two UTC times (`bot-operations` section 5). If the current time in America/Los_Angeles is not between 10:00 and 10:59 AM on a Tuesday, Thursday or Saturday, stop immediately and do nothing, unless the routine prompt says this is a manual run. Also stop if `stories.json` already has an entry (posted or skipped) for today.
 
 **You only report and celebrate. Never edit the website in this run.**
 
-## 1. Is there a call for a story?
+## 1. What this story is about (always post one)
 
-Read `stories.json` from `claude/telegram-state` (the last story's date and period; missing = none yet). The story covers **the time since the last story** (or the last 7 days if none), except the monthly recap.
+Read `stories.json` from `claude/telegram-state` (the last stories, their `theme` and period). **Always post**: there is always something true and worth sharing. Pick the theme in this order, never the same theme twice in a row:
 
-**Post a story only if at least one of these is true** (otherwise skip, record why, and stop):
-- **Monthly recap:** this is the first run after a month ended and that month has no recap yet. It covers the whole month and is always posted when there is at least one visitor-facing improvement or 30+ visitors.
-- **Visitors grew:** visitors in the period are clearly up on the previous period of the same length (both periods at least 20 visitors, and +15% or more).
-- **A record or milestone:** the most visitors in a week or month since tracking began (22 Nov 2026), a round number passed (100, 250, 500, 1,000 visitors in total or in a month), a page's best reading time, or the first visitors from a new source (e.g. Google).
-- **Improvements:** 3 or more visitor-facing improvements were published since the last story (from `git log origin/main`, ignoring "Telegram bot:", skill, "Daily suggestion:", "Weekly report:" and other non-website commits), or a new page went live.
+1. **Monthly recap:** the first run after a month ended with no recap yet. Covers the whole month.
+2. **Visitors:** visitors since the last visitors story are up (+15% or more on the previous period of the same length), or a record or milestone (the most in a week or month since 22 Nov 2026, a round number passed: 100, 250, 500, 1,000…, the first visitors from a new source such as Google).
+3. **Improvements:** what was published since the last improvements story (from `git log origin/main`, ignoring "Telegram bot:", skill, "Daily suggestion:", "Weekly report:" and other non-website commits): pages improved, new pages, new videos.
+4. **Page spotlight:** one page worth reading (a most-read page, a newly improved page, or one that fits the season, e.g. Ramadan), with its cover photo, 3 key points taken from the page itself, and its link. Never new religious wording: only the page's own words, and verses or hadith only from `islamic-reminders`.
+5. **The week in numbers:** visitors, most-read pages, reading time and improvements, even when small. Small numbers are honest and fine.
 
-Never stretch the truth to find a reason. A quiet week is fine: skip it.
+The Tuesday story leans to 2 or 3, Thursday to 4, Saturday to 1, 2 or 5, but any day may use any theme. If a run fails, the next scheduled day still posts, so the week never has fewer than two.
 
 ## 2. Gather the facts (real numbers only)
 
@@ -63,17 +63,17 @@ Always start with a **cover** and end with a **closing** slide. In between, pick
 
 ## 5. Post and log
 
-1. `sendMediaGroup` to `-1004488348585` with the PNGs as photos, in order (in the 📊 Reports topic, `message_thread_id` = `state.topics.reports` from `state.json`, when Topics are on: telegram-topics).
+1. `sendMediaGroup` to `-1004488348585` with the PNGs as photos, in order, in **General** (no `message_thread_id`), so the whole group sees it. Send with `node scripts/telegram-send.cjs sendMediaGroup … --file …`.
 2. The **caption on the first photo** (under 1,000 characters, `parse_mode: "HTML"`, `disable_notification: true`), following `telegram-voice`, starting with the headline `<b>📸 Story · This week at WiseQuest</b>` (or "This month…"):
    - an Arabic opening (e.g. ما شاء الله، تبارك الله for good news), then
-   - formal English: one line on what the story shows, then "Feel free to save these images and share them as your story, so more people discover wisequest.org."
-   - an Arabic closing and the tags `#story` (plus `#monthly` for a recap).
-3. Append to `stories.json` on `claude/telegram-state` (separate worktree, retry the push if rejected, write only that file): `{date, kind: "weekly" | "monthly", period, reason, posted: true, message_id, slides: ["cover", "stat", …]}`. When skipping: `{date, posted: false, reason}`.
+   - formal English: one line on what the story shows, then "Owners: please post these as the group's story (open the group's profile and add a story with these images). Everyone: feel free to share them as your own story, so more people discover wisequest.org."
+   - an Arabic closing, the version line and the tag `#story`.
+3. Append to `stories.json` on `claude/telegram-state` (separate worktree, retry the push if rejected, write only that file): `{date, kind: "weekly" | "monthly", theme: "monthly" | "visitors" | "improvements" | "spotlight" | "numbers", period, reason, posted: true, message_id, slides: ["cover", "stat", …]}`. Only if rendering or sending fails: `{date, posted: false, reason}`.
 4. Finish with a short run summary: posted or skipped and why, the slides, any errors.
 
 ## Rules
 
-- At most one story per run and two per week (plus nothing else: this routine never sends other messages). Never call getUpdates.
+- One story per run, three a week (Tuesday, Thursday, Saturday). This routine never sends other messages. Never call getUpdates.
 - Real numbers only; never invent, round up generously or call something a record unless it is.
 - Never edit the website. Never print or commit `TELEGRAM_BOT_TOKEN` or `GA_SA_KEY_B64`.
 - No names, message text or quotes from people anywhere (images, caption, state). The repo is public.
@@ -82,4 +82,5 @@ Always start with a **cover** and end with a **closing** slide. In between, pick
 ## Lessons
 
 <!-- Owners: what the group likes in stories, newest first. -->
+- 2026-12-10: Owner wants a story at least 2–3 times a week, visible at group level. Now Tuesday, Thursday and Saturday, always posted, in General, with a rotating theme (visitors, improvements, page spotlight, week in numbers, monthly recap) and an invitation to owners to post it as the group's story.
 - 2026-12-06: First version. Owner asked for stories when there is a call for it (visitors, achievements, weekly or monthly changes, page improvements, progress charts), about twice a week.

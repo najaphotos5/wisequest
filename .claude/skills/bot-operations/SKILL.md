@@ -93,7 +93,7 @@ Cron times are in UTC, and Pacific time shifts on the second Sunday of March and
 - **Daily idea (6 AM Pacific, every day except Friday) and weekly report (Friday 6 AM Pacific):** each routine is scheduled at **both** possible UTC hours, and its skill starts with a guard: "If the current hour in America/Los_Angeles is not <the target hour>, stop immediately without doing anything."
   - daily: crons at 13:00 and 14:00 UTC, Saturday–Thursday (`0 13,14 * * 0-4,6`); its skill also stops on Fridays
   - weekly: Fridays at 13:00 and 14:00 UTC (`0 13,14 * * 5`)
-  - stories (`stories` skill, Tuesday and Saturday 10 AM Pacific, posted only when there is something worth showing): 17:00 and 18:00 UTC on Tuesdays and Saturdays (`0 17,18 * * 2,6`), guard 10:00–10:59 AM
+  - stories (`stories` skill, Tuesday, Thursday and Saturday 10 AM Pacific, always posted, in General): 17:00 and 18:00 UTC on Tuesdays, Thursdays and Saturdays (`0 17,18 * * 2,4,6`), guard 10:00–10:59 AM.
   - site review (`site-review` skill, Friday 12:30 AM Pacific, around midnight when no other routine is busy: the hourly assistant runs at :01 and finishes in ~10 minutes, the health check at :15): Fridays at 07:30 and 08:30 UTC (`30 7,8 * * 5`), guard 12:00–12:59 AM
   - 6 AM Pacific is 14:00 UTC in winter (PST) and 13:00 UTC in summer (PDT).
 - **The hourly assistant** runs every hour, so it needs no change. Its time-of-day rules (reminders, the check-in) always use America/Los_Angeles time.

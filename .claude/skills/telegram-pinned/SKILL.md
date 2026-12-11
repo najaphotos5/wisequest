@@ -50,7 +50,7 @@ Example: /todo Add a page about Ramadan with fasting times for Sacramento
 Clear requests without /todo are queued too.
 
 2️⃣ Daily ideas and the weekly report
-Every morning at 6 AM Pacific the bot suggests one improvement from its weekly plan. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it: what went well and what did not vs last week, with the PDF. Twice a week it may share 📸 story images to post as your own story.
+Every morning at 6 AM Pacific the bot suggests one improvement from its weekly plan. On Thursdays it is a site check for broken links, missing videos and typos. On Fridays, the weekly report replaces it: what went well and what did not vs last week, with the PDF. Three times a week (Tue, Thu, Sat) it shares 📸 story images in General: owners, please post them as the group's story.
 👍, the Do it button or "approve" = do it
 👎 or reply "no" = skip it
 To adjust an idea, reply with the change. 🙋 ideas need your input: just reply.
