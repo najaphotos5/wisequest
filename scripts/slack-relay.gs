@@ -1,7 +1,7 @@
 /**
  * WiseQuest Slack relay: a Google Apps Script web app that gives the bot real Slack slash commands (slack skill).
  *
- * NOT CONNECTED: since 2026-12-11 Slack commands start with @WiseQuest instead. Kept for if the owners want `/` later.
+ * NOT CONNECTED: since 2026-12-11 Slack commands start with # instead (#todo, #status…). Kept for if the owners want `/` later.
  *
  * Slack needs an answer to a slash command within 3 seconds, but the bot only runs hourly. This script answers at once
  * (a private "got it" note to the person) and posts the command into #requests as a relay message, which the hourly
