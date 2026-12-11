@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-11 05:02 UTC._
+_Updated 2026-12-11 06:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-11 05:02 UTC._
 | [v01.37.02](https://github.com/najaphotos5/wisequest/commit/a8fad781a14d1ebb656fbdf5cbb9e1bc8fc652de) | 2026-12-06 | Telegram bot: pinned help trimmed |  |
 | [v01.37.01](https://github.com/najaphotos5/wisequest/commit/1c08a0b805224dae7445028f20c52e0d5122c77a) | 2026-12-06 | Telegram bot: pinned help under 4,000 characters |  |
 | [v01.37.00](https://github.com/najaphotos5/wisequest/commit/ab94e697dccd63f0f6d473d43aca95d39917bb15) | 2026-12-06 | Telegram bot: headline first line on every message, details folded in expandable quotes, silent messages when nothing is needed, tap buttons (Do it / Skip / Publish / I've read it / Undo), one reminder plus an evening 'waiting for you' note |  |
-| [v01.36.00](https://github.com/najaphotos5/wisequest/commit/3245b17bc0724b6f21bfe8ca4d6af2eba75243a5) | 2026-12-06 | Stories: twice-weekly story images (1080×1920) of visitors, records, improvements and progress charts, posted only when there is something worth showing |  |
