@@ -2,15 +2,19 @@
 
 Every request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-11 01:08 UTC._
+_Updated 2026-12-11 02:09 UTC._
 
 ## Request 63
 
-**Move the How to Become Muslim video**
+**Moved the How to Become Muslim video to the Become Muslim page and added it to What is Islam?**
 
 Status: ⏳ Waiting
 
 **Asked:** Move the How to Become Muslim video to its own page and copy it to What is Islam?.
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-11 | [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) → [v01.47.10](https://github.com/najaphotos5/wisequest/commit/96c8ce203dfd439f46bdd59e681da09e09de9634) | Moved the How to Become Muslim video to the Become Muslim page and added it to What is Islam? | [changes](https://github.com/najaphotos5/wisequest/compare/46b4db9687b0...96c8ce203dfd) · [PR #69](https://github.com/najaphotos5/wisequest/pull/69) |
 
 - Task 1: ⏳ Waiting.
 
