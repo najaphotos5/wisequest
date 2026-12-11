@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.49.03 — 2026-12-11 (patch)
+
+- Telegram bot: Requests topic guide matches one card per request
+
 ## v01.49.02 — 2026-12-11 (patch)
 
 - Telegram bot: one card per request with status reactions on the card; a question is the only extra message
