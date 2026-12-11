@@ -15,7 +15,7 @@
  */
 const TOKEN = process.env.SLACK_BOT_TOKEN;
 if (!TOKEN) { console.error("SLACK_BOT_TOKEN is not set"); process.exit(1); }
-const CHANNELS = { requests: "C0CRK8CL3QE" }; // #general, the one channel since 2026-12-11 (#main was deleted)
+const CHANNELS = { requests: "C0CRK8CL3QE", reports: "C0CSN5Y7FTJ" }; // #general (everything) and #reports (weekly report and /report PDFs); #main was deleted
 
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? Number(args[i + 1]) : d; };

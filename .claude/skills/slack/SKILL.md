@@ -9,6 +9,8 @@ description: "The WiseQuest Slack workspace: the ONLY place the bot talks to peo
 
 **One channel for everything: `#general`** (`C0CRK8CL3QE`). Every feature lives in **its own thread** there. It moved here from `#main` (`C0CRG0VHDDK`) on 2026-12-11 because Slack's #general can never be removed and every member is always in it; older notes saying "#main" or "#requests" mean this channel. #main was deleted on 2026-12-11 with all its threads; requests and posts from before the move no longer exist in Slack (their records stay in the state branch).
 
+**Reports channel `#reports`** (`C0CSN5Y7FTJ`, created 2026-12-11): the Friday weekly report (PDF with its summary, the highlights video in its thread) and every `/report` PDF go here as top-level posts; their discussion happens in their threads. The bot reads it (slack-updates.cjs) exactly like #general: replies in a report's thread are answered there, owners' reactions count as "read" (bot-nudges A3), and a clear change request in a report thread becomes a normal request (its own top-level post in #general, linked from the report thread). Nothing else is posted in #reports.
+
 **Reference channel `#resources`** (`C0CRBUQBGF9`, created 2026-12-11): one pinned message by the bot (ts `1797011729.191949`) with the useful links: the website's main pages, dev mode, the pinned guide, GitHub, the changelog and version logs, Google Analytics and the owners' admin links. The bot does **not** read or answer there; everything interactive stays in `#general`. When a link in it changes (a page is renamed, a new log or tool is added), edit that message with `slack-send.cjs chat.update` (channel `C0CRBUQBGF9`, the ts above). Never post anything else there.
 
 | What | Id |
@@ -89,7 +91,8 @@ Commands work in `#general` and in direct messages to the bot, written **`/<comm
 |---|---|
 | The one reply to a request, its progress, questions and "✅ Live" | the request's thread |
 | Follow-ups on a feature (more changes, questions) | the same thread |
-| Daily idea, site check, 🙋 input requests, Friday report, stories | top-level in `#general`; discussion in their threads |
+| Daily idea, site check, 🙋 input requests, stories | top-level in `#general`; discussion in their threads |
+| Friday report, `/report` PDFs | top-level in `#reports` (`C0CSN5Y7FTJ`); discussion in their threads |
 | Command answers | thread of the command message (or the DM) |
 | Reminders | the idea's thread |
 | 🕖 Waiting for you, 🚨 alerts | top-level in `#general` |
@@ -115,7 +118,7 @@ Your request then appears in this channel; within the hour the bot reacts 👀 a
 The bot writes the progress in the thread and tells you there when it is live, with the website version before → after. Reply in the thread to ask something or to add more changes to the same feature (no /todo needed there). Reply `undo` there to undo it.
 
 *3️⃣ Ideas, the weekly report and stories*
-Every morning at 6 AM Pacific (except Fridays) the bot posts one improvement idea here: react 👍 to do it, 👎 to skip, or reply in its thread with your own suggestions. On Fridays the weekly report arrives with the full PDF analysis; owners, react to it once read. Stories are shared on Tuesdays, Thursdays and Saturdays.
+Every morning at 6 AM Pacific (except Fridays) the bot posts one improvement idea here: react 👍 to do it, 👎 to skip, or reply in its thread with your own suggestions. On Fridays the weekly report with the full PDF analysis arrives in <#C0CSN5Y7FTJ>; owners, react to it once read. `/report` sends one there any time. Stories are shared on Tuesdays, Thursdays and Saturdays.
 
 *4️⃣ The queue*
 The bot completes one task each hour and checks it on computer and phone. `/queue move 3 to 1` = change the order (your own tasks; owners can move any) · `/queue remove 3` = remove one of your waiting tasks.

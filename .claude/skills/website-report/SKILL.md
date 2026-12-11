@@ -5,7 +5,7 @@ description: "The detailed wisequest.org analytics report as a PDF (Google Analy
 
 # Website report (PDF)
 
-**Sending:** post in Slack `#general` with `node scripts/slack-send.cjs` (it guarantees the version line).
+**Sending:** post in Slack `#reports` (`C0CSN5Y7FTJ`) with `node scripts/slack-send.cjs` (it guarantees the version line).
 
 
 A clear, well-designed PDF that a volunteer can read in 3–5 minutes. It shows how the site is doing: who visits, what they read, how long they stay, and where to improve. The Slack message gives the key points, and the PDF holds the details.
@@ -59,7 +59,7 @@ The script does this automatically, and prints `visitors28: null` and `daysOfDat
 
 Send **one post: the PDF with the summary as its comment**, so the numbers and the full analysis arrive together.
 1. Write the summary following `weekly-report` section 3 (✅ going well, ⚠️ not going well, each compared with the previous period; **no suggestions or actions**), in the `bot-voice` style, under 1,000 characters.
-2. Upload it with `node scripts/slack-send.cjs upload <body.json> --file /tmp/wisequest-report-<date>.pdf` (`filename` `WiseQuest-report-<YYYY-MM-DD>.pdf`, `initial_comment` = the summary, `channel` `C0CRK8CL3QE`; for `/report`, also `thread_ts` = the command's thread).
+2. Upload it with `node scripts/slack-send.cjs upload <body.json> --file /tmp/wisequest-report-<date>.pdf` (`filename` `WiseQuest-report-<YYYY-MM-DD>.pdf`, `initial_comment` = the summary, `channel` `C0CSN5Y7FTJ` (#reports), as a top-level post; for `/report`, also reply in the command's thread in #general with a link to it).
 3. If the PDF fails to generate or send, send the summary alone with `chat.postMessage`, say the PDF could not be created, and note it in the run summary. Never block the report on the PDF.
 4. Log in `reports.json` (weekly routine) or in the run summary (/report): `pdf_sent: true/false`.
 

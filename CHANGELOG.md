@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.58.00 — 2026-12-11 (minor)
+
+- Bot: new #reports channel for the weekly report and /report PDFs (read like #general)
+
 ## v01.57.01 — 2026-12-11 (patch)
 
 - Bot: #main deleted; the bot reads and posts only in #general

@@ -5,7 +5,7 @@ description: "When and how the WiseQuest bot sends unprompted messages in Slack 
 
 # Nudges: reminders and the evening note
 
-**Where (slack skill):** everything is in Slack `#general`. A reminder about an idea or report is a **reply in that post's thread** (`thread_ts` = its `slack_ts`), mentioning the people it waits on (the owners for owner decisions). The evening note (A4) is a top-level message.
+**Where (slack skill):** everything is in Slack `#general`. A reminder about an idea or report is a **reply in that post's thread** (the weekly report's thread is in `#reports`) (`thread_ts` = its `slack_ts`), mentioning the people it waits on (the owners for owner decisions). The evening note (A4) is a top-level message.
 
 The hourly assistant runs this **every run**, even when nothing else happened. All wording follows `.claude/skills/bot-voice/SKILL.md`: an Arabic opening and closing, and formal English for all information.
 
@@ -95,7 +95,7 @@ Format (Slack mrkdwn, mention the people each item waits on):
 • 🙋 Today's input request: a video for the Prayer page → <permalink|open>
 Please take your time; a reply in the thread or a reaction is all that is needed.
 ```
-- One line per item, at most 6 (then "…and N more"), each linking to its thread (permalink: `https://wisequest.slack.com/archives/C0CRK8CL3QE/p<ts without the dot>`).
+- One line per item, at most 6 (then "…and N more"), each linking to its thread (permalink: `https://wisequest.slack.com/archives/<channel id>/p<ts without the dot>`; #general `C0CRK8CL3QE`, the weekly report in #reports `C0CSN5Y7FTJ`).
 - Items listed here get **no further reminders**. An item stays in the note on later evenings until it is answered, but never more than 3 evenings; after that, close its entry silently.
 - Set `state.last_waiting_note_date` = today.
 
