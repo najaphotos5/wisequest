@@ -9,6 +9,8 @@ description: "The WiseQuest Slack workspace: the ONLY place the bot talks to peo
 
 **One channel for everything: `#main`** (`C0CRG0VHDDK`, renamed from #requests on 2026-12-11; an old note saying "#requests channel" means this same channel). Every feature lives in **its own thread** there. #announcements, #random and #wisequestwebpage were deleted; #general exists (Slack cannot remove it) but the bot never posts there.
 
+**Reference channel `#resources`** (`C0CRBUQBGF9`, created 2026-12-11): one pinned message by the bot (ts `1797011729.191949`) with the useful links: the website's main pages, dev mode, the pinned guide, GitHub, the changelog and version logs, Google Analytics and the owners' admin links. The bot does **not** read or answer there; everything interactive stays in `#main`. When a link in it changes (a page is renamed, a new log or tool is added), edit that message with `slack-send.cjs chat.update` (channel `C0CRBUQBGF9`, the ts above). Never post anything else there.
+
 | What | Id |
 |---|---|
 | Workspace | Wisequest (`T0CRF0RC9GB`), wisequest.slack.com |

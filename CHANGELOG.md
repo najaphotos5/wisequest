@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.56.03 — 2026-12-11 (patch)
+
+- Bot: new #resources channel with the pinned links message (website, guide, GitHub, logs, analytics, admin)
+
 ## v01.56.02 — 2026-12-11 (patch)
 
 - Bot: the hourly run also checks replies and reactions on posts from the last 14 days; old channel name restored in notes
