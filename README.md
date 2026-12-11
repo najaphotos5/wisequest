@@ -20,7 +20,7 @@ All rules live in **skills** under [`.claude/skills/`](.claude/skills/). Any age
 | [telegram-commands](.claude/skills/telegram-commands/SKILL.md) | Every bot command (/status, /undo, /idea, /report, /page, /check, /history, /mute, owner /pause /resume /priority), requests without /todo, Arabic requests |
 | [bot-operations](.claude/skills/bot-operations/SKILL.md) | Reliability: run lock, missed messages, health alerts, health-check routine, daylight saving, pause |
 | [telegram-channel](.claude/skills/telegram-channel/SKILL.md) | WiseQuest - Channel: ideas, reports, stories and one post per request (progress in its comments); the group is for requests and commands |
-| [slack](.claude/skills/slack/SKILL.md) | The WiseQuest Slack (trial alongside Telegram): one channel, #requests, each feature in its own thread |
+| [slack](.claude/skills/slack/SKILL.md) | The WiseQuest Slack (trial alongside Telegram): one channel, #main, each feature in its own thread |
 | [telegram-topics](.claude/skills/telegram-topics/SKILL.md) | Topics are retired (the group is the channel's comments group); tidying temporary notes |
 | [telegram-nudges](.claude/skills/telegram-nudges/SKILL.md) | Reminders when nobody answers, and the once-a-day quiet-day check-in |
 | [islamic-reminders](.claude/skills/islamic-reminders/SKILL.md) | The verified verses, hadith and dhikr reminders the bot may use in its greetings |

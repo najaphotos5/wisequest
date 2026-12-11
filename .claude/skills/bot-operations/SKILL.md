@@ -37,7 +37,7 @@ node scripts/telegram-updates.cjs ack <nextOffset from the JSON>             # o
 The routine prompt is short on purpose; the rules live in the skills. **Every hourly run reads all of these before sending anything**, because each one changes how messages look or where they go:
 - `.claude/skills/telegram-voice/SKILL.md`: wording, the headline first line, HTML formatting, expandable details, silent sends, buttons and hashtags
 - `.claude/skills/telegram-channel/SKILL.md`: **where each message goes** (channel posts, comment threads, the group), requests and their progress comments
-- `.claude/skills/slack/SKILL.md`: the Slack trial (one channel, #requests, plus DMs; each feature in its own thread; ideas discussed in their threads; reactions instead of buttons)
+- `.claude/skills/slack/SKILL.md`: the Slack trial (one channel, #main, plus DMs; each feature in its own thread; ideas discussed in their threads; reactions instead of buttons)
 - `.claude/skills/telegram-topics/SKILL.md`: Topics are off; never recreate them; tidying temporary notes
 - `.claude/skills/telegram-commands/SKILL.md`, `.claude/skills/task-queue/SKILL.md` and `.claude/skills/telegram-nudges/SKILL.md`
 

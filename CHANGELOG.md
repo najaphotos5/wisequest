@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.53.03 — 2026-12-11 (patch)
+
+- Telegram bot: the one Slack channel is now #main
+
 ## v01.53.02 — 2026-12-11 (patch)
 
 - Telegram bot: Slack posts no longer depend on Telegram (ideas, reports, stories and alerts still reach #requests while Telegram fails)
