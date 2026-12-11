@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.51.01 — 2026-12-11 (patch)
+
+- Telegram bot: the channel is now called Announcements; fuller pinned guide in the channel
+
 ## v01.51.00 — 2026-12-11 (minor)
 
 - Telegram bot: new WiseQuest channel for ideas, reports, stories and one post per request (progress in its comments); the group is for requests and commands and is the channel's comments group; Topics retired

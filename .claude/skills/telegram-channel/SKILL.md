@@ -7,7 +7,7 @@ description: The WiseQuest Telegram CHANNEL and how it splits work with the grou
 
 | Chat | Id | What it is for |
 |---|---|---|
-| **WiseQuest - Channel** | `-1005630460332` | everything people read: daily ideas, site checks, the Friday report, stories, and **one post per request**. Only admins and the bot post; everyone reads, reacts and comments |
+| **Announcements** (WiseQuest channel) | `-1005630460332` | everything people read: daily ideas, site checks, the Friday report, stories, and **one post per request**. Only admins and the bot post; everyone reads, reacts and comments |
 | **WiseQuest group** | `-1004488348585` | where people **send requests** (`/todo` or a clear ask) and **commands**. It is also the channel's linked discussion group: every comment under a channel post is a message here |
 
 - Topics are **off** in the group (a discussion group cannot have them). Never create topics or ask to turn them on.
@@ -133,13 +133,22 @@ They join one queue with one numbering. Save in `requests[<id>]`:
 - **The channel guide.** `state.channel.guide_message_id` is a pinned channel post. If it is missing, post and pin it:
 
   ```
-  <b>📌 How the WiseQuest channel works</b>
+  <b>📌 Welcome to WiseQuest Announcements</b>
   السلام عليكم ورحمة الله وبركاته 🌿
-  Here you will find the daily improvement idea for wisequest.org, the Friday report, stories, and one post for every change request, updated as the work goes on.
-  • Request a change: send /todo and your request in the WiseQuest group (or in any post's comments).
-  • Follow a request: open its post's comments; the bot writes the progress there, and you can reply.
-  • Ideas: 👍 = do it · 👎 = skip · or tap the buttons · comment to adjust.
-  • Commands (/status, /queue, /stats…) work in the group and in comments.
+  Everything about improving wisequest.org is shared here: one post per change request, the daily improvement idea, the Friday report and stories.
+
+  <b>1️⃣ Request a change</b>
+  Send /todo and your request (English or Arabic) in the WiseQuest group, or in the comments under any post here. Example: /todo Add fasting times to the Ramadan page.
+
+  <b>2️⃣ Follow a request</b>
+  Each request gets one post here, updated as it goes: ⏳ queued → ✍ in progress → ✅ live, with the website version before → after. The bot writes the progress in the post's comments; comment there to ask or follow up, or tap ↩️ Undo.
+
+  <b>3️⃣ Daily ideas and the Friday report</b>
+  Every morning at 6 AM Pacific (except Fridays) the bot suggests one improvement. 👍 or 👍 Do it = do it · 👎 = skip · comment to adjust. On Fridays the weekly report arrives with the full PDF analysis. Stories are shared on Tuesdays, Thursdays and Saturdays.
+
+  <b>4️⃣ Commands</b>
+  In the group or in any comments: /status · /queue · /history · /requests · /undo · /revert 7 · /idea · /plan · /report · /stats · /help
+
   جزاكم الله خيرًا
   #help
   ```
