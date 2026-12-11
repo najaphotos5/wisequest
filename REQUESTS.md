@@ -2,7 +2,19 @@
 
 Every request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-10 23:08 UTC._
+_Updated 2026-12-11 00:10 UTC._
+
+## Request 61
+
+**Removed two videos from Who is God?**
+
+Status: ⏳ Waiting
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-11 | [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) → [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) | Removed two videos from Who is God? | [changes](https://github.com/najaphotos5/wisequest/compare/bc06425a0759...7cab3bbafd2a) · [PR #67](https://github.com/najaphotos5/wisequest/pull/67) |
+
+- Task 1: ⏳ Waiting.
 
 ## Request 60
 
