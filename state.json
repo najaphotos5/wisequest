@@ -877,7 +877,6 @@
       "pr": 44,
       "summary": "New Search for Truth page + homepage card (published)",
       "theme": "content",
-      "topic_id": 277,
       "tasks": [
         {
           "n": 1,
@@ -909,7 +908,6 @@
       "summary": "Link previews: share images on every page",
       "theme": "engagement",
       "from_suggestion": 289,
-      "topic_id": 292,
       "card_message_id": 296,
       "todo": "Add og:image/twitter:image share images per page (existing cover photos), default WiseQuest photo otherwise.",
       "tasks": [
@@ -1026,7 +1024,6 @@
       "pr": 50,
       "summary": "Home page: Prophet Muhammad card under Who is God",
       "theme": "navigation",
-      "topic_id": 319,
       "card_message_id": 320,
       "tasks": [
         {
@@ -1068,7 +1065,6 @@
       "merge_sha": "98231efe09bc9508fcabcc1e40f6c7cd387a6c8f",
       "summary": "Home page: one featured story video instead of three (v01.45.00)",
       "theme": "content",
-      "topic_id": 328,
       "done_at": 1796717787
     },
     {
@@ -1087,7 +1083,6 @@
       "summary": "Quran page: Deen Show link updated (v01.45.01)",
       "theme": "trust",
       "from_suggestion": 333,
-      "topic_id": 335,
       "done_at": 1796746618,
       "todo": "On /learn/quran/ replace the Deen Show link with https://www.thedeenshow.com/free-quran/ and remove '(ships within the US & UK)'."
     },
@@ -1149,7 +1144,6 @@
       "merge_sha": "227922a0da245c0dfdb18e50791ffb99b9337a81",
       "summary": "Quran page: removed duplicate PDF card (v01.45.04)",
       "theme": "clarity",
-      "topic_id": 382,
       "done_at": 1796771420
     },
     {
@@ -1244,7 +1238,6 @@
       "summary": "Free Quran page: clearer Google title and description (v01.45.08)",
       "theme": "other",
       "from_suggestion": 400,
-      "topic_id": 401,
       "card_message_id": 404,
       "tasks": [
         {
@@ -1272,7 +1265,6 @@
       "merge_sha": "37848a772c725a1640f1c9ee97ac315beb5f9d8f",
       "summary": "Teachings page renamed to Sample Teachings of Prophet Muhammad (v01.45.09)",
       "theme": "navigation",
-      "topic_id": 407,
       "card_message_id": 409,
       "tasks": [
         {
@@ -1360,7 +1352,6 @@
       "summary": "Fixed 4 grammar slips (v01.47.05)",
       "theme": "content",
       "from_suggestion": 425,
-      "topic_id": 426,
       "card_message_id": 427,
       "tasks": [
         {
@@ -1386,8 +1377,7 @@
       "pr": 65,
       "merge_sha": "369a21e7863219c1980728c72dac022b83571e3b",
       "summary": "4500 Religions video moved to The Search for Truth (v01.47.06)",
-      "theme": "content",
-      "topic_id": 435
+      "theme": "content"
     },
     {
       "id": 60,
@@ -1402,7 +1392,6 @@
       "merge_sha": "bc06425a0759646f1be7e25385efed9df8086986",
       "summary": "4500 Religions video added to What is Islam? and From Doubt to Faith (v01.47.07)",
       "theme": "content",
-      "topic_id": 441,
       "tasks": [
         {
           "n": 1,
@@ -1426,7 +1415,6 @@
       ],
       "summary": "Two videos removed from Who is God? (v01.47.08)",
       "theme": "content",
-      "topic_id": 442,
       "card_message_id": 446,
       "tasks": [
         {
@@ -1453,7 +1441,6 @@
       ],
       "summary": "What is Islam video moved to /start (v01.47.09)",
       "theme": "content",
-      "topic_id": 448,
       "card_message_id": 449,
       "tasks": [
         {
@@ -1480,7 +1467,6 @@
       ],
       "summary": "Move the How to Become Muslim video",
       "theme": "content",
-      "topic_id": 451,
       "card_message_id": 452,
       "tasks": [
         {
@@ -2263,10 +2249,7 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1796955550,
-    "run": "manual-topic-migration"
-  },
+  "lock": null,
   "last_run_at": 1796955417,
   "health": {
     "failures": 0
@@ -2282,6 +2265,15 @@
     "checked_at": 1796947859,
     "is_forum": true,
     "can_manage": true,
-    "can_pin": true
+    "can_pin": true,
+    "requests": 464,
+    "requests_guide": 465,
+    "request_topics_deleted": "2026-12-10",
+    "request_topics_left": [
+      293,
+      341,
+      389,
+      413
+    ]
   }
 }
