@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.49.02 — 2026-12-11 (patch)
+
+- Telegram bot: one card per request with status reactions on the card; a question is the only extra message
+
 ## v01.49.01 — 2026-12-11 (patch)
 
 - Telegram bot: Requests topic created and old request topics deleted; Topics check runs every run; send helper prints non-message results

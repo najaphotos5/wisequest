@@ -1,6 +1,6 @@
 ---
 name: telegram-topics
-description: How the WiseQuest bot uses Telegram Topics (forum threads) in the group. Four fixed topics: 📋 Requests (one card per batch of requests, edited as work progresses), 💡 Daily ideas, 📊 Reports and 🚨 Bot alerts; General stays for chat and new requests. Covers detecting whether Topics are on, creating, naming, closing and reopening topics, where every kind of message goes, links, and the fallback when Topics are off. Used by the hourly assistant, the daily idea, the weekly report and the health check whenever they send a message.
+description: How the WiseQuest bot uses Telegram Topics (forum threads) in the group. Four fixed topics: 📋 Requests (one card per request, edited as work progresses), 💡 Daily ideas, 📊 Reports and 🚨 Bot alerts; General stays for chat and new requests. Covers detecting whether Topics are on, creating, naming, closing and reopening topics, where every kind of message goes, links, and the fallback when Topics are off. Used by the hourly assistant, the daily idea, the weekly report and the health check whenever they send a message.
 ---
 
 # Telegram topics: four fixed topics
@@ -12,7 +12,7 @@ WiseQuest
 ├ 💬 General              chat, new /todo, the pinned help
 ├ 💡 Daily ideas          #idea #input #sitecheck #plan
 ├ 📊 Reports              #report #stats
-├ 📋 Requests             #request: one card per batch of requests
+├ 📋 Requests             #request: one card per request
 └ 🚨 Bot alerts           #alert
 ```
 
@@ -32,7 +32,7 @@ Keep their ids in `state.topics` (on `claude/telegram-state`): `{requests, ideas
 
 | Key | Name | Icon colour (`icon_color`) | What goes there |
 |---|---|---|---|
-| `requests` | 📋 Requests | `9367192` (green) | one request card per batch of requests (task-queue 3), `/status <id>` and `/requests` answers, and the one optional screenshot reply to a card |
+| `requests` | 📋 Requests | `9367192` (green) | one request card per request (task-queue 3), `/status <id>` and `/requests` answers, and the one optional screenshot reply to a card |
 | `ideas` | 💡 Daily ideas | `16766590` (yellow) | daily ideas (#idea), input requests (#input), the Thursday site check (#sitecheck), `/idea`, `/page`, `/check`, `/plan` replies, and their reminders |
 | `reports` | 📊 Reports | `7322096` (blue) | the weekly report and its reminder (#report), `/report`, statistics commands (#stats) |
 | `alerts` | 🚨 Bot alerts | `16478047` (red) | health alerts, missed-message notices, the topics-right notice (#alert) |
@@ -49,13 +49,13 @@ Keep their ids in `state.topics` (on `claude/telegram-state`): `{requests, ideas
 - A command sent inside a topic is answered **in that same topic** (`message_thread_id` = the message's).
 - **Keep General calm:** statistics commands (`/stats`, `/top`, `/live`, `/sources`, `/where`, `/devices`, `/downloads`, `/trend`, `/compare`, `/journey`, `/feedback`, `/report`) and `/page` sent in General are answered in **📊 Reports**; in General, reply with one short line linking to the answer ("The answer is in 📊 Reports: <link>"), tagged `#stats`.
 
-## 3. Requests: one fixed topic, one card per batch
+## 3. Requests: one fixed topic, one card per request
 
 - New requests are still sent wherever people write them (usually General). The bot **does not reply there**: it only reacts (👀, ✍, 💯, 🤔, 🙏) and puts the request into a **request card** in 📋 Requests (task-queue section 3). A screenshot the person attached is copied under the card only if the card's details need it (`copyMessage`, at most one).
 - **Messages people write in 📋 Requests:** a reply to a card belongs to that card's requests (an answer, "looks good", a change or undo for one of them; a further change to the same page joins that request as a new task). A new request written there is a new request, like in General. Commands work there too.
 - **One-time move from per-request topics (first run after 2026-12-10):**
   1. Create 📋 Requests (section 2) and its pinned guide.
-  2. For requests still open (queued, in progress, needs-info or preview), post request cards there, one card per original batch (same person, sent within the same hour), and set the reactions on their request messages.
+  2. For requests still open (queued, in progress, needs-info or preview), post request cards there, one card per request, and set the reactions on their request messages.
   3. `deleteForumTopic` every topic in `state.requests[].topic_id` (the owners asked for this, knowing it deletes their messages; the history is in REQUESTS.md), then remove `topic_id` from those requests. Ignore "topic not found". Record `state.topics.request_topics_deleted = <date>`.
   4. No announcement message: the pinned guide in 📋 Requests explains it.
   5. Done on 2026-12-10 (📋 Requests = 464). Four topics could not be deleted because they contain members' messages and the bot lacks the **Delete messages** admin right: `state.topics.request_topics_left`. Each run, retry `deleteForumTopic` for them; remove each from the list once deleted (or "topic not found"). Never post about it.

@@ -97,13 +97,13 @@ Formal English examples:
 0. **Headline (first line, always):** an emoji, the message type and a short title, separated by " · ", in English, so the chat list and notifications show what the message is before anyone opens it. For example:
    - `💡 Idea · Add a photo to Women in Islam`
    - `🙋 Input needed · A video for the Prayer page`
-   - `📌 Requests #61–#63` (a request card; one request: `📌 Request #61 · Remove two videos`)
+   - `📌 Request #61 · Remove two videos` (a request card) · `🤔 Question · #61 Remove two videos`
    - `📊 Weekly report · 27 Nov – 3 Dec`
    - `📸 Story · This week at WiseQuest`
    - `⏰ Reminder · <title of what it is about>`
    - `🩺 Site check · 3 things to fix`
    - `📋 Queue`, `🌤 Check-in`, `🚨 Alert · <what>`, `📈 Statistics · <command>`, `🧭 Plan`, `🕖 Waiting for you`
-   Request cards never get separate done or question messages: their lines change to ✅ or 🤔 (task-queue 3).
+   Request cards never get separate done messages: their lines change to ✅ and the reaction to 💯 (task-queue 3). Only a needed question is a separate message (task-queue 3c).
 1. **Arabic opening** (second line), fitting the moment: from the phrase bank (section 3) or newly written, as often as `ARABIC_VARIETY` allows. New messages start with a salām (السلام عليكم ورحمة الله, or with وبركاته) followed by a fresh line. Replies start with a shorter fitting phrase.
 2. **Formal English body:** the facts, as short bullets with • where useful. Use the existing formats: `👍 = yes, please proceed (or reply "approve")`, `👎 = skip`, links, version numbers. **Keep 3–5 lines visible:** the headline facts and what (if anything) people need to do. Fold everything else into an expandable quote (see "Formatting" below).
 3. **Arabic closing:** usually a duʿāʾ, from the bank or newly written.
@@ -364,6 +364,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-11: Owner: one message per request, updated on every change, with the bot's status reaction on it; a separate message only to ask for more information.
 - 2026-12-10: Owner: one message per request (or per group of requests sent together), one tag per message (no #r12), and a version line on every message. Request cards in 📋 Requests replace pointers, done messages and follow-ups; `scripts/telegram-send.cjs` adds a missing version line.
 - 2026-12-10: Owner: stop sending before/after screenshots that add little (two identical grey video placeholders for #56), highlight the wrong thing or don't help. Screenshots are now off by default and sent only for clearly visual changes that pass the checks in task-queue 2c.
 - 2026-12-10: Owner asked for more Arabic humour: `HUMOUR_LEVEL` raised from 3 to 4 (the "A lot" column). Level 3 stays the reference balance the table scales from.

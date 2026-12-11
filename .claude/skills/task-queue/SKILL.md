@@ -162,47 +162,48 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
 - **Tools:** the script uses the preinstalled Chrome (the Playwright browser download is blocked in the cloud). Never add Playwright to the project's package.json.
 - **If anything fails:** skip the screenshots and mention it only in the run summary. Never let screenshots delay or block publishing.
 
-## 3. Messages: ONE card per batch of requests (owner rule, 2026-12-10)
+## 3. Messages: ONE card per request (owner rule, 2026-12-10, updated 2026-12-11)
 
-Each batch of requests gets **exactly one bot message**, the **request card**, which is **edited** as the work goes on. Nothing else is posted about those requests: no "I opened a topic" pointer, no separate split or queue message, no done message, no "did you see it?" follow-up, no per-request reminder. People are notified by the bot's **reactions on their own `/todo`** (👀 seen → ✍ working → 💯 done, 🤔 a question for you), which Telegram notifies them about.
+Each request gets **exactly one bot message**, its **request card**, which is **edited** whenever something changes, and the bot **reacts on the card** to show its status at a glance. Nothing else is posted about the request, except a question when more information is truly needed (section 3c): no "I opened a topic" pointer, no separate split or queue message, no done message, no "did you see it?" follow-up, no reminder. The bot also reacts on the person's own `/todo` with the same status, which is what notifies them.
 
 ### 3a. The request card
 
-- **Batch:** all new requests read in the same run **from the same person** share one card (e.g. three `/todo` messages sent at 2:28, 2:58 and 3:04). Requests from someone else, or from a later run, get their own card. Accepted daily ideas get their own card (one request each).
-- **Where:** in the fixed topic **📋 Requests** (`message_thread_id` = `state.topics.requests`, telegram-topics). Without Topics, it is a reply to the (first) request message. Not pinned. Save `card_message_id` on **each** request of the batch, and the batch's request ids as `requests[<id>].card_requests`.
+- **One card per request.** Several changes asked in one message are one request (its tasks are lines in the card). Separate `/todo` messages are separate requests, each with its own card. Accepted daily ideas get their own card.
+- **Where:** in the fixed topic **📋 Requests** (`message_thread_id` = `state.topics.requests`, telegram-topics). Without Topics, it is a reply to the (first) request message. Not pinned. Save `requests[<id>].card_message_id`.
 - **Content** (formal English, the Arabic line second, sent with `node scripts/telegram-send.cjs`):
   ```
-  <b>📌 Requests #61–#63</b>            (one request: <b>📌 Request #61 · Remove two videos from Who is God</b>)
+  <b>📌 Request #61 · Remove two videos from Who is God</b>
   حيّاكم الله، وجزاكم الله خيرًا 🌿
-  ✅ #61 Remove two videos from Who is God · <a>v01.47.08</a> → <a>v01.47.09</a> · <a>changes</a> · <a>see it live</a>
-  ✍ #62 Move the What is Islam video (in progress)
-  ⏳ #63 Move the How to Become Muslim video (2nd in the queue)
-  🤔 #64: Which of the two videos should go first? A) … B) … Reply to this message with A or B.
-  <blockquote expandable>#61: what was asked (summary) · what changed · what you assumed, if anything · <a>the /todo</a>
-  #62: …
+  ✅ Removed "How this is deceiving" · <a>v01.47.08</a> → <a>v01.47.09</a> · <a>changes</a> · <a>see it live</a>
+  ✍ Remove "The soul & self" (in progress)        (one line per task; one line in total for a one-task request)
+  🤔 Waiting for your answer: <a>the question</a>    (only while a question is open)
+  <blockquote expandable>What was asked (summary) · what changed · what you assumed, if anything · <a>the /todo</a>
   Whole queue: 1. … 2. … (only when other requests are waiting too)</blockquote>
   Updated 6:48 AM
   🏷 <a>v01.47.08</a> → <a>v01.47.09</a> · 🛠 Website changed       (the latest change in this card; otherwise the live version · 💬 No website change yet)
   #request
   ```
-  - A request with several tasks gets one line per task, indented under it ("#12.1 …", "#12.2 …").
   - Statuses: ⏳ queued (with queue position) · ✍ in progress · 🤔 needs your answer · ✅ done (before → after versions) · 🙏 declined (with the reason) · ↩️ reverted.
   - Version links from `npx tsx scripts/version-log.ts links <merge_sha>` (telegram-voice rule 5). Bigger changes add the undo line from section 2b, and an assumption you made adds one line in the details.
-  - Buttons: one `↩️ Undo #<id>` button per done request (callback `u:<id>`), plus `🔗 See it live` for the latest done one. At most 6 buttons; older done requests are undone with `/revert <id>`.
-  - When everything in the card is finished, add a closing duʿāʾ line above the version line.
+  - Buttons when done: `🔗 See it live` and `↩️ Undo` (callback `u:<id>`; for several tasks, one `↩️ Undo <n>` per task, at most 6).
+  - When the request is finished, add a closing duʿāʾ line above the version line.
 - **Edit it** (`node scripts/telegram-send.cjs editMessageText …`) every run in which anything about its requests changes: queued, started, done, reverted, waiting for an answer, or moved in the queue. Ignore "message is not modified". If the card is gone, post a new card and save its id.
 - **Keep the card under 4,000 characters:** fold older done lines into the details if needed.
-- **Reactions on the person's request message** (`setMessageReaction`): 👀 when queued, ✍ when its task starts, 💯 when its last task is done, 🤔 when there is a question for them, 🙏 when declined. Only one reaction at a time.
+- **Status reactions** (`setMessageReaction`, one at a time, on **both the card and the person's request message**): 👀 queued · ✍ in progress · 🤔 waiting for an answer · 💯 done · 🙏 declined · 👌 reverted. Change them together whenever the status changes.
 
 ### 3b. When a task is done
 
-1. Update the card's line to ✅ with the before → after versions and links, and react 💯 on the request message. **No new message.**
+1. Update the card's line to ✅ with the before → after versions and links, and set the 💯 reaction on the card and on the request message. **No new message.**
 2. Screenshots: only when section 2c says they help, as **one** photo (`sendPhoto` replying to the card, with a one-line caption). That is the only extra message a request may get.
 3. Save `version_before` with the task, and update `request-log.json` on `claude/telegram-state` (same worktree and retry rules as `state.json`): `requests.<id>.asked` = one or two sentences summarising what was asked (written when the request is queued), and `requests.<id>.tasks.<n>` = one sentence on what this task changed on the site (or `changed` for a one-task request, `outcome` when it ends without a change: answered, declined, on hold). Summaries only: never a person's name, never their message word for word (the repo is public). Then run `npx tsx scripts/version-log.ts publish` (failures there never block the card).
 
-### 3c. Questions
+### 3c. Questions (the one exception)
 
-Questions are rare (section 1b). Put the question in the card, on the request's line (🤔), numbered with lettered options, and react 🤔 on the request message. A reply to the card, to the request message, or in the 📋 Requests topic that clearly answers it is the answer. A request waiting for an answer appears in the 6 PM "Waiting for you" note (telegram-nudges A4); there is no separate reminder.
+Questions are rare (section 1b). When one is truly needed, it is the **only** extra message a request may get:
+- **One message**, a reply to the card (in 📋 Requests), sent **with** a notification, headline `<b>🤔 Question · #<id> <title></b>`, with **every** question numbered and lettered options ("Reply with A or B"). Mention the requester by name link (`<a href="tg://user?id=<id>">…</a>`) so they are notified even if they don't follow the topic.
+- The card shows `🤔 Waiting for your answer` linking to it, and both reactions (card and request message) become 🤔.
+- A reply to the question, the card or the request message that answers it is the answer. Then **delete the question message** (the bot's own message; the answer stays) and continue with the card alone.
+- No reminder message: an open question appears in the 6 PM "Waiting for you" note (telegram-nudges A4).
 
 ## 4. Changing the order
 

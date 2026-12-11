@@ -38,7 +38,7 @@ The same applies to a reply rejecting an idea ("no", "skip", "لا"): it answers
 - `key` is `"r<request_id>"` or `"m<message_id>"`.
 
 **Add an entry** whenever a bot message is waiting for people's answer:
-- **A question in a request card** (task-queue 3c): key `"r<id>"`, `message_id` = the card, `kind: "question"`, `sent_at` = when the question was added. **Request questions get no reminder message** (one message per request): they are listed only in the evening note (A4), from the first evening after they were asked.
+- **A request question** (task-queue 3c): key `"r<id>"`, `message_id` = the question message, `kind: "question"`, `sent_at` = when the question was added. **Request questions get no reminder message** (one message per request): they are listed only in the evening note (A4), from the first evening after they were asked.
 - **An idea message** in `suggestions.json` or `reports.json` (with an action) that has no entry yet:
   - `sent_at` is its `sent_at` if stored, otherwise 14:00 UTC on its date.
   - Ideas that share a `request_id` share the key `"r<request_id>"`, using the newest of those messages.

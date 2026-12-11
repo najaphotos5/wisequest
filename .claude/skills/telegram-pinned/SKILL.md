@@ -56,7 +56,7 @@ Every morning at 6 AM Pacific the bot suggests one improvement from its weekly p
 To adjust an idea, reply with the change. 🙋 ideas need your input: just reply.
 
 3️⃣ The queue: one task per hour
-The bot completes one task each hour and checks it on computer and phone. Each request (or group of requests you send together) gets ONE message in 📋 Requests, updated as it goes: ⏳ → ✍ → ✅ with the version before → after, linked to the exact change.
+The bot completes one task each hour and checks it on computer and phone. Each request gets ONE message in 📋 Requests, updated as it goes and marked with a status reaction: ⏳ → ✍ → ✅ with the version before → after, linked to the exact change.
 Every change goes live straight away, with no approval step; reply or press ↩️ Undo if you don't like one.
 New requests join the end of the queue.
 Reply "move 3 to 1" = change the order (your own tasks; owners can move any task)
@@ -94,7 +94,7 @@ Owners only: /pause and /resume publishing · /priority 12 = move request 12 to 
 
 5️⃣ What the bot's reactions mean
 The bot checks the group every hour, day and night, and answers commands at the next check.
-Reactions on your request: 👀 Seen · ✍ Working on it · 💯 Done and live · 🤔 A question for you (see 📋 Requests) · 🙏 Cannot be done (reason in 📋 Requests)
+Reactions on your request and its card: 👀 Seen · ✍ Working on it · 💯 Done and live · 🤔 A question for you · 🙏 Cannot be done · 👌 Undone
 
 6️⃣ Reminders and check-ins
 If an idea gets no answer, the bot sends one gentle reminder after 3 hours (8 AM–9 PM); at 6 PM a 🕖 Waiting for you list shows anything still waiting, including questions about requests. On quiet days, the bot may post one friendly check-in in the afternoon. To pause all reminders and check-ins until the next morning, send /mute; a 👎 only skips that one message.
