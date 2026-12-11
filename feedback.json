@@ -530,6 +530,13 @@
       "theme": "content",
       "page": "/start",
       "reverted": false
+    },
+    {
+      "request_id": 63,
+      "date": "2026-12-10",
+      "theme": "content",
+      "page": "/become-muslim",
+      "reverted": false
     }
   ]
 }

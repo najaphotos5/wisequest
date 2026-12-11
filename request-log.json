@@ -280,7 +280,9 @@
     },
     "63": {
       "asked": "Move the How to Become Muslim video to its own page and copy it to What is Islam?.",
-      "tasks": {}
+      "tasks": {
+        "1": "Moved the video to the Become Muslim page and added it next to the existing video on What is Islam?"
+      }
     }
   }
 }

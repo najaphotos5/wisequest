@@ -1473,9 +1473,10 @@
     {
       "id": 63,
       "message_id": 447,
-      "status": "queued",
+      "status": "done",
       "bot_message_ids": [
-        452
+        452,
+        456
       ],
       "summary": "Move the How to Become Muslim video",
       "theme": "content",
@@ -1485,10 +1486,16 @@
         {
           "n": 1,
           "title": "Move the How to Become Muslim video",
-          "status": "queued",
-          "details": "1. Move the video “How to Become Muslim: Step-by-Step Guide on Taking Shahada” (id pRKs_jJ_qVc) off /start/god (Who is God?) and onto the How to Become Muslim page (/become-muslim), placed with the other videos on that page. 2. Also copy the same video to the What is Islam? page (/start), placed next to the video already on that page."
+          "status": "done",
+          "details": "1. Move the video “How to Become Muslim: Step-by-Step Guide on Taking Shahada” (id pRKs_jJ_qVc) off /start/god (Who is God?) and onto the How to Become Muslim page (/become-muslim), placed with the other videos on that page. 2. Also copy the same video to the What is Islam? page (/start), placed next to the video already on that page.",
+          "pr": 69,
+          "merge_sha": "96c8ce203dfd439f46bdd59e681da09e09de9634",
+          "version": "v01.47.10",
+          "version_before": "v01.47.09"
         }
-      ]
+      ],
+      "merge_sha": "96c8ce203dfd439f46bdd59e681da09e09de9634",
+      "pr": 69
     }
   ],
   "awaiting": [
@@ -2165,7 +2172,9 @@
       "message_id": 437,
       "request_id": 59,
       "sent_at": 1796940546,
-      "closed": false
+      "closed": false,
+      "followed_up": true,
+      "bot_followup_id": 457
     },
     {
       "key": "d60.1",
@@ -2173,7 +2182,9 @@
       "message_id": 445,
       "request_id": 60,
       "sent_at": 1796944118,
-      "closed": false
+      "closed": false,
+      "followed_up": true,
+      "bot_followup_id": 458
     },
     {
       "key": "d61.1",
@@ -2190,20 +2201,18 @@
       "request_id": 62,
       "sent_at": 1796951289,
       "closed": false
+    },
+    {
+      "key": "d63.1",
+      "kind": "done",
+      "message_id": 456,
+      "request_id": 63,
+      "sent_at": 1796954975,
+      "closed": false
     }
   ],
-  "queue": [
-    "63.1"
-  ],
+  "queue": [],
   "recent_phrases": [
-    "بارك الله في وقتكم",
-    "جزاكم الله خيرًا، ووفقكم لكل خير",
-    "حياكم الله وبارك فيكم",
-    "جزاكم الله خيرًا على المتابعة",
-    "حياكم الله، تم بفضل الله ومنّه",
-    "اللهم بارك لكم في سعيكم",
-    "أهلًا بكم ومرحبًا",
-    "بارك الله فيكم",
     "أهلًا بكم، وجزاكم الله خيرًا على التنبيه الدقيق",
     "اللهم انفع بهذا الموقع كل من يقصده",
     "الحمد لله على التمام، وجزاكم الله خيرًا على التوجيه",
@@ -2227,7 +2236,13 @@
     "تم بحمد الله، وبارك الله فيكم على هذه الإضافة الطيبة",
     "اللهم انفع به كل من يشاهده",
     "تم بفضل الله ومنّه، وأسعد الله أوقاتكم",
-    "نفع الله بكم الإسلام والمسلمين"
+    "نفع الله بكم الإسلام والمسلمين",
+    "الحمد لله على التيسير، وبارك الله فيكم على هذا الاقتراح",
+    "اللهم اجعله سببًا في هداية من يشاهده",
+    "أسعد الله أوقاتك، وبارك الله في متابعتك",
+    "لك منا خالص الدعاء",
+    "طابت أوقاتكم، ونفع الله بكم",
+    "ثبتكم الله على الخير"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -2248,11 +2263,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1796954522,
-    "run": "2026-12-11T02:02Z"
-  },
-  "last_run_at": 1796951289,
+  "lock": null,
+  "last_run_at": 1796954975,
   "health": {
     "failures": 0
   },
