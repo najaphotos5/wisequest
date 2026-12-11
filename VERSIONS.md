@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-11 02:09 UTC._
+_Updated 2026-12-11 02:16 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.48.00](https://github.com/najaphotos5/wisequest/commit/6fbbd771bb30cd6f0b14622f04edf6cbb8ed409f) | 2026-12-10 | Telegram bot: one edited message per batch of requests in a single Requests topic (no per-request topics, done messages or follow-ups), one tag per message, version line enforced by scripts/telegram-send.cjs |  |
 | [v01.47.10](https://github.com/najaphotos5/wisequest/commit/96c8ce203dfd439f46bdd59e681da09e09de9634) | 2026-12-11 | Moved the How to Become Muslim video to the Become Muslim page and added it to What is Islam? | [#63.1](REQUESTS.md#request-63) |
 | [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) | 2026-12-11 | Moved the What is Islam video to the What is Islam? page | [#62.1](REQUESTS.md#request-62) |
 | [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) | 2026-12-11 | Removed two videos from Who is God? | [#61.1](REQUESTS.md#request-61) |
@@ -56,5 +57,3 @@ _Updated 2026-12-11 02:09 UTC._
 | [v01.32.05](https://github.com/najaphotos5/wisequest/commit/b494b52d136af1d3135f9afe5648171cd57dd289) | 2026-12-06 | Stories page: added a featured video at the top | [#38.3](REQUESTS.md#request-38) |
 | [v01.32.04](https://github.com/najaphotos5/wisequest/commit/d6bf7ccccdfb7e6841eaa9cfc9099861c014d746) | 2026-12-06 | Stories page: removed two videos | [#38.1](REQUESTS.md#request-38) |
 | [v01.32.03](https://github.com/najaphotos5/wisequest/commit/3548949517aa83c403012847f3a7d0602815defa) | 2026-12-05 | Tidied the inner peace Q&A page | [#37.1](REQUESTS.md#request-37) |
-| [v01.32.02](https://github.com/najaphotos5/wisequest/commit/81fb63a46b3b9528263c733788c480ddc898fe6b) | 2026-12-05 | Telegram bot: the Friday report reminder re-attaches the report PDF |  |
-| [v01.32.01](https://github.com/najaphotos5/wisequest/commit/081d668503b327616713bfe5cf6aecc1a7da576c) | 2026-12-05 | Telegram bot: the Friday report reminder asks owners to like the report; it counts as read once each owner has reacted |  |

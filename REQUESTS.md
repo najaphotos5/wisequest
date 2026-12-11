@@ -2,21 +2,19 @@
 
 Every request made in the Telegram group, newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-11 02:09 UTC._
+_Updated 2026-12-11 02:16 UTC._
 
 ## Request 63
 
 **Moved the How to Become Muslim video to the Become Muslim page and added it to What is Islam?**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
 **Asked:** Move the How to Become Muslim video to its own page and copy it to What is Islam?.
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-11 | [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) → [v01.47.10](https://github.com/najaphotos5/wisequest/commit/96c8ce203dfd439f46bdd59e681da09e09de9634) | Moved the How to Become Muslim video to the Become Muslim page and added it to What is Islam? | [changes](https://github.com/najaphotos5/wisequest/compare/46b4db9687b0...96c8ce203dfd) · [PR #69](https://github.com/najaphotos5/wisequest/pull/69) |
-
-- Task 1: ⏳ Waiting.
+| task 1 | 2026-12-11 | [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) → [v01.47.10](https://github.com/najaphotos5/wisequest/commit/96c8ce203dfd439f46bdd59e681da09e09de9634) | Moved the video to the Become Muslim page and added it next to the existing video on What is Islam? | [changes](https://github.com/najaphotos5/wisequest/compare/46b4db9687b0...96c8ce203dfd) · [PR #69](https://github.com/najaphotos5/wisequest/pull/69) |
 
 ## Request 62
 
@@ -359,7 +357,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-05 | [v01.32.02](https://github.com/najaphotos5/wisequest/commit/81fb63a46b3b9528263c733788c480ddc898fe6b) → [v01.32.03](https://github.com/najaphotos5/wisequest/commit/3548949517aa83c403012847f3a7d0602815defa) | Inner peace Q&A: a leftover first line removed, the intro heading made a paragraph, the five steps given proper headings and alt text added to the last image. | [changes](https://github.com/najaphotos5/wisequest/compare/81fb63a46b3b...3548949517aa) · [PR #38](https://github.com/najaphotos5/wisequest/pull/38) |
+| task 1 | 2026-12-05 | — → [v01.32.03](https://github.com/najaphotos5/wisequest/commit/3548949517aa83c403012847f3a7d0602815defa) | Inner peace Q&A: a leftover first line removed, the intro heading made a paragraph, the five steps given proper headings and alt text added to the last image. | [changes](https://github.com/najaphotos5/wisequest/commit/3548949517aa83c403012847f3a7d0602815defa) · [PR #38](https://github.com/najaphotos5/wisequest/pull/38) |
 
 ## Request 36
 
