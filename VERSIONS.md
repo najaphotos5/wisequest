@@ -3,10 +3,12 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests from the Telegram group are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-11 06:02 UTC._
+_Updated 2026-12-11 08:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.52.01](https://github.com/najaphotos5/wisequest/commit/00187b2968904ca441764379026cb0eca1cded4b) | 2026-12-10 | Telegram bot: full help guide pinned in Slack #announcements |  |
+| [v01.52.00](https://github.com/najaphotos5/wisequest/commit/da25aad184e5bc25d0d05fbbffe6abab2dc535bd) | 2026-12-10 | Telegram bot: Slack trial alongside Telegram (#requests and #announcements, one card per request with progress in its thread, reactions instead of buttons; slack-send and slack-updates scripts) |  |
 | [v01.51.01](https://github.com/najaphotos5/wisequest/commit/3a1ca695524aea84d523c569d30ed26ea6263424) | 2026-12-10 | Telegram bot: the channel is now called Announcements; fuller pinned guide in the channel |  |
 | [v01.51.00](https://github.com/najaphotos5/wisequest/commit/8d841ce0ddae7221dfee9a1ecc38b675992d048f) | 2026-12-10 | Telegram bot: new WiseQuest channel for ideas, reports, stories and one post per request (progress in its comments); the group is for requests and commands and is the channel's comments group; Topics retired |  |
 | [v01.50.00](https://github.com/najaphotos5/wisequest/commit/a646acc2848819ba02afd0bf3f98bdbd0194d972) | 2026-12-10 | Telegram bot: WiseQuest channel trial alongside the group (ideas, reports, stories and request posts in the channel; requests from comments and private chats; comment threads) |  |
@@ -55,5 +57,3 @@ _Updated 2026-12-11 06:02 UTC._
 | [v01.38.00](https://github.com/najaphotos5/wisequest/commit/c6564a9b5802917832a42e3bf214bfc145e03568) | 2026-12-06 | Daily idea and weekly review: SEO ideas (search titles, descriptions, structured data, share previews, internal links, owner actions), at least 2 a week, to bring more visitors |  |
 | [v01.37.03](https://github.com/najaphotos5/wisequest/commit/734a5246bd7c7775ae7837eb1059627c16f0d8ea) | 2026-12-06 | Stories page featured video title | [#38.4](REQUESTS.md#request-38) |
 | [v01.37.02](https://github.com/najaphotos5/wisequest/commit/a8fad781a14d1ebb656fbdf5cbb9e1bc8fc652de) | 2026-12-06 | Telegram bot: pinned help trimmed |  |
-| [v01.37.01](https://github.com/najaphotos5/wisequest/commit/1c08a0b805224dae7445028f20c52e0d5122c77a) | 2026-12-06 | Telegram bot: pinned help under 4,000 characters |  |
-| [v01.37.00](https://github.com/najaphotos5/wisequest/commit/ab94e697dccd63f0f6d473d43aca95d39917bb15) | 2026-12-06 | Telegram bot: headline first line on every message, details folded in expandable quotes, silent messages when nothing is needed, tap buttons (Do it / Skip / Publish / I've read it / Undo), one reminder plus an evening 'waiting for you' note |  |
