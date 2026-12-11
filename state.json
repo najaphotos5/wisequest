@@ -2284,5 +2284,17 @@
       "id": -1005792559357,
       "comments_id": -1005844438301
     }
+  },
+  "slack": {
+    "last_read": 1796973903,
+    "seen": {},
+    "owners": [
+      "U0CRQTX6QCC"
+    ],
+    "guide_ts": {
+      "requests": "1796974424.287949",
+      "announcements": "1796974425.444349"
+    },
+    "started": "2026-12-11"
   }
 }
