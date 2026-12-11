@@ -153,11 +153,11 @@ How many Arabic phrases per message, where they go, and how much the opening and
 - Masculine singular (ـك, أبشر, صلِّ) to one man.
 - Feminine singular (ـكِ, أبشري, صلّي) to one woman. Only use it when the person's gender is clear from their own words; otherwise use the plural, which is polite and safe.
 
-**Hashtags: every bot message ends with ONE tag** (owner rule, 2026-12-10: no per-request tags such as `#r12`; request numbers are already in the text). Telegram makes `#tags` tappable: tapping one shows every message of that kind. The last line of every bot message is its tag:
+**Hashtags: every bot message ends with its tag line** (owner rule, 2026-12-11: one kind tag, plus the request's own tag `#r<id>` on request messages so tapping it finds that request; requests never get their own topic). Telegram makes `#tags` tappable: tapping one shows every message of that kind. The last line of every bot message is its tag:
 
 | Message | Tags |
 |---|---|
-| Request cards (task-queue 3), the rare "shall I add it?" offer, the optional screenshot reply, reverts | `#request` |
+| Request cards (task-queue 3), a request's question, the rare "shall I add it?" offer, the optional screenshot reply | `#request #r<id>` (e.g. `#request #r62`) |
 | Daily idea | `#idea` |
 | Idea that needs input (🙋) | `#input` |
 | Thursday site check | `#sitecheck` |
@@ -168,8 +168,8 @@ How many Arabic phrases per message, where they go, and how much the opening and
 | Health alerts and missed-message notices | `#alert` |
 | `/status`, `/queue`, `/history`, `/help` | `#status` |
 
-- **Reminders** use `#reminder`. A story may add `#monthly` for a monthly recap; otherwise never more than one tag.
-- When an accepted idea becomes a request, its card uses `#request`.
+- **Reminders** use `#reminder`. A story may add `#monthly` for a monthly recap. Otherwise one tag, except request messages (`#request #r<id>`).
+- When an accepted idea becomes a request, its card uses `#request #r<id>`.
 - Tags are lowercase English, no spaces inside a tag, never names. They never appear on the website.
 - In report captions they count toward the 1,000-character limit.
 
@@ -364,6 +364,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-11: "Delete the tags for requests" meant the per-request topics (tabs), not hashtags: request messages carry `#request #r<id>` again; still no topic per request.
 - 2026-12-11: Owner: one message per request, updated on every change, with the bot's status reaction on it; a separate message only to ask for more information.
 - 2026-12-10: Owner: one message per request (or per group of requests sent together), one tag per message (no #r12), and a version line on every message. Request cards in 📋 Requests replace pointers, done messages and follow-ups; `scripts/telegram-send.cjs` adds a missing version line.
 - 2026-12-10: Owner: stop sending before/after screenshots that add little (two identical grey video placeholders for #56), highlight the wrong thing or don't help. Screenshots are now off by default and sent only for clearly visual changes that pass the checks in task-queue 2c.

@@ -181,7 +181,7 @@ Each request gets **exactly one bot message**, its **request card**, which is **
   Whole queue: 1. … 2. … (only when other requests are waiting too)</blockquote>
   Updated 6:48 AM
   🏷 <a>v01.47.08</a> → <a>v01.47.09</a> · 🛠 Website changed       (the latest change in this card; otherwise the live version · 💬 No website change yet)
-  #request
+  #request #r61
   ```
   - Statuses: ⏳ queued (with queue position) · ✍ in progress · 🤔 needs your answer · ✅ done (before → after versions) · 🙏 declined (with the reason) · ↩️ reverted.
   - Version links from `npx tsx scripts/version-log.ts links <merge_sha>` (telegram-voice rule 5). Bigger changes add the undo line from section 2b, and an assumption you made adds one line in the details.

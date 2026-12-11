@@ -102,7 +102,7 @@ If an idea gets no answer, the bot sends one gentle reminder after 3 hours (8 AM
 7️⃣ If something goes wrong
 Owners are alerted if the bot stops. No reply to a request within two hours? Please send it again.
 
-🔎 Topics: 📋 Requests · 💡 Daily ideas · 📊 Reports · 🚨 Bot alerts. Tap a tag (#request, #idea) to find messages.
+🔎 Topics: 📋 Requests · 💡 Daily ideas · 📊 Reports · 🚨 Bot alerts. Tap a tag (#r12, #request, #idea) to find messages.
 📖 For Quran verses or hadith, please include the source (e.g. Quran 2:255, Sahih Muslim 26). The bot never invents or rewords religious text.
 For questions not about the website, please use wisequest.org/contact
 ```
