@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -265,6 +265,20 @@
       "tasks": {
         "1": "changed"
       }
+    },
+    "61": {
+      "asked": "Remove two videos from the Who is God? page.",
+      "tasks": {
+        "1": "changed"
+      }
+    },
+    "62": {
+      "asked": "Move the What is Islam? video from Who is God? to the What is Islam? page, after the next-step box.",
+      "tasks": {}
+    },
+    "63": {
+      "asked": "Move the How to Become Muslim video to its own page and copy it to What is Islam?.",
+      "tasks": {}
     }
   }
 }

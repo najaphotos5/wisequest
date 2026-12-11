@@ -1,8 +1,8 @@
 {
-  "offset": 109084641,
+  "offset": 109084645,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 62,
+  "next_id": 64,
   "requests": [
     {
       "id": 1,
@@ -1418,12 +1418,13 @@
     {
       "id": 61,
       "message_id": 439,
-      "status": "queued",
+      "status": "done",
       "bot_message_ids": [
         444,
-        446
+        446,
+        454
       ],
-      "summary": "Remove two videos from Who is God?",
+      "summary": "Two videos removed from Who is God? (v01.47.08)",
       "theme": "content",
       "topic_id": 442,
       "card_message_id": 446,
@@ -1431,8 +1432,54 @@
         {
           "n": 1,
           "title": "Remove two videos from Who is God?",
+          "status": "done",
+          "details": "On /start/god (Who is God?), remove the YouTube videos titled \"HOW THIS LIFE IS DECEIVING EVERY HUMAN BEING IN 2023\" (id MV0ZRnH6o2E) and \"The Soul & Self (Ruh & Nafs)\" (id J2WKwOvGAX4).",
+          "pr": 67,
+          "merge_sha": "7cab3bbafd2a0517ecf56e9c7fb25f42a54da011",
+          "version": "v01.47.08",
+          "version_before": "v01.47.07"
+        }
+      ],
+      "pr": 67,
+      "merge_sha": "7cab3bbafd2a0517ecf56e9c7fb25f42a54da011"
+    },
+    {
+      "id": 62,
+      "message_id": 440,
+      "status": "queued",
+      "bot_message_ids": [
+        449
+      ],
+      "summary": "Move the What is Islam video",
+      "theme": "content",
+      "topic_id": 448,
+      "card_message_id": 449,
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Move the What is Islam video",
           "status": "queued",
-          "details": "On /start/god (Who is God?), remove the YouTube videos titled \"HOW THIS LIFE IS DECEIVING EVERY HUMAN BEING IN 2023\" (id MV0ZRnH6o2E) and \"The Soul & Self (Ruh & Nafs)\" (id J2WKwOvGAX4)."
+          "details": "Move the video \u201cWhat is Islam? Explained in 2 Minutes!\u201d (id ZbnfqgdXS9M) off /start/god (Who is God?) and onto the What is Islam? page (/start), placed just after the \u201cReady to take the next step?\u201d box."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "message_id": 447,
+      "status": "queued",
+      "bot_message_ids": [
+        452
+      ],
+      "summary": "Move the How to Become Muslim video",
+      "theme": "content",
+      "topic_id": 451,
+      "card_message_id": 452,
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Move the How to Become Muslim video",
+          "status": "queued",
+          "details": "1. Move the video \u201cHow to Become Muslim: Step-by-Step Guide on Taking Shahada\u201d (id pRKs_jJ_qVc) off /start/god (Who is God?) and onto the How to Become Muslim page (/become-muslim), placed with the other videos on that page. 2. Also copy the same video to the What is Islam? page (/start), placed next to the video already on that page."
         }
       ]
     }
@@ -2120,10 +2167,19 @@
       "request_id": 60,
       "sent_at": 1796944118,
       "closed": false
+    },
+    {
+      "key": "d61.1",
+      "kind": "done",
+      "message_id": 454,
+      "request_id": 61,
+      "sent_at": 1796947847,
+      "closed": false
     }
   ],
   "queue": [
-    "61.1"
+    "62.1",
+    "63.1"
   ],
   "recent_phrases": [
     "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
@@ -2174,13 +2230,10 @@
   ],
   "activity": {
     "date": "2026-12-10",
-    "human_events": 9
+    "human_events": 11
   },
-  "lock": {
-    "started_at": 1796947297,
-    "run": "2026-12-11T00:01Z"
-  },
-  "last_run_at": 1796944118,
+  "lock": null,
+  "last_run_at": 1796947859,
   "health": {
     "failures": 0
   },
@@ -2192,7 +2245,7 @@
     "reports_guide": 274,
     "alerts": 275,
     "alerts_guide": 276,
-    "checked_at": 1796839313,
+    "checked_at": 1796947859,
     "is_forum": true,
     "can_manage": true,
     "can_pin": true
