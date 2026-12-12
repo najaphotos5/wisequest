@@ -2232,7 +2232,8 @@
    "key": "m1797084581.320499",
    "ts": "1797084581.320499",
    "sent_at": 1797084581,
-   "reminders": 0
+   "reminders": 1,
+   "reminded_at": 1797094938
   },
   {
    "key": "w1797084484.650049",
@@ -2240,7 +2241,8 @@
    "ts": "1797084484.650049",
    "sent_at": 1797084484,
    "read_by": [],
-   "reminders": 0
+   "reminders": 0,
+   "closed": true
   }
  ],
  "queue": [],
@@ -2295,11 +2297,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1797094911,
-  "run": "2026-12-12T17:01Z"
- },
- "last_run_at": 1797091315,
+ "lock": null,
+ "last_run_at": 1797094938,
  "health": {
   "failures": 0
  },
@@ -2336,7 +2335,7 @@
   }
  },
  "slack": {
-  "last_read": 1797091315,
+  "last_read": 1797094938,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
