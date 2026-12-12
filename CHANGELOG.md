@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.58.01 — 2026-12-12 (patch)
+
+- Clearer download titles and picture descriptions on the Prophet Muhammad page
+
 ## v01.58.00 — 2026-12-11 (minor)
 
 - Bot: new #reports channel for the weekly report and /report PDFs (read like #general)
