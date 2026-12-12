@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-12 22:17 UTC._
+_Updated 2026-12-12 23:02 UTC._
 
 ## Request 65
 
@@ -266,7 +266,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-08 | [v01.43.00](https://github.com/najaphotos5/wisequest/commit/8ba9f1e0408814f89b0e97ef3889c28c39fad410) → [v01.44.00](https://github.com/najaphotos5/wisequest/commit/65d8363a811411ec145be6eb1c426edc52e3ecb4) | Homepage: a Prophet Muhammad card in 'Start with the essentials'. | [changes](https://github.com/najaphotos5/wisequest/compare/8ba9f1e04088...65d8363a8114) · [PR #50](https://github.com/najaphotos5/wisequest/pull/50) |
+| task 1 | 2026-12-08 | — → [v01.44.00](https://github.com/najaphotos5/wisequest/commit/65d8363a811411ec145be6eb1c426edc52e3ecb4) | Homepage: a Prophet Muhammad card in 'Start with the essentials'. | [changes](https://github.com/najaphotos5/wisequest/commit/65d8363a811411ec145be6eb1c426edc52e3ecb4) · [PR #50](https://github.com/najaphotos5/wisequest/pull/50) |
 | task 2 | 2026-12-08 | [v01.44.00](https://github.com/najaphotos5/wisequest/commit/65d8363a811411ec145be6eb1c426edc52e3ecb4) → [v01.44.01](https://github.com/najaphotos5/wisequest/commit/4652ef9b38f70aa0c489efcab50ddfe1e5623ef7) | Homepage: the Prophet Muhammad card side by side with 'Who is God?' on phones and tablets. | [changes](https://github.com/najaphotos5/wisequest/compare/65d8363a8114...4652ef9b38f7) · [PR #51](https://github.com/najaphotos5/wisequest/pull/51) |
 
 ## Request 44

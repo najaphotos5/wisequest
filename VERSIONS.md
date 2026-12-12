@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-12 22:17 UTC._
+_Updated 2026-12-12 23:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-12 22:17 UTC._
 | [v01.45.00](https://github.com/najaphotos5/wisequest/commit/98231efe09bc9508fcabcc1e40f6c7cd387a6c8f) | 2026-12-08 | Home page: one featured story video instead of three | [#46.1](REQUESTS.md#request-46) |
 | [v01.44.01](https://github.com/najaphotos5/wisequest/commit/4652ef9b38f70aa0c489efcab50ddfe1e5623ef7) | 2026-12-08 | Home page: Prophet Muhammad card beside Who is God on phones and tablets | [#45.2](REQUESTS.md#request-45) |
 | [v01.44.00](https://github.com/najaphotos5/wisequest/commit/65d8363a811411ec145be6eb1c426edc52e3ecb4) | 2026-12-08 | Home page: Prophet Muhammad card under Who is God | [#45.1](REQUESTS.md#request-45) |
-| [v01.43.00](https://github.com/najaphotos5/wisequest/commit/8ba9f1e0408814f89b0e97ef3889c28c39fad410) | 2026-12-07 | Telegram bot: changes go live straight away, including the homepage and menu, with an undo line instead of a preview; previews only for long religious text and suggested videos |  |
