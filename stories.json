@@ -6,6 +6,28 @@
     "reason": "Improvements: a new page and several visitor-facing updates published; visitors were down, so none claimed",
     "posted": true,
     "message_id": 361,
-    "slides": ["cover", "stat", "list", "ranking", "closing"]
+    "slides": [
+      "cover",
+      "stat",
+      "list",
+      "ranking",
+      "closing"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "kind": "weekly",
+    "theme": "numbers",
+    "period": "5 – 11 Dec 2026",
+    "reason": "Week in numbers: page views up 70%, visitors down 21%, more real reading",
+    "posted": true,
+    "slack_ts": "1797098898.332839",
+    "slides": [
+      "cover",
+      "stat",
+      "compare",
+      "ranking",
+      "closing"
+    ]
   }
 ]
