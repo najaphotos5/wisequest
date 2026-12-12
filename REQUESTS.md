@@ -2,7 +2,19 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-12 01:02 UTC._
+_Updated 2026-12-12 22:17 UTC._
+
+## Request 65
+
+**Purpose of Life page: short audio link and plain sentence**
+
+Status: ✅ Done
+
+**Asked:** Fix the Purpose of Life page on phones: short audio link and plain sentence (step 1 of 2).
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-12 | [v01.58.01](https://github.com/najaphotos5/wisequest/commit/7fe0ce22fd36e86991bc46b4ac943feaca423ac5) → [v01.58.02](https://github.com/najaphotos5/wisequest/commit/d61b15f1cc3cfda3fc306f73509e94e1fddf049e) | Replaced the raw audio address with a short link and turned the heading into a plain sentence. | [changes](https://github.com/najaphotos5/wisequest/compare/7fe0ce22fd36...d61b15f1cc3c) · [PR #72](https://github.com/najaphotos5/wisequest/pull/72) |
 
 ## Request 64
 

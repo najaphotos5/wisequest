@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-12 01:02 UTC._
+_Updated 2026-12-12 22:17 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.58.02](https://github.com/najaphotos5/wisequest/commit/d61b15f1cc3cfda3fc306f73509e94e1fddf049e) | 2026-12-12 | Purpose of Life page: short audio link and plain sentence | [#65.1](REQUESTS.md#request-65) |
 | [v01.58.01](https://github.com/najaphotos5/wisequest/commit/7fe0ce22fd36e86991bc46b4ac943feaca423ac5) | 2026-12-12 | Clearer download titles and picture descriptions on the Prophet Muhammad page | [#64.1](REQUESTS.md#request-64) |
 | [v01.58.00](https://github.com/najaphotos5/wisequest/commit/86bc1bc14cf5991eefd01228dfa15fa87ff48b2f) | 2026-12-11 | Bot: new #reports channel for the weekly report and /report PDFs (read like #general) |  |
 | [v01.57.01](https://github.com/najaphotos5/wisequest/commit/7a72d0fd8a80e5afb09ff66d0dfee2dc841ad234) | 2026-12-11 | Bot: #main deleted; the bot reads and posts only in #general |  |
