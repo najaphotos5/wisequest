@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.58.02 — 2026-12-12 (patch)
+
+- Purpose of Life page: short audio link and plain sentence, no sideways scroll on phones
+
 ## v01.58.01 — 2026-12-12 (patch)
 
 - Clearer download titles and picture descriptions on the Prophet Muhammad page
