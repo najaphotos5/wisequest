@@ -2,7 +2,17 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-11 19:01 UTC._
+_Updated 2026-12-12 00:12 UTC._
+
+## Request 64
+
+**Clearer download titles and picture descriptions on the Prophet Muhammad page**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-12 | [v01.58.00](https://github.com/najaphotos5/wisequest/commit/86bc1bc14cf5991eefd01228dfa15fa87ff48b2f) → [v01.58.01](https://github.com/najaphotos5/wisequest/commit/7fe0ce22fd36e86991bc46b4ac943feaca423ac5) | Clearer download titles and picture descriptions on the Prophet Muhammad page | [changes](https://github.com/najaphotos5/wisequest/compare/86bc1bc14cf5...7fe0ce22fd36) · [PR #71](https://github.com/najaphotos5/wisequest/pull/71) |
 
 ## Request 63
 
