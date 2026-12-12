@@ -63,26 +63,42 @@
   },
   {
     "week_end": "2026-12-10",
-    "slack_ts": "1797005234.882989",
-    "pdf_sent": false,
-    "video_sent": false,
+    "slack_ts": "1797084484.650049",
+    "video_sent": true,
+    "pdf_sent": true,
     "totals": {
       "visitors": 55,
       "pageViews": 236,
       "engagedSecPerVisitor": 173
     },
+    "pages": {
+      "/": {
+        "views": 73,
+        "engagedSec": 57
+      },
+      "/learn/search-for-truth/": {
+        "views": 21,
+        "engagedSec": 534
+      },
+      "/start/": {
+        "views": 17,
+        "engagedSec": 366
+      }
+    },
     "quality": {
       "averageText": 9.1,
-      "averagePage": 92.1
+      "averagePage": 92.3
     },
     "going_well": [
       "Home 48→73 views, 10s→57s",
-      "Search for Truth 21 views, ~9 min each"
+      "Search for Truth 21 views, ~9 min each",
+      "Google 3→9 and Bing 0→7 visits"
     ],
     "not_going_well": [
+      "Visitors 65→55",
       "Free Quran 23→11 views",
       "Prophet Muhammad 12→4 views"
     ],
-    "note": "posted manually from the owner's machine after the Telegram failure; no PDF (no GA key locally)"
+    "note": "posted one day late (2026-12-12); replaces the entry whose message was lost with the old channel"
   }
 ]
