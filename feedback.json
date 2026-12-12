@@ -1,542 +1,558 @@
 {
-  "reactions": {
-    "58": {},
-    "60": {
-      "👍": 1
-    },
-    "105": {
-      "👍": 1
-    },
-    "131": {
-      "👍": 1
-    },
-    "143": {
-      "👍": 1
-    },
-    "176": {
-      "👎": 1
-    },
-    "177": {
-      "👍": 1
-    },
-    "181": {
-      "👍": 1
-    },
-    "198": {
-      "👍": 1
-    },
-    "222": {
-      "👍": 1
-    },
-    "289": {
-      "👍": 1
-    },
-    "317": {},
-    "400": {
-      "👍": 1
-    },
-    "425": {
-      "👍": 1
-    }
+ "reactions": {
+  "58": {},
+  "60": {
+   "\ud83d\udc4d": 1
   },
-  "adoptions": [
-    {
-      "suggestion_message_id": 36,
-      "request_id": 6,
-      "date": "2026-11-23",
-      "via": "reply"
-    },
-    {
-      "suggestion_message_id": 42,
-      "request_id": 7,
-      "date": "2026-11-24",
-      "via": "reply"
-    },
-    {
-      "suggestion_message_id": 60,
-      "request_id": 11,
-      "date": "2026-11-25",
-      "via": "reaction"
-    },
-    {
-      "suggestion_message_id": 105,
-      "request_id": 18,
-      "date": "2026-11-27",
-      "via": "reaction"
-    },
-    {
-      "suggestion_message_id": 131,
-      "request_id": 20,
-      "date": "2026-11-28",
-      "via": "reaction"
-    },
-    {
-      "suggestion_message_id": 143,
-      "request_id": 22,
-      "date": "2026-11-29",
-      "via": "reaction"
-    },
-    {
-      "suggestion_message_id": 154,
-      "request_id": 24,
-      "date": "2026-11-30",
-      "via": "reply"
-    },
-    {
-      "suggestion_message_id": 177,
-      "request_id": 28,
-      "date": "2026-12-02",
-      "via": "reaction"
-    },
-    {
-      "suggestion_message_id": 181,
-      "request_id": 29,
-      "date": "2026-12-03",
-      "via": "reaction"
-    },
-    {
-      "suggestion_message_id": 198,
-      "request_id": 32,
-      "date": "2026-12-04",
-      "via": "reaction"
-    },
-    {
-      "suggestion_message_id": 222,
-      "request_id": 37,
-      "date": "2026-12-05",
-      "via": "reaction"
-    },
-    {
-      "suggestion_message_id": 289,
-      "request_id": 42,
-      "date": "2026-12-07",
-      "via": "reaction"
-    },
-    {
-      "suggestion_message_id": 333,
-      "request_id": 47,
-      "date": "2026-12-08",
-      "via": "reply"
-    },
-    {
-      "suggestion_message_id": 400,
-      "request_id": 54,
-      "date": "2026-12-09",
-      "via": "reaction"
-    },
-    {
-      "suggestion_message_id": 425,
-      "request_id": 58,
-      "date": "2026-12-10",
-      "via": "reaction"
-    }
-  ],
-  "requests": [
-    {
-      "request_id": 6,
-      "date": "2026-11-23",
-      "theme": "accessibility",
-      "page": "/new-muslims/how-to-pray/",
-      "reverted": false
-    },
-    {
-      "request_id": 7,
-      "date": "2026-11-24",
-      "theme": "clarity",
-      "page": "/learn/jesus/",
-      "reverted": false
-    },
-    {
-      "request_id": 8,
-      "date": "2026-11-24",
-      "theme": "clarity",
-      "page": "/learn/jesus/",
-      "reverted": false
-    },
-    {
-      "request_id": 9,
-      "date": "2026-11-24",
-      "theme": "content",
-      "page": "/learn/jesus",
-      "reverted": false
-    },
-    {
-      "request_id": 10,
-      "date": "2026-11-24",
-      "theme": "content",
-      "page": "/learn/jesus/",
-      "reverted": false
-    },
-    {
-      "request_id": 11,
-      "date": "2026-11-25",
-      "theme": "engagement",
-      "page": "/get-involved/",
-      "reverted": false
-    },
-    {
-      "request_id": 12,
-      "date": "2026-11-25",
-      "theme": "clarity",
-      "page": "/learn/jesus/",
-      "reverted": false
-    },
-    {
-      "request_id": 13,
-      "date": "2026-11-25",
-      "theme": "content",
-      "page": "/learn/jesus",
-      "reverted": false
-    },
-    {
-      "request_id": 14,
-      "date": "2026-11-25",
-      "theme": "clarity",
-      "page": "/learn/jesus/",
-      "reverted": false
-    },
-    {
-      "request_id": 15,
-      "date": "2026-11-27",
-      "theme": "navigation",
-      "page": "/start/god/",
-      "reverted": false
-    },
-    {
-      "request_id": 16,
-      "date": "2026-11-27",
-      "theme": "content",
-      "page": "/",
-      "reverted": false
-    },
-    {
-      "request_id": 17,
-      "date": "2026-11-27",
-      "theme": "content",
-      "page": "/learn/quran",
-      "reverted": false
-    },
-    {
-      "request_id": 18,
-      "date": "2026-11-27",
-      "theme": "navigation",
-      "page": "/stories/",
-      "reverted": false
-    },
-    {
-      "request_id": 19,
-      "date": "2026-11-28",
-      "theme": "content",
-      "page": "/stories",
-      "reverted": false
-    },
-    {
-      "request_id": 20,
-      "date": "2026-11-28",
-      "theme": "photos",
-      "page": "/",
-      "reverted": true
-    },
-    {
-      "request_id": 21,
-      "date": "2026-11-28",
-      "theme": "content",
-      "page": "/new-muslims",
-      "reverted": false
-    },
-    {
-      "request_id": 22,
-      "date": "2026-11-29",
-      "theme": "accessibility",
-      "page": "/learn/muhammad/",
-      "reverted": false
-    },
-    {
-      "request_id": 23,
-      "date": "2026-11-30",
-      "theme": "engagement",
-      "page": "/contact",
-      "reverted": false
-    },
-    {
-      "request_id": 24,
-      "date": "2026-11-30",
-      "theme": "clarity",
-      "page": "/local/quran-101/handouts/",
-      "reverted": false
-    },
-    {
-      "request_id": 25,
-      "date": "2026-11-30",
-      "theme": "engagement",
-      "page": "/",
-      "reverted": false
-    },
-    {
-      "request_id": 26,
-      "date": "2026-11-30",
-      "theme": "clarity",
-      "page": "/local/quran-101/handouts/",
-      "reverted": false
-    },
-    {
-      "request_id": 27,
-      "date": "2026-12-01",
-      "theme": "clarity",
-      "page": "/resources/free-quran",
-      "reverted": false
-    },
-    {
-      "request_id": 28,
-      "date": "2026-12-02",
-      "theme": "engagement",
-      "page": "/get-involved/dawah-toolkit/",
-      "reverted": false
-    },
-    {
-      "request_id": 29,
-      "date": "2026-12-03",
-      "theme": "content",
-      "page": "/learn/quran/",
-      "reverted": false
-    },
-    {
-      "request_id": 30,
-      "date": "2026-12-03",
-      "theme": "content",
-      "page": "/qa/is-life-a-punishment-for-original-sin/",
-      "reverted": false
-    },
-    {
-      "request_id": 31,
-      "date": "2026-12-03",
-      "theme": "other",
-      "page": "/qa/is-life-a-punishment-for-original-sin/",
-      "reverted": false
-    },
-    {
-      "request_id": 32,
-      "date": "2026-12-04",
-      "theme": "clarity",
-      "page": "/",
-      "reverted": false
-    },
-    {
-      "request_id": 33,
-      "date": "2026-12-04",
-      "theme": "content",
-      "page": "/learn/jesus/",
-      "reverted": false
-    },
-    {
-      "request_id": 34,
-      "date": "2026-12-04",
-      "theme": "content",
-      "page": "/learn/jesus/",
-      "reverted": false
-    },
-    {
-      "request_id": 35,
-      "date": "2026-12-04",
-      "theme": "clarity",
-      "page": "/learn/jesus",
-      "reverted": false
-    },
-    {
-      "request_id": 36,
-      "date": "2026-12-04",
-      "theme": "content",
-      "page": "/learn/quran",
-      "reverted": false
-    },
-    {
-      "request_id": 37,
-      "date": "2026-12-05",
-      "theme": "accessibility",
-      "page": "/qa/how-to-find-inner-peace/",
-      "reverted": false
-    },
-    {
-      "request_id": 38,
-      "date": "2026-12-06",
-      "theme": "content",
-      "page": "/stories",
-      "reverted": false
-    },
-    {
-      "request_id": 39,
-      "date": "2026-12-06",
-      "theme": "content",
-      "page": "/learn/history",
-      "reverted": false
-    },
-    {
-      "request_id": 40,
-      "date": "2026-12-06",
-      "theme": "content",
-      "page": "/learn/quran",
-      "reverted": false
-    },
-    {
-      "request_id": 41,
-      "date": "2026-12-07",
-      "theme": "content",
-      "page": "/learn/search-for-truth",
-      "reverted": false
-    },
-    {
-      "request_id": 42,
-      "date": "2026-12-07",
-      "theme": "engagement",
-      "page": "/",
-      "reverted": false
-    },
-    {
-      "request_id": 43,
-      "date": "2026-12-07",
-      "theme": "content",
-      "page": "/learn/search-for-truth",
-      "reverted": false
-    },
-    {
-      "request_id": 44,
-      "date": "2026-12-08",
-      "theme": "navigation",
-      "page": "/learn/search-for-truth",
-      "reverted": false
-    },
-    {
-      "request_id": 45,
-      "date": "2026-12-08",
-      "theme": "navigation",
-      "page": "/",
-      "reverted": false
-    },
-    {
-      "request_id": 46,
-      "date": "2026-12-08",
-      "theme": "content",
-      "page": "/",
-      "reverted": false
-    },
-    {
-      "request_id": 47,
-      "date": "2026-12-08",
-      "theme": "trust",
-      "page": "/learn/quran/",
-      "reverted": false
-    },
-    {
-      "request_id": 48,
-      "date": "2026-12-08",
-      "theme": "photos",
-      "page": "/about",
-      "reverted": false
-    },
-    {
-      "request_id": 49,
-      "date": "2026-12-08",
-      "theme": "other",
-      "page": "",
-      "reverted": false
-    },
-    {
-      "request_id": 49,
-      "date": "2026-12-08",
-      "theme": "navigation",
-      "page": "/",
-      "reverted": false
-    },
-    {
-      "request_id": 50,
-      "date": "2026-12-08",
-      "theme": "clarity",
-      "page": "/learn/quran",
-      "reverted": false
-    },
-    {
-      "request_id": 51,
-      "date": "2026-12-09",
-      "theme": "navigation",
-      "page": "/",
-      "reverted": false
-    },
-    {
-      "request_id": 52,
-      "date": "2026-12-09",
-      "theme": "navigation",
-      "page": "/",
-      "reverted": false
-    },
-    {
-      "request_id": 53,
-      "date": "2026-12-09",
-      "theme": "other",
-      "page": "",
-      "reverted": false
-    },
-    {
-      "request_id": 54,
-      "date": "2026-12-09",
-      "theme": "other",
-      "page": "/resources/free-quran/",
-      "reverted": false
-    },
-    {
-      "request_id": 55,
-      "date": "2026-12-10",
-      "theme": "navigation",
-      "page": "/learn/muhammad/teachings",
-      "reverted": false
-    },
-    {
-      "request_id": 56,
-      "date": "2026-12-10",
-      "theme": "content",
-      "page": "/",
-      "reverted": false
-    },
-    {
-      "request_id": 58,
-      "date": "2026-12-10",
-      "theme": "content",
-      "page": "/qa/is-this-life-like-a-dream/",
-      "reverted": false
-    },
-    {
-      "request_id": 59,
-      "date": "2026-12-10",
-      "theme": "content",
-      "page": "/learn/search-for-truth",
-      "reverted": false
-    },
-    {
-      "request_id": 60,
-      "date": "2026-12-10",
-      "theme": "content",
-      "page": "/start",
-      "reverted": false
-    },
-    {
-      "request_id": 61,
-      "date": "2026-12-10",
-      "theme": "content",
-      "page": "/start/god",
-      "reverted": false
-    },
-    {
-      "request_id": 62,
-      "date": "2026-12-11",
-      "theme": "content",
-      "page": "/start",
-      "reverted": false
-    },
-    {
-      "request_id": 63,
-      "date": "2026-12-10",
-      "theme": "content",
-      "page": "/become-muslim",
-      "reverted": false
-    }
-  ]
+  "105": {
+   "\ud83d\udc4d": 1
+  },
+  "131": {
+   "\ud83d\udc4d": 1
+  },
+  "143": {
+   "\ud83d\udc4d": 1
+  },
+  "176": {
+   "\ud83d\udc4e": 1
+  },
+  "177": {
+   "\ud83d\udc4d": 1
+  },
+  "181": {
+   "\ud83d\udc4d": 1
+  },
+  "198": {
+   "\ud83d\udc4d": 1
+  },
+  "222": {
+   "\ud83d\udc4d": 1
+  },
+  "289": {
+   "\ud83d\udc4d": 1
+  },
+  "317": {},
+  "400": {
+   "\ud83d\udc4d": 1
+  },
+  "425": {
+   "\ud83d\udc4d": 1
+  },
+  "1797030131.989839": {
+   "+1": 1
+  }
+ },
+ "adoptions": [
+  {
+   "suggestion_message_id": 36,
+   "request_id": 6,
+   "date": "2026-11-23",
+   "via": "reply"
+  },
+  {
+   "suggestion_message_id": 42,
+   "request_id": 7,
+   "date": "2026-11-24",
+   "via": "reply"
+  },
+  {
+   "suggestion_message_id": 60,
+   "request_id": 11,
+   "date": "2026-11-25",
+   "via": "reaction"
+  },
+  {
+   "suggestion_message_id": 105,
+   "request_id": 18,
+   "date": "2026-11-27",
+   "via": "reaction"
+  },
+  {
+   "suggestion_message_id": 131,
+   "request_id": 20,
+   "date": "2026-11-28",
+   "via": "reaction"
+  },
+  {
+   "suggestion_message_id": 143,
+   "request_id": 22,
+   "date": "2026-11-29",
+   "via": "reaction"
+  },
+  {
+   "suggestion_message_id": 154,
+   "request_id": 24,
+   "date": "2026-11-30",
+   "via": "reply"
+  },
+  {
+   "suggestion_message_id": 177,
+   "request_id": 28,
+   "date": "2026-12-02",
+   "via": "reaction"
+  },
+  {
+   "suggestion_message_id": 181,
+   "request_id": 29,
+   "date": "2026-12-03",
+   "via": "reaction"
+  },
+  {
+   "suggestion_message_id": 198,
+   "request_id": 32,
+   "date": "2026-12-04",
+   "via": "reaction"
+  },
+  {
+   "suggestion_message_id": 222,
+   "request_id": 37,
+   "date": "2026-12-05",
+   "via": "reaction"
+  },
+  {
+   "suggestion_message_id": 289,
+   "request_id": 42,
+   "date": "2026-12-07",
+   "via": "reaction"
+  },
+  {
+   "suggestion_message_id": 333,
+   "request_id": 47,
+   "date": "2026-12-08",
+   "via": "reply"
+  },
+  {
+   "suggestion_message_id": 400,
+   "request_id": 54,
+   "date": "2026-12-09",
+   "via": "reaction"
+  },
+  {
+   "suggestion_message_id": 425,
+   "request_id": 58,
+   "date": "2026-12-10",
+   "via": "reaction"
+  },
+  {
+   "suggestion_ts": "1797014769.483779",
+   "request_id": 64,
+   "date": "2026-12-12",
+   "via": "reaction"
+  }
+ ],
+ "requests": [
+  {
+   "request_id": 6,
+   "date": "2026-11-23",
+   "theme": "accessibility",
+   "page": "/new-muslims/how-to-pray/",
+   "reverted": false
+  },
+  {
+   "request_id": 7,
+   "date": "2026-11-24",
+   "theme": "clarity",
+   "page": "/learn/jesus/",
+   "reverted": false
+  },
+  {
+   "request_id": 8,
+   "date": "2026-11-24",
+   "theme": "clarity",
+   "page": "/learn/jesus/",
+   "reverted": false
+  },
+  {
+   "request_id": 9,
+   "date": "2026-11-24",
+   "theme": "content",
+   "page": "/learn/jesus",
+   "reverted": false
+  },
+  {
+   "request_id": 10,
+   "date": "2026-11-24",
+   "theme": "content",
+   "page": "/learn/jesus/",
+   "reverted": false
+  },
+  {
+   "request_id": 11,
+   "date": "2026-11-25",
+   "theme": "engagement",
+   "page": "/get-involved/",
+   "reverted": false
+  },
+  {
+   "request_id": 12,
+   "date": "2026-11-25",
+   "theme": "clarity",
+   "page": "/learn/jesus/",
+   "reverted": false
+  },
+  {
+   "request_id": 13,
+   "date": "2026-11-25",
+   "theme": "content",
+   "page": "/learn/jesus",
+   "reverted": false
+  },
+  {
+   "request_id": 14,
+   "date": "2026-11-25",
+   "theme": "clarity",
+   "page": "/learn/jesus/",
+   "reverted": false
+  },
+  {
+   "request_id": 15,
+   "date": "2026-11-27",
+   "theme": "navigation",
+   "page": "/start/god/",
+   "reverted": false
+  },
+  {
+   "request_id": 16,
+   "date": "2026-11-27",
+   "theme": "content",
+   "page": "/",
+   "reverted": false
+  },
+  {
+   "request_id": 17,
+   "date": "2026-11-27",
+   "theme": "content",
+   "page": "/learn/quran",
+   "reverted": false
+  },
+  {
+   "request_id": 18,
+   "date": "2026-11-27",
+   "theme": "navigation",
+   "page": "/stories/",
+   "reverted": false
+  },
+  {
+   "request_id": 19,
+   "date": "2026-11-28",
+   "theme": "content",
+   "page": "/stories",
+   "reverted": false
+  },
+  {
+   "request_id": 20,
+   "date": "2026-11-28",
+   "theme": "photos",
+   "page": "/",
+   "reverted": true
+  },
+  {
+   "request_id": 21,
+   "date": "2026-11-28",
+   "theme": "content",
+   "page": "/new-muslims",
+   "reverted": false
+  },
+  {
+   "request_id": 22,
+   "date": "2026-11-29",
+   "theme": "accessibility",
+   "page": "/learn/muhammad/",
+   "reverted": false
+  },
+  {
+   "request_id": 23,
+   "date": "2026-11-30",
+   "theme": "engagement",
+   "page": "/contact",
+   "reverted": false
+  },
+  {
+   "request_id": 24,
+   "date": "2026-11-30",
+   "theme": "clarity",
+   "page": "/local/quran-101/handouts/",
+   "reverted": false
+  },
+  {
+   "request_id": 25,
+   "date": "2026-11-30",
+   "theme": "engagement",
+   "page": "/",
+   "reverted": false
+  },
+  {
+   "request_id": 26,
+   "date": "2026-11-30",
+   "theme": "clarity",
+   "page": "/local/quran-101/handouts/",
+   "reverted": false
+  },
+  {
+   "request_id": 27,
+   "date": "2026-12-01",
+   "theme": "clarity",
+   "page": "/resources/free-quran",
+   "reverted": false
+  },
+  {
+   "request_id": 28,
+   "date": "2026-12-02",
+   "theme": "engagement",
+   "page": "/get-involved/dawah-toolkit/",
+   "reverted": false
+  },
+  {
+   "request_id": 29,
+   "date": "2026-12-03",
+   "theme": "content",
+   "page": "/learn/quran/",
+   "reverted": false
+  },
+  {
+   "request_id": 30,
+   "date": "2026-12-03",
+   "theme": "content",
+   "page": "/qa/is-life-a-punishment-for-original-sin/",
+   "reverted": false
+  },
+  {
+   "request_id": 31,
+   "date": "2026-12-03",
+   "theme": "other",
+   "page": "/qa/is-life-a-punishment-for-original-sin/",
+   "reverted": false
+  },
+  {
+   "request_id": 32,
+   "date": "2026-12-04",
+   "theme": "clarity",
+   "page": "/",
+   "reverted": false
+  },
+  {
+   "request_id": 33,
+   "date": "2026-12-04",
+   "theme": "content",
+   "page": "/learn/jesus/",
+   "reverted": false
+  },
+  {
+   "request_id": 34,
+   "date": "2026-12-04",
+   "theme": "content",
+   "page": "/learn/jesus/",
+   "reverted": false
+  },
+  {
+   "request_id": 35,
+   "date": "2026-12-04",
+   "theme": "clarity",
+   "page": "/learn/jesus",
+   "reverted": false
+  },
+  {
+   "request_id": 36,
+   "date": "2026-12-04",
+   "theme": "content",
+   "page": "/learn/quran",
+   "reverted": false
+  },
+  {
+   "request_id": 37,
+   "date": "2026-12-05",
+   "theme": "accessibility",
+   "page": "/qa/how-to-find-inner-peace/",
+   "reverted": false
+  },
+  {
+   "request_id": 38,
+   "date": "2026-12-06",
+   "theme": "content",
+   "page": "/stories",
+   "reverted": false
+  },
+  {
+   "request_id": 39,
+   "date": "2026-12-06",
+   "theme": "content",
+   "page": "/learn/history",
+   "reverted": false
+  },
+  {
+   "request_id": 40,
+   "date": "2026-12-06",
+   "theme": "content",
+   "page": "/learn/quran",
+   "reverted": false
+  },
+  {
+   "request_id": 41,
+   "date": "2026-12-07",
+   "theme": "content",
+   "page": "/learn/search-for-truth",
+   "reverted": false
+  },
+  {
+   "request_id": 42,
+   "date": "2026-12-07",
+   "theme": "engagement",
+   "page": "/",
+   "reverted": false
+  },
+  {
+   "request_id": 43,
+   "date": "2026-12-07",
+   "theme": "content",
+   "page": "/learn/search-for-truth",
+   "reverted": false
+  },
+  {
+   "request_id": 44,
+   "date": "2026-12-08",
+   "theme": "navigation",
+   "page": "/learn/search-for-truth",
+   "reverted": false
+  },
+  {
+   "request_id": 45,
+   "date": "2026-12-08",
+   "theme": "navigation",
+   "page": "/",
+   "reverted": false
+  },
+  {
+   "request_id": 46,
+   "date": "2026-12-08",
+   "theme": "content",
+   "page": "/",
+   "reverted": false
+  },
+  {
+   "request_id": 47,
+   "date": "2026-12-08",
+   "theme": "trust",
+   "page": "/learn/quran/",
+   "reverted": false
+  },
+  {
+   "request_id": 48,
+   "date": "2026-12-08",
+   "theme": "photos",
+   "page": "/about",
+   "reverted": false
+  },
+  {
+   "request_id": 49,
+   "date": "2026-12-08",
+   "theme": "other",
+   "page": "",
+   "reverted": false
+  },
+  {
+   "request_id": 49,
+   "date": "2026-12-08",
+   "theme": "navigation",
+   "page": "/",
+   "reverted": false
+  },
+  {
+   "request_id": 50,
+   "date": "2026-12-08",
+   "theme": "clarity",
+   "page": "/learn/quran",
+   "reverted": false
+  },
+  {
+   "request_id": 51,
+   "date": "2026-12-09",
+   "theme": "navigation",
+   "page": "/",
+   "reverted": false
+  },
+  {
+   "request_id": 52,
+   "date": "2026-12-09",
+   "theme": "navigation",
+   "page": "/",
+   "reverted": false
+  },
+  {
+   "request_id": 53,
+   "date": "2026-12-09",
+   "theme": "other",
+   "page": "",
+   "reverted": false
+  },
+  {
+   "request_id": 54,
+   "date": "2026-12-09",
+   "theme": "other",
+   "page": "/resources/free-quran/",
+   "reverted": false
+  },
+  {
+   "request_id": 55,
+   "date": "2026-12-10",
+   "theme": "navigation",
+   "page": "/learn/muhammad/teachings",
+   "reverted": false
+  },
+  {
+   "request_id": 56,
+   "date": "2026-12-10",
+   "theme": "content",
+   "page": "/",
+   "reverted": false
+  },
+  {
+   "request_id": 58,
+   "date": "2026-12-10",
+   "theme": "content",
+   "page": "/qa/is-this-life-like-a-dream/",
+   "reverted": false
+  },
+  {
+   "request_id": 59,
+   "date": "2026-12-10",
+   "theme": "content",
+   "page": "/learn/search-for-truth",
+   "reverted": false
+  },
+  {
+   "request_id": 60,
+   "date": "2026-12-10",
+   "theme": "content",
+   "page": "/start",
+   "reverted": false
+  },
+  {
+   "request_id": 61,
+   "date": "2026-12-10",
+   "theme": "content",
+   "page": "/start/god",
+   "reverted": false
+  },
+  {
+   "request_id": 62,
+   "date": "2026-12-11",
+   "theme": "content",
+   "page": "/start",
+   "reverted": false
+  },
+  {
+   "request_id": 63,
+   "date": "2026-12-10",
+   "theme": "content",
+   "page": "/become-muslim",
+   "reverted": false
+  },
+  {
+   "request_id": 64,
+   "date": "2026-12-12",
+   "theme": "clarity",
+   "page": "/learn/muhammad/",
+   "reverted": false
+  }
+ ]
 }

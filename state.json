@@ -2,7 +2,7 @@
  "offset": 109084661,
  "chat_id": -1004488348585,
  "owner_telegram_id": 5763295123,
- "next_id": 64,
+ "next_id": 65,
  "requests": [
   {
    "id": 1,
@@ -1481,6 +1481,22 @@
     471,
     472
    ]
+  },
+  {
+   "id": 64,
+   "status": "done",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1797014769.483779"
+   },
+   "branch": "claude/todo-64-1",
+   "pr": 71,
+   "merge_sha": "7fe0ce22fd36e86991bc46b4ac943feaca423ac5",
+   "summary": "Prophet Muhammad page: clearer download titles and alt texts (v01.58.01)",
+   "from_suggestion": "1797014769.483779",
+   "theme": "clarity",
+   "version_before": "v01.58.00",
+   "version": "v01.58.01"
   }
  ],
  "awaiting": [
@@ -2209,7 +2225,8 @@
    "ts": "1797014769.483779",
    "sent_at": 1797014776,
    "reminders": 1,
-   "reminded_at": 1797030140
+   "reminded_at": 1797030140,
+   "closed": true
   }
  ],
  "queue": [],
@@ -2264,11 +2281,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1797033703,
-  "run": "2026-12-12T00:01Z"
- },
- "last_run_at": 1797030140,
+ "lock": null,
+ "last_run_at": 1797034365,
  "health": {
   "failures": 0
  },
@@ -2305,7 +2319,7 @@
   }
  },
  "slack": {
-  "last_read": 1797030140,
+  "last_read": 1797034365,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
@@ -2324,7 +2338,9 @@
    "1796979783.118929": true,
    "1797029360.892439": true,
    "1797029360.905689": true,
-   "1797030131.989839": true
+   "1797030131.989839": true,
+   "1797031186.521479": true,
+   "1797034347.535199": true
   },
   "owners": [
    "U0CRQTX6QCC"
@@ -2335,8 +2351,8 @@
   "started": "2026-12-11",
   "threads": {
    "1797014769.483779": {
-    "kind": "idea",
-    "id": "1797014769.483779"
+    "kind": "request",
+    "id": 64
    }
   }
  }
