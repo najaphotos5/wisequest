@@ -283,6 +283,12 @@
       "tasks": {
         "1": "Moved the video to the Become Muslim page and added it next to the existing video on What is Islam?"
       }
+    },
+    "65": {
+      "asked": "Fix the Purpose of Life page on phones: short audio link and plain sentence (step 1 of 2).",
+      "tasks": {
+        "1": "Replaced the raw audio address with a short link and turned the heading into a plain sentence."
+      }
     }
   }
 }
