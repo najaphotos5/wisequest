@@ -2281,11 +2281,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1797076906,
-  "run": "2026-12-12T12:01"
- },
- "last_run_at": 1797073338,
+ "lock": null,
+ "last_run_at": 1797076922,
  "health": {
   "failures": 0
  },
@@ -2322,7 +2319,7 @@
   }
  },
  "slack": {
-  "last_read": 1797073338,
+  "last_read": 1797076922,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
