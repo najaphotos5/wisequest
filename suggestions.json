@@ -187,5 +187,16 @@
   "todo": "On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx) change only these titles and alt texts, no other change (Step 1 of 3 of backlog B3). (1) Download titles: line 71 'muhammad bible eng' -> 'Prophet Muhammad ﷺ in the Bible (English, PDF)'; line 79 '300 authentic miracles of muhammad pbuh eng' -> '300 Authentic Miracles of Prophet Muhammad ﷺ (English, PDF)'; line 75 'Noor Book.com 200 حديث ذهبي 2' -> '200 حديث ذهبي (200 Golden Hadith, Arabic, PDF)'; line 26 'When the Moon Split PDF' -> 'When the Moon Split (PDF)'. Keep every href unchanged. (2) Alt text: look at each image and write a short accurate description (under 125 characters, starting with what is shown): line 69 /wp/2025-03-prophet-mohammad-sample-teachings-1.jpg and line 85 /wp/2022-08-chinese-emperor-poem-about-prophet-mohammad.jpeg. Do not describe text you cannot read, and do not alter or add any Quran or hadith wording.",
   "reminder": "Q4",
   "backlog_id": "B3"
+ },
+ {
+  "date": "2026-12-12",
+  "theme": "accessibility",
+  "page": "/purpose-of-life/",
+  "title": "Fix the Purpose of Life page on phones (Step 1 of 2)",
+  "slack_ts": "1797084581.320499",
+  "sent_at": 1797084594,
+  "todo": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx lines 18-20) make this change only (Step 1 of 2 of backlog B5): replace the raw link line '[http://www.islamicbulletin.org/audio/english/purpose\\_english.mp3](http://www.islamicbulletin.org/audio/english/purpose\\_english.mp3)' with a short link '[Listen to the talk (audio)](http://www.islamicbulletin.org/audio/english/purpose_english.mp3)' keeping the same address, and turn the heading '## Click below to listen to a very interesting talk about the purpose of life:' into a plain sentence 'Listen to a talk about the purpose of life:'. Then check at 390 px width that the page no longer scrolls sideways. Do not change any Quran quote or other text.",
+  "reminder": "D4",
+  "backlog_id": "B5"
  }
 ]
