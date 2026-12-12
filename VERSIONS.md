@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-12 00:12 UTC._
+_Updated 2026-12-12 01:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-12 00:12 UTC._
 | [v01.44.01](https://github.com/najaphotos5/wisequest/commit/4652ef9b38f70aa0c489efcab50ddfe1e5623ef7) | 2026-12-08 | Home page: Prophet Muhammad card beside Who is God on phones and tablets | [#45.2](REQUESTS.md#request-45) |
 | [v01.44.00](https://github.com/najaphotos5/wisequest/commit/65d8363a811411ec145be6eb1c426edc52e3ecb4) | 2026-12-08 | Home page: Prophet Muhammad card under Who is God | [#45.1](REQUESTS.md#request-45) |
 | [v01.43.00](https://github.com/najaphotos5/wisequest/commit/8ba9f1e0408814f89b0e97ef3889c28c39fad410) | 2026-12-07 | Telegram bot: changes go live straight away, including the homepage and menu, with an undo line instead of a preview; previews only for long religious text and suggested videos |  |
-| [v01.42.03](https://github.com/najaphotos5/wisequest/commit/cd82a6d5c9a42001ae21fa853b25e9c0582a6de1) | 2026-12-08 | Search for Truth page: essentials card first, Have a question last | [#44.2](REQUESTS.md#request-44) |

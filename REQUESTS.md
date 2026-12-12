@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-12 00:12 UTC._
+_Updated 2026-12-12 01:02 UTC._
 
 ## Request 64
 
@@ -259,15 +259,11 @@ Status: ✅ Done
 
 ## Request 44
 
-**Search for Truth page: essentials card first, Have a question last**
+**Search for Truth page: Start with the essentials card**
 
 Status: ✅ Done
 
 **Asked:** On the Search for Truth page, add a card to 'Start with the essentials' on the homepage, then put it first.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 2 | 2026-12-08 | — → [v01.42.03](https://github.com/najaphotos5/wisequest/commit/cd82a6d5c9a42001ae21fa853b25e9c0582a6de1) | Search for Truth page: the essentials card moved first and 'Have a question?' last. | [changes](https://github.com/najaphotos5/wisequest/commit/cd82a6d5c9a42001ae21fa853b25e9c0582a6de1) · [PR #49](https://github.com/najaphotos5/wisequest/pull/49) |
 
 ## Request 43
 
