@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.58.03 — 2026-12-13 (patch)
+
+- Jesus page: removed the phrase "is alive with God" from the return sentence
+
 ## v01.58.02 — 2026-12-12 (patch)
 
 - Purpose of Life page: short audio link and plain sentence, no sideways scroll on phones
