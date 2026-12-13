@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-13 19:11 UTC._
+_Updated 2026-12-13 20:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-13 19:11 UTC._
 | [v01.45.01](https://github.com/najaphotos5/wisequest/commit/e671f4f3cc901a05ac727124778de1f2297c653f) | 2026-12-08 | Quran page: updated The Deen Show free Quran link | [#47.1](REQUESTS.md#request-47) |
 | [v01.45.00](https://github.com/najaphotos5/wisequest/commit/98231efe09bc9508fcabcc1e40f6c7cd387a6c8f) | 2026-12-08 | Home page: one featured story video instead of three | [#46.1](REQUESTS.md#request-46) |
 | [v01.44.01](https://github.com/najaphotos5/wisequest/commit/4652ef9b38f70aa0c489efcab50ddfe1e5623ef7) | 2026-12-08 | Home page: Prophet Muhammad card beside Who is God on phones and tablets | [#45.2](REQUESTS.md#request-45) |
-| [v01.44.00](https://github.com/najaphotos5/wisequest/commit/65d8363a811411ec145be6eb1c426edc52e3ecb4) | 2026-12-08 | Home page: Prophet Muhammad card under Who is God | [#45.1](REQUESTS.md#request-45) |
