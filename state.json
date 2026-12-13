@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 66,
+  "next_id": 67,
   "requests": [
     {
       "id": 1,
@@ -1514,6 +1514,30 @@
       "theme": "accessibility",
       "version_before": "v01.58.01",
       "version": "v01.58.02"
+    },
+    {
+      "id": 66,
+      "status": "done",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1797187617.091679"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "branch": "claude/todo-66-1",
+      "pr": 73,
+      "merge_sha": "ac10494e97c0ac57bb7b975bfb20a0d417d314c5",
+      "summary": "Jesus page: removed the phrase \"is alive with God\"",
+      "theme": "content",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Remove \"is alive with God\" from the Jesus page",
+          "status": "done",
+          "pr": 73,
+          "merge_sha": "ac10494e97c0ac57bb7b975bfb20a0d417d314c5",
+          "version": "v01.58.03"
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -2267,7 +2291,8 @@
       "ts": "1797170983.080219",
       "sent_at": 1797170989,
       "reminders": 1,
-      "reminded_at": 1797184928
+      "reminded_at": 1797184928,
+      "closed": true
     }
   ],
   "queue": [],
@@ -2322,11 +2347,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797188503,
-    "run": "2026-12-13T19:01Z"
-  },
-  "last_run_at": 1797184928,
+  "lock": null,
+  "last_run_at": 1797189103,
   "health": {
     "failures": 0
   },
@@ -2363,7 +2385,7 @@
     }
   },
   "slack": {
-    "last_read": 1797184928,
+    "last_read": 1797189103,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -2395,7 +2417,12 @@
       "1797098908.565069": true,
       "1797098912.116809": true,
       "1797113834.904359": true,
-      "1797170983.080219": true
+      "1797170983.080219": true,
+      "1797184928.189569": true,
+      "1797187565.981649": true,
+      "1797187617.091679": true,
+      "1797188579.229629": true,
+      "1797188579.872699": true
     },
     "owners": [
       "U0CRQTX6QCC"
@@ -2423,6 +2450,14 @@
       },
       "1797170983.080219": {
         "kind": "idea",
+        "id": null
+      },
+      "1797187617.091679": {
+        "kind": "request",
+        "id": 66
+      },
+      "1797187565.981649": {
+        "kind": "command",
         "id": null
       }
     }
