@@ -209,5 +209,16 @@
   "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx) add, at the very end after the \"Finding Jesus through Islam\" list, a short closing box (Step 1 of 2 of backlog B12) titled \"Have a question?\" with one calm sentence such as \"If something here raised a question, we are glad to help.\" and two links with descriptive text: \"Contact us\" (https://wisequest.org/contact/) and \"Questions & Answers\" (https://wisequest.org/qa/). Reuse an existing callout/card style from the site so it looks consistent, and check it at 390 px width. Do not add or change any Quran, hadith or other religious text.",
   "reminder": "Q14",
   "backlog_id": "B12"
+ },
+ {
+  "date": "2026-12-14",
+  "theme": "navigation",
+  "page": "/get-involved/dawah-toolkit/",
+  "title": "An \"In this toolkit\" list at the top of the Dawah Toolkit",
+  "slack_ts": "1797257394.385219",
+  "sent_at": 1797257401,
+  "todo": "On https://wisequest.org/get-involved/dawah-toolkit/ (content/pages/get-involved/dawah-toolkit.mdx) add, directly under the introduction paragraph and before the first ## heading, a short \"In this toolkit\" list (bold line or plain sentence, not a ## heading) with 5 jump links using the existing heading anchors: Daees Handbook (#daees-handbook), Detailed Dawah guide (#detailed-dawah-guide), Free Quran signs (#free-quran-signs), Welcome notes for new Muslims (#welcome-notes-for-new-muslims), Prayer and supplication (#prayer-and-supplication). Confirm each anchor works in the built page and the list looks good at 390 px width. Do not change any download, title, file or religious text.",
+  "reminder": "Q18",
+  "backlog_id": "B27"
  }
 ]
