@@ -5,7 +5,7 @@ description: "When and how the WiseQuest bot sends unprompted messages in Slack 
 
 # Nudges: reminders and the evening note
 
-**Where (slack skill):** everything is in Slack `#general`. A reminder about an idea or report is a **reply in that post's thread** (the weekly report's thread is in `#reports`) (`thread_ts` = its `slack_ts`), mentioning the people it waits on (the owners for owner decisions). The evening note (A4) is a top-level message.
+**Where (slack skill):** everything is in Slack `#general`. A reminder about an idea or report is a **reply in that post's thread** (the weekly report's thread is in `#reports`) (`thread_ts` = its `slack_ts`), mentioning only the contact (`state.slack.contact`, slack skill section 1b), never anyone else. The evening note (A4) is a top-level message.
 
 The hourly assistant runs this **every run**, even when nothing else happened. All wording follows `.claude/skills/bot-voice/SKILL.md`: an Arabic opening and closing, and formal English for all information.
 
@@ -74,7 +74,7 @@ The weekly report (with the PDF analysis) is posted on Fridays at 6 AM Pacific a
 - **Read:** the report counts as read by an owner when that owner reacts to it or replies in its thread (Slack says who). Record it as `read_by` on the awaiting entry, using the owners' Slack user ids (`state.slack.owners`; ids only, no names). **Close** the entry once every owner has read it, or on a 👎 (see "Never remind about a disliked message"). Reactions from other members are welcome but don't close it.
 - **Send** it when all of these hold: not muted (`/quiet`), 8:00–21:00 America/Los_Angeles, and the 3-hour timer since the report is due (rounded down, so around 8:30–9:00 AM). If that time passes on Friday with the bot unable to send, send it on the first run up to 21:00 the same day; never on another day.
 - Only **one** reminder per report, never a second one. It counts toward the "at most 2 reminders per run" limit.
-- **Where:** a reply in the report's thread, mentioning the owners who have not read it yet (`<@U…>`), so they are notified. The PDF is right above in the report itself, so don't attach it again.
+- **Where:** a reply in the report's thread, mentioning the contact (slack skill section 1b) if the report is still unread; never the other owners. The PDF is right above in the report itself, so don't attach it again.
 - **Text**, plural, short:
   - an Arabic opening (a light joke only as often as the `HUMOUR_LEVEL` table gives for reminders; Friday touch, e.g. جمعة مباركة)
   - formal English: "In case you missed it, this week's website report is above, with the full analysis attached. It shows what went well and what did not compared with last week, and takes about a minute to read. Once you have read it, please react 👍 to the report so we know it has been seen."
@@ -87,11 +87,11 @@ On the first run at or after **18:00 America/Los_Angeles** (up to 21:00), post *
 - today's Friday report not yet read by an owner (after its A3 reminder)
 Skip it when nothing is waiting, when `/quiet` is active for everyone (`muted_all_until`), or when one was already sent today (`state.last_waiting_note_date`).
 
-Format (Slack mrkdwn, mention the people each item waits on):
+Format (Slack mrkdwn, mention only the contact, slack skill section 1b):
 ```
 *🕖 Waiting for you*
 مساء الخير، حياكم الله 🌙
-• 🤔 #12 Ramadan page: a question about the photo, <@U…> → <permalink|open the thread>
+• 🤔 #12 Ramadan page: a question about the photo → <permalink|open the thread>
 • 🙋 Today's input request: a video for the Prayer page → <permalink|open>
 Please take your time; a reply in the thread or a reaction is all that is needed.
 ```
@@ -102,6 +102,7 @@ Please take your time; a reply in the thread or a reaction is all that is needed
 ## Lessons
 
 <!-- Newest first. -->
+- 2026-12-13: Owner: ping only the main developer contact (`state.slack.contact`) on daily ideas, reports and analysis, and replies to his questions; never mention anyone else (section 1b of the slack skill).
 - 2026-12-11: Telegram retired: reminders are replies in the post's thread in Slack #main, the evening note is a top-level message there, and an owner's reaction on the report counts as read.
 - 2026-12-10: The channel split ended the quiet-day check-in. Idea and report reminders are now comments under their channel posts.
 - 2026-11-25: Owner asked for one playful check-in on quiet days, around 3 PM, to the whole group.

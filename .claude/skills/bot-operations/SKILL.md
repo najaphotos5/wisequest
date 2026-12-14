@@ -54,7 +54,7 @@ The hourly run keeps `state.health = {failures, last_error_kind, alerted_at}`.
 - **A failed run** is one that could not finish its main work: the build or check-links failed on main itself, merging or deploying failed, the state push failed after retries, or GitHub was unreachable. Then add 1 to `failures` and set `last_error_kind`.
 - **A successful run** sets `failures = 0`.
 - **Alert** when `failures ≥ 2` and there has been no alert in the last 12 hours (`alerted_at`). Post one short top-level message in `#general`:
-  - mention the owners (`<@U…>` for each id in `state.slack.owners`)
+  - mention the contact (`<@…>` with `state.slack.contact`, slack skill section 1b), nobody else
   - add one formal English line per problem, e.g. "The last 2 runs could not publish: the website build is failing on main. Please take a look."
   - then set `alerted_at`
   - If Slack itself is the problem, you cannot post. The health-check routine (section 4) covers that case (and the cloud run log shows it).
@@ -72,7 +72,7 @@ When a run can't finish because of usage or rate limits, there is usually nothin
 
 A small separate routine, "WiseQuest health check", runs every 3 hours. It never changes the website.
 - It reads `state.json` from `claude/telegram-state`.
-- If `last_run_at` is more than **3 hours** old (the hourly assistant has stopped running or keeps failing before it finishes), it posts **one** top-level alert in `#general`, mentioning the owners as in section 3:
+- If `last_run_at` is more than **3 hours** old (the hourly assistant has stopped running or keeps failing before it finishes), it posts **one** top-level alert in `#general`, mentioning the contact as in section 3:
   - "The hourly assistant has not completed a run since <time> (Pacific). Requests are not being processed, so please check the routine at https://claude.ai/code/routines."
   - It then records `{alerted_at}` in `health-check.json` on the same branch. That is the only file it writes.
   - It alerts at most once per 12 hours.

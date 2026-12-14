@@ -59,7 +59,7 @@ The script does this automatically, and prints `visitors28: null` and `daysOfDat
 
 Send **one post: the PDF with the summary as its comment**, so the numbers and the full analysis arrive together.
 1. Write the summary following `weekly-report` section 3 (✅ going well, ⚠️ not going well, each compared with the previous period; **no suggestions or actions**), in the `bot-voice` style, under 1,000 characters.
-2. Upload it with `node scripts/slack-send.cjs upload <body.json> --file /tmp/wisequest-report-<date>.pdf` (`filename` `WiseQuest-report-<YYYY-MM-DD>.pdf`, `initial_comment` = the summary, `channel` `C0CSN5Y7FTJ` (#reports), as a top-level post; for `/report`, also reply in the command's thread in #general with a link to it).
+2. Upload it with `node scripts/slack-send.cjs upload <body.json> --file /tmp/wisequest-report-<date>.pdf` (`filename` `WiseQuest-report-<YYYY-MM-DD>.pdf`, `initial_comment` = the summary, with the main developer contact mentioned on the line after its headline (`<@…>` with `state.slack.contact`, slack skill section 1b), `channel` `C0CSN5Y7FTJ` (#reports), as a top-level post; for `/report`, also reply in the command's thread in #general with a link to it).
 3. If the PDF fails to generate or send, send the summary alone with `chat.postMessage`, say the PDF could not be created, and note it in the run summary. Never block the report on the PDF.
 4. Log in `reports.json` (weekly routine) or in the run summary (/report): `pdf_sent: true/false`.
 

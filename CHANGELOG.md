@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.58.04 — 2026-12-14 (patch)
+
+- Bot: only the main developer contact is pinged on Slack (ideas, reports and analysis, replies to his messages, alerts)
+
 ## v01.58.03 — 2026-12-13 (patch)
 
 - Jesus page: removed the phrase "is alive with God" from the return sentence

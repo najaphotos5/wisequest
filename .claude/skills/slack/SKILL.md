@@ -22,18 +22,27 @@ description: "The WiseQuest Slack workspace: the ONLY place the bot talks to peo
 - **Read** with `node scripts/slack-updates.cjs --since <state.slack.last_read - 3600>`. It also re-reads every post of the last 14 days with its full thread (`"old": true`), so replies and reactions on older posts are never missed. It is read-only (Slack has no "ack"): it returns every message, thread reply and reaction (with who reacted) in `#general` and the bot's direct messages. Compare with `state.slack` to find what is new, then set `state.slack.last_read` = now at the end of the run.
 - **Send** with `node scripts/slack-send.cjs <method> <body.json>` (`chat.postMessage`, `chat.update`, `reactions.add`/`remove`, `pins.add`, or `upload` with `--file`). It adds the version line when missing. Never use curl for writes. Write the JSON body to a file (zsh `echo` breaks `\n`).
 - Token: `SLACK_BOT_TOKEN` (cloud environment; locally `security find-generic-password -a wisequest -s slack-bot-token -w`). Never print it.
-- State lives in `state.slack` on `claude/telegram-state`: `{last_read, seen: {"<ts>": true}, owners: [user ids], guide_ts: {requests}, threads: {"<thread ts>": {kind: "request"|"idea"|"report"|"story"|"command", id}}}`.
+- State lives in `state.slack` on `claude/telegram-state`: `{last_read, seen: {"<ts>": true}, owners: [user ids], contact: "<user id>" (the only person the bot pings, section 1b), guide_ts: {requests}, threads: {"<thread ts>": {kind: "request"|"idea"|"report"|"story"|"command", id}}}`.
 - Permalink to a message or thread: `https://wisequest.slack.com/archives/C0CRK8CL3QE/p<ts without the dot>`.
 
 ## 1. Who is an owner
 
 Slack user ids, saved in `state.slack.owners`. Start with the workspace owner and admins: `users.info` → `is_owner` or `is_admin`. Owner-only decisions (pause/resume, priority, reverting someone else's change) need an owner's message or reaction.
 
+## 1b. Who the bot pings (owner rule, 2026-12-13)
+
+The bot mentions (`<@…>`) **only one person: the main developer contact**, whose Slack user id is `state.slack.contact`. Never mention anyone else, owners included, and never use `<!here>` or `<!channel>`. Mention the contact:
+- in every **daily idea** post (top-level in `#general`, on the line after the headline) and in its reminder;
+- in every **report or analysis**: the Friday weekly report and every `/report` post in `#reports` (the line after the headline), its reminder (bot-nudges A3), and answers to statistics commands he asked for;
+- in **replies to his own messages**: his requests (queued, question, live, declined), his questions and his comments in any thread;
+- in the 🕖 Waiting for you note and 🚨 bot alerts.
+Everyone else gets their replies in their own thread **without a mention**: Slack already notifies people about replies in threads they started or replied in. Wherever another skill says "mention the requester" or "mention the owners", follow this section instead. `state.slack.owners` still decides who may use owner-only commands; it no longer decides who is pinged.
+
 ## 2. Formatting (Slack mrkdwn, not HTML)
 
 - Headline: `*📌 Request #12 · Ramadan page*` (bold with single `*`). Italic `_…_`, links `<https://…|label>`, quotes `> …`, lists with `•`.
 - Escape `&`, `<`, `>` in text you didn't write as `&amp;`, `&lt;`, `&gt;`.
-- Mentions: `<@U123>`.
+- Mentions: `<@U123>`, only for the contact (section 1b).
 - No expandable blocks: long details go in the thread.
 - `bot-voice` applies (Arabic opening and closing, formal English, humour level, Islamic phrases, version line rule 5 with Slack links `<URL|v01.50.00>`, no hashtags: `#` starts a command).
 - **Thread replies never use `reply_broadcast`**, so the channel stays a clean list of features, ideas and reports.
@@ -44,8 +53,8 @@ Slack user ids, saved in `state.slack.owners`. Start with the workspace owner an
 
 **The thread is the request.** Everything about it happens in the thread of the person's message:
 1. React `:eyes:` on the person's message.
-2. Reply **once** in its thread: "📌 Request #12 is in the queue (2nd). I will reply here when it is live." Mention the person (`<@U…>`).
-3. **Progress in the same thread**, short: "✍ Working on it now"; a question 🤔 mentioning the person (only when truly needed, task-queue 3c); and when done: "✅ Live in vX → vY" with the before → after version line and `<https://wisequest.org/…|see it live>`, mentioning the person so they are notified; or 🙏 / ↩️ with one line why.
+2. Reply **once** in its thread: "📌 Request #12 is in the queue (2nd). I will reply here when it is live." Mention the person only if they are the contact (section 1b).
+3. **Progress in the same thread**, short: "✍ Working on it now"; a question 🤔 (only when truly needed, task-queue 3c); and when done: "✅ Live in vX → vY" with the before → after version line and `<https://wisequest.org/…|see it live>`; mention the person only if they are the contact (section 1b); or 🙏 / ↩️ with one line why.
 4. **Status reactions** on the person's message: `eyes` queued · `writing_hand` in progress · `thinking_face` question · `100` done · `pray` declined · `ok_hand` reverted. Remove the previous one when it changes.
 
 **Replies in the thread = more about this feature.** Any reply by a person in a request's thread is about that feature:
@@ -61,7 +70,7 @@ The website's dev mode sends a request through its relay, which opens a GitHub i
 ### 3a. Commands start with `/` (slash commands through the relay)
 
 Every bot command is a **real Slack slash command** (owner's decision, 2026-12-11): `/todo`, `/progress 12`, `/queue`… The Slack app registers all of them (the app manifest's `slash_commands`), each pointing at the Google Apps Script relay `scripts/slack-relay.gs` (deployed from the owner's jadnaja15 Google account). Slack needs an answer within 3 seconds and the bot runs hourly, so the relay answers the person privately at once and posts a **relay message as the bot** in `#general`:
-- `📝 /todo from <@U123>:` followed by the request as a quote → treat it exactly like a request from **U123** (the requester is U123, not the bot; mention U123 in replies). The relay message is the request's thread.
+- `📝 /todo from <@U123>:` followed by the request as a quote → treat it exactly like a request from **U123** (the requester is U123, not the bot; mention U123 only if U123 is the contact, section 1b). The relay message is the request's thread.
 - `📝 <@U123> asked: /progress 12` → the `/progress 12` command from U123, answered in that message's thread.
 A `/todo` also wakes the hourly assistant at once (bot-operations, wake-up runs), so the bot usually starts within minutes. These two formats are the **only** bot messages the hourly run handles as input; never answer or react to any other bot message.
 
@@ -77,9 +86,9 @@ A `/todo` also wakes the hourly assistant at once (bot-operations, wake-up runs)
   - **Replies in the idea's thread** are suggestions: adjust the idea (an accepted adjustment = accepted idea, with the change), answer questions, and treat a further clear ask there as a follow-up task of that idea's request. A reply that is a new, different suggestion becomes its own request (say so in the thread).
 - **Friday report:** `upload` the PDF with the report as `initial_comment`, the video in its thread. Owners react to it once read (any reaction by an owner = read, bot-nudges A3). Replies in its thread are answered there; clear asks become requests in that thread.
 - **Stories:** upload the first slide with the caption, the rest in its thread.
-- **Reminders** about an unanswered idea: one reply in that idea's thread (bot-nudges), mentioning the owners.
+- **Reminders** about an unanswered idea: one reply in that idea's thread (bot-nudges), mentioning the contact (section 1b).
 - **🕖 Waiting for you (6 PM):** one top-level message with permalinks to the threads that wait for someone.
-- **🚨 Bot alerts:** top-level, mentioning the owners.
+- **🚨 Bot alerts:** top-level, mentioning the contact (section 1b).
 
 ## 5. Commands
 
@@ -97,7 +106,7 @@ Commands work in `#general` and in direct messages to the bot, written **`/<comm
 | Reminders | the idea's thread |
 | 🕖 Waiting for you, 🚨 alerts | top-level in `#general` |
 
-Top-level posts notify the channel; thread replies notify only the people in the thread plus anyone mentioned, so always mention the requester in progress replies.
+Top-level posts notify the channel; thread replies notify the people who started or replied in the thread plus anyone mentioned. Only the contact is ever mentioned (section 1b).
 
 ## 7. Pinned guide
 
@@ -144,6 +153,7 @@ Add to each hourly run summary: "Slack: n new messages, n requests, n reactions"
 ## Lessons
 
 <!-- Newest first. -->
+- 2026-12-13: Owner: ping only the main developer contact (`state.slack.contact`) on daily ideas, reports and analysis, and replies to his questions; never mention anyone else (section 1b of the slack skill).
 - 2026-12-11: Owner: "Remove telegram and telegram logic." Slack is now the only place; the Telegram skills and scripts were deleted (the state branch keeps its old name `claude/telegram-state`).
 - 2026-12-11: Owner asked for only one channel: #requests renamed #main; #announcements, #random and #wisequestwebpage deleted. Slack posting made independent of Telegram (the weekly report of 2026-12-11 was lost because Telegram failed and the routine stopped before Slack).
 - 2026-12-11: Owner asked for ONE Slack channel: each feature gets its own thread (reply there when done; the person replies there for more on the same feature), and ideas are discussed in their threads. #announcements retired; commands start with # (/todo, /progress; first @WiseQuest, then # the same day; a `/todo` relay was built but left unconnected).

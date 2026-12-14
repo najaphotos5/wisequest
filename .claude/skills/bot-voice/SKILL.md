@@ -117,11 +117,11 @@ Formal English examples:
 
 ### Formatting, notifications and reactions (Slack: how every message is sent)
 
-**Slack mrkdwn** (never HTML): bold `*…*` for the headline, italic `_…_`, links `<https://…|label>`, quotes `> …`, lists with `•`. Escape `&`, `<`, `>` in text you didn't write (page titles, people's words) as `&amp;`, `&lt;`, `&gt;`. Mentions: `<@U…>`.
+**Slack mrkdwn** (never HTML): bold `*…*` for the headline, italic `_…_`, links `<https://…|label>`, quotes `> …`, lists with `•`. Escape `&`, `<`, `>` in text you didn't write (page titles, people's words) as `&amp;`, `&lt;`, `&gt;`. Mentions: `<@U…>`, only the contact (slack skill section 1b).
 - **Keep the visible message short** (3–5 lines: the headline facts and what people need to do). Longer details (the full list of changes, page-by-page report lines, the queue beyond the first 3, technical notes) go in a **reply in the message's thread**, never `reply_broadcast`.
 - Send every message with `node scripts/slack-send.cjs` (it adds the version line when missing and turns off link previews).
 
-**Notifications.** Top-level posts notify the channel; thread replies notify only the people in the thread and anyone mentioned. So always mention the requester (`<@U…>`) in a reply they need to see (a question, "✅ Live"), and never mention people in replies that need nothing from them. Editing a message (`chat.update`) never notifies.
+**Notifications.** Top-level posts notify the channel; thread replies notify only the people in the thread and anyone mentioned. The bot mentions only the main developer contact (`state.slack.contact`, slack skill section 1b): on daily ideas, reports and analysis, and replies to his messages. Everyone else is notified by following their own thread, never by a mention. Editing a message (`chat.update`) never notifies.
 
 **Reactions instead of buttons.** Slack buttons need an always-on server, so there are none. Every message that expects an answer says how in its last line, e.g. "React 👍 to do it, 👎 to skip, or reply in the thread with your suggestions." The meanings are in the slack skill section 4 (`+1`/`white_check_mark` = yes, `-1` = skip, an owner's reaction on the report = read). Slack says who reacted, so the usual rules about who may decide apply.
 
@@ -330,6 +330,7 @@ This is a gentle reminder about the idea above: a 👍 is enough to proceed, or 
 ## Lessons
 
 <!-- Add notes on what the group likes or dislikes about the tone, newest first. -->
+- 2026-12-13: Owner: ping only the main developer contact (`state.slack.contact`) on daily ideas, reports and analysis, and replies to his questions; never mention anyone else (section 1b of the slack skill).
 - 2026-12-11: Telegram retired; the bot lives only in Slack #main. Same voice; mrkdwn instead of HTML, threads instead of expandable quotes, reactions instead of buttons, no hashtags (# starts a command).
 - 2026-12-10: The channel split: ideas, reports, stories and request cards are channel posts, and a request's progress is a few comments under its card (owner's choice). Comments and the channel get the version line like every message.
 - 2026-12-11: "Delete the tags for requests" meant the per-request topics (tabs), not hashtags: request messages carry `#request #r<id>` again; still no topic per request.

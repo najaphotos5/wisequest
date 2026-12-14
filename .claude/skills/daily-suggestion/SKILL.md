@@ -153,7 +153,7 @@ Effort: small | medium
 
 The Arabic greeting and closing lines in the templates here are only examples: pick fresh ones from the phrase bank in `.claude/skills/bot-voice/SKILL.md` each time (rotate; don't repeat yesterday's or last week's).
 
-**Layout:** follow bot-voice "Shape of every message" and "Formatting, notifications and reactions": the bold headline first, at most 2 "What exactly" bullets in the post (more go in one reply in its thread), the page link, and the 👍/👎 line.
+**Layout:** follow bot-voice "Shape of every message" and "Formatting, notifications and reactions": the bold headline first, then a mention of the main developer contact (`<@…>` with `state.slack.contact`, slack skill section 1b) so he is notified, at most 2 "What exactly" bullets in the post (more go in one reply in its thread), the page link, and the 👍/👎 line.
 
 **Every daily idea includes one Islamic reminder in its greeting:** a verse, hadith or dhikr reminder, following `.claude/skills/islamic-reminders/SKILL.md` (verses and hadith only from its verified lists, copied exactly). Log its id as `reminder` in the `suggestions.json` entry so it isn't repeated too soon. A message with a verse or hadith gets no joke. The Thursday site-check message gets one too.
 

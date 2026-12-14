@@ -73,7 +73,7 @@ The Arabic greeting and closing lines here are only examples: write fresh ones f
 ```
 
 Rules for the text:
-- **Layout:** the bold headline first (`*…*`); if there are more than 2 lines under ✅ or ⚠️, keep the 2 most important visible and put the rest in one reply in the post's thread. End with "Owners: please react to this report once you have read it."
+- **Layout:** the bold headline first (`*…*`), then a mention of the main developer contact (`<@…>` with `state.slack.contact`, slack skill section 1b), nobody else; if there are more than 2 lines under ✅ or ⚠️, keep the 2 most important visible and put the rest in one reply in the post's thread. End with "Owners: please react to this report once you have read it."
 - **No suggestions:** no 👉 action, no 👍/👎 line, no "→ fix", no "consider…". Facts and comparisons only.
 - Up to 4 lines each under ✅ and ⚠️, the most important first. If nothing clearly went well or badly, say so in one line ("No clear changes this week; visits were similar").
 - The PDF has the details (all pages, sources, devices, feedback, quality per page). The message is only the headline picture.

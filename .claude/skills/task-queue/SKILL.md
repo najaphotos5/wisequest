@@ -168,11 +168,11 @@ Each request lives in **one Slack thread** in `#general`: the person's `/todo` m
 
 ### 3a. The first reply (queued)
 
-- **One reply** when the request is queued, mentioning the requester (`<@U…>`):
+- **One reply** when the request is queued (mention the requester only if they are the contact, slack skill section 1b):
   ```
   *📌 Request #61 · Remove two videos from Who is God*
   حيّاكم الله، وجزاكم الله خيرًا 🌿
-  <@U…> it is in the queue (2nd). I will reply here when it is live.
+  It is in the queue (2nd). I will reply here when it is live.
   • Remove "How this is deceiving"   (one line per task, only when there are several)
   • Remove "The soul & self"
   🏷 <URL|v01.47.08> · 💬 No website change yet
@@ -180,12 +180,12 @@ Each request lives in **one Slack thread** in `#general`: the person's `/todo` m
   Add the whole queue order only when other requests are waiting too, and one line for any assumption you made.
 - Save `requests[<id>].slack = {channel: "C0CRK8CL3QE", ts: <thread ts>}` and `state.slack.threads[<thread ts>] = {kind: "request", id}`.
 - **Status reactions** on the thread's first message (Slack names): `eyes` queued · `writing_hand` in progress · `thinking_face` waiting for an answer · `100` done · `pray` declined · `ok_hand` reverted. Remove the previous one (`reactions.remove`) when it changes.
-- Short progress replies in the thread, only at key moments: "✍ Working on it now" (no mention), a question (3c), done (3b), declined or reverted (one line why, mentioning the requester).
+- Short progress replies in the thread, only at key moments: "✍ Working on it now" (no mention), a question (3c), done (3b), declined or reverted (one line why).
 
 ### 3b. When a task is done
 
 1. Set the `100` reaction (for the last task of the request; `writing_hand` stays while others remain).
-2. Reply in the thread, **mentioning the requester** so they are notified:
+2. Reply in the thread (mention the requester only if they are the contact, slack skill section 1b; others are notified by following their thread):
    - "✅ Live in vX → vY", what changed in one or two lines, `<https://wisequest.org/…|see it live>`, and the version line from `npx tsx scripts/version-log.ts links <merge_sha>`;
    - the undo line: "Reply `undo` here (or react ↩️) to undo it.";
    - screenshots only when section 2c says they help, uploaded into the thread with this text as the first image's comment.
@@ -195,7 +195,7 @@ Each request lives in **one Slack thread** in `#general`: the person's `/todo` m
 ### 3c. Questions (the one exception)
 
 Questions are rare (section 1b). When one is truly needed:
-- **One reply** in the request's thread, mentioning the requester: `*🤔 Question · #<id> <title>*`, then **every** question numbered, with lettered options ("Reply with A or B").
+- **One reply** in the request's thread (mention the requester only if they are the contact, slack skill section 1b): `*🤔 Question · #<id> <title>*`, then **every** question numbered, with lettered options ("Reply with A or B").
 - The reaction becomes `thinking_face`.
 - A reply in the thread that answers it is the answer; continue from there.
 - No reminder message: an open question appears in the 6 PM "Waiting for you" note (bot-nudges A4).
