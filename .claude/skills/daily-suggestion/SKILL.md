@@ -184,6 +184,9 @@ Writing tips:
 ## Lessons
 
 <!-- Owners or the daily routine (on Mondays) add short lessons here. Newest first. -->
+- 14 of 15 ideas in the last three weeks were adopted, with one 👎 (a History page introduction), so keep picking small, concrete backlog steps; pages that need an owner's decision, like History, are better as input requests.
+- Photo and navigation ideas have been rarer than clarity, engagement and SEO ideas lately, so use them when other themes were used in the last 7 days.
+- Short pages like the Dawah Toolkit have no chapter list, so a small contents list is a quick win there.
 - Every idea so far was adopted with a 👍 or a short reply, so small, concrete ideas with a before → after example work well.
 - Ideas on the Jesus page led to many follow-up requests: people like content that explains core topics.
 - A photo idea was reverted after adoption, so keep photo ideas to a few clearly good pictures.

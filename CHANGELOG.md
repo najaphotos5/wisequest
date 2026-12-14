@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.58.05 — 2026-12-14 (patch)
+
+- Daily suggestion: weekly lessons
+
 ## v01.58.04 — 2026-12-14 (patch)
 
 - Bot: only the main developer contact is pinged on Slack (ideas, reports and analysis, replies to his messages, alerts)
