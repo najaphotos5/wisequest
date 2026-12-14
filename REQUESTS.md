@@ -2,7 +2,19 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-14 15:02 UTC._
+_Updated 2026-12-14 20:08 UTC._
+
+## Request 67
+
+**Dawah Toolkit: "In this toolkit" jump list**
+
+Status: ✅ Done
+
+**Asked:** Add an "In this toolkit" list of jump links at the top of the Dawah Toolkit.
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-14 | [v01.58.05](https://github.com/najaphotos5/wisequest/commit/33a2aacb0d1680fbbe79dd1b8bb28fdd28030848) → [v01.58.06](https://github.com/najaphotos5/wisequest/commit/68e52bd2aab0668dc2b6c64f9a8ea325d33d4556) | Added the jump list under the introduction and anchors on the five headings. | [changes](https://github.com/najaphotos5/wisequest/compare/33a2aacb0d16...68e52bd2aab0) · [PR #74](https://github.com/najaphotos5/wisequest/pull/74) |
 
 ## Request 66
 
