@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-13 20:02 UTC._
+_Updated 2026-12-14 06:03 UTC._
 
 ## Request 66
 
@@ -264,19 +264,15 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-08 | [v01.44.01](https://github.com/najaphotos5/wisequest/commit/4652ef9b38f70aa0c489efcab50ddfe1e5623ef7) → [v01.45.00](https://github.com/najaphotos5/wisequest/commit/98231efe09bc9508fcabcc1e40f6c7cd387a6c8f) | Homepage: the stories section now shows the single featured video, centred. | [changes](https://github.com/najaphotos5/wisequest/compare/4652ef9b38f7...98231efe09bc) · [PR #52](https://github.com/najaphotos5/wisequest/pull/52) |
+| task 1 | 2026-12-08 | — → [v01.45.00](https://github.com/najaphotos5/wisequest/commit/98231efe09bc9508fcabcc1e40f6c7cd387a6c8f) | Homepage: the stories section now shows the single featured video, centred. | [changes](https://github.com/najaphotos5/wisequest/commit/98231efe09bc9508fcabcc1e40f6c7cd387a6c8f) · [PR #52](https://github.com/najaphotos5/wisequest/pull/52) |
 
 ## Request 45
 
-**Home page: Prophet Muhammad card beside Who is God on phones and tablets**
+**Home page: Prophet Muhammad card under Who is God**
 
 Status: ✅ Done
 
 **Asked:** Add a Prophet Muhammad card on the homepage under 'Who is God?', then place it right next to it.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 2 | 2026-12-08 | — → [v01.44.01](https://github.com/najaphotos5/wisequest/commit/4652ef9b38f70aa0c489efcab50ddfe1e5623ef7) | Homepage: the Prophet Muhammad card side by side with 'Who is God?' on phones and tablets. | [changes](https://github.com/najaphotos5/wisequest/commit/4652ef9b38f70aa0c489efcab50ddfe1e5623ef7) · [PR #51](https://github.com/najaphotos5/wisequest/pull/51) |
 
 ## Request 44
 
