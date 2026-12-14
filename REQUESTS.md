@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-14 20:08 UTC._
+_Updated 2026-12-14 21:02 UTC._
 
 ## Request 67
 
@@ -248,21 +248,17 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-08 | [v01.45.01](https://github.com/najaphotos5/wisequest/commit/e671f4f3cc901a05ac727124778de1f2297c653f) → [v01.45.02](https://github.com/najaphotos5/wisequest/commit/ea0a08ffa51010888622d880ef109d062c9af52f) | About Us: a new cover photo of a Muslim man in prayer (the option the owner chose), with alt text and credit. | [changes](https://github.com/najaphotos5/wisequest/compare/e671f4f3cc90...ea0a08ffa510) · [PR #54](https://github.com/najaphotos5/wisequest/pull/54) |
+| task 1 | 2026-12-08 | — → [v01.45.02](https://github.com/najaphotos5/wisequest/commit/ea0a08ffa51010888622d880ef109d062c9af52f) | About Us: a new cover photo of a Muslim man in prayer (the option the owner chose), with alt text and credit. | [changes](https://github.com/najaphotos5/wisequest/commit/ea0a08ffa51010888622d880ef109d062c9af52f) · [PR #54](https://github.com/najaphotos5/wisequest/pull/54) |
 
 ## Request 47
 
-**Quran page: updated The Deen Show free Quran link**
+**Quran page: Deen Show link updated**
 
 Status: ✅ Done
 
 **Asked:** Update the Deen Show free Quran link on the Quran page.
 
 **Changed:** Quran page: the Deen Show link updated and the shipping note removed.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-08 | — → [v01.45.01](https://github.com/najaphotos5/wisequest/commit/e671f4f3cc901a05ac727124778de1f2297c653f) | Quran page: the Deen Show link updated and the shipping note removed. | [changes](https://github.com/najaphotos5/wisequest/commit/e671f4f3cc901a05ac727124778de1f2297c653f) · [PR #53](https://github.com/najaphotos5/wisequest/pull/53) |
 
 ## Request 46
 

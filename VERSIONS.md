@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-14 20:08 UTC._
+_Updated 2026-12-14 21:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-14 20:08 UTC._
 | [v01.45.04](https://github.com/najaphotos5/wisequest/commit/227922a0da245c0dfdb18e50791ffb99b9337a81) | 2026-12-08 | Quran page: removed a duplicate PDF download (same file listed twice) | [#50.1](REQUESTS.md#request-50) |
 | [v01.45.03](https://github.com/najaphotos5/wisequest/commit/b0c622c5c47a14ed814e58dc318ea7588437cc01) | 2026-12-08 | Homepage essentials cards stack one per row on phones | [#49.1](REQUESTS.md#request-49) |
 | [v01.45.02](https://github.com/najaphotos5/wisequest/commit/ea0a08ffa51010888622d880ef109d062c9af52f) | 2026-12-08 | About Us: new cover photo of a Muslim man in prayer | [#48.1](REQUESTS.md#request-48) |
-| [v01.45.01](https://github.com/najaphotos5/wisequest/commit/e671f4f3cc901a05ac727124778de1f2297c653f) | 2026-12-08 | Quran page: updated The Deen Show free Quran link | [#47.1](REQUESTS.md#request-47) |
