@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-14 06:03 UTC._
+_Updated 2026-12-14 15:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.58.05](https://github.com/najaphotos5/wisequest/commit/33a2aacb0d1680fbbe79dd1b8bb28fdd28030848) | 2026-12-14 | Daily suggestion: weekly lessons |  |
 | [v01.58.04](https://github.com/najaphotos5/wisequest/commit/27631f7613eb510e11f2abf544b7b40a732083fa) | 2026-12-13 | Bot: only the main developer contact is pinged on Slack (ideas, reports and analysis, replies to his messages, alerts) |  |
 | [v01.58.03](https://github.com/najaphotos5/wisequest/commit/ac10494e97c0ac57bb7b975bfb20a0d417d314c5) | 2026-12-13 | Jesus page: removed the phrase "is alive with God" from the return sentence | [#66.1](REQUESTS.md#request-66) |
 | [v01.58.02](https://github.com/najaphotos5/wisequest/commit/d61b15f1cc3cfda3fc306f73509e94e1fddf049e) | 2026-12-12 | Purpose of Life page: short audio link and plain sentence | [#65.1](REQUESTS.md#request-65) |
@@ -56,4 +57,3 @@ _Updated 2026-12-14 06:03 UTC._
 | [v01.45.03](https://github.com/najaphotos5/wisequest/commit/b0c622c5c47a14ed814e58dc318ea7588437cc01) | 2026-12-08 | Homepage essentials cards stack one per row on phones | [#49.1](REQUESTS.md#request-49) |
 | [v01.45.02](https://github.com/najaphotos5/wisequest/commit/ea0a08ffa51010888622d880ef109d062c9af52f) | 2026-12-08 | About Us: new cover photo of a Muslim man in prayer | [#48.1](REQUESTS.md#request-48) |
 | [v01.45.01](https://github.com/najaphotos5/wisequest/commit/e671f4f3cc901a05ac727124778de1f2297c653f) | 2026-12-08 | Quran page: updated The Deen Show free Quran link | [#47.1](REQUESTS.md#request-47) |
-| [v01.45.00](https://github.com/najaphotos5/wisequest/commit/98231efe09bc9508fcabcc1e40f6c7cd387a6c8f) | 2026-12-08 | Home page: one featured story video instead of three | [#46.1](REQUESTS.md#request-46) |

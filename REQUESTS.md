@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-14 06:03 UTC._
+_Updated 2026-12-14 15:02 UTC._
 
 ## Request 66
 
@@ -250,7 +250,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-08 | [v01.45.00](https://github.com/najaphotos5/wisequest/commit/98231efe09bc9508fcabcc1e40f6c7cd387a6c8f) → [v01.45.01](https://github.com/najaphotos5/wisequest/commit/e671f4f3cc901a05ac727124778de1f2297c653f) | Quran page: the Deen Show link updated and the shipping note removed. | [changes](https://github.com/najaphotos5/wisequest/compare/98231efe09bc...e671f4f3cc90) · [PR #53](https://github.com/najaphotos5/wisequest/pull/53) |
+| task 1 | 2026-12-08 | — → [v01.45.01](https://github.com/najaphotos5/wisequest/commit/e671f4f3cc901a05ac727124778de1f2297c653f) | Quran page: the Deen Show link updated and the shipping note removed. | [changes](https://github.com/najaphotos5/wisequest/commit/e671f4f3cc901a05ac727124778de1f2297c653f) · [PR #53](https://github.com/najaphotos5/wisequest/pull/53) |
 
 ## Request 46
 
@@ -261,10 +261,6 @@ Status: ✅ Done
 **Asked:** Replace the three videos at the bottom of the homepage with the one featured on the Stories page.
 
 **Changed:** Homepage: the stories section now shows the single featured video, centred.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-08 | — → [v01.45.00](https://github.com/najaphotos5/wisequest/commit/98231efe09bc9508fcabcc1e40f6c7cd387a6c8f) | Homepage: the stories section now shows the single featured video, centred. | [changes](https://github.com/najaphotos5/wisequest/commit/98231efe09bc9508fcabcc1e40f6c7cd387a6c8f) · [PR #52](https://github.com/najaphotos5/wisequest/pull/52) |
 
 ## Request 45
 
