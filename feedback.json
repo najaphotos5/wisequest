@@ -147,6 +147,12 @@
       "request_id": 65,
       "date": "2026-12-12",
       "via": "reaction"
+    },
+    {
+      "suggestion_ts": "1797257394.385219",
+      "request_id": 67,
+      "date": "2026-12-14",
+      "via": "reaction"
     }
   ],
   "requests": [
@@ -575,6 +581,13 @@
       "date": "2026-12-13",
       "theme": "content",
       "page": "/learn/jesus/",
+      "reverted": false
+    },
+    {
+      "request_id": 67,
+      "date": "2026-12-14",
+      "theme": "navigation",
+      "page": "/get-involved/dawah-toolkit/",
       "reverted": false
     }
   ]

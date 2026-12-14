@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -288,6 +288,12 @@
       "asked": "Fix the Purpose of Life page on phones: short audio link and plain sentence (step 1 of 2).",
       "tasks": {
         "1": "Replaced the raw audio address with a short link and turned the heading into a plain sentence."
+      }
+    },
+    "67": {
+      "asked": "Add an \"In this toolkit\" list of jump links at the top of the Dawah Toolkit.",
+      "tasks": {
+        "1": "Added the jump list under the introduction and anchors on the five headings."
       }
     }
   }
