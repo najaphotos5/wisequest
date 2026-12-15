@@ -1621,7 +1621,7 @@
     },
     {
       "id": 70,
-      "status": "queued",
+      "status": "done",
       "source": "slack",
       "slack": {
         "channel": "C0CRK8CL3QE",
@@ -1634,10 +1634,16 @@
         {
           "n": 1,
           "title": "Make the toolkit private",
-          "status": "queued",
-          "details": "Remove the 'For volunteers' section (and its jump link) from /get-involved. Make the Dawah Volunteer Toolkit page accessible by a private, unlisted link only (hard-to-guess address, noindex, not in menus/search/sitemap/redirects), and give the owner the link in the thread. Static site: no password possible; say so."
+          "status": "done",
+          "details": "Remove the 'For volunteers' section (and its jump link) from /get-involved. Make the Dawah Volunteer Toolkit page accessible by a private, unlisted link only (hard-to-guess address, noindex, not in menus/search/sitemap/redirects), and give the owner the link in the thread. Static site: no password possible; say so.",
+          "pr": 77,
+          "merge_sha": "69f34b6e11deb63e9e929a104ce364d70949f567",
+          "version": "v01.59.00",
+          "version_before": "v01.58.08"
         }
-      ]
+      ],
+      "pr": 77,
+      "merge_sha": "69f34b6e11deb63e9e929a104ce364d70949f567"
     }
   ],
   "awaiting": [
@@ -2417,11 +2423,16 @@
       "request_id": 69,
       "sent_at": 1797304026,
       "closed": true
+    },
+    {
+      "key": "d70.1",
+      "kind": "done",
+      "ts": "1797307821.525809",
+      "request_id": 70,
+      "sent_at": 1797307832
     }
   ],
-  "queue": [
-    "70.1"
-  ],
+  "queue": [],
   "recent_phrases": [
     "\u062e\u0644\u0635\u0646\u0627\u0647\u0627 \u0648\u0642\u0627\u0639\u062f\u064a\u0646 \u0646\u0633\u062a\u0646\u0649 \u0627\u0644\u062a\u0635\u0641\u064a\u0642",
     "\u0627\u0644\u0645\u0648\u0642\u0639 \u0639\u0645 \u064a\u0633\u062a\u0646\u0649 \u0631\u0623\u064a\u0643",
@@ -2473,11 +2484,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797307303,
-    "run": "2026-12-15T04:01Z"
-  },
-  "last_run_at": 1797304026,
+  "lock": null,
+  "last_run_at": 1797307832,
   "health": {
     "failures": 0
   },
@@ -2514,7 +2522,7 @@
     }
   },
   "slack": {
-    "last_read": 1797304026,
+    "last_read": 1797307832,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
