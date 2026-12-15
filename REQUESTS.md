@@ -2,7 +2,39 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-14 21:02 UTC._
+_Updated 2026-12-15 02:08 UTC._
+
+## Request 70
+
+**Make the toolkit private**
+
+Status: ⏳ Waiting
+
+**Asked:** Remove For volunteers from Get Involved and make the toolkit reachable only by a private link.
+
+- Task 1: ⏳ Waiting.
+
+## Request 69
+
+**Move Prayer and supplication to the New Muslims page**
+
+Status: ⏳ Waiting
+
+**Asked:** Move the Prayer and supplication section from the Dawah Toolkit to the New Muslims page.
+
+- Task 1: ⏳ Waiting.
+
+## Request 68
+
+**Dawah Toolkit: removed the Welcome notes for new Muslims section**
+
+Status: ✅ Done
+
+**Asked:** Remove the two Welcome notes files from the Dawah Toolkit page.
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-15 | [v01.58.06](https://github.com/najaphotos5/wisequest/commit/68e52bd2aab0668dc2b6c64f9a8ea325d33d4556) → [v01.58.07](https://github.com/najaphotos5/wisequest/commit/073387e8387baaebe432a30017c581038d55108c) | Removed the Welcome notes for new Muslims section and its jump-list entry. | [changes](https://github.com/najaphotos5/wisequest/compare/68e52bd2aab0...073387e8387b) · [PR #75](https://github.com/najaphotos5/wisequest/pull/75) |
 
 ## Request 67
 

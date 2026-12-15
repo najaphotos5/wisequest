@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-14 21:02 UTC._
+_Updated 2026-12-15 02:08 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.58.07](https://github.com/najaphotos5/wisequest/commit/073387e8387baaebe432a30017c581038d55108c) | 2026-12-15 | Dawah Toolkit: removed the Welcome notes for new Muslims section | [#68.1](REQUESTS.md#request-68) |
 | [v01.58.06](https://github.com/najaphotos5/wisequest/commit/68e52bd2aab0668dc2b6c64f9a8ea325d33d4556) | 2026-12-14 | Dawah Toolkit: "In this toolkit" jump list | [#67.1](REQUESTS.md#request-67) |
 | [v01.58.05](https://github.com/najaphotos5/wisequest/commit/33a2aacb0d1680fbbe79dd1b8bb28fdd28030848) | 2026-12-14 | Daily suggestion: weekly lessons |  |
 | [v01.58.04](https://github.com/najaphotos5/wisequest/commit/27631f7613eb510e11f2abf544b7b40a732083fa) | 2026-12-13 | Bot: only the main developer contact is pinged on Slack (ideas, reports and analysis, replies to his messages, alerts) |  |
