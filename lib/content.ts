@@ -17,6 +17,8 @@ export type PageMeta = {
   summary?: string[];
   /** Force chapter reading mode on (true) or off (false); default is automatic by length. */
   chapters?: boolean;
+  /** Private page: kept out of search engines, the sitemap and the menus; reachable only by its direct link. */
+  noindex?: boolean;
 };
 
 export type Page = { slug: string; meta: PageMeta; body: string };

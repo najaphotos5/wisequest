@@ -58,7 +58,7 @@ const images: Record<string, string> = {
   "/about": "about",
   "/glossary": "glossary",
   "/get-involved": "get-involved",
-  "/get-involved/dawah-toolkit": "toolkit",
+  "/get-involved/dawah-toolkit-569cda88f9a00dea": "toolkit",
   "/es": "es",
   "/become-muslim": "become-muslim",
   "/privacy": "qa",
