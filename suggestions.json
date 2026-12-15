@@ -220,5 +220,16 @@
   "todo": "On https://wisequest.org/get-involved/dawah-toolkit/ (content/pages/get-involved/dawah-toolkit.mdx) add, directly under the introduction paragraph and before the first ## heading, a short \"In this toolkit\" list (bold line or plain sentence, not a ## heading) with 5 jump links using the existing heading anchors: Daees Handbook (#daees-handbook), Detailed Dawah guide (#detailed-dawah-guide), Free Quran signs (#free-quran-signs), Welcome notes for new Muslims (#welcome-notes-for-new-muslims), Prayer and supplication (#prayer-and-supplication). Confirm each anchor works in the built page and the list looks good at 390 px width. Do not change any download, title, file or religious text.",
   "reminder": "Q18",
   "backlog_id": "B27"
+ },
+ {
+  "date": "2026-12-15",
+  "theme": "seo",
+  "page": "/qa/is-life-a-punishment-for-original-sin/",
+  "title": "Link the two sin-and-forgiveness answers to each other and to the Jesus page",
+  "slack_ts": "1797343787.365809",
+  "sent_at": 1797343794,
+  "reminder": "D5",
+  "backlog_id": "B23",
+  "todo": "On https://wisequest.org/qa/is-life-a-punishment-for-original-sin/ (content/qa/is-life-a-punishment-for-original-sin.mdx) add, at the very end (after the last image), one short line: 'Related: [Does God forgive sins without a blood sacrifice?](/qa/does-god-forgive-without-blood-sacrifice) and [What Muslims believe about Jesus (peace be upon him)](/learn/jesus)'. Then on https://wisequest.org/qa/does-god-forgive-without-blood-sacrifice/ (content/qa/does-god-forgive-without-blood-sacrifice.mdx) add after the existing 'See [Is this life a punishment for the sin of Adam?]' sentence a new line: 'Related: [What Muslims believe about Jesus (peace be upon him)](/learn/jesus)'. Use descriptive link text only; do not change any Quran text, verses, images or other wording. Match how internal links are written elsewhere in the file (no trailing-slash change needed if the build link check passes)."
  }
 ]
