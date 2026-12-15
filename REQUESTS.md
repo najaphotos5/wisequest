@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-15 02:08 UTC._
+_Updated 2026-12-15 03:07 UTC._
 
 ## Request 70
 
@@ -16,13 +16,15 @@ Status: ⏳ Waiting
 
 ## Request 69
 
-**Move Prayer and supplication to the New Muslims page**
+**Moved Prayer and supplication from the Dawah Toolkit to the New Muslims page**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
-**Asked:** Move the Prayer and supplication section from the Dawah Toolkit to the New Muslims page.
+**Asked:** Move the Prayer and supplication files from the Dawah Toolkit to the New Muslims page.
 
-- Task 1: ⏳ Waiting.
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-15 | [v01.58.07](https://github.com/najaphotos5/wisequest/commit/073387e8387baaebe432a30017c581038d55108c) → [v01.58.08](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) | Moved the Prayer and supplication section (three files) to a new section on the New Muslims page and removed it from the Dawah Toolkit. | [changes](https://github.com/najaphotos5/wisequest/compare/073387e8387b...2b2678c3321c) · [PR #76](https://github.com/najaphotos5/wisequest/pull/76) |
 
 ## Request 68
 
@@ -266,7 +268,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-08 | [v01.45.02](https://github.com/najaphotos5/wisequest/commit/ea0a08ffa51010888622d880ef109d062c9af52f) → [v01.45.03](https://github.com/najaphotos5/wisequest/commit/b0c622c5c47a14ed814e58dc318ea7588437cc01) | Homepage: the essentials cards are one per row on phones, two on tablets and four on computers. | [changes](https://github.com/najaphotos5/wisequest/compare/ea0a08ffa510...b0c622c5c47a) · [PR #55](https://github.com/najaphotos5/wisequest/pull/55) |
+| task 1 | 2026-12-08 | — → [v01.45.03](https://github.com/najaphotos5/wisequest/commit/b0c622c5c47a14ed814e58dc318ea7588437cc01) | Homepage: the essentials cards are one per row on phones, two on tablets and four on computers. | [changes](https://github.com/najaphotos5/wisequest/commit/b0c622c5c47a14ed814e58dc318ea7588437cc01) · [PR #55](https://github.com/najaphotos5/wisequest/pull/55) |
 
 ## Request 48
 
@@ -277,10 +279,6 @@ Status: ✅ Done
 **Asked:** A new cover photo for the About Us page.
 
 **Changed:** About Us: a new cover photo of a Muslim man in prayer (the option the owner chose), with alt text and credit.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-08 | — → [v01.45.02](https://github.com/najaphotos5/wisequest/commit/ea0a08ffa51010888622d880ef109d062c9af52f) | About Us: a new cover photo of a Muslim man in prayer (the option the owner chose), with alt text and credit. | [changes](https://github.com/najaphotos5/wisequest/commit/ea0a08ffa51010888622d880ef109d062c9af52f) · [PR #54](https://github.com/najaphotos5/wisequest/pull/54) |
 
 ## Request 47
 

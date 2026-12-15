@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-15 02:08 UTC._
+_Updated 2026-12-15 03:07 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.58.08](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) | 2026-12-15 | Moved Prayer and supplication from the Dawah Toolkit to the New Muslims page | [#69.1](REQUESTS.md#request-69) |
 | [v01.58.07](https://github.com/najaphotos5/wisequest/commit/073387e8387baaebe432a30017c581038d55108c) | 2026-12-15 | Dawah Toolkit: removed the Welcome notes for new Muslims section | [#68.1](REQUESTS.md#request-68) |
 | [v01.58.06](https://github.com/najaphotos5/wisequest/commit/68e52bd2aab0668dc2b6c64f9a8ea325d33d4556) | 2026-12-14 | Dawah Toolkit: "In this toolkit" jump list | [#67.1](REQUESTS.md#request-67) |
 | [v01.58.05](https://github.com/najaphotos5/wisequest/commit/33a2aacb0d1680fbbe79dd1b8bb28fdd28030848) | 2026-12-14 | Daily suggestion: weekly lessons |  |
@@ -57,4 +58,3 @@ _Updated 2026-12-15 02:08 UTC._
 | [v01.45.05](https://github.com/najaphotos5/wisequest/commit/aacb808506d3f2fc5d46e82c5006ddedd2bb2382) | 2026-12-09 | Homepage: moved the 'Why is there suffering' card below 'Questions people ask' | [#51.1](REQUESTS.md#request-51) |
 | [v01.45.04](https://github.com/najaphotos5/wisequest/commit/227922a0da245c0dfdb18e50791ffb99b9337a81) | 2026-12-08 | Quran page: removed a duplicate PDF download (same file listed twice) | [#50.1](REQUESTS.md#request-50) |
 | [v01.45.03](https://github.com/najaphotos5/wisequest/commit/b0c622c5c47a14ed814e58dc318ea7588437cc01) | 2026-12-08 | Homepage essentials cards stack one per row on phones | [#49.1](REQUESTS.md#request-49) |
-| [v01.45.02](https://github.com/najaphotos5/wisequest/commit/ea0a08ffa51010888622d880ef109d062c9af52f) | 2026-12-08 | About Us: new cover photo of a Muslim man in prayer | [#48.1](REQUESTS.md#request-48) |
