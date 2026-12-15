@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 68,
+  "next_id": 71,
   "requests": [
     {
       "id": 1,
@@ -1564,6 +1564,73 @@
           "version_before": "v01.58.05"
         }
       ]
+    },
+    {
+      "id": 68,
+      "status": "done",
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1797296904.484449"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "summary": "Remove the Welcome notes section from the Dawah toolkit",
+      "theme": "navigation",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Remove the Welcome notes section from the Dawah toolkit",
+          "status": "done",
+          "details": "Remove the 'Welcome notes for new Muslims' section (both files: the JPG message and the Word letter) from /get-involved/dawah-toolkit, with its jump-list entry.",
+          "pr": 75,
+          "merge_sha": "073387e8387baaebe432a30017c581038d55108c",
+          "version": "v01.58.07",
+          "version_before": "v01.58.06"
+        }
+      ],
+      "pr": 75,
+      "merge_sha": "073387e8387baaebe432a30017c581038d55108c",
+      "branch": "claude/todo-68-1"
+    },
+    {
+      "id": 69,
+      "status": "queued",
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1797297308.700799"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "summary": "Move Prayer and supplication to the New Muslims page",
+      "theme": "content",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Move Prayer and supplication to the New Muslims page",
+          "status": "queued",
+          "details": "Move the 'Prayer and supplication' section (3 files: Symbolic Meanings of Salah PDF, My Prayer Booklet PDF, A Dua Better Than Amassing Gold and Silver image) from /get-involved/dawah-toolkit to /new-muslims, placed where it fits best; remove it and its jump-list entry from the toolkit; keep titles and notes word for word."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "status": "queued",
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1797297730.280039"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "summary": "Make the toolkit private",
+      "theme": "trust",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Make the toolkit private",
+          "status": "queued",
+          "details": "Remove the 'For volunteers' section (and its jump link) from /get-involved. Make the Dawah Volunteer Toolkit page accessible by a private, unlisted link only (hard-to-guess address, noindex, not in menus/search/sitemap/redirects), and give the owner the link in the thread. Static site: no password possible; say so."
+        }
+      ]
     }
   ],
   "awaiting": [
@@ -2337,12 +2404,11 @@
       "closed": true
     }
   ],
-  "queue": [],
+  "queue": [
+    "69.1",
+    "70.1"
+  ],
   "recent_phrases": [
-    "\u0627\u0644\u0644\u0647\u0645 \u0627\u0646\u0641\u0639 \u0628\u0647\u0630\u0627 \u0627\u0644\u0645\u0648\u0642\u0639 \u0643\u0644 \u0645\u0646 \u064a\u0642\u0635\u062f\u0647",
-    "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647\u060c \u0646\u0633\u0623\u0644 \u0627\u0644\u0644\u0647 \u0623\u0646 \u064a\u0646\u0641\u0639 \u0628\u0647",
-    "\u0627\u0644\u0644\u0647\u0645 \u0627\u062c\u0639\u0644\u0647 \u062e\u0627\u0644\u0635\u064b\u0627 \u0644\u0648\u062c\u0647\u0643\u060c \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u062c\u0647\u0648\u062f\u0643\u0645",
-    "\u062a\u0645 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647\u060c \u0648\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0627\u0644\u062d\u0631\u0635 \u0639\u0644\u0649 \u0627\u0644\u062f\u0642\u0629",
     "\u0646\u0641\u0639 \u0627\u0644\u0644\u0647 \u0628\u0643\u0645\u060c \u0648\u062c\u0639\u0644\u0647 \u0641\u064a \u0645\u064a\u0632\u0627\u0646 \u062d\u0633\u0646\u0627\u062a\u0643\u0645",
     "\u062e\u0644\u0635\u0646\u0627\u0647\u0627 \u0648\u0642\u0627\u0639\u062f\u064a\u0646 \u0646\u0633\u062a\u0646\u0649 \u0627\u0644\u062a\u0635\u0641\u064a\u0642",
     "\u0627\u0644\u0645\u0648\u0642\u0639 \u0639\u0645 \u064a\u0633\u062a\u0646\u0649 \u0631\u0623\u064a\u0643",
@@ -2368,7 +2434,11 @@
     "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0644\u0643\u0644 \u062e\u064a\u0631",
     "\u0623\u0628\u0634\u0631\u0648\u0627 \u0628\u0627\u0644\u062e\u064a\u0631\u060c \u062c\u0627\u0631\u064a \u0627\u0644\u0639\u0645\u0644 \u0639\u0644\u064a\u0647 \u0628\u0625\u0630\u0646 \u0627\u0644\u0644\u0647",
     "\u062a\u0645\u0651 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647",
-    "\u0646\u0641\u0639 \u0627\u0644\u0644\u0647 \u0628\u0643\u0645"
+    "\u0646\u0641\u0639 \u0627\u0644\u0644\u0647 \u0628\u0643\u0645",
+    "\u0623\u0628\u0634\u0631\u060c \u062d\u0627\u0636\u0631",
+    "\u0639\u0644\u0649 \u0628\u0631\u0643\u0629 \u0627\u0644\u0644\u0647",
+    "\u062d\u0627\u0636\u0631\u060c \u0648\u0644\u0627 \u064a\u0647\u0645\u0643",
+    "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647 \u0648\u0645\u0646\u0651\u0647"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -2389,11 +2459,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797300106,
-    "run": "2026-12-15 02:01Z"
-  },
-  "last_run_at": 1797296529,
+  "lock": null,
+  "last_run_at": 1797300482,
   "health": {
     "failures": 0
   },
@@ -2430,7 +2497,7 @@
     }
   },
   "slack": {
-    "last_read": 1797296529,
+    "last_read": 1797300482,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -2472,7 +2539,14 @@
       "1797257394.385219": 1797264136,
       "1797271329.514639": true,
       "1797278620.726039": true,
-      "1797278922.697919": true
+      "1797278922.697919": true,
+      "1797296904.484449": true,
+      "1797300149.889759": true,
+      "1797297308.700799": true,
+      "1797300150.517959": true,
+      "1797297730.280039": true,
+      "1797300151.339849": true,
+      "1797300470.552179": true
     },
     "owners": [
       "U0CRQTX6QCC"
@@ -2513,6 +2587,18 @@
       "1797257394.385219": {
         "kind": "request",
         "id": 67
+      },
+      "1797296904.484449": {
+        "kind": "request",
+        "id": 68
+      },
+      "1797297308.700799": {
+        "kind": "request",
+        "id": 69
+      },
+      "1797297730.280039": {
+        "kind": "request",
+        "id": 70
       }
     },
     "contact": "U0CSMKXHLQ0"
