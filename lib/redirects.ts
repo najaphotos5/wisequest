@@ -34,7 +34,7 @@ export const OLD_TO_NEW: Record<string, string> = {
   "/local-info/request-quran": "/resources/free-quran",
   "/request-quran": "/resources/free-quran",
   "/handouts-quran-101": "/local/quran-101/handouts",
-  "/daees-resources": "/get-involved/dawah-toolkit",
+  "/daees-resources": "/get-involved",
   "/contact": "/contact",
   "/answering-dr-todd-phillips-why-god-does-not-allow-us-to-see-him-in-this-life": "/learn/why-cant-we-see-god",
   "/answer-to-dr-todd-phillips-why-god-does-not-allow-us-to-see-him-in-this-life": "/learn/why-cant-we-see-god",

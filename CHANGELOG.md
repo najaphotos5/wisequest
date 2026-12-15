@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.59.00 — 2026-12-15 (minor)
+
+- Dawah Toolkit is now private: reachable only by its own unlisted link
+
 ## v01.58.08 — 2026-12-15 (patch)
 
 - Moved Prayer and supplication from the Dawah Toolkit to the New Muslims page

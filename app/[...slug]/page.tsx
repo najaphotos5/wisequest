@@ -24,7 +24,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = await getPage("pages", (await params).slug.join("/"));
   if (!page) return {};
-  return { title: page.meta.title, description: page.meta.description, alternates: { canonical: `/${page.slug}` }, ...shareMetadata(`/${page.slug}`, page.meta.title, page.meta.description) };
+  return { title: page.meta.title, description: page.meta.description, ...(page.meta.noindex ? { robots: { index: false, follow: false } } : {}), alternates: { canonical: `/${page.slug}` }, ...shareMetadata(`/${page.slug}`, page.meta.title, page.meta.description) };
 }
 
 export default async function ContentPage({ params }: Props) {

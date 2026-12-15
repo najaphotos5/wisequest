@@ -258,6 +258,7 @@ function main() {
   for (const f of htmlFiles(OUT)) {
     const html = fs.readFileSync(path.join(OUT, f), "utf8");
     if (/<title>Redirecting/.test(html) || f === "404/index.html") continue;
+    if (/<meta name="robots" content="noindex/.test(html)) continue; // private pages stay out of the public dev data
     const route = "/" + f.replace(/index\.html$/, "");
     pages[route] = score(route, html);
   }
