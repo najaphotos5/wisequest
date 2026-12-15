@@ -4,7 +4,7 @@ import path from "node:path";
 
 const OUT = path.join(process.cwd(), "out");
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-const htmlFiles = (fs.readdirSync(OUT, { recursive: true }) as string[]).filter((f) => f.endsWith(".html"));
+const htmlFiles = (fs.readdirSync(OUT, { recursive: true }) as string[]).filter((f) => f.endsWith(".html") && !f.replace(/\\/g, "/").startsWith("dev-data/versions/")); // old page snapshots may link to pages that no longer exist
 const broken = new Map<string, Set<string>>();
 
 for (const file of htmlFiles) {
