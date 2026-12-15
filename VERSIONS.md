@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-15 04:10 UTC._
+_Updated 2026-12-15 05:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-15 04:10 UTC._
 | [v01.45.07](https://github.com/najaphotos5/wisequest/commit/b812c4f5c88e440883d4f102f12e7f2b5eacbd1b) | 2026-12-09 | Telegram bot: every message states the version and whether the website changed | [#53.1](REQUESTS.md#request-53) |
 | [v01.45.06](https://github.com/najaphotos5/wisequest/commit/0c2275ca688396643a8a80ac3ac6f8bbb28f818c) | 2026-12-09 | Homepage: suffering card inside Questions people ask, above See all questions | [#52.1](REQUESTS.md#request-52) |
 | [v01.45.05](https://github.com/najaphotos5/wisequest/commit/aacb808506d3f2fc5d46e82c5006ddedd2bb2382) | 2026-12-09 | Homepage: moved the 'Why is there suffering' card below 'Questions people ask' | [#51.1](REQUESTS.md#request-51) |
-| [v01.45.04](https://github.com/najaphotos5/wisequest/commit/227922a0da245c0dfdb18e50791ffb99b9337a81) | 2026-12-08 | Quran page: removed a duplicate PDF download (same file listed twice) | [#50.1](REQUESTS.md#request-50) |

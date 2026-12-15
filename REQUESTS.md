@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-15 04:10 UTC._
+_Updated 2026-12-15 05:02 UTC._
 
 ## Request 70
 
@@ -242,21 +242,17 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-09 | [v01.45.04](https://github.com/najaphotos5/wisequest/commit/227922a0da245c0dfdb18e50791ffb99b9337a81) → [v01.45.05](https://github.com/najaphotos5/wisequest/commit/aacb808506d3f2fc5d46e82c5006ddedd2bb2382) | Homepage: the 'Why is there suffering' card now comes after 'Questions people ask'. | [changes](https://github.com/najaphotos5/wisequest/compare/227922a0da24...aacb808506d3) · [PR #57](https://github.com/najaphotos5/wisequest/pull/57) |
+| task 1 | 2026-12-09 | — → [v01.45.05](https://github.com/najaphotos5/wisequest/commit/aacb808506d3f2fc5d46e82c5006ddedd2bb2382) | Homepage: the 'Why is there suffering' card now comes after 'Questions people ask'. | [changes](https://github.com/najaphotos5/wisequest/commit/aacb808506d3f2fc5d46e82c5006ddedd2bb2382) · [PR #57](https://github.com/najaphotos5/wisequest/pull/57) |
 
 ## Request 50
 
-**Quran page: removed a duplicate PDF download (same file listed twice)**
+**Quran page: removed duplicate PDF card**
 
 Status: ✅ Done
 
 **Asked:** Remove the duplicate PDF at the bottom of the Quran page's downloads.
 
 **Changed:** Quran page: the duplicate download removed (both cards pointed to the same file).
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-08 | — → [v01.45.04](https://github.com/najaphotos5/wisequest/commit/227922a0da245c0dfdb18e50791ffb99b9337a81) | Quran page: the duplicate download removed (both cards pointed to the same file). | [changes](https://github.com/najaphotos5/wisequest/commit/227922a0da245c0dfdb18e50791ffb99b9337a81) · [PR #56](https://github.com/najaphotos5/wisequest/pull/56) |
 
 ## Request 49
 
