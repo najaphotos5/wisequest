@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.58.07 — 2026-12-15 (patch)
+
+- Dawah Toolkit: removed the Welcome notes for new Muslims section
+
 ## v01.58.06 — 2026-12-14 (patch)
 
 - Dawah Toolkit: "In this toolkit" jump list
