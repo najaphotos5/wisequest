@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -303,8 +303,10 @@
       }
     },
     "69": {
-      "asked": "Move the Prayer and supplication section from the Dawah Toolkit to the New Muslims page.",
-      "tasks": {}
+      "asked": "Move the Prayer and supplication files from the Dawah Toolkit to the New Muslims page.",
+      "tasks": {
+        "1": "Moved the Prayer and supplication section (three files) to a new section on the New Muslims page and removed it from the Dawah Toolkit."
+      }
     },
     "70": {
       "asked": "Remove For volunteers from Get Involved and make the toolkit reachable only by a private link.",
