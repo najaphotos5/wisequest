@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.58.08 — 2026-12-15 (patch)
+
+- Moved Prayer and supplication from the Dawah Toolkit to the New Muslims page
+
 ## v01.58.07 — 2026-12-15 (patch)
 
 - Dawah Toolkit: removed the Welcome notes for new Muslims section
