@@ -2,17 +2,19 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-15 03:07 UTC._
+_Updated 2026-12-15 04:10 UTC._
 
 ## Request 70
 
-**Make the toolkit private**
+**Dawah Toolkit is now private**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
 **Asked:** Remove For volunteers from Get Involved and make the toolkit reachable only by a private link.
 
-- Task 1: ⏳ Waiting.
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-15 | [v01.58.08](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) → [v01.59.00](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) | Removed the For volunteers section from Get Involved and moved the Dawah Toolkit to an unlisted noindex address. | [changes](https://github.com/najaphotos5/wisequest/compare/2b2678c3321c...69f34b6e11de) · [PR #77](https://github.com/najaphotos5/wisequest/pull/77) |
 
 ## Request 69
 
@@ -254,21 +256,17 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-08 | [v01.45.03](https://github.com/najaphotos5/wisequest/commit/b0c622c5c47a14ed814e58dc318ea7588437cc01) → [v01.45.04](https://github.com/najaphotos5/wisequest/commit/227922a0da245c0dfdb18e50791ffb99b9337a81) | Quran page: the duplicate download removed (both cards pointed to the same file). | [changes](https://github.com/najaphotos5/wisequest/compare/b0c622c5c47a...227922a0da24) · [PR #56](https://github.com/najaphotos5/wisequest/pull/56) |
+| task 1 | 2026-12-08 | — → [v01.45.04](https://github.com/najaphotos5/wisequest/commit/227922a0da245c0dfdb18e50791ffb99b9337a81) | Quran page: the duplicate download removed (both cards pointed to the same file). | [changes](https://github.com/najaphotos5/wisequest/commit/227922a0da245c0dfdb18e50791ffb99b9337a81) · [PR #56](https://github.com/najaphotos5/wisequest/pull/56) |
 
 ## Request 49
 
-**Homepage essentials cards stack one per row on phones**
+**Homepage essentials cards: one per row on phones**
 
 Status: ✅ Done
 
 **Asked:** Fix the two side-by-side essentials cards on the homepage on phones.
 
 **Changed:** Homepage: the essentials cards are one per row on phones, two on tablets and four on computers.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-08 | — → [v01.45.03](https://github.com/najaphotos5/wisequest/commit/b0c622c5c47a14ed814e58dc318ea7588437cc01) | Homepage: the essentials cards are one per row on phones, two on tablets and four on computers. | [changes](https://github.com/najaphotos5/wisequest/commit/b0c622c5c47a14ed814e58dc318ea7588437cc01) · [PR #55](https://github.com/najaphotos5/wisequest/pull/55) |
 
 ## Request 48
 
