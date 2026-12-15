@@ -29,5 +29,20 @@
       "ranking",
       "closing"
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "weekly",
+    "theme": "improvements",
+    "period": "8 – 14 Dec 2026",
+    "reason": "Improvements: pages updated since the last improvements story; visitors up only 8%, so no visitors claim",
+    "posted": true,
+    "slack_ts": "1797358023.305249",
+    "slides": [
+      "cover",
+      "list",
+      "ranking",
+      "closing"
+    ]
   }
 ]
