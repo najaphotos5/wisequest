@@ -2,7 +2,19 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-15 05:02 UTC._
+_Updated 2026-12-16 22:09 UTC._
+
+## Request 71
+
+**Linked the two sin-and-forgiveness answers to each other and to the Jesus page**
+
+Status: ✅ Done
+
+**Asked:** Accepted idea: link the two sin-and-forgiveness Q&A answers to each other and to the Jesus page.
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-16 | [v01.59.00](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) → [v01.59.01](https://github.com/najaphotos5/wisequest/commit/44eac6337163744faec05ca74a8dd64d2747ec97) | Added a Related line at the end of both answers linking each other and the Jesus page. | [changes](https://github.com/najaphotos5/wisequest/compare/69f34b6e11de...44eac6337163) · [PR #78](https://github.com/najaphotos5/wisequest/pull/78) |
 
 ## Request 70
 

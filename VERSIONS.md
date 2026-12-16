@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-15 05:02 UTC._
+_Updated 2026-12-16 22:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.59.01](https://github.com/najaphotos5/wisequest/commit/44eac6337163744faec05ca74a8dd64d2747ec97) | 2026-12-16 | Linked the two sin-and-forgiveness answers to each other and to the Jesus page | [#71.1](REQUESTS.md#request-71) |
 | [v01.59.00](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) | 2026-12-15 | Dawah Toolkit is now private | [#70.1](REQUESTS.md#request-70) |
 | [v01.58.08](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) | 2026-12-15 | Moved Prayer and supplication from the Dawah Toolkit to the New Muslims page | [#69.1](REQUESTS.md#request-69) |
 | [v01.58.07](https://github.com/najaphotos5/wisequest/commit/073387e8387baaebe432a30017c581038d55108c) | 2026-12-15 | Dawah Toolkit: removed the Welcome notes for new Muslims section | [#68.1](REQUESTS.md#request-68) |
