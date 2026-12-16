@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -312,6 +312,12 @@
       "asked": "Remove For volunteers from Get Involved and make the toolkit reachable only by a private link.",
       "tasks": {
         "1": "Removed the For volunteers section from Get Involved and moved the Dawah Toolkit to an unlisted noindex address."
+      }
+    },
+    "71": {
+      "asked": "Accepted idea: link the two sin-and-forgiveness Q&A answers to each other and to the Jesus page.",
+      "tasks": {
+        "1": "Added a Related line at the end of both answers linking each other and the Jesus page."
       }
     }
   }
