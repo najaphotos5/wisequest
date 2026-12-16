@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.59.01 — 2026-12-16 (patch)
+
+- Linked the two sin-and-forgiveness answers to each other and to the Jesus page
+
 ## v01.59.00 — 2026-12-15 (minor)
 
 - Dawah Toolkit is now private: reachable only by its own unlisted link
