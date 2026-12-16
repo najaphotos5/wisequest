@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-16 22:09 UTC._
+_Updated 2026-12-16 23:02 UTC._
 
 ## Request 71
 
@@ -240,21 +240,17 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-09 | [v01.45.05](https://github.com/najaphotos5/wisequest/commit/aacb808506d3f2fc5d46e82c5006ddedd2bb2382) → [v01.45.06](https://github.com/najaphotos5/wisequest/commit/0c2275ca688396643a8a80ac3ac6f8bbb28f818c) | Homepage: the card sits inside 'Questions people ask', just above 'See all questions'. | [changes](https://github.com/najaphotos5/wisequest/compare/aacb808506d3...0c2275ca6883) · [PR #58](https://github.com/najaphotos5/wisequest/pull/58) |
+| task 1 | 2026-12-09 | — → [v01.45.06](https://github.com/najaphotos5/wisequest/commit/0c2275ca688396643a8a80ac3ac6f8bbb28f818c) | Homepage: the card sits inside 'Questions people ask', just above 'See all questions'. | [changes](https://github.com/najaphotos5/wisequest/commit/0c2275ca688396643a8a80ac3ac6f8bbb28f818c) · [PR #58](https://github.com/najaphotos5/wisequest/pull/58) |
 
 ## Request 51
 
-**Homepage: moved the 'Why is there suffering' card below 'Questions people ask'**
+**Homepage: suffering card moved below Questions people ask**
 
 Status: ✅ Done
 
 **Asked:** Move the 'Why is there suffering' card under 'Questions people ask' on the homepage.
 
 **Changed:** Homepage: the 'Why is there suffering' card now comes after 'Questions people ask'.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-09 | — → [v01.45.05](https://github.com/najaphotos5/wisequest/commit/aacb808506d3f2fc5d46e82c5006ddedd2bb2382) | Homepage: the 'Why is there suffering' card now comes after 'Questions people ask'. | [changes](https://github.com/najaphotos5/wisequest/commit/aacb808506d3f2fc5d46e82c5006ddedd2bb2382) · [PR #57](https://github.com/najaphotos5/wisequest/pull/57) |
 
 ## Request 50
 
