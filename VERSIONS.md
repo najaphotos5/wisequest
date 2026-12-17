@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-17 22:17 UTC._
+_Updated 2026-12-17 23:17 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) | 2026-12-17 | Quran page: study-group link is now a button in a card | [#72.2](REQUESTS.md#request-72) |
 | [v01.61.02](https://github.com/najaphotos5/wisequest/commit/caa649588888404c65488c46fe69f3b66ed3be5a) | 2026-12-17 | Quran page: QR chart section retitled, chart uncropped and clickable, audio card merged | [#73.1](REQUESTS.md#request-73) |
 | [v01.61.01](https://github.com/najaphotos5/wisequest/commit/28fb692749009c83a2675bc64e9f9447a026a7bc) | 2026-12-17 | Quran page: clearer study-group and credit link text | [#72.1](REQUESTS.md#request-72) |
 | [v01.61.00](https://github.com/najaphotos5/wisequest/commit/41290ecddfa04fd9b23dcb5b7f76d1883f9164a2) | 2026-12-16 | Bot: one status card per request, edited at each step with its time; one short reply when live |  |
@@ -57,4 +58,3 @@ _Updated 2026-12-17 22:17 UTC._
 | [v01.47.01](https://github.com/najaphotos5/wisequest/commit/cdfa0060ca32c1fc0016f2909c3a3fffdd0a9a88) | 2026-12-09 | Telegram bot: humour level 4 |  |
 | [v01.47.00](https://github.com/najaphotos5/wisequest/commit/134523bef898aac5a1fa01dff994807d4d43f120) | 2026-12-09 | Telegram bot: no previews at all (videos and religious text publish straight away with check-and-undo); REQUESTS.md lists every request with what was asked and what changed |  |
 | [v01.46.00](https://github.com/najaphotos5/wisequest/commit/fe18af78316a063141febcdb6d98bf1b469fa038) | 2026-12-09 | Telegram bot: every message links the version before and after to its commits; new /requests command; request and version logs on the claude/version-log branch |  |
-| [v01.45.09](https://github.com/najaphotos5/wisequest/commit/37848a772c725a1640f1c9ee97ac315beb5f9d8f) | 2026-12-10 | Renamed Teachings page to Sample Teachings of Prophet Muhammad ﷺ | [#55.1](REQUESTS.md#request-55) |
