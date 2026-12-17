@@ -84,11 +84,19 @@ function Img(props: ComponentProps<"img">) {
   return <img loading="lazy" {...props} src={typeof props.src === "string" ? asset(props.src) : props.src} alt={props.alt ?? ""} />;
 }
 
-export function Figure({ src, alt, caption, wide }: { src: string; alt: string; caption?: string; wide?: boolean }) {
+export function Figure({ src, alt, caption, wide, href }: { src: string; alt: string; caption?: string; wide?: boolean; href?: string }) {
+  // With an href the whole picture is a link and is shown uncropped (e.g. a chart); otherwise it keeps the 16:9 crop.
+  // eslint-disable-next-line @next/next/no-img-element
+  const img = <img src={asset(src)} alt={alt} loading="lazy" className={`w-full rounded-xl shadow-md ${href ? "h-auto" : "aspect-[16/9] object-cover"}`} />;
   return (
     <figure className={`not-prose my-10 ${wide ? "lg:-mx-24" : ""}`}>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={asset(src)} alt={alt} loading="lazy" className="aspect-[16/9] w-full rounded-xl object-cover shadow-md" />
+      {href ? (
+        <a href={asset(href)} target="_blank" rel="noopener" className="block transition hover:opacity-90">
+          {img}
+        </a>
+      ) : (
+        img
+      )}
       {caption && <figcaption className="mt-2 text-sm text-muted">{caption}</figcaption>}
     </figure>
   );
