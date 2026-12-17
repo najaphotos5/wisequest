@@ -323,12 +323,23 @@
     "72": {
       "asked": "Accepted idea: make two links on the Quran page clearer.",
       "tasks": {
-        "1": "Study-group link now only its name, \"Click here\" removed; credit link named."
+        "1": "Study-group link now only its name, \"Click here\" removed; credit link named.",
+        "2": "Study-group invitation is now a card with a \"Join our Quran Study Group\" button."
       },
       "steps": {
         "received": "2026-12-17T19:16:49Z",
         "queued": "2026-12-17T20:02:12Z",
-        "live": "2026-12-17T20:09:37Z"
+        "live": "2026-12-17T23:19:00Z"
+      }
+    },
+    "73": {
+      "asked": "Fix the QR translations section on the Quran page, then reword the download sentence.",
+      "tasks": {
+        "2": "Queued: reword the QR download sentence."
+      },
+      "steps": {
+        "received": "2026-12-17T21:29:28Z",
+        "queued": "2026-12-17T21:37:37Z"
       }
     }
   }
