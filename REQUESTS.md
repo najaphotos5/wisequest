@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-17 06:01 UTC._
+_Updated 2026-12-17 20:09 UTC._
+
+## Request 72
+
+**Quran page: clearer study-group and credit link text**
+
+Status: ✅ Done
+
+**Asked:** Accepted idea: make two links on the Quran page clearer.
+
+**Timeline (Pacific):** received Dec 17, 11:16 AM → queued Dec 17, 12:02 PM → live Dec 17, 12:09 PM (53 min to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-17 | [v01.61.00](https://github.com/najaphotos5/wisequest/commit/41290ecddfa04fd9b23dcb5b7f76d1883f9164a2) → [v01.61.01](https://github.com/najaphotos5/wisequest/commit/28fb692749009c83a2675bc64e9f9447a026a7bc) | Study-group link now only its name, "Click here" removed; credit link named. | [changes](https://github.com/najaphotos5/wisequest/compare/41290ecddfa0...28fb69274900) · [PR #79](https://github.com/najaphotos5/wisequest/pull/79) |
 
 ## Request 71
 
