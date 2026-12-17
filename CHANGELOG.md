@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.61.02 — 2026-12-17 (patch)
+
+- Quran page: QR chart section retitled, chart uncropped and clickable, audio card merged
+
 ## v01.61.01 — 2026-12-17 (patch)
 
 - Quran page: clearer study-group and credit link text
