@@ -5,7 +5,7 @@ description: "How the hourly WiseQuest assistant turns requests into tasks (usua
 
 # Task queue: one task per hour
 
-**Slack:** every request lives in **its own thread in Slack `#general`**: the bot's replies, progress, questions and "✅ Live" all go there (slack skill section 3). Send everything with `node scripts/slack-send.cjs`.
+**Slack:** every request lives in **its own thread in Slack `#general`**: its status card (edited at each step, section 3a), questions and the one-line "✅ is live" reply all go there (slack skill section 3). Send everything with `node scripts/slack-send.cjs`.
 
 Every website change waits in **one shared queue**. Each hourly run works on **exactly one task**, the first ready one in the queue, and publishes it. The next run takes the next task.
 
@@ -107,7 +107,7 @@ The owners prefer **a reasonable change they can undo over a question**: every c
 
 **Publish changes straight away, including the homepage, the menu, the footer, site-wide design and changes across many pages.** The owners prefer seeing the change live and undoing it if they don't like it over being asked first (owner feedback, 2026-12-07). Every change can be undone with `/revert` or the ↩️ Undo button.
 
-For a bigger change (homepage, menu, site-wide, 5+ pages, renaming or moving a page), the "✅ Live" reply says so plainly, in one line: "This changes the homepage for every visitor. If you would prefer it differently, reply here with what to change, or reply `undo` to put it back." Add screenshots only if section 2c says they help. Never ask for approval first. When a page is renamed or moved, always add the redirect from the old address in the same task.
+For a bigger change (homepage, menu, site-wide, 5+ pages, renaming or moving a page), the "✅ is live" reply says so plainly, in one line: "This changes the homepage for every visitor. If you would prefer it differently, reply here with what to change, or reply `undo` to put it back." Add screenshots only if section 2c says they help. Never ask for approval first. When a page is renamed or moved, always add the redirect from the old address in the same task.
 
 **There are no previews: never ask whether to publish** (owner rule, 2026-12-10; this replaces any mention of previews in the routine prompt, e.g. "big or sensitive tasks get a preview"). This includes videos the bot cannot watch and long religious text. Make the change, publish it, and in the thread ask them to check it and say how to undo it:
 - **A video a member suggested** (the bot cannot watch it): "I cannot watch videos myself, so please take a look at it on the page. If it isn't right, reply with what to change, or reply `undo` here to remove it."
@@ -130,7 +130,7 @@ For a bigger change (homepage, menu, site-wide, 5+ pages, renaming or moving a p
 
 **One picture is often enough:** for a new section, card or photo, send only the "After". Use a before/after pair only when the point is the difference (a move, a replacement, a layout change). At most one pair per task.
 
-When they do help, add to the "✅ Live" reply in the thread a phone-width **before** and **after** screenshot of **the part that changed**, as two uploads with the comments "🔴 BEFORE (old text)" and "🟢 AFTER (new text, now live)". For a brand-new page there is only "After". People should see exactly what changed without opening the site. **Never** send the top of the page, the footer, or anything unrelated.
+When they do help, add to the "✅ is live" reply in the thread a phone-width **before** and **after** screenshot of **the part that changed**, as two uploads with the comments "🔴 BEFORE (old text)" and "🟢 AFTER (new text, now live)". For a brand-new page there is only "After". People should see exactly what changed without opening the site. **Never** send the top of the page, the footer, or anything unrelated.
 
 **How to take them: always use `scripts/screenshot.cjs` with `--text`.** It finds the words on the page (opening "Show the full page" on chapter pages), scrolls them to the middle of the screen, outlines that block in yellow and takes the screenshot. If the words aren't found, it exits with code 2 and takes no screenshot.
 
@@ -166,37 +166,43 @@ node scripts/screenshot.cjs "https://wisequest.org/<path>/?t=$(date +%s)" /tmp/s
 
 Each request lives in **one Slack thread** in `#general`: the person's `/todo` message (or the accepted idea, or the website-request post) starts it, and **every** bot message about the request is a reply in that thread (never `reply_broadcast`). The bot also shows the status with a **reaction on the thread's first message**.
 
-### 3a. The first reply (queued)
+### 3a. The status card (owner rule, 2026-12-16: edit, don't add replies)
 
-- **One reply** when the request is queued (mention the requester only if they are the contact, slack skill section 1b):
-  ```
-  *📌 Request #61 · Remove two videos from Who is God*
-  حيّاكم الله، وجزاكم الله خيرًا 🌿
-  It is in the queue (2nd). I will reply here when it is live.
-  • Remove "How this is deceiving"   (one line per task, only when there are several)
-  • Remove "The soul & self"
-  🏷 <URL|v01.47.08> · 💬 No website change yet
-  ```
-  Add the whole queue order only when other requests are waiting too, and one line for any assumption you made.
-- Save `requests[<id>].slack = {channel: "C0CRK8CL3QE", ts: <thread ts>}` and `state.slack.threads[<thread ts>] = {kind: "request", id}`.
-- **Status reactions** on the thread's first message (Slack names): `eyes` queued · `writing_hand` in progress · `thinking_face` waiting for an answer · `100` done · `pray` declined · `ok_hand` reverted. Remove the previous one (`reactions.remove`) when it changes.
-- Short progress replies in the thread, only at key moments: "✍ Working on it now" (no mention), a question (3c), done (3b), declined or reverted (one line why).
+Each request has **one status card**: the bot's first reply in its thread, **edited at every step** with `chat.update` instead of posting new replies. It shows every step with an emoji and the **time it happened** (Pacific):
+```
+*📌 Request #66 · Jesus page: remove a phrase*
+حيّاكم الله، وجزاكم الله خيرًا 🌿
+✅ Received · Sun 13 Dec, 10:46 AM
+✅ Queued · 10:52 AM
+✅ Started · 11:03 AM
+✅ Checked on computer and phone · 11:09 AM
+✅ Live · 11:11 AM · v01.58.02 → v01.58.03 · see it live
+⏱ 25 min from request to live
+Reply `undo` here (or react ↩️) to undo it.
+🏷 version line
+```
+Steps not reached yet show ⬜; the current one shows ⏳ queued (with its place in line), ✍️ in progress, 🤔 waiting for an answer, 🙏 not done (with the reason) or ↩️ undone. Several tasks get one line each under the steps.
+
+- **Never write the card by hand:** build it with `node scripts/request-card.cjs <state.json> <id> [--greeting "<Arabic opening>"]` from the saved state, then send it with `slack-send.cjs chat.postMessage` (`thread_ts` = the thread, the first time; save the ts as `requests[<id>].card_ts`) or `chat.update` (`ts` = `card_ts`, every later step).
+- **Record the time of each step** the moment it happens (`date -u +%Y-%m-%dT%H:%M:%SZ`), as ISO UTC in `requests[<id>].steps`: `received` (the person's message time, from its ts), `queued`, `question`, `answered`, `declined`, `reverted`; and per task in `tasks[n].steps`: `started`, `checked` (desktop and phone check passed), `live` (deploy confirmed), `reverted`. Also save `tasks[n].version_before`, `version`, `live_url`, and `requests[<id>].reason` when declined. Then rebuild and edit the card. The same times go into `request-log.json` as `requests.<id>.steps` (times only, nothing else).
+- When the request is queued, **post the card** (Queued ⏳ with its place in line). Add one line under the card's headline only when needed: an assumption you made, or the parts and why if you split it. Mention the requester only if they are the contact (slack skill section 1b).
+- Starting a task, passing the checks, a declined or undone request: **edit the card only**, never a new reply.
+- Requests from before this rule (no `card_ts`): at their next step, post one card in their thread and save it; from then on edit it.
+- Save `requests[<id>].slack = {channel, ts: <thread ts>}` and `state.slack.threads[<thread ts>] = {kind: "request", id}`.
+- **Status reactions** on the thread's first message stay (Slack names): `eyes` queued · `writing_hand` in progress · `thinking_face` waiting for an answer · `100` done · `pray` declined · `ok_hand` reverted. Remove the previous one (`reactions.remove`) when it changes.
+- The only **new replies** in a request's thread are: the one-line **done** reply (3b), a **question** (3c), and answers to what people write there.
 
 ### 3b. When a task is done
 
-1. Set the `100` reaction (for the last task of the request; `writing_hand` stays while others remain).
-2. Reply in the thread (mention the requester only if they are the contact, slack skill section 1b; others are notified by following their thread):
-   - "✅ Live in vX → vY", what changed in one or two lines, `<https://wisequest.org/…|see it live>`, and the version line from `npx tsx scripts/version-log.ts links <merge_sha>`;
-   - the undo line: "Reply `undo` here (or react ↩️) to undo it.";
-   - screenshots only when section 2c says they help, uploaded into the thread with this text as the first image's comment.
-   - When the whole request is finished, add a closing duʿāʾ line.
-3. Save `version_before` with the task, and update `request-log.json` on `claude/telegram-state` (same worktree and retry rules as `state.json`): `requests.<id>.asked` = one or two sentences summarising what was asked (written when the request is queued), and `requests.<id>.tasks.<n>` = one sentence on what this task changed on the site (or `changed` for a one-task request, `outcome` when it ends without a change: answered, declined, on hold). Summaries only: never a person's name, never their message word for word (the repo is public). Then run `npx tsx scripts/version-log.ts publish` (failures there never block the reply).
+1. Record `tasks[n].steps.live`, edit the card, and set the `100` reaction (for the last task of the request; `writing_hand` stays while others remain).
+2. Post **one short reply** (edits never notify anyone, this does): `✅ #<id> is live · <https://wisequest.org/…|see it live>` (for one task of several: `✅ #<id>.<n> is live …`), plus at most one line on what changed if it is not obvious from the card. Mention the requester only if they are the contact (slack skill section 1b); others are notified because they follow their thread. Screenshots, only when section 2c says they help, are uploaded with this reply as the first image's comment. When the whole request is finished, add a closing duʿāʾ line.
+3. Save `version_before` with the task, and update `request-log.json` on `claude/telegram-state` (same worktree and retry rules as `state.json`): `requests.<id>.asked` = one or two sentences summarising what was asked (written when the request is queued), and `requests.<id>.tasks.<n>` = one sentence on what this task changed on the site (or `changed` for a one-task request, `outcome` when it ends without a change: answered, declined, on hold), and `requests.<id>.steps` = the step times. Summaries only: never a person's name, never their message word for word (the repo is public). Then run `npx tsx scripts/version-log.ts publish` (failures there never block the reply).
 
 ### 3c. Questions (the one exception)
 
 Questions are rare (section 1b). When one is truly needed:
 - **One reply** in the request's thread (mention the requester only if they are the contact, slack skill section 1b): `*🤔 Question · #<id> <title>*`, then **every** question numbered, with lettered options ("Reply with A or B").
-- The reaction becomes `thinking_face`.
+- The reaction becomes `thinking_face`; record `steps.question` and edit the card (🤔 line). When the answer arrives, record `steps.answered` and edit the card again.
 - A reply in the thread that answers it is the answer; continue from there.
 - No reminder message: an open question appears in the 6 PM "Waiting for you" note (bot-nudges A4).
 
@@ -217,7 +223,7 @@ Questions are rare (section 1b). When one is truly needed:
 - `/revert <id>` undoes every done task of that request, newest first, in one revert branch and PR.
 - Also remove that request's waiting tasks from the queue, if any.
 - Reverts are handled before the run's task and don't count as it.
-- **For a revert:** reply in the request's thread: `↩️ #<id> … · <vA> → <vB> · reverted` (versions from `version-log.ts links <revert merge_sha>`), set the `ok_hand` reaction, and react `+1` on the `/revert` / `undo` message.
+- **For a revert:** record `steps.reverted` (request and task), set `revert_reason` if one was given, and **edit the card** (↩️ Undone line with its time; versions from `version-log.ts links <revert merge_sha>` go in `version_before`/`version` of a `reverted` note if useful). No new reply: set the `ok_hand` reaction on the thread's first message and react `+1` on the `/revert` / `undo` message, which tells the person it was done.
 
 ## Rules
 

@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.61.00 — 2026-12-17 (minor)
+
+- Bot: one status card per request, edited at each step with its time; one short reply when live
+
 ## v01.60.00 — 2026-12-17 (minor)
 
 - Bot: reads the private #internal_dev channel; its requests are low priority (done after #general's) and stay in their threads there

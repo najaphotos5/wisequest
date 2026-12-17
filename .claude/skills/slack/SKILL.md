@@ -11,7 +11,7 @@ description: "The WiseQuest Slack workspace: the ONLY place the bot talks to peo
 
 **Reports channel `#reports`** (`C0CSN5Y7FTJ`, created 2026-12-11): the Friday weekly report (PDF with its summary, the highlights video in its thread) and every `/report` PDF go here as top-level posts; their discussion happens in their threads. The bot reads it (slack-updates.cjs) exactly like #general: replies in a report's thread are answered there, owners' reactions count as "read" (bot-nudges A3), and a clear change request in a report thread becomes a normal request (its own top-level post in #general, linked from the report thread). Nothing else is posted in #reports.
 
-**Internal developer channel `#internal_dev`** (`C0CTWPT454Y`, private, created 2026-12-15 by the owner): a second place for requests, with **lower priority** (owner rule, 2026-12-16). The bot reads it (slack-updates.cjs, `channels.internal`) and treats it exactly like #general for requests and commands: a `/todo` (relay message), a clear change request, or a top-level message there is a request whose **thread stays in #internal_dev** (`slack: {channel: "C0CTWPT454Y", ts}`), with the same reactions, progress replies, "✅ Live" and `undo`. Commands typed there are answered there. Its requests get `low: true` and their tasks wait **behind every task from #general, the website and direct messages** (task-queue section 2): the bot works on them only when no other task is ready. When a #internal_dev request is queued, its reply says it is in the internal queue and will be done after the other channel's requests. Nothing else is posted there: no ideas, reports, stories, reminders about ideas, or the evening note (its waiting items may still appear in the evening note in #general without quoting them). Never repeat its content in #general or anywhere public (the repo is public): in queue lists shown in #general, a low-priority task appears only as "#<id> internal task".
+**Internal developer channel `#internal_dev`** (`C0CTWPT454Y`, private, created 2026-12-15 by the owner): a second place for requests, with **lower priority** (owner rule, 2026-12-16). The bot reads it (slack-updates.cjs, `channels.internal`) and treats it exactly like #general for requests and commands: a `/todo` (relay message), a clear change request, or a top-level message there is a request whose **thread stays in #internal_dev** (`slack: {channel: "C0CTWPT454Y", ts}`), with the same reactions, status card, "✅ is live" reply and `undo`. Commands typed there are answered there. Its requests get `low: true` and their tasks wait **behind every task from #general, the website and direct messages** (task-queue section 2): the bot works on them only when no other task is ready. When a #internal_dev request is queued, its reply says it is in the internal queue and will be done after the other channel's requests. Nothing else is posted there: no ideas, reports, stories, reminders about ideas, or the evening note (its waiting items may still appear in the evening note in #general without quoting them). Never repeat its content in #general or anywhere public (the repo is public): in queue lists shown in #general, a low-priority task appears only as "#<id> internal task".
 
 **Reference channel `#resources`** (`C0CRBUQBGF9`, created 2026-12-11): one pinned message by the bot (ts `1797011729.191949`) with the useful links: the website's main pages, dev mode, the pinned guide, GitHub, the changelog and version logs, Google Analytics and the owners' admin links. The bot does **not** read or answer there; everything interactive stays in `#general`. When a link in it changes (a page is renamed, a new log or tool is added), edit that message with `slack-send.cjs chat.update` (channel `C0CRBUQBGF9`, the ts above). Never post anything else there.
 
@@ -57,12 +57,12 @@ Everyone else gets their replies in their own thread **without a mention**: Slac
 **The thread is the request.** Everything about it happens in the thread of the person's message:
 1. React `:eyes:` on the person's message.
 2. Reply **once** in its thread: "📌 Request #12 is in the queue (2nd). I will reply here when it is live." Mention the person only if they are the contact (section 1b).
-3. **Progress in the same thread**, short: "✍ Working on it now"; a question 🤔 (only when truly needed, task-queue 3c); and when done: "✅ Live in vX → vY" with the before → after version line and `<https://wisequest.org/…|see it live>`; mention the person only if they are the contact (section 1b); or 🙏 / ↩️ with one line why.
+3. **One status card, edited, not new replies** (owner rule, 2026-12-16; task-queue 3a): the bot's reply when the request is queued is its status card, built with `node scripts/request-card.cjs` and **edited with `chat.update`** at every step (queued ⏳, started ✍️, checked, live ✅, question 🤔, not done 🙏, undone ↩️), each with the time it happened. The only new bot replies in the thread are the one-line `✅ #12 is live · see it live` (edits don't notify, this does), a 🤔 question when truly needed (task-queue 3c), and answers to what people write there. Mention the person only if they are the contact (section 1b).
 4. **Status reactions** on the person's message: `eyes` queued · `writing_hand` in progress · `thinking_face` question · `100` done · `pray` declined · `ok_hand` reverted. Remove the previous one when it changes.
 
 **Replies in the thread = more about this feature.** Any reply by a person in a request's thread is about that feature:
 - A question or comment: answer in the thread.
-- A further change to the same feature ("also make it bigger", "add the Arabic too"): a **follow-up task of the same request** (`task-queue`: same request id, next task number, e.g. #12.2), queued like any task. Acknowledge in the thread ("📌 Added to request #12 (2nd in the queue)") and report progress and "✅ Live" in the same thread.
+- A further change to the same feature ("also make it bigger", "add the Arabic too"): a **follow-up task of the same request** (`task-queue`: same request id, next task number, e.g. #12.2), queued like any task. Add the new task to the request's status card (edit it; it shows the task line and its place in the queue) and post the one-line "✅ #12.2 is live" in the same thread when done.
 - Something unrelated: answer in the thread that it is a new request, and treat it as one (its own thread: ask the person to post it in the channel, or, if clear, queue it and keep its progress in this thread, saying so).
 - A reply `undo` (or a ↩️ `leftwards_arrow_with_hook` reaction on the done reply) from the requester or an owner: revert that change (ask once before reverting a large change).
 
@@ -84,7 +84,7 @@ A `/todo` also wakes the hourly assistant at once (bot-operations, wake-up runs)
 ## 4. Ideas, reports and stories: posted in the channel, discussed in their threads
 
 - **Daily idea, Thursday site check, 🙋 input requests:** a top-level post in `#general` (save `slack_ts` in `suggestions.json` and `state.slack.threads[ts] = {kind: "idea", id}`). Last line: "React 👍 to do it, 👎 to skip, or reply in the thread with your suggestions."
-  - `+1` / `white_check_mark` = accept (accept) → it becomes a request: reply in the idea's thread "📌 Request #13 is in the queue", and from then on **the idea's thread is the request's thread** (progress and "✅ Live" there, as section 3).
+  - `+1` / `white_check_mark` = accept (accept) → it becomes a request: post the request's status card in the idea's thread (task-queue 3a), and from then on **the idea's thread is the request's thread** (status card and "✅ is live" there, as section 3).
   - `-1` = skip.
   - **Replies in the idea's thread** are suggestions: adjust the idea (an accepted adjustment = accepted idea, with the change), answer questions, and treat a further clear ask there as a follow-up task of that idea's request. A reply that is a new, different suggestion becomes its own request (say so in the thread).
 - **Friday report:** `upload` the PDF with the report as `initial_comment`, the video in its thread. Owners react to it once read (any reaction by an owner = read, bot-nudges A3). Replies in its thread are answered there; clear asks become requests in that thread.
@@ -101,7 +101,7 @@ Commands work in `#general`, `#internal_dev` and in direct messages to the bot, 
 
 | Message | Where |
 |---|---|
-| The one reply to a request, its progress, questions and "✅ Live" | the request's thread |
+| A request's status card (edited at every step), its questions and the one-line "✅ is live" | the request's thread |
 | Follow-ups on a feature (more changes, questions) | the same thread |
 | Daily idea, site check, 🙋 input requests, stories | top-level in `#general`; discussion in their threads |
 | Friday report, `/report` PDFs | top-level in `#reports` (`C0CSN5Y7FTJ`); discussion in their threads |
@@ -128,7 +128,7 @@ Type `/todo` and your request here, in English or Arabic. Example: /todo Add fas
 Your request then appears in this channel; within the hour the bot reacts 👀 and answers in its thread.
 
 *2️⃣ Follow it in its thread*
-The bot writes the progress in the thread and tells you there when it is live, with the website version before → after. Reply in the thread to ask something or to add more changes to the same feature (no /todo needed there). Reply `undo` there to undo it.
+The bot keeps one status card in the thread and updates it at every step, with the time of each: ✅ received · ⏳ queued · ✍️ started · ✅ checked on computer and phone · ✅ live (website version before → after). You get a short notification when it is live. Reply in the thread to ask something or to add more changes to the same feature (no /todo needed there). Reply `undo` there to undo it.
 
 *3️⃣ Ideas, the weekly report and stories*
 Every morning at 6 AM Pacific (except Fridays) the bot posts one improvement idea here: react 👍 to do it, 👎 to skip, or reply in its thread with your own suggestions. On Fridays the weekly report with the full PDF analysis arrives in <#C0CSN5Y7FTJ>; owners, react to it once read. `/report` sends one there any time. Stories are shared on Tuesdays, Thursdays and Saturdays.
@@ -142,7 +142,7 @@ The bot completes one task each hour and checks it on computer and phone. `/queu
 Owners only: `/pause` · `/resume` · `/priority 12`
 
 *6️⃣ Reactions from the bot*
-👀 seen · ✍ working on it · 💯 done and live · 🤔 a question for you · 🙏 cannot be done · 👌 undone
+👀 seen · ✍ working on it · 💯 done and live · 🤔 a question for you · 🙏 cannot be done · 👌 undone (the same steps, with times, are on the status card; ⬜ = not yet)
 
 *7️⃣ Reminders and problems*
 An idea with no answer gets one reminder in its thread after 3 hours (8 AM–9 PM); at 6 PM a 🕖 Waiting for you note lists anything still waiting. `/quiet` pauses reminders until the next morning. No reply within two hours? Please send it again.
@@ -157,6 +157,7 @@ Add to each hourly run summary: "Slack: n new messages, n requests, n reactions"
 ## Lessons
 
 <!-- Newest first. -->
+- 2026-12-16: Owner: fewer replies. Each request has one status card, edited at every step with emoji and the time of each step (`scripts/request-card.cjs`, task-queue 3a); the only new replies are a needed question and a one-line "✅ is live" (edits never notify).
 - 2026-12-13: Owner: ping only the main developer contact (`state.slack.contact`) on daily ideas, reports and analysis, and replies to his questions; never mention anyone else (section 1b of the slack skill).
 - 2026-12-11: Owner: "Remove telegram and telegram logic." Slack is now the only place; the Telegram skills and scripts were deleted (the state branch keeps its old name `claude/telegram-state`).
 - 2026-12-11: Owner asked for only one channel: #requests renamed #main; #announcements, #random and #wisequestwebpage deleted. Slack posting made independent of Telegram (the weekly report of 2026-12-11 was lost because Telegram failed and the routine stopped before Slack).

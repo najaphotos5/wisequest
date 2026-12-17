@@ -96,7 +96,7 @@ function prBranches(): Map<number, string> | null {
 
 type StateTask = { n?: number; title?: string; status?: string; pr?: number; merge_sha?: string; version?: string };
 type StateReq = { id: number; status?: string; summary?: string; pr?: number; merge_sha?: string; version?: string; tasks?: StateTask[] };
-type LogEntry = { asked?: string; changed?: string; outcome?: string; tasks?: Record<string, string> };
+type LogEntry = { asked?: string; changed?: string; outcome?: string; tasks?: Record<string, string>; steps?: Record<string, string> };
 
 /** A JSON file from the bot's state branch (claude/telegram-state), or null. */
 function stateFile<T>(name: string): T | null {
@@ -182,6 +182,15 @@ function build(dir: string) {
     if (e.asked) parts.push(`**Asked:** ${e.asked}`, "");
     if (e.changed) parts.push(`**Changed:** ${e.changed}`, "");
     if (e.outcome) parts.push(`**Outcome:** ${e.outcome}`, "");
+    // Step times recorded by the bot's status card (task-queue 3a), shown in Pacific time.
+    if (e.steps && Object.keys(e.steps).length) {
+      const fmt = (iso: string) => new Date(iso).toLocaleString("en-US", { timeZone: "America/Los_Angeles", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+      const order = ["received", "queued", "question", "answered", "started", "checked", "live", "declined", "reverted"];
+      const tl = order.filter((k) => e.steps![k]).map((k) => `${k} ${fmt(e.steps![k])}`).join(" → ");
+      const mins = e.steps.received && e.steps.live ? Math.round((Date.parse(e.steps.live) - Date.parse(e.steps.received)) / 60000) : null;
+      const took = mins === null ? "" : mins < 60 ? ` (${mins} min to live)` : ` (${Math.round(mins / 6) / 10} h to live)`;
+      parts.push(`**Timeline (Pacific):** ${tl}${took}`, "");
+    }
     if (rows.length) {
       let k = 0;
       const lines = rows.map((r) => {
