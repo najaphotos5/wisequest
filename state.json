@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 73,
+  "next_id": 74,
   "requests": [
     {
       "id": 1,
@@ -1670,7 +1670,7 @@
     },
     {
       "id": 72,
-      "status": "done",
+      "status": "queued",
       "slack": {
         "channel": "C0CRK8CL3QE",
         "ts": "1797516385.888949"
@@ -1700,9 +1700,51 @@
             "checked": "2026-12-17T20:09:37Z",
             "live": "2026-12-17T20:09:37Z"
           }
+        },
+        {
+          "n": 2,
+          "title": "Make the study-group link stand out (label or card)",
+          "status": "queued",
+          "details": "On /learn/quran/ (content/pages/learn/quran.mdx): make the link 'Join our Quran Study Group' (to /local) stand out better, e.g. as a label, button or card. Keep the wording 'Interested in learning more about the Holy Quran?' and 'explore timeless wisdom in a respectful, enriching environment.'"
         }
       ],
       "card_ts": "1797537738.174899"
+    },
+    {
+      "id": 73,
+      "status": "done",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1797541768.168219"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "source": "slack",
+      "theme": "clarity",
+      "title": "Quran page: fix the QR translations section",
+      "summary": "Quran page QR chart section: new title, uncropped clickable chart, audio card merged (v01.61.02)",
+      "steps": {
+        "received": "2026-12-17T21:29:28Z",
+        "queued": "2026-12-17T21:37:37Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Fix the QR translations section on the Quran page",
+          "status": "done",
+          "details": "On /learn/quran/: new title for the QR section (click or scan to download a Quran translation in your favorite language or listen to audio); chart image uncropped and linking to /wp/2024-01-translation_of_the_quran.pdf; remove the separate 'Audio translations of the Quran' card.",
+          "pr": 80,
+          "merge_sha": "caa649588888404c65488c46fe69f3b66ed3be5a",
+          "version": "v01.61.02",
+          "version_before": "v01.61.01",
+          "live_url": "https://wisequest.org/learn/quran/",
+          "steps": {
+            "started": "2026-12-17T21:39:37Z",
+            "checked": "2026-12-17T21:55:37Z",
+            "live": "2026-12-17T22:15:37Z"
+          }
+        }
+      ],
+      "card_ts": "1797545848.814719"
     }
   ],
   "awaiting": [
@@ -2530,9 +2572,19 @@
       "request_id": 72,
       "sent_at": 1797538185,
       "closed": false
+    },
+    {
+      "key": "d73.1",
+      "kind": "done",
+      "ts": "1797545858.662409",
+      "request_id": 73,
+      "sent_at": 1797545863,
+      "closed": false
     }
   ],
-  "queue": [],
+  "queue": [
+    "72.2"
+  ],
   "recent_phrases": [
     "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647 \u0648\u0645\u0646\u0651\u0647\u060c \u0648\u0623\u0633\u0639\u062f \u0627\u0644\u0644\u0647 \u0623\u0648\u0642\u0627\u062a\u0643\u0645",
     "\u0646\u0641\u0639 \u0627\u0644\u0644\u0647 \u0628\u0643\u0645 \u0627\u0644\u0625\u0633\u0644\u0627\u0645 \u0648\u0627\u0644\u0645\u0633\u0644\u0645\u064a\u0646",
@@ -2586,11 +2638,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797544899,
-    "run": "2026-12-17T22:01Z"
-  },
-  "last_run_at": 1797541324,
+  "lock": null,
+  "last_run_at": 1797545863,
   "health": {
     "failures": 0
   },
@@ -2627,7 +2676,7 @@
     }
   },
   "slack": {
-    "last_read": 1797541324,
+    "last_read": 1797545863,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -2700,7 +2749,9 @@
       "1797530567.583919": 1797534123,
       "1797530573.582959": 1797534123,
       "1797530576.951099": 1797534123,
-      "1797535009.621749": true
+      "1797535009.621749": true,
+      "1797541768.168219": true,
+      "1797542985.595619": true
     },
     "owners": [
       "U0CRQTX6QCC"
@@ -2761,6 +2812,10 @@
       "1797516385.888949": {
         "kind": "request",
         "id": 72
+      },
+      "1797541768.168219": {
+        "kind": "request",
+        "id": 73
       }
     },
     "contact": "U0CSMKXHLQ0"
