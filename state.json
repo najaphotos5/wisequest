@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 72,
+  "next_id": 73,
   "requests": [
     {
       "id": 1,
@@ -1667,6 +1667,42 @@
           "version_before": "v01.59.00"
         }
       ]
+    },
+    {
+      "id": 72,
+      "status": "done",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1797516385.888949"
+      },
+      "from_suggestion": "1797516385.888949",
+      "theme": "accessibility",
+      "title": "Make two links on the Quran page clearer",
+      "summary": "Quran page: clearer study-group and credit link text (v01.61.01)",
+      "source": "slack",
+      "steps": {
+        "received": "2026-12-17T19:16:49Z",
+        "queued": "2026-12-17T20:02:12Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Make two links on the Quran page clearer",
+          "status": "done",
+          "details": "On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx) make two link fixes. (1) Line ~21: change '[Join our Quran Study Group – Explore timeless wisdom in a respectful, enriching environment. Click here](/local)' so only 'Join our Quran Study Group' is the link and the rest is plain text, e.g. '[Join our Quran Study Group](/local): explore timeless wisdom in a respectful, enriching environment.' (keep the sentence 'Interested in learning more about the Holy Quran?' before it; no 'Click here'). (2) Last line (~124): change '\\*credit: [https://www.islamfaith.com/prove-the-quran-from-god/](https://www.islamfaith.com/prove-the-quran-from-god/)' to 'Credit: [islamfaith.com, Prove the Quran is from God](https://www.islamfaith.com/prove-the-quran-from-god/)', same URL. Do not change any Quran text, verses, videos or other wording.",
+          "pr": 79,
+          "merge_sha": "28fb692749009c83a2675bc64e9f9447a026a7bc",
+          "version": "v01.61.01",
+          "version_before": "v01.61.00",
+          "live_url": "https://wisequest.org/learn/quran/",
+          "steps": {
+            "started": "2026-12-17T20:09:37Z",
+            "checked": "2026-12-17T20:09:37Z",
+            "live": "2026-12-17T20:09:37Z"
+          }
+        }
+      ],
+      "card_ts": "1797537738.174899"
     }
   ],
   "awaiting": [
@@ -2486,6 +2522,14 @@
       "reminders": 1,
       "reminded_at": 1797530527,
       "closed": true
+    },
+    {
+      "key": "d72.1",
+      "kind": "done",
+      "ts": "1797538178.310889",
+      "request_id": 72,
+      "sent_at": 1797538185,
+      "closed": false
     }
   ],
   "queue": [],
@@ -2519,7 +2563,9 @@
     "جزاكم الله خيرًا، على بركة الله",
     "الحمد لله، تمّ بفضله وتوفيقه",
     "وفقكم الله وبارك فيكم",
-    "حياكم الله، تذكير لطيف"
+    "حياكم الله، تذكير لطيف",
+    "حياكم الله، على بركة الله",
+    "أحسن الله إليكم"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -2540,11 +2586,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797537702,
-    "run": "2026-12-17T20:01Z"
-  },
-  "last_run_at": 1797534123,
+  "lock": null,
+  "last_run_at": 1797538185,
   "health": {
     "failures": 0
   },
@@ -2581,7 +2624,7 @@
     }
   },
   "slack": {
-    "last_read": 1797534123,
+    "last_read": 1797538185,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -2653,7 +2696,8 @@
       "1797530524.034109": 1797534123,
       "1797530567.583919": 1797534123,
       "1797530573.582959": 1797534123,
-      "1797530576.951099": 1797534123
+      "1797530576.951099": 1797534123,
+      "1797535009.621749": true
     },
     "owners": [
       "U0CRQTX6QCC"
@@ -2711,7 +2755,10 @@
         "kind": "request",
         "id": 71
       },
-      "1797516385.888949": null
+      "1797516385.888949": {
+        "kind": "request",
+        "id": 72
+      }
     },
     "contact": "U0CSMKXHLQ0"
   },

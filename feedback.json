@@ -46,6 +46,9 @@
     },
     "1797343787.365809": {
       "+1": 1
+    },
+    "1797516385.888949": {
+      "+1": 1
     }
   },
   "adoptions": [
@@ -161,6 +164,12 @@
       "suggestion_ts": "1797343787.365809",
       "request_id": 71,
       "date": "2026-12-16",
+      "via": "reaction"
+    },
+    {
+      "suggestion_ts": "1797516385.888949",
+      "request_id": 72,
+      "date": "2026-12-17",
       "via": "reaction"
     }
   ],
@@ -625,6 +634,13 @@
       "date": "2026-12-16",
       "theme": "other",
       "page": "/qa/is-life-a-punishment-for-original-sin/",
+      "reverted": false
+    },
+    {
+      "request_id": 72,
+      "date": "2026-12-17",
+      "theme": "accessibility",
+      "page": "/learn/quran/",
       "reverted": false
     }
   ]

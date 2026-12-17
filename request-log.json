@@ -319,6 +319,17 @@
       "tasks": {
         "1": "Added a Related line at the end of both answers linking each other and the Jesus page."
       }
+    },
+    "72": {
+      "asked": "Accepted idea: make two links on the Quran page clearer.",
+      "tasks": {
+        "1": "Study-group link now only its name, \"Click here\" removed; credit link named."
+      },
+      "steps": {
+        "received": "2026-12-17T19:16:49Z",
+        "queued": "2026-12-17T20:02:12Z",
+        "live": "2026-12-17T20:09:37Z"
+      }
     }
   }
 }
