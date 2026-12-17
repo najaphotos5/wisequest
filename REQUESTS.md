@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-16 23:02 UTC._
+_Updated 2026-12-17 06:01 UTC._
 
 ## Request 71
 
@@ -212,11 +212,11 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-09 | [v01.45.07](https://github.com/najaphotos5/wisequest/commit/b812c4f5c88e440883d4f102f12e7f2b5eacbd1b) → [v01.45.08](https://github.com/najaphotos5/wisequest/commit/fb57fd0c1412e5c3413bd6d2f007fe8a68a298b5) | Free Quran page: a clearer search title and description; nothing visible on the page changed. | [changes](https://github.com/najaphotos5/wisequest/compare/b812c4f5c88e...fb57fd0c1412) · [PR #60](https://github.com/najaphotos5/wisequest/pull/60) |
+| task 1 | 2026-12-09 | — → [v01.45.08](https://github.com/najaphotos5/wisequest/commit/fb57fd0c1412e5c3413bd6d2f007fe8a68a298b5) | Free Quran page: a clearer search title and description; nothing visible on the page changed. | [changes](https://github.com/najaphotos5/wisequest/commit/fb57fd0c1412e5c3413bd6d2f007fe8a68a298b5) · [PR #60](https://github.com/najaphotos5/wisequest/pull/60) |
 
 ## Request 53
 
-**Telegram bot: every message states the version and whether the website changed**
+**Bot messages state the version and whether the website changed**
 
 Status: ✅ Done
 
@@ -224,23 +224,15 @@ Status: ✅ Done
 
 **Changed:** Bot messages now end with a version line saying whether the website changed, it was a reply only, or more information is needed.
 
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-09 | [v01.45.06](https://github.com/najaphotos5/wisequest/commit/0c2275ca688396643a8a80ac3ac6f8bbb28f818c) → [v01.45.07](https://github.com/najaphotos5/wisequest/commit/b812c4f5c88e440883d4f102f12e7f2b5eacbd1b) | Bot messages now end with a version line saying whether the website changed, it was a reply only, or more information is needed. | [changes](https://github.com/najaphotos5/wisequest/compare/0c2275ca6883...b812c4f5c88e) · [PR #59](https://github.com/najaphotos5/wisequest/pull/59) |
-
 ## Request 52
 
-**Homepage: suffering card inside Questions people ask, above See all questions**
+**Homepage: suffering card moved inside Questions people ask**
 
 Status: ✅ Done
 
 **Asked:** Put the 'Why is there suffering' card inside 'Questions people ask', above 'See all questions' (follow-up to request 51).
 
 **Changed:** Homepage: the card sits inside 'Questions people ask', just above 'See all questions'.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-09 | — → [v01.45.06](https://github.com/najaphotos5/wisequest/commit/0c2275ca688396643a8a80ac3ac6f8bbb28f818c) | Homepage: the card sits inside 'Questions people ask', just above 'See all questions'. | [changes](https://github.com/najaphotos5/wisequest/commit/0c2275ca688396643a8a80ac3ac6f8bbb28f818c) · [PR #58](https://github.com/najaphotos5/wisequest/pull/58) |
 
 ## Request 51
 

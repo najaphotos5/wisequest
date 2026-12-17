@@ -3,10 +3,12 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-16 23:02 UTC._
+_Updated 2026-12-17 06:01 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.61.00](https://github.com/najaphotos5/wisequest/commit/41290ecddfa04fd9b23dcb5b7f76d1883f9164a2) | 2026-12-16 | Bot: one status card per request, edited at each step with its time; one short reply when live |  |
+| [v01.60.00](https://github.com/najaphotos5/wisequest/commit/d6c22524649358cf29573eab47dbc0712d1a6213) | 2026-12-16 | Bot: reads the private #internal_dev channel; its requests are low priority (done after #general's) and stay in their threads there |  |
 | [v01.59.01](https://github.com/najaphotos5/wisequest/commit/44eac6337163744faec05ca74a8dd64d2747ec97) | 2026-12-16 | Linked the two sin-and-forgiveness answers to each other and to the Jesus page | [#71.1](REQUESTS.md#request-71) |
 | [v01.59.00](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) | 2026-12-15 | Dawah Toolkit is now private | [#70.1](REQUESTS.md#request-70) |
 | [v01.58.08](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) | 2026-12-15 | Moved Prayer and supplication from the Dawah Toolkit to the New Muslims page | [#69.1](REQUESTS.md#request-69) |
@@ -55,5 +57,3 @@ _Updated 2026-12-16 23:02 UTC._
 | [v01.46.00](https://github.com/najaphotos5/wisequest/commit/fe18af78316a063141febcdb6d98bf1b469fa038) | 2026-12-09 | Telegram bot: every message links the version before and after to its commits; new /requests command; request and version logs on the claude/version-log branch |  |
 | [v01.45.09](https://github.com/najaphotos5/wisequest/commit/37848a772c725a1640f1c9ee97ac315beb5f9d8f) | 2026-12-10 | Renamed Teachings page to Sample Teachings of Prophet Muhammad ﷺ | [#55.1](REQUESTS.md#request-55) |
 | [v01.45.08](https://github.com/najaphotos5/wisequest/commit/fb57fd0c1412e5c3413bd6d2f007fe8a68a298b5) | 2026-12-09 | Free Quran page: clearer Google title and description | [#54.1](REQUESTS.md#request-54) |
-| [v01.45.07](https://github.com/najaphotos5/wisequest/commit/b812c4f5c88e440883d4f102f12e7f2b5eacbd1b) | 2026-12-09 | Telegram bot: every message states the version and whether the website changed | [#53.1](REQUESTS.md#request-53) |
-| [v01.45.06](https://github.com/najaphotos5/wisequest/commit/0c2275ca688396643a8a80ac3ac6f8bbb28f818c) | 2026-12-09 | Homepage: suffering card inside Questions people ask, above See all questions | [#52.1](REQUESTS.md#request-52) |
