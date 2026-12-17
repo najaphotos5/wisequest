@@ -244,5 +244,16 @@
     "reminder": "D14",
     "backlog_id": "B22",
     "todo": "On https://wisequest.org/ : an owner replied about registering the site in Google Search Console and Bing Webmaster Tools. If the reply is C with a verification tag, add that tag to the homepage metadata (app/layout.tsx metadata.verification, google and/or other.msvalidate.01) and release; if A or B, just mark backlog B22 done/step progressed and thank them. Do not invent tag values."
+  },
+  {
+    "date": "2026-12-17",
+    "theme": "accessibility",
+    "page": "/learn/quran/",
+    "title": "Make two links on the Quran page clearer",
+    "slack_ts": "1797516385.888949",
+    "sent_at": 1797516393,
+    "reminder": "D8",
+    "backlog_id": "B7",
+    "todo": "On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx) make two link fixes. (1) Line ~21: change '[Join our Quran Study Group – Explore timeless wisdom in a respectful, enriching environment. Click here](/local)' so only 'Join our Quran Study Group' is the link and the rest is plain text, e.g. '[Join our Quran Study Group](/local): explore timeless wisdom in a respectful, enriching environment.' (keep the sentence 'Interested in learning more about the Holy Quran?' before it; no 'Click here'). (2) Last line (~124): change '\\*credit: [https://www.islamfaith.com/prove-the-quran-from-god/](https://www.islamfaith.com/prove-the-quran-from-god/)' to 'Credit: [islamfaith.com, Prove the Quran is from God](https://www.islamfaith.com/prove-the-quran-from-god/)', same URL. Do not change any Quran text, verses, videos or other wording."
   }
 ]
