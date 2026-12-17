@@ -1670,7 +1670,7 @@
     },
     {
       "id": 72,
-      "status": "queued",
+      "status": "done",
       "slack": {
         "channel": "C0CRK8CL3QE",
         "ts": "1797516385.888949"
@@ -1678,7 +1678,7 @@
       "from_suggestion": "1797516385.888949",
       "theme": "accessibility",
       "title": "Make two links on the Quran page clearer",
-      "summary": "Quran page: clearer study-group and credit link text (v01.61.01)",
+      "summary": "Quran page: study-group link is now a button in a card (v01.61.03)",
       "source": "slack",
       "steps": {
         "received": "2026-12-17T19:16:49Z",
@@ -1704,15 +1704,25 @@
         {
           "n": 2,
           "title": "Make the study-group link stand out (label or card)",
-          "status": "queued",
-          "details": "On /learn/quran/ (content/pages/learn/quran.mdx): make the link 'Join our Quran Study Group' (to /local) stand out better, e.g. as a label, button or card. Keep the wording 'Interested in learning more about the Holy Quran?' and 'explore timeless wisdom in a respectful, enriching environment.'"
+          "status": "done",
+          "details": "On /learn/quran/ (content/pages/learn/quran.mdx): make the link 'Join our Quran Study Group' (to /local) stand out better, e.g. as a label, button or card. Keep the wording 'Interested in learning more about the Holy Quran?' and 'explore timeless wisdom in a respectful, enriching environment.'",
+          "pr": 81,
+          "merge_sha": "5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2",
+          "version": "v01.61.03",
+          "version_before": "v01.61.02",
+          "live_url": "https://wisequest.org/learn/quran/",
+          "steps": {
+            "started": "2026-12-17T23:03:30Z",
+            "checked": "2026-12-17T23:10:00Z",
+            "live": "2026-12-17T23:19:00Z"
+          }
         }
       ],
       "card_ts": "1797537738.174899"
     },
     {
       "id": 73,
-      "status": "done",
+      "status": "queued",
       "slack": {
         "channel": "C0CRK8CL3QE",
         "ts": "1797541768.168219"
@@ -1742,6 +1752,12 @@
             "checked": "2026-12-17T21:55:37Z",
             "live": "2026-12-17T22:15:37Z"
           }
+        },
+        {
+          "n": 2,
+          "title": "Reword the QR download sentence on the Quran page",
+          "status": "queued",
+          "details": "On /learn/quran/ (content/pages/learn/quran.mdx), the sentence under 'Download or listen to the Quran in your favorite language' reads: 'scan a QR code on the chart below with your phone, or click the chart to open the PDF.' It needs rewording because the QR codes inside the PDF file are also clickable (so on the PDF, people can click or scan them). Keep the meaning: scan or click a code to download a translation or listen to the audio translation."
         }
       ],
       "card_ts": "1797545848.814719"
@@ -2571,7 +2587,7 @@
       "ts": "1797538178.310889",
       "request_id": 72,
       "sent_at": 1797538185,
-      "closed": false
+      "closed": true
     },
     {
       "key": "d73.1",
@@ -2580,34 +2596,20 @@
       "request_id": 73,
       "sent_at": 1797545863,
       "closed": false
+    },
+    {
+      "key": "d72.2",
+      "kind": "done",
+      "ts": "1797549425.685059",
+      "request_id": 72,
+      "sent_at": 1797549436,
+      "closed": false
     }
   ],
   "queue": [
-    "72.2"
+    "73.2"
   ],
   "recent_phrases": [
-    "تم بفضل الله ومنّه، وأسعد الله أوقاتكم",
-    "نفع الله بكم الإسلام والمسلمين",
-    "الحمد لله على التيسير، وبارك الله فيكم على هذا الاقتراح",
-    "اللهم اجعله سببًا في هداية من يشاهده",
-    "أسعد الله أوقاتك، وبارك الله في متابعتك",
-    "لك منا خالص الدعاء",
-    "طابت أوقاتكم، ونفع الله بكم",
-    "ثبتكم الله على الخير",
-    "أسعد الله مساءكم بكل خير",
-    "وفقكم الله لما يحب ويرضى",
-    "أبشروا بالخير، تمّ بحمد الله",
-    "دمتم بخير وسعادة",
-    "طاب يومكم بكل خير",
-    "جزاكم الله خيرًا على صبركم",
-    "أسعد الله صباحكم بالخير",
-    "وفقكم الله لكل خير",
-    "أبشروا بالخير، جاري العمل عليه بإذن الله",
-    "تمّ بحمد الله",
-    "نفع الله بكم",
-    "أبشر، حاضر",
-    "على بركة الله",
-    "حاضر، ولا يهمك",
     "تم بفضل الله ومنّه",
     "بوركتم وبورك سعيكم، تمّ بحمد الله",
     "أحسن الله إليكم",
@@ -2617,7 +2619,9 @@
     "وفقكم الله وبارك فيكم",
     "حياكم الله، تذكير لطيف",
     "حياكم الله، على بركة الله",
-    "أحسن الله إليكم"
+    "أحسن الله إليكم",
+    "بارك الله فيكم",
+    "جزاكم الله خيرًا"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -2638,11 +2642,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797548502,
-    "run": "2026-12-17T23:01Z"
-  },
-  "last_run_at": 1797545863,
+  "lock": null,
+  "last_run_at": 1797549436,
   "health": {
     "failures": 0
   },
@@ -2679,7 +2680,7 @@
     }
   },
   "slack": {
-    "last_read": 1797545863,
+    "last_read": 1797549436,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -2754,7 +2755,10 @@
       "1797530576.951099": 1797534123,
       "1797535009.621749": true,
       "1797541768.168219": true,
-      "1797542985.595619": true
+      "1797542985.595619": true,
+      "1797546208.630409": true,
+      "1797549425.685059": true,
+      "1797549426.185849": true
     },
     "owners": [
       "U0CRQTX6QCC"
