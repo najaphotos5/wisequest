@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.61.01 — 2026-12-17 (patch)
+
+- Quran page: clearer study-group and credit link text
+
 ## v01.61.00 — 2026-12-17 (minor)
 
 - Bot: one status card per request, edited at each step with its time; one short reply when live
