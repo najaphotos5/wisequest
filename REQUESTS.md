@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-17 20:09 UTC._
+_Updated 2026-12-17 21:02 UTC._
 
 ## Request 72
 
@@ -212,7 +212,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-10 | [v01.45.08](https://github.com/najaphotos5/wisequest/commit/fb57fd0c1412e5c3413bd6d2f007fe8a68a298b5) → [v01.45.09](https://github.com/najaphotos5/wisequest/commit/37848a772c725a1640f1c9ee97ac315beb5f9d8f) | The page title, homepage card and Learn menu now say 'Sample Teachings'; the web address is unchanged. | [changes](https://github.com/najaphotos5/wisequest/compare/fb57fd0c1412...37848a772c72) · [PR #61](https://github.com/najaphotos5/wisequest/pull/61) |
+| task 1 | 2026-12-10 | — → [v01.45.09](https://github.com/najaphotos5/wisequest/commit/37848a772c725a1640f1c9ee97ac315beb5f9d8f) | The page title, homepage card and Learn menu now say 'Sample Teachings'; the web address is unchanged. | [changes](https://github.com/najaphotos5/wisequest/commit/37848a772c725a1640f1c9ee97ac315beb5f9d8f) · [PR #61](https://github.com/najaphotos5/wisequest/pull/61) |
 
 ## Request 54
 
@@ -223,10 +223,6 @@ Status: ✅ Done
 **Asked:** Give the Free Quran page a clearer Google title and description (accepted idea).
 
 **Changed:** Free Quran page: a clearer search title and description; nothing visible on the page changed.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-09 | — → [v01.45.08](https://github.com/najaphotos5/wisequest/commit/fb57fd0c1412e5c3413bd6d2f007fe8a68a298b5) | Free Quran page: a clearer search title and description; nothing visible on the page changed. | [changes](https://github.com/najaphotos5/wisequest/commit/fb57fd0c1412e5c3413bd6d2f007fe8a68a298b5) · [PR #60](https://github.com/najaphotos5/wisequest/pull/60) |
 
 ## Request 53
 
