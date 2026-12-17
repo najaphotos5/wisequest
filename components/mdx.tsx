@@ -48,7 +48,7 @@ export function Callout({ title, children }: { title?: string; children: ReactNo
   return (
     <aside className="not-prose my-8 rounded-2xl bg-brand-soft p-6">
       {title && <p className="font-serif text-lg font-semibold text-ink">{title}</p>}
-      <div className="mt-2 space-y-3 text-ink [&_a]:font-semibold [&_a]:text-brand [&_a]:underline">{children}</div>
+      <div className="mt-2 space-y-3 text-ink [&_a]:font-semibold [&_a]:text-brand [&_a]:underline [&_a.btn-primary]:text-brand-ink [&_a.btn-primary]:no-underline">{children}</div>
     </aside>
   );
 }
