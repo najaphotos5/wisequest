@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.60.00 — 2026-12-17 (minor)
+
+- Bot: reads the private #internal_dev channel; its requests are low priority (done after #general's) and stay in their threads there
+
 ## v01.59.01 — 2026-12-16 (patch)
 
 - Linked the two sin-and-forgiveness answers to each other and to the Jesus page

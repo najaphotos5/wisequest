@@ -3,19 +3,20 @@
  *
  *   node scripts/slack-updates.cjs [--since <unix seconds>] [--days N] [--lookback-days N]
  *
- * Reads #general and every direct message to the bot: every message from --since (default: the last --days, default 3),
+ * Reads #general, #reports, #internal_dev and every direct message to the bot: every message from --since (default: the last --days, default 3),
  * PLUS every post of the last --lookback-days (default 14) with its whole thread, so a new reply or reaction on an
  * OLDER post (yesterday's idea, a request from last week, a "✅ Live" reply someone reacts ↩️ to) is never missed.
  * Messages older than --since carry "old": true; their reactions are current. The routine compares everything with
  * state.slack (seen message ts, recorded reactions) to find what is new; nothing here changes Slack.
  *
- * Prints JSON { since, lookback, bot_user_id, channels: { requests: [...], dm: [...] }, counts } ("requests" = #general).
+ * Prints JSON { since, lookback, bot_user_id, channels: { requests: [...], reports: [...], internal: [...], dm: [...] }, counts } ("requests" = #general, "internal" = #internal_dev).
  * Each message: { ts, thread_ts?, user, bot?, text, reactions: [{name, users}], files: [{name, mimetype}], reply_count?, channel }.
  * Token: env SLACK_BOT_TOKEN (never printed).
  */
 const TOKEN = process.env.SLACK_BOT_TOKEN;
 if (!TOKEN) { console.error("SLACK_BOT_TOKEN is not set"); process.exit(1); }
-const CHANNELS = { requests: "C0CRK8CL3QE", reports: "C0CSN5Y7FTJ" }; // #general (everything) and #reports (weekly report and /report PDFs); #main was deleted
+// #general (everything), #reports (weekly report and /report PDFs) and #internal_dev (private; LOW-priority requests, slack skill). #main was deleted
+const CHANNELS = { requests: "C0CRK8CL3QE", reports: "C0CSN5Y7FTJ", internal: "C0CTWPT454Y" };
 
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? Number(args[i + 1]) : d; };

@@ -5,7 +5,7 @@ description: "Every command members can send to the WiseQuest bot in Slack #gene
 
 # Bot commands (Slack)
 
-**Where:** in Slack `#general` (top-level or in any thread) and in direct messages to the bot. Commands are Slack slash commands (`/progress 12`), which arrive as relay messages (slack skill 3a); typed text `#progress 12` or `@WiseQuest progress 12` works too, and in a direct message the bare word is enough (slack skill section 5). Answer every command as a **reply in that message's thread**.
+**Where:** in Slack `#general` and `#internal_dev` (top-level or in any thread) and in direct messages to the bot. Commands are Slack slash commands (`/progress 12`), which arrive as relay messages (slack skill 3a); typed text `#progress 12` or `@WiseQuest progress 12` works too, and in a direct message the bare word is enough (slack skill section 5). Answer every command as a **reply in that message's thread**.
 
 Commands are handled by the hourly assistant at its next run, so replies arrive within about an hour. Follow `bot-voice` for wording: an Arabic opening and closing, and formal English for all information.
 
@@ -109,7 +109,7 @@ A daily idea logged as `"kind": "input"` asks the channel for something (a video
 
 ## Requests without /todo
 
-If a member's top-level message in #general (not from a bot, not in an existing request's or idea's thread, and not a follow-up to their own unfinished request within 2 hours, which task-queue section 1 queues directly) **clearly asks for a change to the website**, the bot offers to queue it. For example: "can we add X to the homepage?", "the Ramadan page has a typo", "please change the photo on Stories", "ممكن نضيف صفحة عن رمضان؟".
+If a member's top-level message in #general or #internal_dev (low priority, slack skill) (not from a bot, not in an existing request's or idea's thread, and not a follow-up to their own unfinished request within 2 hours, which task-queue section 1 queues directly) **clearly asks for a change to the website**, the bot offers to queue it. For example: "can we add X to the homepage?", "the Ramadan page has a typo", "please change the photo on Stories", "ممكن نضيف صفحة عن رمضان؟".
 - **If it clearly asks for a website change** (a specific page, photo, text, link or video to add, change or remove), from an owner or a member who has made requests before: **queue it directly** as a request, like a `/todo`. React 👀 and reply in its thread as for any request (task-queue 3), with one line: "Added from your message; reply 'cancel' if you didn't mean it as a request."
 - **Only if it may just be a remark** ("the homepage is a bit long", "I like the new photos"), or comes from someone new: reply once in its thread: Arabic opening + "Shall I add this to the queue? React 👍 to this reply = yes, please add it." Then save `state.offers.push({ts, ask_ts, summary, date})`. `summary` is a short, neutral description of the requested change, with no names; it becomes the request text.
 - On a 👍 (or a "yes" reply) on the ask message **from the person who wrote the original message, or an owner**: create a request from `summary`, whose thread is the original message's thread. Then queue it as usual and remove the offer.

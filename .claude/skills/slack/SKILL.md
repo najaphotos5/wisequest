@@ -11,15 +11,18 @@ description: "The WiseQuest Slack workspace: the ONLY place the bot talks to peo
 
 **Reports channel `#reports`** (`C0CSN5Y7FTJ`, created 2026-12-11): the Friday weekly report (PDF with its summary, the highlights video in its thread) and every `/report` PDF go here as top-level posts; their discussion happens in their threads. The bot reads it (slack-updates.cjs) exactly like #general: replies in a report's thread are answered there, owners' reactions count as "read" (bot-nudges A3), and a clear change request in a report thread becomes a normal request (its own top-level post in #general, linked from the report thread). Nothing else is posted in #reports.
 
+**Internal developer channel `#internal_dev`** (`C0CTWPT454Y`, private, created 2026-12-15 by the owner): a second place for requests, with **lower priority** (owner rule, 2026-12-16). The bot reads it (slack-updates.cjs, `channels.internal`) and treats it exactly like #general for requests and commands: a `/todo` (relay message), a clear change request, or a top-level message there is a request whose **thread stays in #internal_dev** (`slack: {channel: "C0CTWPT454Y", ts}`), with the same reactions, progress replies, "✅ Live" and `undo`. Commands typed there are answered there. Its requests get `low: true` and their tasks wait **behind every task from #general, the website and direct messages** (task-queue section 2): the bot works on them only when no other task is ready. When a #internal_dev request is queued, its reply says it is in the internal queue and will be done after the other channel's requests. Nothing else is posted there: no ideas, reports, stories, reminders about ideas, or the evening note (its waiting items may still appear in the evening note in #general without quoting them). Never repeat its content in #general or anywhere public (the repo is public): in queue lists shown in #general, a low-priority task appears only as "#<id> internal task".
+
 **Reference channel `#resources`** (`C0CRBUQBGF9`, created 2026-12-11): one pinned message by the bot (ts `1797011729.191949`) with the useful links: the website's main pages, dev mode, the pinned guide, GitHub, the changelog and version logs, Google Analytics and the owners' admin links. The bot does **not** read or answer there; everything interactive stays in `#general`. When a link in it changes (a page is renamed, a new log or tool is added), edit that message with `slack-send.cjs chat.update` (channel `C0CRBUQBGF9`, the ts above). Never post anything else there.
 
 | What | Id |
 |---|---|
 | Workspace | Wisequest (`T0CRF0RC9GB`), wisequest.slack.com |
 | `#general` | `C0CRK8CL3QE`: requests, commands, ideas, reports, stories; each in its own thread |
+| `#internal_dev` | `C0CTWPT454Y` (private): low-priority requests and commands, threads stay there |
 | The bot | WiseQuest app, bot user `U0CSFMHLNKA` |
 
-- **Read** with `node scripts/slack-updates.cjs --since <state.slack.last_read - 3600>`. It also re-reads every post of the last 14 days with its full thread (`"old": true`), so replies and reactions on older posts are never missed. It is read-only (Slack has no "ack"): it returns every message, thread reply and reaction (with who reacted) in `#general` and the bot's direct messages. Compare with `state.slack` to find what is new, then set `state.slack.last_read` = now at the end of the run.
+- **Read** with `node scripts/slack-updates.cjs --since <state.slack.last_read - 3600>`. It also re-reads every post of the last 14 days with its full thread (`"old": true`), so replies and reactions on older posts are never missed. It is read-only (Slack has no "ack"): it returns every message, thread reply and reaction (with who reacted) in `#general`, `#reports`, `#internal_dev` (`channels.internal`) and the bot's direct messages. Compare with `state.slack` to find what is new, then set `state.slack.last_read` = now at the end of the run.
 - **Send** with `node scripts/slack-send.cjs <method> <body.json>` (`chat.postMessage`, `chat.update`, `reactions.add`/`remove`, `pins.add`, or `upload` with `--file`). It adds the version line when missing. Never use curl for writes. Write the JSON body to a file (zsh `echo` breaks `\n`).
 - Token: `SLACK_BOT_TOKEN` (cloud environment; locally `security find-generic-password -a wisequest -s slack-bot-token -w`). Never print it.
 - State lives in `state.slack` on `claude/telegram-state`: `{last_read, seen: {"<ts>": true}, owners: [user ids], contact: "<user id>" (the only person the bot pings, section 1b), guide_ts: {requests}, threads: {"<thread ts>": {kind: "request"|"idea"|"report"|"story"|"command", id}}}`.
@@ -92,7 +95,7 @@ A `/todo` also wakes the hourly assistant at once (bot-operations, wake-up runs)
 
 ## 5. Commands
 
-Commands work in `#general` and in direct messages to the bot, written **`/<command>`**, e.g. `/progress 12` (also accepted: `@WiseQuest status 12`, and in a direct message the bare word): `status`, `status 12`, `queue`, `history`, `requests`, `undo`, `revert 7`, `idea`, `plan`, `report`, `page <name>`, `check`, `stats` and the other statistics commands, `mute`, `help`; owners: `pause`, `resume`, `priority 12`. Only a message that **starts** with `#` + the command word (or `@WiseQuest` + the command word) counts. Bot messages are never commands (a reply in a request's thread needs no command: it is about that feature, section 3). Answer in that message's thread (bot-commands for content); `status 12` and `requests` link to each request's thread (permalink).
+Commands work in `#general`, `#internal_dev` and in direct messages to the bot, written **`/<command>`**, e.g. `/progress 12` (also accepted: `@WiseQuest status 12`, and in a direct message the bare word): `status`, `status 12`, `queue`, `history`, `requests`, `undo`, `revert 7`, `idea`, `plan`, `report`, `page <name>`, `check`, `stats` and the other statistics commands, `mute`, `help`; owners: `pause`, `resume`, `priority 12`. Only a message that **starts** with `#` + the command word (or `@WiseQuest` + the command word) counts. Bot messages are never commands (a reply in a request's thread needs no command: it is about that feature, section 3). Answer in that message's thread (bot-commands for content); `status 12` and `requests` link to each request's thread (permalink).
 
 ## 6. What goes where
 
@@ -102,7 +105,8 @@ Commands work in `#general` and in direct messages to the bot, written **`/<comm
 | Follow-ups on a feature (more changes, questions) | the same thread |
 | Daily idea, site check, 🙋 input requests, stories | top-level in `#general`; discussion in their threads |
 | Friday report, `/report` PDFs | top-level in `#reports` (`C0CSN5Y7FTJ`); discussion in their threads |
-| Command answers | thread of the command message (or the DM) |
+| Command answers | thread of the command message (or the DM), in the channel it was typed in |
+| Anything about a `#internal_dev` request | its thread in `#internal_dev` |
 | Reminders | the idea's thread |
 | 🕖 Waiting for you, 🚨 alerts | top-level in `#general` |
 

@@ -62,7 +62,7 @@ Do this for every new request: a `/todo`, an accepted idea or a website request.
 - **Save everything the task needs, when the request arrives** (save it in state when the request arrives, so later runs never need to ask again; this happened with requests #40 and #43). Each task in `state.json` gets a `details` field with the full instructions: the page link, every change, and **word for word** any text meant for the website (new titles, sentences to add or bold, captions, video titles). Website text is public anyway, so saving it is allowed; never save names or other chat. Answers to the bot's questions are added to `details` the same way, the run they arrive.
 - **Before asking anything, read the task's `details` and the request's other saved fields.** If the answer is there, use it.
 - Each task's instructions are the matching part of the request (or the idea's `todo`), complete and exact. **Save any wording meant for the website** (a new title, a sentence to add, a video title) word for word in the task in `state.json`: it will be public on the site anyway, and saving it means nobody is asked again. Never save names or other chat text. Quran/hadith wording is copied word for word, never split mid-quote.
-- Add the task(s) to the **back** of `queue`, in order.
+- Add the task(s) to the **back** of `queue`, in order. Tasks of a **low-priority request** (`low: true`, from `#internal_dev`, slack skill) get `low: true` too.
 - Then react 👀. Mention the tasks in the request's thread reply (section 3a) only; don't post a separate "I have divided this into tasks" message. If you split, list the parts and say why in one line.
 
 **Requests already split under the old rules:** at the start of a run, if a request has two or more `queued` tasks that section 1 would keep together (same page, or the same small change), merge them into one task (combine their `details`), update the queue and the status card. Don't post a message about it.
@@ -96,7 +96,7 @@ The owners prefer **a reasonable change they can undo over a question**: every c
 1. First handle reverts, commands and reorder requests (sections 4–5 and the bot-commands skill). Answering questions doesn't count as the run's task.
    - **If publishing is paused** (`state.paused`, set by an owner with `/pause`): stop here. Keep recording, splitting and queueing new requests, and mention in replies that publishing is paused, but don't work on or publish tasks.
    - **Old previews first:** any task still in `preview` (section 2b) is published now, whether or not anyone answered. Publishing it counts as this run's one publish.
-2. Take the **first task in `queue` whose status is `queued`**.
+2. Take the **first task in `queue` whose status is `queued` and that is not `low`**. Only if there is none, take the first `queued` `low` task (from `#internal_dev`): those are done only once everything else is finished (owner rule, 2026-12-16).
    - Skip tasks that are `needs-info`: they keep their place, and the next ready task goes ahead.
    - If the queue is empty, finish quietly.
 3. Work on it exactly as the main prompt describes. That means its own branch (`claude/todo-<id>-<n>`, also used as the PR `head`), its own version bump, its own PR, published and checked live. Meet every point of the **Quality bar** before publishing, and take the time you need: this is the only task this run. Then remove it from `queue` and set it to `done` with its `pr`, `merge_sha` and `version`.
@@ -224,7 +224,7 @@ Questions are rare (section 1b). When one is truly needed:
 - If you change these rules (commands, ordering, reverts), also update the pinned guide in #general (slack skill section 7).
 
 - Only one task is published per run. Reverts are extra, and needs-info questions are free.
-- The queue is first come, first served unless people reorder it.
+- The queue is first come, first served unless people reorder it, except that `low` tasks (`#internal_dev`) always wait until no other task is ready. When showing the queue, list the normal tasks first, then the low ones under "Internal (after the others)"; in #general show a low task only as "#<id> internal task". An owner's `/priority <N>` on a low request clears its `low` flag.
 - Ideas from the daily suggestion join the queue like any request when accepted.
 - **Backlog items:** when an accepted idea with a `backlog_id` is published, update that item in `backlog.json` on `claude/telegram-state`: if it has more `steps`, add 1 to `next_step` and set `status: "open"`; otherwise set `status: "done"`. If its idea got 👎, set `snooze_until` to 4 weeks from today. Change only that item.
 - Never drop a task silently: every task ends as done, declined or reverted, with a message.

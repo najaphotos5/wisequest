@@ -6,7 +6,7 @@
  * app manifest). Slack reserves /status, /mute and /feedback, so those are /progress, /quiet and /helpful.
  *
  * Slack needs an answer to a slash command within 3 seconds, but the bot only runs hourly. This script answers at once
- * (a private "got it" note to the person) and posts the command into #general as a relay message, which the hourly
+ * (a private "got it" note to the person) and posts the command into #general (or #internal_dev when typed there) as a relay message, which the hourly
  * run then handles like any other message:
  *   📝 /todo from <@U123>:            (a request; the text follows as a quote)
  *   📝 <@U123> asked: /progress 12    (any other command)
@@ -21,6 +21,7 @@
  * (Deploy → Manage deployments → edit → new version, so the URL stays the same).
  */
 const MAIN = "C0CRK8CL3QE"; // #general
+const INTERNAL = "C0CTWPT454Y"; // #internal_dev (private; low-priority requests stay there)
 const TEAM = "T0CRF0RC9GB";
 const REPO = "najaphotos5/wisequest";
 
@@ -40,6 +41,10 @@ function doPost(e) {
     return reply_("Please write your request after /todo, for example: /todo Add fasting times to the Ramadan page");
   }
 
+  // A command typed in #internal_dev is relayed there (its requests are low priority); everything else goes to #general.
+  const target = p.channel_id === INTERNAL ? INTERNAL : MAIN;
+  const where = target === INTERNAL ? "#internal_dev" : "#general";
+
   const lines = cmd === "todo"
     ? ["📝 /todo from <@" + p.user_id + ">:", text.split("\n").map(function (l) { return "> " + l; }).join("\n")]
     : ["📝 <@" + p.user_id + "> asked: /" + cmd + (text ? " " + text : "")];
@@ -52,23 +57,23 @@ function doPost(e) {
       method: "post",
       contentType: "application/json; charset=utf-8",
       headers: { Authorization: "Bearer " + props.getProperty("SLACK_BOT_TOKEN") },
-      payload: JSON.stringify({ channel: MAIN, text: lines.join("\n"), unfurl_links: false, unfurl_media: false }),
+      payload: JSON.stringify({ channel: target, text: lines.join("\n"), unfurl_links: false, unfurl_media: false }),
       muteHttpExceptions: true,
     }).getContentText());
   } catch (err) {
     res = { ok: false };
   }
-  if (!res.ok) return reply_("Sorry, something went wrong. Please write your request in #general as a message instead.");
+  if (!res.ok) return reply_("Sorry, something went wrong. Please write your request in " + where + " as a message instead.");
 
   // Wake the hourly assistant now: a comment on the locked "Slack wake-up" issue starts it through a GitHub trigger on
   // that cloud task. Only /todo does this. No request text goes to GitHub (the repo is public). Optional: needs the
   // script property GITHUB_TOKEN (fine-grained, this repo only, Issues: read and write); without it the hourly run picks it up.
-  const woke = cmd === "todo" && wake_(props.getProperty("GITHUB_TOKEN"), res.ts);
+  const woke = cmd === "todo" && target === MAIN && wake_(props.getProperty("GITHUB_TOKEN"), res.ts);
 
-  const link = "https://wisequest.slack.com/archives/" + MAIN + "/p" + String(res.ts).replace(".", "");
+  const link = "https://wisequest.slack.com/archives/" + target + "/p" + String(res.ts).replace(".", "");
   return reply_(cmd === "todo"
-    ? "📝 Thank you, your request is in <" + link + "|#general>. The bot " + (woke ? "starts on it in a few minutes" : "adds it to the queue within the hour") + " (👀 means it is queued) and tells you in its thread when it is live. Reply in that thread to add more."
-    : "📝 Thank you, the bot will answer <" + link + "|in #general> within the hour, in that message's thread.");
+    ? "📝 Thank you, your request is in <" + link + "|" + where + ">. The bot " + (target === INTERNAL ? "adds it to the internal queue within the hour (done after the #general requests)" : woke ? "starts on it in a few minutes" : "adds it to the queue within the hour") + " (👀 means it is queued) and tells you in its thread when it is live. Reply in that thread to add more."
+    : "📝 Thank you, the bot will answer <" + link + "|in " + where + "> within the hour, in that message's thread.");
 }
 
 const WAKE_ISSUE = 70; // "Slack wake-up" (locked)
