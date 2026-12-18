@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -335,7 +335,7 @@
     "73": {
       "asked": "Fix the QR translations section on the Quran page, then reword the download sentence.",
       "tasks": {
-        "2": "Queued: reword the QR download sentence."
+        "2": "Reworded the QR download sentence on the Quran page so it says the codes in the PDF can be clicked or scanned."
       },
       "steps": {
         "received": "2026-12-17T21:29:28Z",
