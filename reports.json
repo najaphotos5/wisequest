@@ -100,5 +100,121 @@
       "Prophet Muhammad 12→4 views"
     ],
     "note": "posted one day late (2026-12-12); replaces the entry whose message was lost with the old channel"
+  },
+  {
+    "week_end": "2026-12-17",
+    "slack_ts": "1797602887.773629",
+    "video_sent": true,
+    "pdf_sent": true,
+    "totals": {
+      "visitors": 55,
+      "pageViews": 100,
+      "engagedSecPerVisitor": 61
+    },
+    "pages": {
+      "/": {
+        "views": 35,
+        "engagedSec": 5
+      },
+      "/learn/quran/": {
+        "views": 15,
+        "engagedSec": 230
+      },
+      "/get-involved/dawah-toolkit/": {
+        "views": 8,
+        "engagedSec": 1214
+      },
+      "/new-muslims/": {
+        "views": 8,
+        "engagedSec": 12
+      },
+      "/learn/jesus/": {
+        "views": 7,
+        "engagedSec": 495
+      },
+      "/qa/is-life-a-punishment-for-original-sin/": {
+        "views": 4,
+        "engagedSec": 34
+      },
+      "/get-involved/": {
+        "views": 3,
+        "engagedSec": 12
+      },
+      "/resources/free-quran/": {
+        "views": 3,
+        "engagedSec": 1
+      },
+      "/learn/palestine/": {
+        "views": 2,
+        "engagedSec": 0
+      },
+      "/purpose-of-life/": {
+        "views": 2,
+        "engagedSec": 0
+      },
+      "/resources/": {
+        "views": 2,
+        "engagedSec": 29
+      },
+      "/become-muslim/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/learn/history/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/learn/muhammad/teachings/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/learn/search-for-truth/": {
+        "views": 1,
+        "engagedSec": 81
+      },
+      "/local/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/local/quran-101/handouts/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/new-muslims/how-to-pray/": {
+        "views": 1,
+        "engagedSec": 21
+      },
+      "/qa/does-god-forgive-without-blood-sacrifice/": {
+        "views": 1,
+        "engagedSec": 8
+      },
+      "/sample-teachings-of-proph-mohammad": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/sample-teachings-of-proph-mohammad/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/start/god/": {
+        "views": 1,
+        "engagedSec": 12
+      }
+    },
+    "quality": {
+      "averageText": 9.2,
+      "averagePage": 92.4,
+      "pages": {}
+    },
+    "going_well": [
+      "Quran page 15 views, about 4 min each",
+      "Quality scores rose slightly",
+      "ChatGPT sent 18 visits (new)"
+    ],
+    "not_going_well": [
+      "Home 35 views, 5s reading time",
+      "New Muslims 12s reading time",
+      "Phones 5 visitors (was 7)"
+    ]
   }
 ]
