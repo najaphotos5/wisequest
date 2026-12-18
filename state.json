@@ -2,7 +2,7 @@
  "offset": 109084661,
  "chat_id": -1004488348585,
  "owner_telegram_id": 5763295123,
- "next_id": 76,
+ "next_id": 77,
  "requests": [
   {
    "id": 1,
@@ -1863,6 +1863,45 @@
    "pr": 85,
    "merge_sha": "cc8185e470fcb01bdf6ab787e715444c564965f0",
    "card_ts": "1797584995.476199"
+  },
+  {
+   "id": 76,
+   "status": "done",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1797617683.722959"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "theme": "clarity",
+   "page": "/resources",
+   "title": "Resources page: free Quran link, cards and real PDF thumbnails",
+   "summary": "Retitle free-Quran callout, relink PDF, card styling and PDF thumbnails on Resources",
+   "steps": {
+    "received": "2026-12-18T18:14:43Z",
+    "queued": "2026-12-18T20:02:39Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Resources page: retitle free Quran callout, relink the PDF, restyle the Quran links as cards, use real PDF thumbnails",
+     "status": "done",
+     "details": "On /resources/ (content/pages/resources.mdx): 1. Retitle the callout \"Get a free Quran\" to \"Get a Free English translation of the Holy Quran\". 2. Only the link of the text \"read and download it right now\" -> https://wisequest.org/wp/2024-04-wp-1713420503942.pdf (same text). 3. Under \"The Quran\", the card \"The Holy Quran: English translation\" -> same PDF link (same text). 4. Replace the bullet \"Quran translation in many languages\" with the PDF card \"Download or listen to the Holy Quran in your preferred language.\" as on /learn/quran/. 5. Restyle the other two bullets under \"The Quran\" (listen; Quran app) as cards matching the PDF cards. 6. PDF cards use real thumbnails of the first page of each file.",
+     "steps": {
+      "started": "2026-12-18T20:02:47Z",
+      "checked": "2026-12-18T20:09:53Z",
+      "live": "2026-12-18T20:09:53Z"
+     },
+     "pr": 86,
+     "merge_sha": "916a95b610d8dafa9b1f0f5e80604e4459ca5aff",
+     "version": "v01.62.00",
+     "version_before": "v01.61.07",
+     "live_url": "https://wisequest.org/resources/"
+    }
+   ],
+   "card_ts": "1797624164.361839",
+   "pr": 86,
+   "merge_sha": "916a95b610d8dafa9b1f0f5e80604e4459ca5aff"
   }
  ],
  "awaiting": [
@@ -2731,6 +2770,14 @@
    "read_by": [],
    "reminders": 1,
    "reminded_at": 1797613350
+  },
+  {
+   "key": "d76.1",
+   "kind": "done",
+   "ts": "1797624599.443049",
+   "request_id": 76,
+   "sent_at": 1797624593,
+   "closed": true
   }
  ],
  "queue": [],
@@ -2750,7 +2797,9 @@
   "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0639\u0644\u0649 \u0628\u0631\u0643\u0629 \u0627\u0644\u0644\u0647",
   "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647\u060c \u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
   "\u062c\u0645\u0639\u0629 \u0645\u0628\u0627\u0631\u0643\u0629\u060c \u0637\u0627\u0628\u062a \u0623\u0648\u0642\u0627\u062a\u0643\u0645",
-  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u062f\u0645\u062a\u0645 \u0628\u062e\u064a\u0631"
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u062f\u0645\u062a\u0645 \u0628\u062e\u064a\u0631",
+  "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u0637\u0644\u0628",
+  "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645\u060c \u0648\u062c\u0639\u0644\u0647 \u0641\u064a \u0645\u064a\u0632\u0627\u0646 \u062d\u0633\u0646\u0627\u062a\u0643\u0645"
  ],
  "last_checkin_date": "2026-12-06",
  "checkins": [
@@ -2771,11 +2820,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1797624113,
-  "run": "2026-12-18 20:01"
- },
- "last_run_at": 1797620531,
+ "lock": null,
+ "last_run_at": 1797624593,
  "health": {
   "failures": 0
  },
@@ -2812,7 +2858,7 @@
   }
  },
  "slack": {
-  "last_read": 1797620531,
+  "last_read": 1797624593,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
@@ -2909,7 +2955,10 @@
    "1797602970.633799": 1797606147,
    "1797613342.078359": 1,
    "1797620308.577379": true,
-   "1797620524.283579": true
+   "1797620524.283579": true,
+   "1797617683.722959": true,
+   "1797624164.361839": true,
+   "1797624599.443049": true
   },
   "owners": [
    "U0CRQTX6QCC"
@@ -2982,6 +3031,10 @@
    "1797580801.370989": {
     "kind": "request",
     "id": 75
+   },
+   "1797617683.722959": {
+    "kind": "request",
+    "id": 76
    }
   },
   "contact": "U0CSMKXHLQ0"
