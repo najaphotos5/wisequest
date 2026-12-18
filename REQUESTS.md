@@ -2,7 +2,17 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-18 01:02 UTC._
+_Updated 2026-12-18 05:10 UTC._
+
+## Request 74
+
+**Quran page: removed the 'Can't find your language' and credit lines**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-18 | [v01.61.04](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) → [v01.61.05](https://github.com/najaphotos5/wisequest/commit/7ac9d5933ffefb546c10963c6ef8e6ee6c17c493) | Quran page: removed the 'Can't find your language' and credit lines | [changes](https://github.com/najaphotos5/wisequest/compare/e7d3e0f3c512...7ac9d5933ffe) · [PR #83](https://github.com/najaphotos5/wisequest/pull/83) |
 
 ## Request 73
 
