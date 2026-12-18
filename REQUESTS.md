@@ -2,7 +2,29 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-18 10:02 UTC._
+_Updated 2026-12-18 21:08 UTC._
+
+## Request 77
+
+**Resources page: removed the Introductory eBooks line under Other languages**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-18 | [v01.62.00](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) → [v01.62.01](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) | Resources page: removed the Introductory eBooks line under Other languages | [changes](https://github.com/najaphotos5/wisequest/compare/916a95b610d8...b75a79fcb8b2) · [PR #87](https://github.com/najaphotos5/wisequest/pull/87) |
+
+## Request 76
+
+**Resources page: free Quran link, Quran cards and real PDF thumbnails**
+
+Status: ✅ Done
+
+**Asked:** Retitle the free Quran box, relink the English translation PDF, add the preferred-language card, restyle Quran links as cards and use real PDF thumbnails on Resources.
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-18 | [v01.61.07](https://github.com/najaphotos5/wisequest/commit/cc8185e470fcb01bdf6ab787e715444c564965f0) → [v01.62.00](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) | changed | [changes](https://github.com/najaphotos5/wisequest/compare/cc8185e470fc...916a95b610d8) · [PR #86](https://github.com/najaphotos5/wisequest/pull/86) |
 
 ## Request 75
 
@@ -221,17 +243,13 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-10 | [v01.47.04](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) → [v01.47.05](https://github.com/najaphotos5/wisequest/commit/55d86e38d78fc3b8d8b218133e66ad326dbecb7d) | changed | [changes](https://github.com/najaphotos5/wisequest/compare/bd8e483a8007...55d86e38d78f) · [PR #64](https://github.com/najaphotos5/wisequest/pull/64) |
+| task 1 | 2026-12-10 | — → [v01.47.05](https://github.com/najaphotos5/wisequest/commit/55d86e38d78fc3b8d8b218133e66ad326dbecb7d) | changed | [changes](https://github.com/najaphotos5/wisequest/commit/55d86e38d78fc3b8d8b218133e66ad326dbecb7d) · [PR #64](https://github.com/najaphotos5/wisequest/pull/64) |
 
 ## Request 57
 
-**Instagram reel title is now Self-discipline**
+**Instagram reel title set to Self-discipline**
 
 Status: ✅ Done
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-10 | — → [v01.47.04](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) | Instagram reel title is now Self-discipline | [changes](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) · [PR #63](https://github.com/najaphotos5/wisequest/pull/63) |
 
 ## Request 56
 

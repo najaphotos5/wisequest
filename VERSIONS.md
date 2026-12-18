@@ -3,10 +3,12 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-18 10:02 UTC._
+_Updated 2026-12-18 21:08 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.62.01](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) | 2026-12-18 | Resources page: removed the Introductory eBooks line under Other languages | [#77.1](REQUESTS.md#request-77) |
+| [v01.62.00](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) | 2026-12-18 | Resources page: free Quran link, Quran cards and real PDF thumbnails | [#76.1](REQUESTS.md#request-76) |
 | [v01.61.07](https://github.com/najaphotos5/wisequest/commit/cc8185e470fcb01bdf6ab787e715444c564965f0) | 2026-12-18 | Quran page: free copy and listen links as cards | [#75.1](REQUESTS.md#request-75) |
 | [v01.61.06](https://github.com/najaphotos5/wisequest/commit/f130139fcf709cb30d30f990a55fe35b43431449) | 2026-12-18 | Quran page: replaced the QR chart preview with a clickable download card | [#73.3](REQUESTS.md#request-73) |
 | [v01.61.05](https://github.com/najaphotos5/wisequest/commit/7ac9d5933ffefb546c10963c6ef8e6ee6c17c493) | 2026-12-18 | Quran page: removed the 'Can't find your language' and credit lines | [#74.1](REQUESTS.md#request-74) |
@@ -56,4 +58,3 @@ _Updated 2026-12-18 10:02 UTC._
 | [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) | 2026-12-10 | Added the 4500 Religions video to What is Islam? and From Doubt to Faith | [#60.1](REQUESTS.md#request-60) |
 | [v01.47.06](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) | 2026-12-10 | Moved the 4500 Religions video to The Search for Truth with an introduction | [#59](REQUESTS.md#request-59) |
 | [v01.47.05](https://github.com/najaphotos5/wisequest/commit/55d86e38d78fc3b8d8b218133e66ad326dbecb7d) | 2026-12-10 | Fixed 4 grammar slips on Q&A and Purpose of Life pages | [#58.1](REQUESTS.md#request-58) |
-| [v01.47.04](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) | 2026-12-10 | Instagram reel title is now Self-discipline | [#57.1](REQUESTS.md#request-57) |
