@@ -17,16 +17,22 @@ function VideoGrid({ children }: { children: ReactNode }) {
   return <div className="not-prose my-8 grid gap-4 sm:grid-cols-2">{children}</div>;
 }
 
-export function Download({ href, title, note }: { href: string; title: string; note?: string }) {
+export function Download({ href, title, note, thumb, badge }: { href: string; title: string; note?: string; thumb?: string; badge?: string }) {
   const ext = href.split(".").pop()?.toUpperCase() ?? "FILE";
+  const external = /^https?:\/\//.test(href);
   return (
     <a
-      href={asset(href)}
+      href={external ? href : asset(href)}
       target="_blank"
       rel="noopener"
       className="not-prose my-3 flex items-center gap-4 rounded-xl border border-line bg-surface p-4 no-underline transition hover:border-brand"
     >
-      <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-brand-soft text-xs font-bold text-brand">{ext}</span>
+      {thumb ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={asset(thumb)} alt="" loading="lazy" className="h-20 w-14 shrink-0 rounded-md border border-line bg-surface-2 object-cover object-top shadow-sm" />
+      ) : (
+        <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-brand-soft text-xs font-bold text-brand">{badge ?? ext}</span>
+      )}
       <span className="min-w-0">
         <span className="block font-semibold text-ink">{title}</span>
         <span className="block text-sm text-muted">{note ?? `Read online or download (${ext})`}</span>
