@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-18 00:15 UTC._
+_Updated 2026-12-18 01:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-18 00:15 UTC._
 | [v01.47.03](https://github.com/najaphotos5/wisequest/commit/7710832e65d49e1ff31989f8357e396cd3e38735) | 2026-12-10 | Add Instagram reel to homepage Five Pillars and New Muslims encouragement | [#56.1](REQUESTS.md#request-56) |
 | [v01.47.02](https://github.com/najaphotos5/wisequest/commit/76d4ea2a4859a3a58326495d75d3a0f864167b9b) | 2026-12-09 | Telegram bot: screenshots only when they help (off by default); hourly routine instructions moved into the repo (.claude/routines/hourly-assistant.md) |  |
 | [v01.47.01](https://github.com/najaphotos5/wisequest/commit/cdfa0060ca32c1fc0016f2909c3a3fffdd0a9a88) | 2026-12-09 | Telegram bot: humour level 4 |  |
-| [v01.47.00](https://github.com/najaphotos5/wisequest/commit/134523bef898aac5a1fa01dff994807d4d43f120) | 2026-12-09 | Telegram bot: no previews at all (videos and religious text publish straight away with check-and-undo); REQUESTS.md lists every request with what was asked and what changed |  |
