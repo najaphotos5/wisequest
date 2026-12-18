@@ -2605,7 +2605,7 @@
    "ts": "1797545858.662409",
    "request_id": 73,
    "sent_at": 1797545863,
-   "closed": false
+   "closed": true
   },
   {
    "key": "d72.2",
@@ -2613,7 +2613,7 @@
    "ts": "1797549425.685059",
    "request_id": 72,
    "sent_at": 1797549436,
-   "closed": false
+   "closed": true
   },
   {
    "key": "d73.2",
@@ -2621,7 +2621,7 @@
    "ts": "1797552948.392999",
    "request_id": 73,
    "sent_at": 1797552962,
-   "closed": false
+   "closed": true
   }
  ],
  "queue": [],
@@ -2658,11 +2658,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1797566496,
-  "run": "2026-12-18T04:01Z"
- },
- "last_run_at": 1797562928,
+ "lock": null,
+ "last_run_at": 1797566515,
  "health": {
   "failures": 0
  },
@@ -2699,7 +2696,7 @@
   }
  },
  "slack": {
-  "last_read": 1797562928,
+  "last_read": 1797566515,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
