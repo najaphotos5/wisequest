@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-17 23:17 UTC._
+_Updated 2026-12-18 00:15 UTC._
 
 ## Request 73
 
@@ -10,26 +10,29 @@ _Updated 2026-12-17 23:17 UTC._
 
 Status: ✅ Done
 
+**Asked:** Fix the QR translations section on the Quran page, then reword the download sentence.
+
+**Timeline (Pacific):** received Dec 17, 1:29 PM → queued Dec 17, 1:37 PM
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
 | task 1 | 2026-12-17 | [v01.61.01](https://github.com/najaphotos5/wisequest/commit/28fb692749009c83a2675bc64e9f9447a026a7bc) → [v01.61.02](https://github.com/najaphotos5/wisequest/commit/caa649588888404c65488c46fe69f3b66ed3be5a) | Quran page: QR chart section retitled, chart uncropped and clickable, audio card merged | [changes](https://github.com/najaphotos5/wisequest/compare/28fb69274900...caa649588888) · [PR #80](https://github.com/najaphotos5/wisequest/pull/80) |
+| task 2 | 2026-12-18 | [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) → [v01.61.04](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) | Queued: reword the QR download sentence. | [changes](https://github.com/najaphotos5/wisequest/compare/5ecd6fcbfded...e7d3e0f3c512) · [PR #82](https://github.com/najaphotos5/wisequest/pull/82) |
 
 ## Request 72
 
 **Quran page: clearer study-group and credit link text**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
 **Asked:** Accepted idea: make two links on the Quran page clearer.
 
-**Timeline (Pacific):** received Dec 17, 11:16 AM → queued Dec 17, 12:02 PM → live Dec 17, 12:09 PM (53 min to live)
+**Timeline (Pacific):** received Dec 17, 11:16 AM → queued Dec 17, 12:02 PM → live Dec 17, 3:19 PM (4 h to live)
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
 | task 1 | 2026-12-17 | [v01.61.00](https://github.com/najaphotos5/wisequest/commit/41290ecddfa04fd9b23dcb5b7f76d1883f9164a2) → [v01.61.01](https://github.com/najaphotos5/wisequest/commit/28fb692749009c83a2675bc64e9f9447a026a7bc) | Study-group link now only its name, "Click here" removed; credit link named. | [changes](https://github.com/najaphotos5/wisequest/compare/41290ecddfa0...28fb69274900) · [PR #79](https://github.com/najaphotos5/wisequest/pull/79) |
-| task 2 | 2026-12-17 | [v01.61.02](https://github.com/najaphotos5/wisequest/commit/caa649588888404c65488c46fe69f3b66ed3be5a) → [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) | Quran page: study-group link is now a button in a card | [changes](https://github.com/najaphotos5/wisequest/compare/caa649588888...5ecd6fcbfded) · [PR #81](https://github.com/najaphotos5/wisequest/pull/81) |
-
-- Task 2: ⏳ Waiting.
+| task 2 | 2026-12-17 | [v01.61.02](https://github.com/najaphotos5/wisequest/commit/caa649588888404c65488c46fe69f3b66ed3be5a) → [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) | Study-group invitation is now a card with a "Join our Quran Study Group" button. | [changes](https://github.com/najaphotos5/wisequest/compare/caa649588888...5ecd6fcbfded) · [PR #81](https://github.com/najaphotos5/wisequest/pull/81) |
 
 ## Request 71
 
