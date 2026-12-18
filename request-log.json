@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -351,6 +351,16 @@
       "steps": {
         "received": "2026-12-18T04:38:00Z",
         "queued": "2026-12-18T05:02:22Z"
+      }
+    },
+    "75": {
+      "asked": "Remove 'ships within the US' next to WhyIslam and redesign the Read & listen section like the study-group card.",
+      "tasks": {
+        "1": "Free copy and listen links on the Quran page are now cards with buttons; the US-shipping note was removed."
+      },
+      "steps": {
+        "received": "2026-12-18T08:00:01Z",
+        "queued": "2026-12-18T09:03:00Z"
       }
     }
   }
