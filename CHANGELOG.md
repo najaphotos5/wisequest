@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.61.06 — 2026-12-18 (patch)
+
+- Quran page: replaced the QR chart preview with a clickable download card
+
 ## v01.61.05 — 2026-12-18 (patch)
 
 - Quran page: removed the 'Can't find your language' and credit lines
