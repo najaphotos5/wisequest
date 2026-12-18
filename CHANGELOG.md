@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.62.00 — 2026-12-18 (minor)
+
+- Resources page: free Quran link, Quran cards and real PDF thumbnails
+
 ## v01.61.07 — 2026-12-18 (patch)
 
 - Quran page: removed 'ships within the US' and turned the free copy and listen links into cards
