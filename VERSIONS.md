@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-18 07:02 UTC._
+_Updated 2026-12-18 09:10 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.61.07](https://github.com/najaphotos5/wisequest/commit/cc8185e470fcb01bdf6ab787e715444c564965f0) | 2026-12-18 | Quran page: free copy and listen links as cards | [#75.1](REQUESTS.md#request-75) |
 | [v01.61.06](https://github.com/najaphotos5/wisequest/commit/f130139fcf709cb30d30f990a55fe35b43431449) | 2026-12-18 | Quran page: replaced the QR chart preview with a clickable download card | [#73.3](REQUESTS.md#request-73) |
 | [v01.61.05](https://github.com/najaphotos5/wisequest/commit/7ac9d5933ffefb546c10963c6ef8e6ee6c17c493) | 2026-12-18 | Quran page: removed the 'Can't find your language' and credit lines | [#74.1](REQUESTS.md#request-74) |
 | [v01.61.04](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) | 2026-12-18 | Quran page: reworded the QR download sentence | [#73.2](REQUESTS.md#request-73) |

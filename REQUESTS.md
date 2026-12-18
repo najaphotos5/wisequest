@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-18 07:02 UTC._
+_Updated 2026-12-18 09:10 UTC._
+
+## Request 75
+
+**Quran page: free copy and listen links as cards**
+
+Status: ✅ Done
+
+**Asked:** Remove 'ships within the US' next to WhyIslam and redesign the Read & listen section like the study-group card.
+
+**Timeline (Pacific):** received Dec 18, 12:00 AM → queued Dec 18, 1:03 AM
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-18 | [v01.61.06](https://github.com/najaphotos5/wisequest/commit/f130139fcf709cb30d30f990a55fe35b43431449) → [v01.61.07](https://github.com/najaphotos5/wisequest/commit/cc8185e470fcb01bdf6ab787e715444c564965f0) | Free copy and listen links on the Quran page are now cards with buttons; the US-shipping note was removed. | [changes](https://github.com/najaphotos5/wisequest/compare/f130139fcf70...cc8185e470fc) · [PR #85](https://github.com/najaphotos5/wisequest/pull/85) |
 
 ## Request 74
 
