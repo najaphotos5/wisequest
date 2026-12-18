@@ -1722,7 +1722,7 @@
     },
     {
       "id": 73,
-      "status": "queued",
+      "status": "done",
       "slack": {
         "channel": "C0CRK8CL3QE",
         "ts": "1797541768.168219"
@@ -1731,7 +1731,7 @@
       "source": "slack",
       "theme": "clarity",
       "title": "Quran page: fix the QR translations section",
-      "summary": "Quran page QR chart section: new title, uncropped clickable chart, audio card merged (v01.61.02)",
+      "summary": "Quran page: QR download sentence reworded (v01.61.04)",
       "steps": {
         "received": "2026-12-17T21:29:28Z",
         "queued": "2026-12-17T21:37:37Z"
@@ -1756,8 +1756,18 @@
         {
           "n": 2,
           "title": "Reword the QR download sentence on the Quran page",
-          "status": "queued",
-          "details": "On /learn/quran/ (content/pages/learn/quran.mdx), the sentence under 'Download or listen to the Quran in your favorite language' reads: 'scan a QR code on the chart below with your phone, or click the chart to open the PDF.' It needs rewording because the QR codes inside the PDF file are also clickable (so on the PDF, people can click or scan them). Keep the meaning: scan or click a code to download a translation or listen to the audio translation."
+          "status": "done",
+          "details": "On /learn/quran/ (content/pages/learn/quran.mdx), the sentence under 'Download or listen to the Quran in your favorite language' reads: 'scan a QR code on the chart below with your phone, or click the chart to open the PDF.' It needs rewording because the QR codes inside the PDF file are also clickable (so on the PDF, people can click or scan them). Keep the meaning: scan or click a code to download a translation or listen to the audio translation.",
+          "pr": 82,
+          "merge_sha": "e7d3e0f3c51248c294fd15bf3c7973e4972d423c",
+          "version": "v01.61.04",
+          "version_before": "v01.61.03",
+          "live_url": "https://wisequest.org/learn/quran/",
+          "steps": {
+            "started": "2026-12-18T00:15:39Z",
+            "checked": "2026-12-18T00:15:39Z",
+            "live": "2026-12-18T00:15:39Z"
+          }
         }
       ],
       "card_ts": "1797545848.814719"
@@ -2606,9 +2616,7 @@
       "closed": false
     }
   ],
-  "queue": [
-    "73.2"
-  ],
+  "queue": [],
   "recent_phrases": [
     "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647 \u0648\u0645\u0646\u0651\u0647",
     "\u0628\u0648\u0631\u0643\u062a\u0645 \u0648\u0628\u0648\u0631\u0643 \u0633\u0639\u064a\u0643\u0645\u060c \u062a\u0645\u0651 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647",
