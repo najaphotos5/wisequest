@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.61.04 — 2026-12-18 (patch)
+
+- Quran page: reworded the QR download sentence
+
 ## v01.61.03 — 2026-12-17 (patch)
 
 - Quran page: study-group link is now a button in a card
