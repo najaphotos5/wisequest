@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-18 09:10 UTC._
+_Updated 2026-12-18 10:02 UTC._
 
 ## Request 75
 
@@ -231,19 +231,15 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-10 | [v01.47.03](https://github.com/najaphotos5/wisequest/commit/7710832e65d49e1ff31989f8357e396cd3e38735) → [v01.47.04](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) | Instagram reel title is now Self-discipline | [changes](https://github.com/najaphotos5/wisequest/compare/7710832e65d4...bd8e483a8007) · [PR #63](https://github.com/najaphotos5/wisequest/pull/63) |
+| task 1 | 2026-12-10 | — → [v01.47.04](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) | Instagram reel title is now Self-discipline | [changes](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) · [PR #63](https://github.com/najaphotos5/wisequest/pull/63) |
 
 ## Request 56
 
-**Add Instagram reel to homepage Five Pillars and New Muslims encouragement**
+**Instagram reel on homepage Five Pillars and New Muslims page**
 
 Status: ✅ Done
 
 **Asked:** Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-10 | — → [v01.47.03](https://github.com/najaphotos5/wisequest/commit/7710832e65d49e1ff31989f8357e396cd3e38735) | Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos). | [changes](https://github.com/najaphotos5/wisequest/commit/7710832e65d49e1ff31989f8357e396cd3e38735) · [PR #62](https://github.com/najaphotos5/wisequest/pull/62) |
 
 ## Request 55
 
