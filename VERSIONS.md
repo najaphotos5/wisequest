@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-18 05:10 UTC._
+_Updated 2026-12-18 06:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.61.06](https://github.com/najaphotos5/wisequest/commit/f130139fcf709cb30d30f990a55fe35b43431449) | 2026-12-18 | Quran page: replaced the QR chart preview with a clickable download card | [#73.3](REQUESTS.md#request-73) |
 | [v01.61.05](https://github.com/najaphotos5/wisequest/commit/7ac9d5933ffefb546c10963c6ef8e6ee6c17c493) | 2026-12-18 | Quran page: removed the 'Can't find your language' and credit lines | [#74.1](REQUESTS.md#request-74) |
 | [v01.61.04](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) | 2026-12-18 | Quran page: reworded the QR download sentence | [#73.2](REQUESTS.md#request-73) |
 | [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) | 2026-12-17 | Quran page: study-group link is now a button in a card | [#72.2](REQUESTS.md#request-72) |
@@ -57,4 +58,3 @@ _Updated 2026-12-18 05:10 UTC._
 | [v01.47.04](https://github.com/najaphotos5/wisequest/commit/bd8e483a8007bdb204e698b9c1fd55181b586e06) | 2026-12-10 | Instagram reel title is now Self-discipline | [#57.1](REQUESTS.md#request-57) |
 | [v01.47.03](https://github.com/najaphotos5/wisequest/commit/7710832e65d49e1ff31989f8357e396cd3e38735) | 2026-12-10 | Add Instagram reel to homepage Five Pillars and New Muslims encouragement | [#56.1](REQUESTS.md#request-56) |
 | [v01.47.02](https://github.com/najaphotos5/wisequest/commit/76d4ea2a4859a3a58326495d75d3a0f864167b9b) | 2026-12-09 | Telegram bot: screenshots only when they help (off by default); hourly routine instructions moved into the repo (.claude/routines/hourly-assistant.md) |  |
-| [v01.47.01](https://github.com/najaphotos5/wisequest/commit/cdfa0060ca32c1fc0016f2909c3a3fffdd0a9a88) | 2026-12-09 | Telegram bot: humour level 4 |  |
