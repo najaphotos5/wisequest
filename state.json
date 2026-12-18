@@ -1722,7 +1722,7 @@
     },
     {
       "id": 73,
-      "status": "queued",
+      "status": "done",
       "slack": {
         "channel": "C0CRK8CL3QE",
         "ts": "1797541768.168219"
@@ -1731,7 +1731,7 @@
       "source": "slack",
       "theme": "clarity",
       "title": "Quran page: fix the QR translations section",
-      "summary": "Quran page: QR download sentence reworded (v01.61.04)",
+      "summary": "Quran page: QR chart preview replaced by a clickable download card (v01.61.06)",
       "steps": {
         "received": "2026-12-17T21:29:28Z",
         "queued": "2026-12-17T21:37:37Z"
@@ -1772,8 +1772,18 @@
         {
           "n": 3,
           "title": "Replace the QR chart preview with a clickable download card",
-          "status": "queued",
-          "details": "On /learn/quran/ (content/pages/learn/quran.mdx): remove the preview image of the PDF chart (the Figure of quran-translations-qr-chart.jpg) and replace the sentence 'Download or listen to the Quran in your favorite language: scan a QR code ...' with a card (like the existing Download card) reading exactly: \"Download or listen to the Holy Quran in your preferred language.\" The whole card is clickable and opens the PDF /wp/2024-01-translation_of_the_quran.pdf."
+          "status": "done",
+          "details": "On /learn/quran/ (content/pages/learn/quran.mdx): remove the preview image of the PDF chart (the Figure of quran-translations-qr-chart.jpg) and replace the sentence 'Download or listen to the Quran in your favorite language: scan a QR code ...' with a card (like the existing Download card) reading exactly: \"Download or listen to the Holy Quran in your preferred language.\" The whole card is clickable and opens the PDF /wp/2024-01-translation_of_the_quran.pdf.",
+          "pr": 84,
+          "merge_sha": "f130139fcf709cb30d30f990a55fe35b43431449",
+          "version": "v01.61.06",
+          "version_before": "v01.61.05",
+          "live_url": "https://wisequest.org/learn/quran/",
+          "steps": {
+            "started": "2026-12-18T06:05:00Z",
+            "checked": "2026-12-18T06:09:00Z",
+            "live": "2026-12-18T06:09:10Z"
+          }
         }
       ],
       "card_ts": "1797545848.814719"
@@ -2668,9 +2678,7 @@
       "closed": true
     }
   ],
-  "queue": [
-    "73.3"
-  ],
+  "queue": [],
   "recent_phrases": [
     "\u0628\u0648\u0631\u0643\u062a\u0645 \u0648\u0628\u0648\u0631\u0643 \u0633\u0639\u064a\u0643\u0645\u060c \u062a\u0645\u0651 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647",
     "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
@@ -2704,11 +2712,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797573708,
-    "run": "2026-12-18T06:01Z"
-  },
-  "last_run_at": 1797570606,
+  "lock": null,
+  "last_run_at": 1797574166,
   "health": {
     "failures": 0
   },
@@ -2745,7 +2750,7 @@
     }
   },
   "slack": {
-    "last_read": 1797570606,
+    "last_read": 1797574166,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
