@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 77,
+  "next_id": 78,
   "requests": [
     {
       "id": 1,
@@ -1902,6 +1902,45 @@
       "card_ts": "1797624164.361839",
       "pr": 86,
       "merge_sha": "916a95b610d8dafa9b1f0f5e80604e4459ca5aff"
+    },
+    {
+      "id": 77,
+      "status": "done",
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1797625900.882479"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "theme": "clarity",
+      "page": "/resources",
+      "title": "Resources page: remove the Introductory eBooks sentence",
+      "summary": "Remove the Introductory eBooks line under Other languages on Resources",
+      "steps": {
+        "received": "2026-12-18T20:31:40Z",
+        "queued": "2026-12-18T21:02:05Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Resources page: remove the \"Introductory eBooks:\" sentence under Other languages",
+          "status": "done",
+          "details": "On /resources/ (content/pages/resources.mdx): under \"Other languages\", remove the entire sentence that starts with \"Introductory eBooks:\" (the line of language links to binzaid.gov.qa). Nothing else changes.",
+          "pr": 87,
+          "merge_sha": "b75a79fcb8b2d8c0b147679f19c3017946e211de",
+          "version": "v01.62.01",
+          "version_before": "v01.62.00",
+          "live_url": "https://wisequest.org/resources/",
+          "steps": {
+            "started": "2026-12-18T21:03:00Z",
+            "checked": "2026-12-18T21:06:00Z",
+            "live": "2026-12-18T21:08:24Z"
+          }
+        }
+      ],
+      "card_ts": "1797627729.180189",
+      "pr": 87,
+      "merge_sha": "b75a79fcb8b2d8c0b147679f19c3017946e211de"
     }
   ],
   "awaiting": [
@@ -2778,6 +2817,13 @@
       "request_id": 76,
       "sent_at": 1797624593,
       "closed": true
+    },
+    {
+      "key": "d77.1",
+      "kind": "done",
+      "ts": "1797628105.845579",
+      "request_id": 77,
+      "sent_at": 1797628113
     }
   ],
   "queue": [],
@@ -2799,7 +2845,8 @@
     "جمعة مباركة، طابت أوقاتكم",
     "جزاكم الله خيرًا، ودمتم بخير",
     "حيّاكم الله، وجزاكم الله خيرًا على هذا الطلب",
-    "بارك الله فيكم، وجعله في ميزان حسناتكم"
+    "بارك الله فيكم، وجعله في ميزان حسناتكم",
+    "تم بفضل الله، جزاكم الله خيرًا"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -2820,11 +2867,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797627699,
-    "run": "2026-12-18T21:01Z"
-  },
-  "last_run_at": 1797624593,
+  "lock": null,
+  "last_run_at": 1797628113,
   "health": {
     "failures": 0
   },
@@ -2861,7 +2905,7 @@
     }
   },
   "slack": {
-    "last_read": 1797624593,
+    "last_read": 1797628113,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -2961,7 +3005,10 @@
       "1797620524.283579": true,
       "1797617683.722959": true,
       "1797624164.361839": true,
-      "1797624599.443049": true
+      "1797624599.443049": true,
+      "1797625900.882479": true,
+      "1797627729.180189": true,
+      "1797628105.845579": true
     },
     "owners": [
       "U0CRQTX6QCC"
@@ -3038,6 +3085,10 @@
       "1797617683.722959": {
         "kind": "request",
         "id": 76
+      },
+      "1797625900.882479": {
+        "kind": "request",
+        "id": 77
       }
     },
     "contact": "U0CSMKXHLQ0"
