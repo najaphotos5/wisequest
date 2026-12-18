@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-18 21:08 UTC._
+_Updated 2026-12-18 22:02 UTC._
 
 ## Request 77
 
@@ -10,9 +10,13 @@ _Updated 2026-12-18 21:08 UTC._
 
 Status: ✅ Done
 
+**Asked:** Remove the Introductory eBooks sentence under Other languages on Resources.
+
+**Timeline (Pacific):** received Dec 18, 12:31 PM → queued Dec 18, 1:02 PM → started Dec 18, 1:03 PM → checked Dec 18, 1:06 PM → live Dec 18, 1:08 PM (37 min to live)
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-18 | [v01.62.00](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) → [v01.62.01](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) | Resources page: removed the Introductory eBooks line under Other languages | [changes](https://github.com/najaphotos5/wisequest/compare/916a95b610d8...b75a79fcb8b2) · [PR #87](https://github.com/najaphotos5/wisequest/pull/87) |
+| task 1 | 2026-12-18 | [v01.62.00](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) → [v01.62.01](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) | changed | [changes](https://github.com/najaphotos5/wisequest/compare/916a95b610d8...b75a79fcb8b2) · [PR #87](https://github.com/najaphotos5/wisequest/pull/87) |
 
 ## Request 76
 
@@ -231,19 +235,15 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| — | 2026-12-10 | [v01.47.05](https://github.com/najaphotos5/wisequest/commit/55d86e38d78fc3b8d8b218133e66ad326dbecb7d) → [v01.47.06](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) | Moved the 4500 Religions video to The Search for Truth with an introduction | [changes](https://github.com/najaphotos5/wisequest/compare/55d86e38d78f...369a21e78632) · [PR #65](https://github.com/najaphotos5/wisequest/pull/65) |
+| — | 2026-12-10 | — → [v01.47.06](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) | Moved the 4500 Religions video to The Search for Truth with an introduction | [changes](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) · [PR #65](https://github.com/najaphotos5/wisequest/pull/65) |
 
 ## Request 58
 
-**Fixed 4 grammar slips on Q&A and Purpose of Life pages**
+**Fixed 4 grammar slips**
 
 Status: ✅ Done
 
 **Asked:** Accepted the weekly site check idea: fix four grammar slips on three Q&A pages and Purpose of Life.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-10 | — → [v01.47.05](https://github.com/najaphotos5/wisequest/commit/55d86e38d78fc3b8d8b218133e66ad326dbecb7d) | changed | [changes](https://github.com/najaphotos5/wisequest/commit/55d86e38d78fc3b8d8b218133e66ad326dbecb7d) · [PR #64](https://github.com/najaphotos5/wisequest/pull/64) |
 
 ## Request 57
 

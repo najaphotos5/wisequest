@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-18 21:08 UTC._
+_Updated 2026-12-18 22:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-18 21:08 UTC._
 | [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) | 2026-12-11 | Removed two videos from Who is God? | [#61.1](REQUESTS.md#request-61) |
 | [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) | 2026-12-10 | Added the 4500 Religions video to What is Islam? and From Doubt to Faith | [#60.1](REQUESTS.md#request-60) |
 | [v01.47.06](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) | 2026-12-10 | Moved the 4500 Religions video to The Search for Truth with an introduction | [#59](REQUESTS.md#request-59) |
-| [v01.47.05](https://github.com/najaphotos5/wisequest/commit/55d86e38d78fc3b8d8b218133e66ad326dbecb7d) | 2026-12-10 | Fixed 4 grammar slips on Q&A and Purpose of Life pages | [#58.1](REQUESTS.md#request-58) |
