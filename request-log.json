@@ -397,9 +397,17 @@
       }
     },
     "79": {
-      "asked": "Replace generic thumbnails across the site with related image thumbnails.",
-      "tasks": {},
-      "steps": {}
+      "asked": "Replace generic placeholder thumbnails across the site with related images.",
+      "tasks": {
+        "1": "Every PDF download card now shows a thumbnail of the PDF's own first page instead of the generic PDF badge (34 cards, 9 pages)."
+      },
+      "steps": {
+        "started": "2026-12-19T01:03:00Z",
+        "checked": "2026-12-19T01:08:00Z",
+        "live": "2026-12-19T01:09:27Z",
+        "received": "2026-12-18T22:35:16Z",
+        "queued": "2026-12-19T00:02:20Z"
+      }
     }
   }
 }
