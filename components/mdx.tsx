@@ -24,7 +24,7 @@ export function Download({ href, title, note, thumb, badge }: { href: string; ti
     <a
       href={external ? href : asset(href)}
       target="_blank"
-      rel="noopener"
+      rel="noopener noreferrer"
       className="not-prose my-3 flex items-center gap-4 rounded-xl border border-line bg-surface p-4 no-underline transition hover:border-brand"
     >
       {thumb ? (
@@ -73,8 +73,17 @@ export function Step({ title, children }: { title: string; children: ReactNode }
 }
 
 export function ButtonLink({ href, children, variant = "primary" }: { href: string; children: ReactNode; variant?: "primary" | "ghost" }) {
+  const className = `${variant === "primary" ? "btn-primary" : "btn-ghost"} not-prose no-underline`;
+  // Links to other websites open in a new tab.
+  if (/^https?:\/\//.test(href)) {
+    return (
+      <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
+        {children}
+      </a>
+    );
+  }
   return (
-    <Link href={href} className={`${variant === "primary" ? "btn-primary" : "btn-ghost"} not-prose no-underline`}>
+    <Link href={href} className={className}>
       {children}
     </Link>
   );
@@ -97,7 +106,7 @@ export function Figure({ src, alt, caption, wide, href }: { src: string; alt: st
   return (
     <figure className={`not-prose my-10 ${wide ? "lg:-mx-24" : ""}`}>
       {href ? (
-        <a href={asset(href)} target="_blank" rel="noopener" className="block transition hover:opacity-90">
+        <a href={asset(href)} target="_blank" rel="noopener noreferrer" className="block transition hover:opacity-90">
           {img}
         </a>
       ) : (
