@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.62.02 — 2026-12-19 (patch)
+
+- External links in buttons now open in a new tab
+
 ## v01.62.01 — 2026-12-18 (patch)
 
 - Resources page: removed the Introductory eBooks line under Other languages
