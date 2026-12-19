@@ -58,5 +58,19 @@
       "stat",
       "closing"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "kind": "weekly",
+    "theme": "improvements",
+    "period": "12 – 18 Dec 2026",
+    "reason": "Improvements: Quran and Resources pages, download cards, links; visitors up only 5%, and visitors was the last theme",
+    "posted": true,
+    "slack_ts": "1797703355.602419",
+    "slides": [
+      "cover",
+      "list",
+      "closing"
+    ]
   }
 ]
