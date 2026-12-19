@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.63.00 — 2026-12-19 (minor)
+
+- Real first-page thumbnails on every PDF download card instead of the generic PDF badge
+
 ## v01.62.02 — 2026-12-19 (patch)
 
 - External links in buttons now open in a new tab
