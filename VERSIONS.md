@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-19 01:09 UTC._
+_Updated 2026-12-19 02:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-19 01:09 UTC._
 | [v01.47.10](https://github.com/najaphotos5/wisequest/commit/96c8ce203dfd439f46bdd59e681da09e09de9634) | 2026-12-11 | Moved the How to Become Muslim video to the Become Muslim page and added it to What is Islam? | [#63.1](REQUESTS.md#request-63) |
 | [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) | 2026-12-11 | Moved the What is Islam video to the What is Islam? page | [#62.1](REQUESTS.md#request-62) |
 | [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) | 2026-12-11 | Removed two videos from Who is God? | [#61.1](REQUESTS.md#request-61) |
-| [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) | 2026-12-10 | Added the 4500 Religions video to What is Islam? and From Doubt to Faith | [#60.1](REQUESTS.md#request-60) |

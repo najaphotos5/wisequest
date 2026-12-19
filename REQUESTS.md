@@ -2,21 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-19 01:09 UTC._
+_Updated 2026-12-19 02:02 UTC._
 
 ## Request 79
 
 **Real first-page thumbnails on every PDF download card**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
-**Asked:** Replace generic thumbnails across the site with related image thumbnails.
+**Asked:** Replace generic placeholder thumbnails across the site with related images.
+
+**Timeline (Pacific):** received Dec 18, 2:35 PM → queued Dec 18, 4:02 PM → started Dec 18, 5:03 PM → checked Dec 18, 5:08 PM → live Dec 18, 5:09 PM (2.6 h to live)
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-19 | [v01.62.02](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) → [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) | Real first-page thumbnails on every PDF download card | [changes](https://github.com/najaphotos5/wisequest/compare/6462d3b46bca...e7d9e0b2501c) · [PR #89](https://github.com/najaphotos5/wisequest/pull/89) |
-
-- Task 1: ⏳ Waiting.
+| task 1 | 2026-12-19 | [v01.62.02](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) → [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) | Every PDF download card now shows a thumbnail of the PDF's own first page instead of the generic PDF badge (34 cards, 9 pages). | [changes](https://github.com/najaphotos5/wisequest/compare/6462d3b46bca...e7d9e0b2501c) · [PR #89](https://github.com/najaphotos5/wisequest/pull/89) |
 
 ## Request 78
 
@@ -243,17 +243,13 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-11 | [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) → [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) | changed | [changes](https://github.com/najaphotos5/wisequest/compare/bc06425a0759...7cab3bbafd2a) · [PR #67](https://github.com/najaphotos5/wisequest/pull/67) |
+| task 1 | 2026-12-11 | — → [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) | changed | [changes](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) · [PR #67](https://github.com/najaphotos5/wisequest/pull/67) |
 
 ## Request 60
 
-**Added the 4500 Religions video to What is Islam? and From Doubt to Faith**
+**4500 Religions video added to What is Islam? and From Doubt to Faith**
 
 Status: ✅ Done
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-10 | — → [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) | Added the 4500 Religions video to What is Islam? and From Doubt to Faith | [changes](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) · [PR #66](https://github.com/najaphotos5/wisequest/pull/66) |
 
 ## Request 59
 
