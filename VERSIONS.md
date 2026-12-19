@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-19 00:10 UTC._
+_Updated 2026-12-19 01:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) | 2026-12-19 | Real first-page thumbnails on every PDF download card | [#79.1](REQUESTS.md#request-79) |
 | [v01.62.02](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) | 2026-12-19 | External links in buttons now open in a new tab | [#78.1](REQUESTS.md#request-78) |
 | [v01.62.01](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) | 2026-12-18 | Resources page: removed the Introductory eBooks line under Other languages | [#77.1](REQUESTS.md#request-77) |
 | [v01.62.00](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) | 2026-12-18 | Resources page: free Quran link, Quran cards and real PDF thumbnails | [#76.1](REQUESTS.md#request-76) |
@@ -57,4 +58,3 @@ _Updated 2026-12-19 00:10 UTC._
 | [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) | 2026-12-11 | Moved the What is Islam video to the What is Islam? page | [#62.1](REQUESTS.md#request-62) |
 | [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) | 2026-12-11 | Removed two videos from Who is God? | [#61.1](REQUESTS.md#request-61) |
 | [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) | 2026-12-10 | Added the 4500 Religions video to What is Islam? and From Doubt to Faith | [#60.1](REQUESTS.md#request-60) |
-| [v01.47.06](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) | 2026-12-10 | Moved the 4500 Religions video to The Search for Truth with an introduction | [#59](REQUESTS.md#request-59) |

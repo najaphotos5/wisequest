@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-19 00:10 UTC._
+_Updated 2026-12-19 01:09 UTC._
+
+## Request 79
+
+**Real first-page thumbnails on every PDF download card**
+
+Status: ⏳ Waiting
+
+**Asked:** Replace generic thumbnails across the site with related image thumbnails.
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-19 | [v01.62.02](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) → [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) | Real first-page thumbnails on every PDF download card | [changes](https://github.com/najaphotos5/wisequest/compare/6462d3b46bca...e7d9e0b2501c) · [PR #89](https://github.com/najaphotos5/wisequest/pull/89) |
+
+- Task 1: ⏳ Waiting.
 
 ## Request 78
 
@@ -10,9 +24,13 @@ _Updated 2026-12-19 00:10 UTC._
 
 Status: ✅ Done
 
+**Asked:** Make every external link on the site open in a new window.
+
+**Timeline (Pacific):** received Dec 18, 2:33 PM → queued Dec 18, 4:02 PM → started Dec 18, 4:12 PM → checked Dec 18, 4:20 PM → live Dec 18, 4:10 PM (1.6 h to live)
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-19 | [v01.62.01](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) → [v01.62.02](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) | External links in buttons now open in a new tab | [changes](https://github.com/najaphotos5/wisequest/compare/b75a79fcb8b2...6462d3b46bca) · [PR #88](https://github.com/najaphotos5/wisequest/pull/88) |
+| task 1 | 2026-12-19 | [v01.62.01](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) → [v01.62.02](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) | Made the button links open external websites in a new tab; all other external links already did. | [changes](https://github.com/najaphotos5/wisequest/compare/b75a79fcb8b2...6462d3b46bca) · [PR #88](https://github.com/najaphotos5/wisequest/pull/88) |
 
 ## Request 77
 
@@ -235,17 +253,13 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-10 | [v01.47.06](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) → [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) | Added the 4500 Religions video to What is Islam? and From Doubt to Faith | [changes](https://github.com/najaphotos5/wisequest/compare/369a21e78632...bc06425a0759) · [PR #66](https://github.com/najaphotos5/wisequest/pull/66) |
+| task 1 | 2026-12-10 | — → [v01.47.07](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) | Added the 4500 Religions video to What is Islam? and From Doubt to Faith | [changes](https://github.com/najaphotos5/wisequest/commit/bc06425a0759646f1be7e25385efed9df8086986) · [PR #66](https://github.com/najaphotos5/wisequest/pull/66) |
 
 ## Request 59
 
-**Moved the 4500 Religions video to The Search for Truth with an introduction**
+**4500 Religions video moved to The Search for Truth**
 
 Status: ✅ Done
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| — | 2026-12-10 | — → [v01.47.06](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) | Moved the 4500 Religions video to The Search for Truth with an introduction | [changes](https://github.com/najaphotos5/wisequest/commit/369a21e7863219c1980728c72dac022b83571e3b) · [PR #65](https://github.com/najaphotos5/wisequest/pull/65) |
 
 ## Request 58
 
