@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -382,6 +382,24 @@
         "checked": "2026-12-18T21:06:00Z",
         "live": "2026-12-18T21:08:24Z"
       }
+    },
+    "78": {
+      "asked": "Make every external link on the site open in a new window.",
+      "tasks": {
+        "1": "Made the button links open external websites in a new tab; all other external links already did."
+      },
+      "steps": {
+        "received": "2026-12-18T22:33:47Z",
+        "queued": "2026-12-19T00:02:20Z",
+        "started": "2026-12-19T00:12:00Z",
+        "checked": "2026-12-19T00:20:00Z",
+        "live": "2026-12-19T00:10:25Z"
+      }
+    },
+    "79": {
+      "asked": "Replace generic thumbnails across the site with related image thumbnails.",
+      "tasks": {},
+      "steps": {}
     }
   }
 }
