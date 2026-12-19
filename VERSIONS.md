@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-18 22:02 UTC._
+_Updated 2026-12-19 00:10 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.62.02](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) | 2026-12-19 | External links in buttons now open in a new tab | [#78.1](REQUESTS.md#request-78) |
 | [v01.62.01](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) | 2026-12-18 | Resources page: removed the Introductory eBooks line under Other languages | [#77.1](REQUESTS.md#request-77) |
 | [v01.62.00](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) | 2026-12-18 | Resources page: free Quran link, Quran cards and real PDF thumbnails | [#76.1](REQUESTS.md#request-76) |
 | [v01.61.07](https://github.com/najaphotos5/wisequest/commit/cc8185e470fcb01bdf6ab787e715444c564965f0) | 2026-12-18 | Quran page: free copy and listen links as cards | [#75.1](REQUESTS.md#request-75) |
