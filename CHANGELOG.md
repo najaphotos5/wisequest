@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.65.00 — 2026-12-20 (minor)
+
+- Simpler homepage and short introductions on History, How to Pray, AI Insights and Get Involved
+
 ## v01.64.00 — 2026-12-20 (minor)
 
 - Stories, Palestine and Quran pages show 3 videos at a time with a Show more button; Stories gets a Key points summary
