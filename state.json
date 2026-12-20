@@ -2043,8 +2043,18 @@
         {
           "n": 1,
           "title": "Sentence case for ALL-CAPS titles and accessibility clean-up",
-          "status": "queued",
-          "details": "Improvements 2 and 5 of the site review. (a) Replace shouting ALL-CAPS words in titles/headings/video titles with sentence case on the Stories (18 words), Quran (19), AI Insights (6), History and Palestine pages; acronyms such as USA, UN, AI, QR, PDF stay. Keep the meaning, only change capitalisation. (b) Accessibility: on the Women page add meaningful alt text to images without it, replace two links shown as raw web addresses with descriptive link text, and shorten the five very long sentences without changing meaning; on \"Is this life like a dream?\" add section headings and alt text for its image. Quran/hadith wording stays exactly as is. Never invent religious text."
+          "status": "done",
+          "details": "Improvements 2 and 5 of the site review. (a) Replace shouting ALL-CAPS words in titles/headings/video titles with sentence case on the Stories (18 words), Quran (19), AI Insights (6), History and Palestine pages; acronyms such as USA, UN, AI, QR, PDF stay. Keep the meaning, only change capitalisation. (b) Accessibility: on the Women page add meaningful alt text to images without it, replace two links shown as raw web addresses with descriptive link text, and shorten the five very long sentences without changing meaning; on \"Is this life like a dream?\" add section headings and alt text for its image. Quran/hadith wording stays exactly as is. Never invent religious text.",
+          "pr": 91,
+          "merge_sha": "2219ba6414990b80d95f50f29e6f057de81b11b2",
+          "version_before": "v01.63.01",
+          "version": "v01.63.02",
+          "live_url": "https://wisequest.org/learn/women/",
+          "steps": {
+            "started": "2026-12-20T01:34:57Z",
+            "checked": "2026-12-20T01:49:57Z",
+            "live": "2026-12-20T02:09:57Z"
+          }
         },
         {
           "n": 2,
@@ -3015,10 +3025,16 @@
       "ts": null,
       "request_id": 81,
       "sent_at": 1797729009
+    },
+    {
+      "key": "d80.1",
+      "kind": "done",
+      "ts": "1797732603.483479",
+      "request_id": 80,
+      "sent_at": 1797732616
     }
   ],
   "queue": [
-    "80.1",
     "80.2",
     "80.3"
   ],
@@ -3044,7 +3060,8 @@
     "تم بفضل الله، جزاكم الله خيرًا",
     "نفع الله بكم، وبارك في جهودكم",
     "حيّاكم الله، بارك الله في اهتمامكم بالموقع",
-    "جعل أعمالكم خالصة لوجهه"
+    "جعل أعمالكم خالصة لوجهه",
+    "بارك الله فيكم، ونفع بكم"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -3065,11 +3082,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797732107,
-    "run": "2026-12-20T02:01"
-  },
-  "last_run_at": 1797729027,
+  "lock": null,
+  "last_run_at": 1797732616,
   "health": {
     "failures": 0
   },
@@ -3106,7 +3120,7 @@
     }
   },
   "slack": {
-    "last_read": 1797729027,
+    "last_read": 1797732616,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -3225,7 +3239,11 @@
       "1797703355.602419": 1797706927,
       "1797703362.660309": 1797706927,
       "1797703366.138489": 1797706927,
-      "1797728503.802989": true
+      "1797728503.802989": true,
+      "1797728566.710019": true,
+      "1797728567.318649": true,
+      "1797729017.707789": true,
+      "1797732603.483479": true
     },
     "owners": [
       "U0CRQTX6QCC"
