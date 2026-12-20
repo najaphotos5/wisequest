@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -420,7 +420,8 @@
       },
       "tasks": {
         "1": "Changed shouting ALL-CAPS video titles and headings to sentence case on five pages; added alt text, headings and descriptive links on the Women page and the life-is-like-a-dream page.",
-        "2": "Stories, Palestine and Quran show 3 videos at a time with a Show more videos button (none removed); Stories got a Key points summary."
+        "2": "Stories, Palestine and Quran show 3 videos at a time with a Show more videos button (none removed); Stories got a Key points summary.",
+        "3": "Homepage has a single main heading, a shorter intro sentence and a clearer next step; History, How to Pray, AI Insights and Get Involved got short introductions."
       }
     },
     "81": {
