@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 81,
+  "next_id": 82,
   "requests": [
     {
       "id": 1,
@@ -2022,7 +2022,7 @@
     },
     {
       "id": "80",
-      "status": "answered",
+      "status": "queued",
       "source": "slack",
       "slack": {
         "channel": "C0CRK8CL3QE",
@@ -2032,13 +2032,62 @@
       "theme": "other",
       "page": "",
       "title": "Site review: five most needed improvements",
-      "summary": "Review the whole site and suggest the 5 most needed improvements (analysis, no site change)",
+      "summary": "Site review follow-up: all five improvements approved by the owner",
       "steps": {
         "received": "2026-12-19T08:03:00Z",
-        "queued": "2026-12-19T09:03:43Z",
-        "answered": "2026-12-19T09:03:43Z"
+        "queued": "2026-12-20T01:06:00Z",
+        "answered": "2026-12-20T01:06:00Z"
       },
-      "answer_ts": "1797671034.206859"
+      "answer_ts": "1797671034.206859",
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Sentence case for ALL-CAPS titles and accessibility clean-up",
+          "status": "queued",
+          "details": "Improvements 2 and 5 of the site review. (a) Replace shouting ALL-CAPS words in titles/headings/video titles with sentence case on the Stories (18 words), Quran (19), AI Insights (6), History and Palestine pages; acronyms such as USA, UN, AI, QR, PDF stay. Keep the meaning, only change capitalisation. (b) Accessibility: on the Women page add meaningful alt text to images without it, replace two links shown as raw web addresses with descriptive link text, and shorten the five very long sentences without changing meaning; on \"Is this life like a dream?\" add section headings and alt text for its image. Quran/hadith wording stays exactly as is. Never invent religious text."
+        },
+        {
+          "n": 2,
+          "title": "Fewer videos per page with a written summary first",
+          "status": "queued",
+          "details": "Improvement 1 of the site review. Stories has 39 videos, Palestine 23 and Quran 15 (3 or fewer reads best). Open each page with a short written summary (written only from the page's own text), and group the videos into short sections that show a few at a time (e.g. a \"Show more videos\" disclosure) without deleting any video. No religious text invented or changed."
+        },
+        {
+          "n": 3,
+          "title": "Simpler homepage and purposeful thin pages",
+          "status": "queued",
+          "details": "Improvements 3 and 4 of the site review. Homepage: use one main heading (it has two), split the one very long sentence, and give a new visitor one clear next step. Thin pages: History (74 words), How to Pray (67), AI Insights (84) and Get Involved (111) each get a short plain introduction written from existing site content; on How to Pray add a prayer video already used elsewhere on the site if one exists. Do not delete or merge any page without owner decision: just note it in the thread. Never invent religious text."
+        }
+      ],
+      "card_ts": "1797728567.318649"
+    },
+    {
+      "id": 81,
+      "status": "queued",
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1797689090.173699"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "from_suggestion": "1797689090.173699",
+      "theme": "clarity",
+      "page": "/purpose-of-life/",
+      "title": "Fill the empty Key points box on Purpose of Life",
+      "summary": "Add key points to Purpose of Life",
+      "steps": {
+        "received": "2026-12-20T01:06:00Z",
+        "queued": "2026-12-20T01:06:00Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Fill the empty Key points box on Purpose of Life",
+          "status": "queued",
+          "details": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx): add a 'summary:' list of 4 short key points to the page's front matter (the same way content/pages/learn/muhammad.mdx does) so the Key points box is no longer empty. Write them only from the page's own text: (1) We were once nothing to speak of, which leads us to ask who brought us into being. (2) Everyone asks who they are, why they are here and what happens after death. (3) The Quran says we were created to worship God, and worship covers every part of life, not only rituals. (4) Knowing this gives purpose and a responsibility to take care of the world. Do not add, move or reword any Quran quote, and do not change the videos or other content. Backlog item B28."
+        }
+      ],
+      "card_ts": "1797728566.710019"
     }
   ],
   "awaiting": [
@@ -2947,7 +2996,12 @@
       "reminded_at": 1797703325
     }
   ],
-  "queue": [],
+  "queue": [
+    "81.1",
+    "80.1",
+    "80.2",
+    "80.3"
+  ],
   "recent_phrases": [
     "بوركتم وبورك سعيكم، تمّ بحمد الله",
     "أحسن الله إليكم",
@@ -3150,7 +3204,8 @@
       "1797703322.069119": 1797706927,
       "1797703355.602419": 1797706927,
       "1797703362.660309": 1797706927,
-      "1797703366.138489": 1797706927
+      "1797703366.138489": 1797706927,
+      "1797728503.802989": true
     },
     "owners": [
       "U0CRQTX6QCC"
@@ -3243,6 +3298,10 @@
       "1797663780.263529": {
         "kind": "request",
         "id": 80
+      },
+      "1797689090.173699": {
+        "kind": "request",
+        "id": 81
       }
     },
     "contact": "U0CSMKXHLQ0"
