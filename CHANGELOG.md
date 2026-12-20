@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.64.00 — 2026-12-20 (minor)
+
+- Stories, Palestine and Quran pages show 3 videos at a time with a Show more button; Stories gets a Key points summary
+
 ## v01.63.02 — 2026-12-20 (patch)
 
 - Sentence case for ALL-CAPS titles, plus alt text, link text and headings on the Women and life-is-a-dream pages
