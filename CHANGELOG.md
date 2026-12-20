@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.63.02 — 2026-12-20 (patch)
+
+- Sentence case for ALL-CAPS titles, plus alt text, link text and headings on the Women and life-is-a-dream pages
+
 ## v01.63.01 — 2026-12-20 (patch)
 
 - Added key points to the Purpose of Life page
