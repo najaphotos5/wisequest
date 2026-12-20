@@ -50,10 +50,13 @@ export function PhotoHero({
   tall,
   crumbs = [],
   slides = [],
+  titleAs = "h1",
 }: {
   image: string;
   /** Extra photos that cross-fade over `image` in a loop (homepage). Motion is off for reduced-motion users. */
   slides?: string[];
+  /** Use "h2" when the hero is not the page's main banner, so a page keeps one h1. */
+  titleAs?: "h1" | "h2";
   section?: string;
   title: string;
   description?: string;
@@ -61,6 +64,7 @@ export function PhotoHero({
   tall?: boolean;
   crumbs?: { label: string; href: string }[];
 }) {
+  const Heading = titleAs;
   return (
     <div className="relative isolate overflow-hidden bg-ink">
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -89,7 +93,7 @@ export function PhotoHero({
           </nav>
         )}
         {section && <Tag section={section} className="self-start" />}
-        <h1 className={`mt-4 max-w-4xl font-display font-bold leading-[1.05] text-white drop-shadow ${tall ? "text-5xl sm:text-7xl" : "text-4xl sm:text-6xl"}`}>{title}</h1>
+        <Heading className={`mt-4 max-w-4xl font-display font-bold leading-[1.05] text-white drop-shadow ${tall ? "text-5xl sm:text-7xl" : "text-4xl sm:text-6xl"}`}>{title}</Heading>
         {description && <p className="mt-5 max-w-2xl text-lg text-white/90 sm:text-xl">{description}</p>}
         {children}
       </div>

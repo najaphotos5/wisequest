@@ -56,11 +56,11 @@ export default async function Home() {
         slides={["/img/hero-2.jpg", "/img/hero-3.jpg"]}
         title="The universal message of all prophets"
         tall
-        description="From Adam and Abraham to Moses, Jesus, and Muhammad ﷺ, every prophet called to the same truth. Explore it for yourself, at your own pace."
+        description="Adam, Abraham, Moses, Jesus, and Muhammad ﷺ all called to the same truth. Explore it for yourself, at your own pace."
       >
         <div className="mt-8 flex flex-wrap gap-3">
           <Link href="/start" className="btn-primary px-7 py-3 text-base">Start learning</Link>
-          <Link href="/contact" className="btn-light px-7 py-3 text-base">I have a question</Link>
+          <Link href="/contact" className="self-center px-3 py-3 text-base font-semibold text-white underline underline-offset-4 hover:text-accent">Or ask us a question</Link>
         </div>
         <figure className="mt-12 max-w-2xl border-l-4 border-accent pl-5 text-white/90">
           <blockquote className="font-serif text-lg italic">
@@ -115,7 +115,7 @@ export default async function Home() {
         </div>
         {featured && (
           <div className="mt-10 overflow-hidden rounded-2xl" aria-label="Featured question">
-            <PhotoHero image={imageFor(featured.href)} section="Q&A" title={featured.title} description={featured.description}>
+            <PhotoHero titleAs="h2" image={imageFor(featured.href)} section="Q&A" title={featured.title} description={featured.description}>
               <Link href={featured.href} className="btn-light mt-8 self-start px-7 py-3 text-base">Read the answer</Link>
             </PhotoHero>
           </div>
