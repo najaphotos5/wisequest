@@ -2059,8 +2059,18 @@
         {
           "n": 2,
           "title": "Fewer videos per page with a written summary first",
-          "status": "queued",
-          "details": "Improvement 1 of the site review. Stories has 39 videos, Palestine 23 and Quran 15 (3 or fewer reads best). Open each page with a short written summary (written only from the page's own text), and group the videos into short sections that show a few at a time (e.g. a \"Show more videos\" disclosure) without deleting any video. No religious text invented or changed."
+          "status": "done",
+          "details": "Improvement 1 of the site review. Stories has 39 videos, Palestine 23 and Quran 15 (3 or fewer reads best). Open each page with a short written summary (written only from the page's own text), and group the videos into short sections that show a few at a time (e.g. a \"Show more videos\" disclosure) without deleting any video. No religious text invented or changed.",
+          "pr": 92,
+          "merge_sha": "d51a0a8f62c1607f287ba6f7ca86d94f678e6408",
+          "version_before": "v01.63.02",
+          "version": "v01.64.00",
+          "live_url": "https://wisequest.org/stories/",
+          "steps": {
+            "started": "2026-12-20T02:55:00Z",
+            "checked": "2026-12-20T03:03:00Z",
+            "live": "2026-12-20T03:08:28Z"
+          }
         },
         {
           "n": 3,
@@ -3035,7 +3045,6 @@
     }
   ],
   "queue": [
-    "80.2",
     "80.3"
   ],
   "recent_phrases": [
@@ -3061,7 +3070,9 @@
     "نفع الله بكم، وبارك في جهودكم",
     "حيّاكم الله، بارك الله في اهتمامكم بالموقع",
     "جعل أعمالكم خالصة لوجهه",
-    "بارك الله فيكم، ونفع بكم"
+    "بارك الله فيكم، ونفع بكم",
+    "وفّقكم الله وسدّد خطاكم",
+    "مساء الخير، حياكم الله"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -3082,11 +3093,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797735703,
-    "run": "2026-12-20 03:01Z"
-  },
-  "last_run_at": 1797732616,
+  "lock": null,
+  "last_run_at": 1797736134,
   "health": {
     "failures": 0
   },
@@ -3123,7 +3131,7 @@
     }
   },
   "slack": {
-    "last_read": 1797732616,
+    "last_read": 1797736134,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -3347,5 +3355,5 @@
     },
     "contact": "U0CSMKXHLQ0"
   },
-  "last_waiting_note_date": "2026-12-18"
+  "last_waiting_note_date": "2026-12-19"
 }

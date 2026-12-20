@@ -415,10 +415,12 @@
       "steps": {
         "received": "2026-12-19T08:03:00Z",
         "queued": "2026-12-20T01:06:00Z",
-        "answered": "2026-12-20T01:06:00Z"
+        "answered": "2026-12-20T01:06:00Z",
+        "live_2": "2026-12-20T03:08:00Z"
       },
       "tasks": {
-        "1": "Changed shouting ALL-CAPS video titles and headings to sentence case on five pages; added alt text, headings and descriptive links on the Women page and the life-is-like-a-dream page."
+        "1": "Changed shouting ALL-CAPS video titles and headings to sentence case on five pages; added alt text, headings and descriptive links on the Women page and the life-is-like-a-dream page.",
+        "2": "Stories, Palestine and Quran show 3 videos at a time with a Show more videos button (none removed); Stories got a Key points summary."
       }
     },
     "81": {
