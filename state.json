@@ -2063,7 +2063,7 @@
     },
     {
       "id": 81,
-      "status": "queued",
+      "status": "done",
       "source": "slack",
       "slack": {
         "channel": "C0CRK8CL3QE",
@@ -2083,11 +2083,23 @@
         {
           "n": 1,
           "title": "Fill the empty Key points box on Purpose of Life",
-          "status": "queued",
-          "details": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx): add a 'summary:' list of 4 short key points to the page's front matter (the same way content/pages/learn/muhammad.mdx does) so the Key points box is no longer empty. Write them only from the page's own text: (1) We were once nothing to speak of, which leads us to ask who brought us into being. (2) Everyone asks who they are, why they are here and what happens after death. (3) The Quran says we were created to worship God, and worship covers every part of life, not only rituals. (4) Knowing this gives purpose and a responsibility to take care of the world. Do not add, move or reword any Quran quote, and do not change the videos or other content. Backlog item B28."
+          "status": "done",
+          "details": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx): add a 'summary:' list of 4 short key points to the page's front matter (the same way content/pages/learn/muhammad.mdx does) so the Key points box is no longer empty. Write them only from the page's own text: (1) We were once nothing to speak of, which leads us to ask who brought us into being. (2) Everyone asks who they are, why they are here and what happens after death. (3) The Quran says we were created to worship God, and worship covers every part of life, not only rituals. (4) Knowing this gives purpose and a responsibility to take care of the world. Do not add, move or reword any Quran quote, and do not change the videos or other content. Backlog item B28.",
+          "pr": 90,
+          "merge_sha": "2cfc0e814b4fd3c15092ae3d043e18795839bea4",
+          "version": "v01.63.01",
+          "version_before": "v01.63.00",
+          "live_url": "https://wisequest.org/purpose-of-life/",
+          "steps": {
+            "started": "2026-12-20T01:10:00Z",
+            "checked": "2026-12-20T01:17:00Z",
+            "live": "2026-12-20T01:10:09Z"
+          }
         }
       ],
-      "card_ts": "1797728566.710019"
+      "card_ts": "1797728566.710019",
+      "pr": 90,
+      "merge_sha": "2cfc0e814b4fd3c15092ae3d043e18795839bea4"
     }
   ],
   "awaiting": [
@@ -2986,18 +2998,26 @@
       "request_id": 80,
       "kind": "question",
       "sent_at": 1797671039,
-      "reminders": 0
+      "reminders": 0,
+      "closed": true
     },
     {
       "key": "m1797689090.173699",
       "ts": "1797689090.173699",
       "sent_at": 1797689098,
       "reminders": 1,
-      "reminded_at": 1797703325
+      "reminded_at": 1797703325,
+      "closed": true
+    },
+    {
+      "key": "d81.1",
+      "kind": "done",
+      "ts": null,
+      "request_id": 81,
+      "sent_at": 1797729009
     }
   ],
   "queue": [
-    "81.1",
     "80.1",
     "80.2",
     "80.3"
@@ -3045,11 +3065,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797728510,
-    "run": "2026-12-20T01:01Z"
-  },
-  "last_run_at": 1797724941,
+  "lock": null,
+  "last_run_at": 1797729027,
   "health": {
     "failures": 0
   },
@@ -3086,7 +3103,7 @@
     }
   },
   "slack": {
-    "last_read": 1797724941,
+    "last_read": 1797729027,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
