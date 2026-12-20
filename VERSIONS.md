@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-20 04:07 UTC._
+_Updated 2026-12-20 05:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-20 04:07 UTC._
 | [v01.49.02](https://github.com/najaphotos5/wisequest/commit/a47636ce30ef41f6cea7ab632e4ba2a3730e9b74) | 2026-12-10 | Telegram bot: one card per request with status reactions on the card; a question is the only extra message |  |
 | [v01.49.01](https://github.com/najaphotos5/wisequest/commit/219a06dc4ddc134e27d825e3d3c2af9c4aea0374) | 2026-12-10 | Telegram bot: Requests topic created and old request topics deleted; Topics check runs every run; send helper prints non-message results |  |
 | [v01.49.00](https://github.com/najaphotos5/wisequest/commit/06a9283d68ebbcd5be4ab294fc7ae8ef2521983a) | 2026-12-10 | Stories: three times a week (Tue, Thu, Sat), always posted in General with a rotating theme, ready for owners to post as the group's story |  |
-| [v01.48.00](https://github.com/najaphotos5/wisequest/commit/6fbbd771bb30cd6f0b14622f04edf6cbb8ed409f) | 2026-12-10 | Telegram bot: one edited message per batch of requests in a single Requests topic (no per-request topics, done messages or follow-ups), one tag per message, version line enforced by scripts/telegram-send.cjs |  |
