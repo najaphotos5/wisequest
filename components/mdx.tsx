@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Children, isValidElement } from "react";
 import type { ComponentProps, ReactNode } from "react";
 import credits from "@/data/image-credits.json";
 import { YouTube } from "./YouTube";
@@ -13,8 +14,27 @@ function VideoEmbed({ src, title = "Embedded video" }: { src: string; title?: st
   );
 }
 
-function VideoGrid({ children }: { children: ReactNode }) {
-  return <div className="not-prose my-8 grid gap-4 sm:grid-cols-2">{children}</div>;
+const videoGridClass = "grid gap-4 sm:grid-cols-2";
+
+/** A grid of videos. With `show={3}`, only the first 3 appear; the rest sit behind a "Show more videos" button (nothing is removed). */
+function VideoGrid({ children, show }: { children: ReactNode; show?: number }) {
+  const items = Children.toArray(children).filter(isValidElement);
+  if (!show || items.length <= show) {
+    return <div className={`not-prose my-8 ${videoGridClass}`}>{children}</div>;
+  }
+  const more = items.length - show;
+  return (
+    <div className="not-prose my-8">
+      <div className={videoGridClass}>{items.slice(0, show)}</div>
+      <details className="group mt-4">
+        <summary className="inline-flex cursor-pointer list-none items-center gap-2 rounded-full border border-line bg-surface px-4 py-2 text-sm font-semibold text-brand transition hover:border-brand [&::-webkit-details-marker]:hidden">
+          <span className="group-open:hidden">Show {more} more {more === 1 ? "video" : "videos"}</span>
+          <span className="hidden group-open:inline">Hide the extra videos</span>
+        </summary>
+        <div className={`mt-4 ${videoGridClass}`}>{items.slice(show)}</div>
+      </details>
+    </div>
+  );
 }
 
 export function Download({ href, title, note, thumb, badge }: { href: string; title: string; note?: string; thumb?: string; badge?: string }) {
