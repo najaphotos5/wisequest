@@ -2,19 +2,35 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-19 09:04 UTC._
+_Updated 2026-12-20 01:10 UTC._
+
+## Request 81
+
+**Added key points to the Purpose of Life page**
+
+Status: ⏳ Waiting
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-20 | [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) → [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) | Added key points to the Purpose of Life page | [changes](https://github.com/najaphotos5/wisequest/compare/e7d9e0b2501c...2cfc0e814b4f) · [PR #90](https://github.com/najaphotos5/wisequest/pull/90) |
+
+- Task 1: ⏳ Waiting.
 
 ## Request 80
 
-**Review the whole site and suggest the 5 most needed improvements**
+**Site review follow-up: all five improvements approved by the owner**
 
-Status: 💬 Answered, no change needed
+Status: ⏳ Waiting
 
 **Asked:** Review the whole site and suggest the five most needed improvements.
 
 **Outcome:** answered with five suggestions; no website change
 
 **Timeline (Pacific):** received Dec 19, 12:03 AM → queued Dec 19, 1:03 AM → answered Dec 19, 1:03 AM
+
+- Task 1: ⏳ Waiting.
+- Task 2: ⏳ Waiting.
+- Task 3: ⏳ Waiting.
 
 ## Request 80
 

@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-19 09:04 UTC._
+_Updated 2026-12-20 01:10 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) | 2026-12-20 | Added key points to the Purpose of Life page | [#81.1](REQUESTS.md#request-81) |
 | [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) | 2026-12-19 | Real first-page thumbnails on every PDF download card | [#79.1](REQUESTS.md#request-79) |
 | [v01.62.02](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) | 2026-12-19 | External links in buttons now open in a new tab | [#78.1](REQUESTS.md#request-78) |
 | [v01.62.01](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) | 2026-12-18 | Resources page: removed the Introductory eBooks line under Other languages | [#77.1](REQUESTS.md#request-77) |
