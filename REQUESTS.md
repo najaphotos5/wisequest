@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-20 02:10 UTC._
+_Updated 2026-12-20 03:08 UTC._
 
 ## Request 81
 
@@ -33,6 +33,7 @@ Status: ✅ Done
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
 | task 1 | 2026-12-20 | [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) → [v01.63.02](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) | Changed shouting ALL-CAPS video titles and headings to sentence case on five pages; added alt text, headings and descriptive links on the Women page and the life-is-like-a-dream page. | [changes](https://github.com/najaphotos5/wisequest/compare/2cfc0e814b4f...2219ba641499) · [PR #91](https://github.com/najaphotos5/wisequest/pull/91) |
+| task 2 | 2026-12-20 | [v01.63.02](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) → [v01.64.00](https://github.com/najaphotos5/wisequest/commit/d51a0a8f62c1607f287ba6f7ca86d94f678e6408) | Stories, Palestine and Quran show 3 videos at a time with a Show more videos button (none removed); Stories got a Key points summary. | [changes](https://github.com/najaphotos5/wisequest/compare/2219ba641499...d51a0a8f62c1) · [PR #92](https://github.com/najaphotos5/wisequest/pull/92) |
 
 ## Request 80
 
@@ -46,7 +47,6 @@ Status: ⏳ Waiting
 
 **Timeline (Pacific):** received Dec 19, 12:03 AM → queued Dec 19, 5:06 PM → answered Dec 19, 5:06 PM
 
-- Task 2: ⏳ Waiting.
 - Task 3: ⏳ Waiting.
 
 ## Request 79
@@ -264,19 +264,15 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-11 | [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) → [v01.47.10](https://github.com/najaphotos5/wisequest/commit/96c8ce203dfd439f46bdd59e681da09e09de9634) | Moved the video to the Become Muslim page and added it next to the existing video on What is Islam? | [changes](https://github.com/najaphotos5/wisequest/compare/46b4db9687b0...96c8ce203dfd) · [PR #69](https://github.com/najaphotos5/wisequest/pull/69) |
+| task 1 | 2026-12-11 | — → [v01.47.10](https://github.com/najaphotos5/wisequest/commit/96c8ce203dfd439f46bdd59e681da09e09de9634) | Moved the video to the Become Muslim page and added it next to the existing video on What is Islam? | [changes](https://github.com/najaphotos5/wisequest/commit/96c8ce203dfd439f46bdd59e681da09e09de9634) · [PR #69](https://github.com/najaphotos5/wisequest/pull/69) |
 
 ## Request 62
 
-**Moved the What is Islam video to the What is Islam? page**
+**What is Islam video moved to /start**
 
 Status: ✅ Done
 
 **Asked:** Move the What is Islam video from the Who is God? page to the What is Islam? page, after the next-step box.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-11 | — → [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) | changed | [changes](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) · [PR #68](https://github.com/najaphotos5/wisequest/pull/68) |
 
 ## Request 61
 
