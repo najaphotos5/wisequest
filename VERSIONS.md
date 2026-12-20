@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-20 01:10 UTC._
+_Updated 2026-12-20 02:10 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.63.02](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) | 2026-12-20 | Sentence case for ALL-CAPS titles, plus alt text, link text and headings on the Women and life-is-a-dream pages | [#80.1](REQUESTS.md#request-80) |
 | [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) | 2026-12-20 | Added key points to the Purpose of Life page | [#81.1](REQUESTS.md#request-81) |
 | [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) | 2026-12-19 | Real first-page thumbnails on every PDF download card | [#79.1](REQUESTS.md#request-79) |
 | [v01.62.02](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) | 2026-12-19 | External links in buttons now open in a new tab | [#78.1](REQUESTS.md#request-78) |
@@ -57,4 +58,3 @@ _Updated 2026-12-20 01:10 UTC._
 | [v01.48.00](https://github.com/najaphotos5/wisequest/commit/6fbbd771bb30cd6f0b14622f04edf6cbb8ed409f) | 2026-12-10 | Telegram bot: one edited message per batch of requests in a single Requests topic (no per-request topics, done messages or follow-ups), one tag per message, version line enforced by scripts/telegram-send.cjs |  |
 | [v01.47.10](https://github.com/najaphotos5/wisequest/commit/96c8ce203dfd439f46bdd59e681da09e09de9634) | 2026-12-11 | Moved the How to Become Muslim video to the Become Muslim page and added it to What is Islam? | [#63.1](REQUESTS.md#request-63) |
 | [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) | 2026-12-11 | Moved the What is Islam video to the What is Islam? page | [#62.1](REQUESTS.md#request-62) |
-| [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) | 2026-12-11 | Removed two videos from Who is God? | [#61.1](REQUESTS.md#request-61) |

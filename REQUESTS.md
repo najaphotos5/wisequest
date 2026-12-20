@@ -2,19 +2,37 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-20 01:10 UTC._
+_Updated 2026-12-20 02:10 UTC._
 
 ## Request 81
 
 **Added key points to the Purpose of Life page**
 
-Status: ⏳ Waiting
+Status: ✅ Done
+
+**Asked:** Add key points to the empty Key points box on Purpose of Life (accepted daily idea).
+
+**Timeline (Pacific):** received Dec 19, 5:06 PM → queued Dec 19, 5:06 PM → started Dec 19, 5:10 PM → checked Dec 19, 5:17 PM → live Dec 19, 5:10 PM (4 min to live)
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-20 | [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) → [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) | Added key points to the Purpose of Life page | [changes](https://github.com/najaphotos5/wisequest/compare/e7d9e0b2501c...2cfc0e814b4f) · [PR #90](https://github.com/najaphotos5/wisequest/pull/90) |
+| task 1 | 2026-12-20 | [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) → [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) | Added four key points written from the page text to the Purpose of Life page. | [changes](https://github.com/najaphotos5/wisequest/compare/e7d9e0b2501c...2cfc0e814b4f) · [PR #90](https://github.com/najaphotos5/wisequest/pull/90) |
 
-- Task 1: ⏳ Waiting.
+## Request 80
+
+**Sentence case for ALL-CAPS titles, plus alt text, link text and headings on the Women and life-is-a-dream pages**
+
+Status: ✅ Done
+
+**Asked:** Review the whole site and suggest the five most needed improvements; owner then approved all five.
+
+**Outcome:** answered with five suggestions; no website change
+
+**Timeline (Pacific):** received Dec 19, 12:03 AM → queued Dec 19, 5:06 PM → answered Dec 19, 5:06 PM
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-20 | [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) → [v01.63.02](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) | Changed shouting ALL-CAPS video titles and headings to sentence case on five pages; added alt text, headings and descriptive links on the Women page and the life-is-like-a-dream page. | [changes](https://github.com/najaphotos5/wisequest/compare/2cfc0e814b4f...2219ba641499) · [PR #91](https://github.com/najaphotos5/wisequest/pull/91) |
 
 ## Request 80
 
@@ -22,27 +40,14 @@ Status: ⏳ Waiting
 
 Status: ⏳ Waiting
 
-**Asked:** Review the whole site and suggest the five most needed improvements.
+**Asked:** Review the whole site and suggest the five most needed improvements; owner then approved all five.
 
 **Outcome:** answered with five suggestions; no website change
 
-**Timeline (Pacific):** received Dec 19, 12:03 AM → queued Dec 19, 1:03 AM → answered Dec 19, 1:03 AM
+**Timeline (Pacific):** received Dec 19, 12:03 AM → queued Dec 19, 5:06 PM → answered Dec 19, 5:06 PM
 
-- Task 1: ⏳ Waiting.
 - Task 2: ⏳ Waiting.
 - Task 3: ⏳ Waiting.
-
-## Request 80
-
-**Review the whole site and suggest the five most needed improvements.**
-
-Status: 
-
-**Asked:** Review the whole site and suggest the five most needed improvements.
-
-**Outcome:** answered with five suggestions; no website change
-
-**Timeline (Pacific):** received Dec 19, 12:03 AM → queued Dec 19, 1:03 AM → answered Dec 19, 1:03 AM
 
 ## Request 79
 
@@ -271,19 +276,15 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-11 | [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) → [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) | changed | [changes](https://github.com/najaphotos5/wisequest/compare/7cab3bbafd2a...46b4db9687b0) · [PR #68](https://github.com/najaphotos5/wisequest/pull/68) |
+| task 1 | 2026-12-11 | — → [v01.47.09](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) | changed | [changes](https://github.com/najaphotos5/wisequest/commit/46b4db9687b04285e0b055f74445571642218d22) · [PR #68](https://github.com/najaphotos5/wisequest/pull/68) |
 
 ## Request 61
 
-**Removed two videos from Who is God?**
+**Two videos removed from Who is God?**
 
 Status: ✅ Done
 
 **Asked:** Remove two videos from the Who is God? page.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-11 | — → [v01.47.08](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) | changed | [changes](https://github.com/najaphotos5/wisequest/commit/7cab3bbafd2a0517ecf56e9c7fb25f42a54da011) · [PR #67](https://github.com/najaphotos5/wisequest/pull/67) |
 
 ## Request 60
 
