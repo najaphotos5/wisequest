@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-21 16:17 UTC._
+_Updated 2026-12-21 17:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-21 16:17 UTC._
 | [v01.50.00](https://github.com/najaphotos5/wisequest/commit/a646acc2848819ba02afd0bf3f98bdbd0194d972) | 2026-12-10 | Telegram bot: WiseQuest channel trial alongside the group (ideas, reports, stories and request posts in the channel; requests from comments and private chats; comment threads) |  |
 | [v01.49.04](https://github.com/najaphotos5/wisequest/commit/ff42d130723fd9eaf092c5c03648245719385760) | 2026-12-10 | Telegram bot: request messages tagged #request #r<id> again (no topic per request) |  |
 | [v01.49.03](https://github.com/najaphotos5/wisequest/commit/a3e89a4584ba1cd29810f64a76aa11d8e7f5b1dc) | 2026-12-10 | Telegram bot: Requests topic guide matches one card per request |  |
-| [v01.49.02](https://github.com/najaphotos5/wisequest/commit/a47636ce30ef41f6cea7ab632e4ba2a3730e9b74) | 2026-12-10 | Telegram bot: one card per request with status reactions on the card; a question is the only extra message |  |
