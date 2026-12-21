@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.65.01 — 2026-12-21 (patch)
+
+- Old teachings address now redirects to the teachings page
+
 ## v01.65.00 — 2026-12-20 (minor)
 
 - Simpler homepage and short introductions on History, How to Pray, AI Insights and Get Involved

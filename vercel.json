@@ -32,6 +32,11 @@
       "permanent": true
     },
     {
+      "source": "/sample-teachings-of-proph-mohammad",
+      "destination": "/learn/muhammad/teachings/",
+      "permanent": true
+    },
+    {
       "source": "/discover-islam",
       "destination": "/resources/",
       "permanent": true
