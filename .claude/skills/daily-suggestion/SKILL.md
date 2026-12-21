@@ -184,6 +184,8 @@ Writing tips:
 ## Lessons
 
 <!-- Owners or the daily routine (on Mondays) add short lessons here. Newest first. -->
+- Every page already ends with a generic next-steps strip, so "add a next step" ideas should name something specific the strip lacks, like links to the Q&A answers on the same topic.
+- When SEO already filled 3 days of the week, engagement, photos and content are the themes to rotate in; the page-in-last-7-days rule often blocks the homepage, so check it early.
 - 14 of 15 ideas in the last three weeks were adopted, with one 👎 (a History page introduction), so keep picking small, concrete backlog steps; pages that need an owner's decision, like History, are better as input requests.
 - Photo and navigation ideas have been rarer than clarity, engagement and SEO ideas lately, so use them when other themes were used in the last 7 days.
 - Short pages like the Dawah Toolkit have no chapter list, so a small contents list is a quick win there.

@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.65.02 — 2026-12-21 (patch)
+
+- Daily suggestion: weekly lessons
+
 ## v01.65.01 — 2026-12-21 (patch)
 
 - Old teachings address now redirects to the teachings page
