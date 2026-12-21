@@ -52,6 +52,9 @@
     },
     "1797689090.173699": {
       "+1": 1
+    },
+    "1797775588.013889": {
+      "+1": 1
     }
   },
   "adoptions": [
@@ -179,6 +182,12 @@
       "suggestion_ts": "1797689090.173699",
       "request_id": 81,
       "date": "2026-12-20",
+      "via": "reaction"
+    },
+    {
+      "suggestion_ts": "1797775588.013889",
+      "request_id": 82,
+      "date": "2026-12-21",
       "via": "reaction"
     }
   ],
@@ -706,6 +715,13 @@
       "date": "2026-12-20",
       "theme": "other",
       "page": "",
+      "reverted": false
+    },
+    {
+      "request_id": 82,
+      "date": "2026-12-21",
+      "theme": "other",
+      "page": "/learn/muhammad/teachings/",
       "reverted": false
     }
   ]

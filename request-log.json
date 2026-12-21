@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -436,6 +436,13 @@
         "checked": "2026-12-20T01:17:00Z",
         "live": "2026-12-20T01:10:09Z"
       }
+    },
+    "82": {
+      "asked": "Send the old teachings address to the right page (accepted daily idea).",
+      "tasks": {
+        "1": "Added a redirect from the old WordPress teachings address to the teachings page; no visible change."
+      },
+      "steps": {}
     }
   }
 }
