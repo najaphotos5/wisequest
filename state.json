@@ -3121,11 +3121,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797818518,
-    "run": "2026-12-21T02:01Z"
-  },
-  "last_run_at": 1797814929,
+  "lock": null,
+  "last_run_at": 1797818553,
   "health": {
     "failures": 0
   },
@@ -3162,7 +3159,7 @@
     }
   },
   "slack": {
-    "last_read": 1797814929,
+    "last_read": 1797818553,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -3393,5 +3390,5 @@
     },
     "contact": "U0CSMKXHLQ0"
   },
-  "last_waiting_note_date": "2026-12-19"
+  "last_waiting_note_date": "2026-12-20"
 }
