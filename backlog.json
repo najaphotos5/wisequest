@@ -115,12 +115,12 @@
         "Jesus page closing box",
         "Free Quran page follow-up links"
       ],
-      "next_step": 0,
+      "next_step": 1,
       "impact": 4,
       "effort": "small",
       "priority": "P1",
       "needs_owner": false,
-      "status": "suggested",
+      "status": "open",
       "first_seen": "2026-12-05",
       "last_suggested": "2026-12-21",
       "snooze_until": null

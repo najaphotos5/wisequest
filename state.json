@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 83,
+  "next_id": 84,
   "requests": [
     {
       "id": 1,
@@ -2171,6 +2171,47 @@
       "card_ts": "1797858145.676559",
       "pr": 94,
       "merge_sha": "18edbdd9d8fa967d35599c9441c67b449643b516"
+    },
+    {
+      "id": 83,
+      "status": "done",
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1797861891.765339"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "from_suggestion": "1797861891.765339",
+      "theme": "engagement",
+      "page": "/learn/jesus/",
+      "title": "Lead Jesus page readers to the questions they ask next",
+      "summary": "Closing questions section on Jesus page",
+      "steps": {
+        "received": "2026-12-21T16:02:29Z",
+        "queued": "2026-12-21T16:02:29Z",
+        "live": "2026-12-21T16:17:21Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Lead Jesus page readers to the questions they ask next",
+          "status": "done",
+          "details": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): at the very end of the page, after the \"Finding Jesus through Islam\" list, add a short closing section with the heading \"## Questions readers often ask next\" (an H2). Under it add one introductory sentence, then a list of two links: [Does God forgive sins without a blood sacrifice?](/qa/does-god-forgive-without-blood-sacrifice) and [Is life a punishment for original sin?](/qa/is-life-a-punishment-for-original-sin). Then one line: \"Have your own question? [Ask us](/contact), we will gladly answer.\" Use only plain links, no new Quran or Bible text, and do not change any existing content, videos or the comparison chart. Check the build and links. Backlog item B12 step 1.",
+          "steps": {
+            "started": "2026-12-21T16:02:33Z",
+            "checked": "2026-12-21T16:17:21Z",
+            "live": "2026-12-21T16:17:21Z"
+          },
+          "pr": 95,
+          "merge_sha": "9e88bc4abd1e65c49cac558791fde47d032295aa",
+          "version": "v01.65.03",
+          "version_before": "v01.65.02",
+          "live_url": "https://wisequest.org/learn/jesus/"
+        }
+      ],
+      "card_ts": "1797868950.226299",
+      "pr": 95,
+      "merge_sha": "9e88bc4abd1e65c49cac558791fde47d032295aa"
     }
   ],
   "awaiting": [
@@ -3150,7 +3191,8 @@
     "وفّقكم الله وسدّد خطاكم",
     "مساء الخير، حياكم الله",
     "أهلًا بكم، أسعد الله أوقاتكم",
-    "وفّقكم الله، وجزاكم الله خيرًا"
+    "وفّقكم الله، وجزاكم الله خيرًا",
+    "بارك الله فيكم على اهتمامكم بالموقع"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -3171,11 +3213,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797868914,
-    "run": "2026-12-21T16:01Z"
-  },
-  "last_run_at": 1797865335,
+  "lock": null,
+  "last_run_at": 1797869860,
   "health": {
     "failures": 0
   },
@@ -3212,7 +3251,7 @@
     }
   },
   "slack": {
-    "last_read": 1797865335,
+    "last_read": 1797869860,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -3346,7 +3385,9 @@
       "1797818544.350639": true,
       "1797858145.676559": 1797861738,
       "1797858530.434089": 1797861738,
-      "1797861891.765339": true
+      "1797861891.765339": 1,
+      "1797868950.226299": 1,
+      "1797869849.293689": 1
     },
     "owners": [
       "U0CRQTX6QCC"
@@ -3447,6 +3488,10 @@
       "1797775588.013889": {
         "kind": "request",
         "id": 82
+      },
+      "1797861891.765339": {
+        "kind": "request",
+        "id": 83
       }
     },
     "contact": "U0CSMKXHLQ0"

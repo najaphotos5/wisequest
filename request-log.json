@@ -443,6 +443,17 @@
         "1": "Added a redirect from the old WordPress teachings address to the teachings page; no visible change."
       },
       "steps": {}
+    },
+    "83": {
+      "asked": "Add a closing section on the Jesus page linking to two related Q&A pages (accepted daily idea).",
+      "tasks": {
+        "1": "Added a closing section to the Jesus page linking to two related Q&A pages and the contact page."
+      },
+      "steps": {
+        "received": "2026-12-21T16:02:29Z",
+        "queued": "2026-12-21T16:02:29Z",
+        "live": "2026-12-21T16:17:21Z"
+      }
     }
   }
 }
