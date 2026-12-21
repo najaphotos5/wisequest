@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-21 15:02 UTC._
+_Updated 2026-12-21 16:17 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.65.03](https://github.com/najaphotos5/wisequest/commit/9e88bc4abd1e65c49cac558791fde47d032295aa) | 2026-12-21 | Jesus page: closing section linking to two related questions | [#83.1](REQUESTS.md#request-83) |
 | [v01.65.02](https://github.com/najaphotos5/wisequest/commit/6958f2211408b083368773853be305228c3f2a3d) | 2026-12-21 | Daily suggestion: weekly lessons |  |
 | [v01.65.01](https://github.com/najaphotos5/wisequest/commit/18edbdd9d8fa967d35599c9441c67b449643b516) | 2026-12-21 | Old teachings address now redirects to the teachings page | [#82.1](REQUESTS.md#request-82) |
 | [v01.65.00](https://github.com/najaphotos5/wisequest/commit/76e9182565eb9d827b8f08afcc6469454113e919) | 2026-12-20 | Simpler homepage and short introductions on thin pages | [#80.3](REQUESTS.md#request-80) |
