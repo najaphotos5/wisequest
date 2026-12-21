@@ -10,6 +10,7 @@ export const OLD_TO_NEW: Record<string, string> = {
   "/ai": "/learn/ai-insights",
   "/muhammad": "/learn/muhammad",
   "/muhammad/understanding-the-mercy-of-prophet-muhammad-pbuh": "/learn/muhammad/teachings",
+  "/sample-teachings-of-proph-mohammad": "/learn/muhammad/teachings",
   "/discover-islam": "/resources",
   "/espanol": "/es",
   "/espanol/700-2": "/es",
