@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.65.03 — 2026-12-21 (patch)
+
+- Jesus page: closing section linking to two related questions
+
 ## v01.65.02 — 2026-12-21 (patch)
 
 - Daily suggestion: weekly lessons
