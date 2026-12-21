@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-21 14:02 UTC._
+_Updated 2026-12-21 15:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.65.02](https://github.com/najaphotos5/wisequest/commit/6958f2211408b083368773853be305228c3f2a3d) | 2026-12-21 | Daily suggestion: weekly lessons |  |
 | [v01.65.01](https://github.com/najaphotos5/wisequest/commit/18edbdd9d8fa967d35599c9441c67b449643b516) | 2026-12-21 | Old teachings address now redirects to the teachings page | [#82.1](REQUESTS.md#request-82) |
 | [v01.65.00](https://github.com/najaphotos5/wisequest/commit/76e9182565eb9d827b8f08afcc6469454113e919) | 2026-12-20 | Simpler homepage and short introductions on thin pages | [#80.3](REQUESTS.md#request-80) |
 | [v01.64.00](https://github.com/najaphotos5/wisequest/commit/d51a0a8f62c1607f287ba6f7ca86d94f678e6408) | 2026-12-20 | Stories, Palestine and Quran pages show 3 videos at a time with a Show more button; Stories gets a Key points summary | [#80.2](REQUESTS.md#request-80) |
@@ -56,4 +57,3 @@ _Updated 2026-12-21 14:02 UTC._
 | [v01.49.04](https://github.com/najaphotos5/wisequest/commit/ff42d130723fd9eaf092c5c03648245719385760) | 2026-12-10 | Telegram bot: request messages tagged #request #r<id> again (no topic per request) |  |
 | [v01.49.03](https://github.com/najaphotos5/wisequest/commit/a3e89a4584ba1cd29810f64a76aa11d8e7f5b1dc) | 2026-12-10 | Telegram bot: Requests topic guide matches one card per request |  |
 | [v01.49.02](https://github.com/najaphotos5/wisequest/commit/a47636ce30ef41f6cea7ab632e4ba2a3730e9b74) | 2026-12-10 | Telegram bot: one card per request with status reactions on the card; a question is the only extra message |  |
-| [v01.49.01](https://github.com/najaphotos5/wisequest/commit/219a06dc4ddc134e27d825e3d3c2af9c4aea0374) | 2026-12-10 | Telegram bot: Requests topic created and old request topics deleted; Topics check runs every run; send helper prints non-message results |  |
