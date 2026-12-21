@@ -9,7 +9,7 @@
     "trust": 1,
     "seo": 2
   },
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "notes": [
     "engagement picked 2026-12-02: oldest theme use (11-25); /get-involved/dawah-toolkit/ has file-name download titles, little text, H3 without H2; Wednesday so no sweep or Lessons update; 👎 on msg 176 (History intro) noted, no weight change beyond adoption",
     "Thursday sweep 2026-12-03: video/external checkers unreachable (all unknown), ignored; proofread 10 pages, found 5 typos/leftovers, posted as weekly check (content); msg 176 got 👎, msg 177 adopted",
@@ -27,7 +27,8 @@
     "seo input request 2026-12-16: backlog B22 (owner registers Search Console/Bing); only 1 SEO idea in last 7 days, no input request yet, other P1 items suggested within 7 days; Wednesday so no sweep or Lessons update",
     "Thursday sweep 2026-12-17: site-health.json fresh (videos 112 checked, 0 dead; external 104 checked, 16 unknown, 0 dead), internal links ok (74 pages); proofread 10 pages (cursor 30 then 0-8), no typos found, so a normal idea. accessibility picked: backlog B7 (/learn/quran/, lowest score, 'Click here' and raw address still present); clarity/accessibility/engagement/navigation/seo all used within 7 days, no unused theme had a doable item (trust/content items need owner or video); B16 (New Muslims fragments) looks already fixed, review should drop it",
     "clarity picked 2026-12-19: backlog B28 (Purpose of Life empty Key points box, confirmed still empty); clarity last used 12-11, jesus/home items blocked by 7-day page/theme rule; Saturday so no sweep; reminder Q13",
-    "seo picked 2026-12-20: backlog B29 (old WordPress address /sample-teachings-of-proph-mohammad has no redirect, confirmed missing in lib/redirects.ts); every other open backlog item was blocked (B11 already done by inline feedback, B2 homepage just simplified in v01.65.00 and suggested 12-16, rest need an owner or were used within 7 days, no photo gaps: every page has its own cover photo); Sunday so no sweep or Lessons update; reminder D9"
+    "seo picked 2026-12-20: backlog B29 (old WordPress address /sample-teachings-of-proph-mohammad has no redirect, confirmed missing in lib/redirects.ts); every other open backlog item was blocked (B11 already done by inline feedback, B2 homepage just simplified in v01.65.00 and suggested 12-16, rest need an owner or were used within 7 days, no photo gaps: every page has its own cover photo); Sunday so no sweep or Lessons update; reminder D9",
+    "engagement picked 2026-12-21: backlog B12 step 1 narrowed (Jesus page closing links to the 2 Q&A answers + Contact, since every page already gets a generic next-steps strip); engagement unused for 8 days, Jesus page last suggested 12-13; homepage blocked (input request 12-16), SEO already had 3 entries this week; Monday so Lessons update; reminder D12"
   ],
   "proofread_cursor": 9
 }

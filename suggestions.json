@@ -277,5 +277,16 @@
     "reminder": "D9",
     "backlog_id": "B29",
     "todo": "On https://wisequest.org/learn/muhammad/teachings/ : add the old WordPress address \"/sample-teachings-of-proph-mohammad\" to lib/redirects.ts (OLD_TO_NEW) pointing to \"/learn/muhammad/teachings\", next to the existing \"/muhammad/understanding-the-mercy-of-prophet-muhammad-pbuh\" entry. Then run the build and confirm the built redirect page exists for the old address (with and without the trailing slash) and that it leads to the teachings page. No visible change to the page, no change to Quran or hadith text."
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "engagement",
+    "page": "/learn/jesus/",
+    "title": "Lead Jesus page readers to the questions they ask next",
+    "slack_ts": "1797861891.765339",
+    "sent_at": 1797861898,
+    "reminder": "D12",
+    "backlog_id": "B12",
+    "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): at the very end of the page, after the \"Finding Jesus through Islam\" list, add a short closing section with the heading \"## Questions readers often ask next\" (an H2). Under it add one introductory sentence, then a list of two links: [Does God forgive sins without a blood sacrifice?](/qa/does-god-forgive-without-blood-sacrifice) and [Is life a punishment for original sin?](/qa/is-life-a-punishment-for-original-sin). Then one line: \"Have your own question? [Ask us](/contact), we will gladly answer.\" Use only plain links, no new Quran or Bible text, and do not change any existing content, videos or the comparison chart. Check the build and links. Backlog item B12 step 1."
   }
 ]
