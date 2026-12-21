@@ -2,7 +2,19 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-20 05:02 UTC._
+_Updated 2026-12-21 13:09 UTC._
+
+## Request 82
+
+**Old teachings address now redirects to the teachings page**
+
+Status: ✅ Done
+
+**Asked:** Send the old teachings address to the right page (accepted daily idea).
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-21 | [v01.65.00](https://github.com/najaphotos5/wisequest/commit/76e9182565eb9d827b8f08afcc6469454113e919) → [v01.65.01](https://github.com/najaphotos5/wisequest/commit/18edbdd9d8fa967d35599c9441c67b449643b516) | Added a redirect from the old WordPress teachings address to the teachings page; no visible change. | [changes](https://github.com/najaphotos5/wisequest/compare/76e9182565eb...18edbdd9d8fa) · [PR #94](https://github.com/najaphotos5/wisequest/pull/94) |
 
 ## Request 81
 

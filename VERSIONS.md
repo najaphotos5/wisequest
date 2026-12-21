@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-20 05:02 UTC._
+_Updated 2026-12-21 13:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.65.01](https://github.com/najaphotos5/wisequest/commit/18edbdd9d8fa967d35599c9441c67b449643b516) | 2026-12-21 | Old teachings address now redirects to the teachings page | [#82.1](REQUESTS.md#request-82) |
 | [v01.65.00](https://github.com/najaphotos5/wisequest/commit/76e9182565eb9d827b8f08afcc6469454113e919) | 2026-12-20 | Simpler homepage and short introductions on thin pages | [#80.3](REQUESTS.md#request-80) |
 | [v01.64.00](https://github.com/najaphotos5/wisequest/commit/d51a0a8f62c1607f287ba6f7ca86d94f678e6408) | 2026-12-20 | Stories, Palestine and Quran pages show 3 videos at a time with a Show more button; Stories gets a Key points summary | [#80.2](REQUESTS.md#request-80) |
 | [v01.63.02](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) | 2026-12-20 | Sentence case for ALL-CAPS titles, plus alt text, link text and headings on the Women and life-is-a-dream pages | [#80.1](REQUESTS.md#request-80) |
