@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.66.01 — 2026-12-22 (patch)
+
+- Search for Truth page: added the ERP section with a card to the ERP page
+
 ## v01.66.00 — 2026-12-22 (minor)
 
 - New Learn page: Have You Done Your ERP? (Eternal Retirement Planning)
