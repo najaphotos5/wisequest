@@ -64,7 +64,9 @@ export default async function ContentPage({ params }: Props) {
       <PageFeedback placement="inline" />
       <NextSteps
         extra={
-          page.slug === "learn/search-for-truth"
+          page.slug === "learn/erp"
+            ? { title: "The Search for Truth", body: "Two talks and a personal journey for anyone asking why Islam.", href: "/learn/search-for-truth", image: imageFor("/learn/search-for-truth"), section: "Learn" }
+            : page.slug === "learn/search-for-truth"
             ? { title: "Start with the essentials", body: "New to Islam? Begin with three simple answers: what Islam is, who God is and what the Quran is.", href: "/#essentials", image: imageFor("/start"), section: "Start Here" }
             : undefined
         }
