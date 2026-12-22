@@ -288,5 +288,15 @@
     "reminder": "D12",
     "backlog_id": "B12",
     "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): at the very end of the page, after the \"Finding Jesus through Islam\" list, add a short closing section with the heading \"## Questions readers often ask next\" (an H2). Under it add one introductory sentence, then a list of two links: [Does God forgive sins without a blood sacrifice?](/qa/does-god-forgive-without-blood-sacrifice) and [Is life a punishment for original sin?](/qa/is-life-a-punishment-for-original-sin). Then one line: \"Have your own question? [Ask us](/contact), we will gladly answer.\" Use only plain links, no new Quran or Bible text, and do not change any existing content, videos or the comparison chart. Check the build and links. Backlog item B12 step 1."
+  },
+  {
+    "date": "2026-12-22",
+    "theme": "navigation",
+    "page": "/start/",
+    "title": "Link the new ERP page from the Start page",
+    "slack_ts": "1797948301.264399",
+    "sent_at": 1797948305,
+    "reminder": "D2",
+    "todo": "On https://wisequest.org/start/ (content/pages/start.mdx): at the end of the \"Why it matters\" section, right after the paragraph ending \"...turn sincerely to your Creator and ask Him to guide you.\" and before the \"## A personal journey\" heading, add one new short paragraph: \"We plan carefully for retirement; [have you planned for what comes after this life?](/learn/erp)\". Change nothing else: do not touch the Quran/hadith Verse block, videos or any other text. Check the build and links."
   }
 ]
