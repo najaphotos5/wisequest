@@ -2,7 +2,33 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-22 18:09 UTC._
+_Updated 2026-12-22 19:08 UTC._
+
+## Request 87
+
+**Start page: link to the ERP page**
+
+Status: ✅ Done
+
+**Asked:** Link the ERP page from the Start page (accepted daily idea).
+
+**Timeline (Pacific):** received Dec 22, 6:05 AM → queued Dec 22, 10:09 AM → live Dec 22, 11:08 AM (5.1 h to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-22 | [v01.66.01](https://github.com/najaphotos5/wisequest/commit/0a7b8817504f950a53659491cc022bd5f7857711) → [v01.66.02](https://github.com/najaphotos5/wisequest/commit/dc9bbc82603b8c334bffe719ec35ea8aeacde46d) | Added one sentence linking to the ERP page at the end of Why it matters on the Start page. | [changes](https://github.com/najaphotos5/wisequest/compare/0a7b8817504f...dc9bbc82603b) · [PR #98](https://github.com/najaphotos5/wisequest/pull/98) |
+
+## Request 86
+
+**Start-your-journey card, next-step cards and /journey address**
+
+Status: ⏳ Waiting
+
+**Asked:** Asked for thoughts on making the ERP page the start page; chose option B (journey card on the homepage plus a short /journey address).
+
+**Timeline (Pacific):** received Dec 22, 9:57 AM → queued Dec 22, 11:02 AM → question Dec 22, 10:04 AM → answered Dec 22, 11:02 AM
+
+- Task 1: ⏳ Waiting.
 
 ## Request 85
 
@@ -10,9 +36,13 @@ _Updated 2026-12-22 18:09 UTC._
 
 Status: ✅ Done
 
+**Asked:** Add a section about planning for the life after this one, with a card to the ERP page, on the Search for Truth page.
+
+**Timeline (Pacific):** received Dec 22, 9:45 AM → queued Dec 22, 10:04 AM → started Dec 22, 10:04 AM → checked Dec 22, 10:09 AM → live Dec 22, 10:09 AM (24 min to live)
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-22 | [v01.66.00](https://github.com/najaphotos5/wisequest/commit/ab5a1443b0bff582c7e5ddc69af6a2a997261291) → [v01.66.01](https://github.com/najaphotos5/wisequest/commit/0a7b8817504f950a53659491cc022bd5f7857711) | Search for Truth page: added the ERP section with a card to the ERP page | [changes](https://github.com/najaphotos5/wisequest/compare/ab5a1443b0bf...0a7b8817504f) · [PR #97](https://github.com/najaphotos5/wisequest/pull/97) |
+| task 1 | 2026-12-22 | [v01.66.00](https://github.com/najaphotos5/wisequest/commit/ab5a1443b0bff582c7e5ddc69af6a2a997261291) → [v01.66.01](https://github.com/najaphotos5/wisequest/commit/0a7b8817504f950a53659491cc022bd5f7857711) | Added the Have You Done Your ERP? section with a card linking to the ERP page, between the opening discussion and the recommended videos. | [changes](https://github.com/najaphotos5/wisequest/compare/ab5a1443b0bf...0a7b8817504f) · [PR #97](https://github.com/najaphotos5/wisequest/pull/97) |
 
 ## Request 84
 
