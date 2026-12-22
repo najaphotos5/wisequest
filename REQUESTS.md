@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-21 17:02 UTC._
+_Updated 2026-12-22 10:11 UTC._
+
+## Request 84
+
+**New Learn page: Have You Done Your ERP? (Eternal Retirement Planning)**
+
+Status: ✅ Done
+
+**Asked:** Create a new Learn page from supplied text on planning for the life after this one, with action cards and related links, and a next-step card to the Search for Truth page.
+
+**Timeline (Pacific):** received Dec 22, 1:37 AM → queued Dec 22, 2:03 AM → started Dec 22, 2:03 AM → checked Dec 22, 2:11 AM → live Dec 22, 2:11 AM (34 min to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-22 | [v01.65.03](https://github.com/najaphotos5/wisequest/commit/9e88bc4abd1e65c49cac558791fde47d032295aa) → [v01.66.00](https://github.com/najaphotos5/wisequest/commit/ab5a1443b0bff582c7e5ddc69af6a2a997261291) | Added the Have You Done Your ERP? page with a photo, two action cards, a Learn menu entry and a next-step card. | [changes](https://github.com/najaphotos5/wisequest/compare/9e88bc4abd1e...ab5a1443b0bf) · [PR #96](https://github.com/najaphotos5/wisequest/pull/96) |
 
 ## Request 83
 
