@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-22 11:03 UTC._
+_Updated 2026-12-22 18:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.66.01](https://github.com/najaphotos5/wisequest/commit/0a7b8817504f950a53659491cc022bd5f7857711) | 2026-12-22 | Search for Truth page: added the ERP section with a card to the ERP page | [#85.1](REQUESTS.md#request-85) |
 | [v01.66.00](https://github.com/najaphotos5/wisequest/commit/ab5a1443b0bff582c7e5ddc69af6a2a997261291) | 2026-12-22 | New Learn page: Have You Done Your ERP? (Eternal Retirement Planning) | [#84.1](REQUESTS.md#request-84) |
 | [v01.65.03](https://github.com/najaphotos5/wisequest/commit/9e88bc4abd1e65c49cac558791fde47d032295aa) | 2026-12-21 | Jesus page: closing section linking to two related questions | [#83.1](REQUESTS.md#request-83) |
 | [v01.65.02](https://github.com/najaphotos5/wisequest/commit/6958f2211408b083368773853be305228c3f2a3d) | 2026-12-21 | Daily suggestion: weekly lessons |  |

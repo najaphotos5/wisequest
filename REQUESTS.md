@@ -2,7 +2,17 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-22 11:03 UTC._
+_Updated 2026-12-22 18:09 UTC._
+
+## Request 85
+
+**Search for Truth page: added the ERP section with a card to the ERP page**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-22 | [v01.66.00](https://github.com/najaphotos5/wisequest/commit/ab5a1443b0bff582c7e5ddc69af6a2a997261291) → [v01.66.01](https://github.com/najaphotos5/wisequest/commit/0a7b8817504f950a53659491cc022bd5f7857711) | Search for Truth page: added the ERP section with a card to the ERP page | [changes](https://github.com/najaphotos5/wisequest/compare/ab5a1443b0bf...0a7b8817504f) · [PR #97](https://github.com/najaphotos5/wisequest/pull/97) |
 
 ## Request 84
 
