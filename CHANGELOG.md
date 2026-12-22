@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.66.00 — 2026-12-22 (minor)
+
+- New Learn page: Have You Done Your ERP? (Eternal Retirement Planning)
+
 ## v01.65.03 — 2026-12-21 (patch)
 
 - Jesus page: closing section linking to two related questions
