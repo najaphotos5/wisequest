@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.67.01 — 2026-12-22 (patch)
+
+- Purpose of life page: fixed the empty Who are we chapter and made the text clearer and more persuasive
+
 ## v01.67.00 — 2026-12-22 (minor)
 
 - Start your journey card on the homepage, next-step card, and the short address /journey
