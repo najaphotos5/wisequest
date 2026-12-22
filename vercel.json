@@ -175,6 +175,11 @@
       "source": "/2742-2",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/journey",
+      "destination": "/learn/erp/",
+      "permanent": true
     }
   ]
 }

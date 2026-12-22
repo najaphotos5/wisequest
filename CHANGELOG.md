@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.67.00 — 2026-12-22 (minor)
+
+- Start your journey card on the homepage, next-step card, and the short address /journey
+
 ## v01.66.02 — 2026-12-22 (patch)
 
 - Start page: link to the ERP page

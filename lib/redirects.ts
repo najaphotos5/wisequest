@@ -42,4 +42,5 @@ export const OLD_TO_NEW: Record<string, string> = {
   "/prophet-muhammad-peace-be-upon-him": "/learn/muhammad",
   "/mohammad-peace-blessings-be-upon-him": "/learn/muhammad",
   "/2742-2": "/",
+  "/journey": "/learn/erp",
 };

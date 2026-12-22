@@ -21,6 +21,12 @@ const journey = [
   { label: "Visit Us", title: "Quran 101 & mosques near Sacramento", href: "/local", image: "/img/local.jpg", section: "Local" },
 ];
 
+const startJourney = [
+  { title: "Eternal Retirement Planning", body: "We plan for retirement. Have you planned for forever?", href: "/learn/erp" },
+  { title: "The Search for Truth", body: "Ask the big questions with an open mind.", href: "/learn/search-for-truth" },
+  { title: "Explore the message of Islam", body: "What Islam teaches, in simple words.", href: "/start" },
+];
+
 const pillars = [
   ["Shahada", "Declaration of faith"],
   ["Salah", "Five daily prayers"],
@@ -70,6 +76,25 @@ export default async function Home() {
           <figcaption className="mt-2 font-display text-sm font-semibold text-accent">Quran 2:136</figcaption>
         </figure>
       </PhotoHero>
+
+      {/* Start your journey */}
+      <section aria-labelledby="start-journey" className="mx-auto max-w-6xl px-4 pt-16">
+        <div className="rounded-2xl border border-accent/40 bg-surface-2 p-6 shadow-[0_4px_24px_rgba(0,0,0,0.08)] sm:p-10">
+          <h2 id="start-journey" className="font-display text-3xl font-semibold">Start your journey</h2>
+          <p className="mt-2 max-w-2xl text-lg">New here? Follow these three steps, one at a time.</p>
+          <ol className="mt-6 grid gap-4 sm:grid-cols-3">
+            {startJourney.map((s, i) => (
+              <li key={s.href}>
+                <Link href={s.href} className="flex h-full flex-col rounded-xl bg-white p-5 shadow-sm transition hover:-translate-y-1">
+                  <span className="font-display text-sm font-semibold uppercase tracking-wide text-brand">Step {i + 1}</span>
+                  <span className="mt-1 font-display text-xl font-semibold">{s.title}</span>
+                  <span className="mt-2 text-base">{s.body}</span>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
 
       {/* Essentials */}
       <section aria-labelledby="essentials" className="mx-auto max-w-6xl px-4 py-20">
