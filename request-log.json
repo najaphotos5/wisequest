@@ -257,7 +257,7 @@
   "56": {
    "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
    "tasks": {
-    "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
+    "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
    }
   },
   "58": {
@@ -482,18 +482,24 @@
    }
   },
   "86": {
-   "asked": "Asked for thoughts on making the ERP page the start page, followed by Search for Truth, with the current home as the directory.",
+   "asked": "Asked for thoughts on making the ERP page the start page; chose option B (journey card on the homepage plus a short /journey address).",
    "tasks": {},
    "steps": {
     "received": "2026-12-22T17:57:34Z",
-    "queued": "2026-12-22T18:04:20Z"
+    "queued": "2026-12-22T19:02:22Z",
+    "question": "2026-12-22T18:04:20Z",
+    "answered": "2026-12-22T19:02:22Z"
    }
   },
   "87": {
    "asked": "Link the ERP page from the Start page (accepted daily idea).",
-   "tasks": {},
+   "tasks": {
+    "1": "Added one sentence linking to the ERP page at the end of Why it matters on the Start page."
+   },
    "steps": {
-    "queued": "2026-12-22T18:09:15Z"
+    "received": "2026-12-22T14:05:05Z",
+    "queued": "2026-12-22T18:09:15Z",
+    "live": "2026-12-22T19:08:31Z"
    }
   }
  }

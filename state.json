@@ -2295,7 +2295,7 @@
   },
   {
    "id": 86,
-   "status": "needs-info",
+   "status": "queued",
    "source": "slack",
    "slack": {
     "channel": "C0CRK8CL3QE",
@@ -2305,18 +2305,19 @@
    "theme": "navigation",
    "page": "/",
    "title": "Question: ERP as the start page of the site",
-   "summary": "Thoughts on making ERP the doorway page",
+   "summary": "Start-your-journey card, next-step cards and /journey address (option B)",
    "steps": {
     "received": "2026-12-22T17:57:34Z",
-    "queued": "2026-12-22T18:04:20Z",
-    "question": "2026-12-22T18:04:20Z"
+    "queued": "2026-12-22T19:02:22Z",
+    "question": "2026-12-22T18:04:20Z",
+    "answered": "2026-12-22T19:02:22Z"
    },
    "tasks": [
     {
      "n": 1,
-     "title": "Restructure the start of the site around the ERP page (awaiting the requester's choice)",
-     "status": "needs-info",
-     "details": "Question (not yet a change): requester asks for thoughts on making the ERP page the start/door page, then Search for Truth as the intellectual journey, then the current WiseQuest home as the directory of cards. Open to suggestions. Homepage/navigation structure is a big owner-level decision: give recommendation and ask which option before changing."
+     "title": "Start your journey: card on the homepage, next-step cards, and the short address /journey to the ERP page",
+     "status": "queued",
+     "details": "Requester chose option B. (1) On the homepage (content/pages/index or its home component), add a prominent \"Start your journey\" card at the very top: step 1 Eternal Retirement Planning (/learn/erp), step 2 Search for Truth (/learn/search-for-truth), step 3 Explore the message of Islam (/start/ or the existing directory). Keep the homepage as the directory otherwise. (2) At the bottom of each of those pages add a next-step card leading to the following one (the ERP page already points to Search for Truth). (3) Add a short, easy address wisequest.org/journey that opens the ERP page (static redirect page, same way other redirects are done on the site). Do not change Quran/hadith text."
     }
    ],
    "card_ts": "1797962668.584169",
@@ -2324,7 +2325,7 @@
   },
   {
    "id": 87,
-   "status": "queued",
+   "status": "done",
    "source": "slack",
    "slack": {
     "channel": "C0CRK8CL3QE",
@@ -2339,17 +2340,30 @@
    "todo": "On https://wisequest.org/start/ (content/pages/start.mdx): at the end of the \"Why it matters\" section, right after the paragraph ending \"...turn sincerely to your Creator and ask Him to guide you.\" and before the \"## A personal journey\" heading, add one new short paragraph: \"We plan carefully for retirement; [have you planned for what comes after this life?](/learn/erp)\". Change nothing else: do not touch the Quran/hadith Verse block, videos or any other text. Check the build and links.",
    "steps": {
     "received": "2026-12-22T14:05:05Z",
-    "queued": "2026-12-22T18:09:15Z"
+    "queued": "2026-12-22T18:09:15Z",
+    "live": "2026-12-22T19:08:31Z"
    },
    "tasks": [
     {
      "n": 1,
      "title": "Link the new ERP page from the Start page",
-     "status": "queued",
-     "details": "On https://wisequest.org/start/ (content/pages/start.mdx): at the end of the \"Why it matters\" section, right after the paragraph ending \"...turn sincerely to your Creator and ask Him to guide you.\" and before the \"## A personal journey\" heading, add one new short paragraph: \"We plan carefully for retirement; [have you planned for what comes after this life?](/learn/erp)\". Change nothing else: do not touch the Quran/hadith Verse block, videos or any other text. Check the build and links."
+     "status": "done",
+     "details": "On https://wisequest.org/start/ (content/pages/start.mdx): at the end of the \"Why it matters\" section, right after the paragraph ending \"...turn sincerely to your Creator and ask Him to guide you.\" and before the \"## A personal journey\" heading, add one new short paragraph: \"We plan carefully for retirement; [have you planned for what comes after this life?](/learn/erp)\". Change nothing else: do not touch the Quran/hadith Verse block, videos or any other text. Check the build and links.",
+     "steps": {
+      "started": "2026-12-22T19:10:00Z",
+      "checked": "2026-12-22T19:14:00Z",
+      "live": "2026-12-22T19:08:31Z"
+     },
+     "version_before": "v01.66.01",
+     "version": "v01.66.02",
+     "pr": 98,
+     "merge_sha": "dc9bbc82603b8c334bffe719ec35ea8aeacde46d",
+     "live_url": "https://wisequest.org/start/"
     }
    ],
-   "card_ts": "1797962963.723649"
+   "card_ts": "1797962963.723649",
+   "pr": 98,
+   "merge_sha": "dc9bbc82603b8c334bffe719ec35ea8aeacde46d"
   }
  ],
  "awaiting": [
@@ -3322,11 +3336,19 @@
    "request_id": 86,
    "kind": "question",
    "sent_at": 1797962955,
-   "reminders": 0
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "d87.1",
+   "kind": "done",
+   "ts": "1797966513.996099",
+   "request_id": 87,
+   "sent_at": 1797966520
   }
  ],
  "queue": [
-  "87.1"
+  "86.1"
  ],
  "recent_phrases": [
   "بوركتم وبورك سعيكم، تمّ بحمد الله",
@@ -3378,11 +3400,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1797966106,
-  "run": "2026-12-22T19:01Z"
- },
- "last_run_at": 1797962970,
+ "lock": null,
+ "last_run_at": 1797966520,
  "health": {
   "failures": 0
  },
@@ -3419,7 +3438,7 @@
   }
  },
  "slack": {
-  "last_read": 1797962970,
+  "last_read": 1797966520,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
@@ -3563,7 +3582,9 @@
    "1797934273.006109": true,
    "1797961508.378259": true,
    "1797962254.797939": true,
-   "1797962682.549179": true
+   "1797962682.549179": true,
+   "1797963563.476669": true,
+   "1797966513.996099": true
   },
   "owners": [
    "U0CRQTX6QCC"
