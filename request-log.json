@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -453,6 +453,19 @@
         "received": "2026-12-21T16:02:29Z",
         "queued": "2026-12-21T16:02:29Z",
         "live": "2026-12-21T16:17:21Z"
+      }
+    },
+    "84": {
+      "asked": "Create a new Learn page from supplied text on planning for the life after this one, with action cards and related links, and a next-step card to the Search for Truth page.",
+      "tasks": {
+        "1": "Added the Have You Done Your ERP? page with a photo, two action cards, a Learn menu entry and a next-step card."
+      },
+      "steps": {
+        "received": "2026-12-22T09:37:20Z",
+        "queued": "2026-12-22T10:03:54Z",
+        "live": "2026-12-22T10:11:11Z",
+        "started": "2026-12-22T10:03:59Z",
+        "checked": "2026-12-22T10:11:11Z"
       }
     }
   }
