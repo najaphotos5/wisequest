@@ -257,7 +257,7 @@
   "56": {
    "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
    "tasks": {
-    "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+    "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
    }
   },
   "58": {
@@ -483,7 +483,9 @@
   },
   "86": {
    "asked": "Asked for thoughts on making the ERP page the start page; chose option B (journey card on the homepage plus a short /journey address).",
-   "tasks": {},
+   "tasks": {
+    "1": "Added a Start your journey card to the homepage, a next-step card on the Search for Truth page, and the /journey address to the ERP page"
+   },
    "steps": {
     "received": "2026-12-22T17:57:34Z",
     "queued": "2026-12-22T19:02:22Z",

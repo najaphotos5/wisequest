@@ -2295,7 +2295,7 @@
   },
   {
    "id": 86,
-   "status": "queued",
+   "status": "done",
    "source": "slack",
    "slack": {
     "channel": "C0CRK8CL3QE",
@@ -2310,18 +2310,31 @@
     "received": "2026-12-22T17:57:34Z",
     "queued": "2026-12-22T19:02:22Z",
     "question": "2026-12-22T18:04:20Z",
-    "answered": "2026-12-22T19:02:22Z"
+    "answered": "2026-12-22T19:02:22Z",
+    "live": "2026-12-22T20:09:35Z"
    },
    "tasks": [
     {
      "n": 1,
      "title": "Start your journey: card on the homepage, next-step cards, and the short address /journey to the ERP page",
-     "status": "queued",
-     "details": "Requester chose option B. (1) On the homepage (content/pages/index or its home component), add a prominent \"Start your journey\" card at the very top: step 1 Eternal Retirement Planning (/learn/erp), step 2 Search for Truth (/learn/search-for-truth), step 3 Explore the message of Islam (/start/ or the existing directory). Keep the homepage as the directory otherwise. (2) At the bottom of each of those pages add a next-step card leading to the following one (the ERP page already points to Search for Truth). (3) Add a short, easy address wisequest.org/journey that opens the ERP page (static redirect page, same way other redirects are done on the site). Do not change Quran/hadith text."
+     "status": "done",
+     "details": "Requester chose option B. (1) On the homepage (content/pages/index or its home component), add a prominent \"Start your journey\" card at the very top: step 1 Eternal Retirement Planning (/learn/erp), step 2 Search for Truth (/learn/search-for-truth), step 3 Explore the message of Islam (/start/ or the existing directory). Keep the homepage as the directory otherwise. (2) At the bottom of each of those pages add a next-step card leading to the following one (the ERP page already points to Search for Truth). (3) Add a short, easy address wisequest.org/journey that opens the ERP page (static redirect page, same way other redirects are done on the site). Do not change Quran/hadith text.",
+     "steps": {
+      "started": "2026-12-22T20:09:35Z",
+      "checked": "2026-12-22T20:09:35Z",
+      "live": "2026-12-22T20:09:35Z"
+     },
+     "version_before": "v01.66.02",
+     "version": "v01.67.00",
+     "pr": 99,
+     "merge_sha": "3251f80e1733a780811b22029ebdb162f849a4c4",
+     "live_url": "https://wisequest.org/"
     }
    ],
    "card_ts": "1797962668.584169",
-   "question_ts": "1797962682.549179"
+   "question_ts": "1797962682.549179",
+   "pr": 99,
+   "merge_sha": "3251f80e1733a780811b22029ebdb162f849a4c4"
   },
   {
    "id": 87,
@@ -3345,11 +3358,17 @@
    "ts": "1797966513.996099",
    "request_id": 87,
    "sent_at": 1797966520
+  },
+  {
+   "key": "d86.1",
+   "kind": "done",
+   "request_id": 86,
+   "sent_at": 1797970175,
+   "closed": false,
+   "ts": "1797970186.170659"
   }
  ],
- "queue": [
-  "86.1"
- ],
+ "queue": [],
  "recent_phrases": [
   "\u0628\u0648\u0631\u0643\u062a\u0645 \u0648\u0628\u0648\u0631\u0643 \u0633\u0639\u064a\u0643\u0645\u060c \u062a\u0645\u0651 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647",
   "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
@@ -3400,11 +3419,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1797969709,
-  "run": "2026-12-22T20:01Z"
- },
- "last_run_at": 1797966520,
+ "lock": null,
+ "last_run_at": 1797970191,
  "health": {
   "failures": 0
  },
@@ -3441,7 +3457,7 @@
   }
  },
  "slack": {
-  "last_read": 1797966520,
+  "last_read": 1797970191,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
