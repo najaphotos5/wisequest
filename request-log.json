@@ -257,7 +257,7 @@
   "56": {
    "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
    "tasks": {
-    "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
+    "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
    }
   },
   "58": {
@@ -502,6 +502,27 @@
     "received": "2026-12-22T14:05:05Z",
     "queued": "2026-12-22T18:09:15Z",
     "live": "2026-12-22T19:08:31Z"
+   }
+  },
+  "88": {
+   "asked": "Fix the blank \"Who are we?\" chapter on the purpose of life page and make it more persuasive.",
+   "tasks": {
+    "1": "Fixed the empty chapter, edited the text lightly, added a reflection and a \"Where to go from here\" chapter."
+   },
+   "steps": {
+    "received": "2026-12-22T20:22:46Z",
+    "queued": "2026-12-22T21:02:26Z",
+    "live": "2026-12-22T21:11:48Z",
+    "started": "2026-12-22T21:02:35Z",
+    "checked": "2026-12-22T21:11:48Z"
+   }
+  },
+  "89": {
+   "asked": "Add details about the videos on the purpose of life page and make it more appealing.",
+   "tasks": {},
+   "steps": {
+    "received": "2026-12-22T20:47:18Z",
+    "queued": "2026-12-22T21:02:26Z"
    }
   }
  }

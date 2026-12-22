@@ -2,7 +2,7 @@
  "offset": 109084661,
  "chat_id": -1004488348585,
  "owner_telegram_id": 5763295123,
- "next_id": 88,
+ "next_id": 90,
  "requests": [
   {
    "id": 1,
@@ -2377,6 +2377,75 @@
    "card_ts": "1797962963.723649",
    "pr": 98,
    "merge_sha": "dc9bbc82603b8c334bffe719ec35ea8aeacde46d"
+  },
+  {
+   "id": 88,
+   "status": "done",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1797970966.539669"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "theme": "content",
+   "page": "/purpose-of-life/",
+   "title": "Purpose of life page: fix blank \"Who are we?\" chapter and make it more persuasive",
+   "summary": "Purpose of life page: fix blank \"Who are we?\" chapter and make it more persuasive",
+   "todo": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx): (1) Reading chapter by chapter, the \"Who are we?\" chapter shows nothing because its heading is followed directly by a second ## heading holding the verse. Fix the structure so both chapters (\"Who are we?\" and \"What's my purpose?\") show their text. (2) Suggest and make improvements to the page text (editing, elaboration) so it is more persuasive. Quran wording only as already on the page; never invent Quran or hadith text.",
+   "steps": {
+    "received": "2026-12-22T20:22:46Z",
+    "queued": "2026-12-22T21:02:26Z",
+    "live": "2026-12-22T21:11:48Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Purpose of life page: fix blank \"Who are we?\" chapter and make it more persuasive",
+     "status": "done",
+     "details": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx): (1) Reading chapter by chapter, the \"Who are we?\" chapter shows nothing because its heading is followed directly by a second ## heading holding the verse. Fix the structure so both chapters (\"Who are we?\" and \"What's my purpose?\") show their text. (2) Suggest and make improvements to the page text (editing, elaboration) so it is more persuasive. Quran wording only as already on the page; never invent Quran or hadith text.",
+     "steps": {
+      "started": "2026-12-22T21:02:35Z",
+      "checked": "2026-12-22T21:11:48Z",
+      "live": "2026-12-22T21:11:48Z"
+     },
+     "version_before": "v01.67.00",
+     "version": "v01.67.01",
+     "pr": 100,
+     "merge_sha": "217dae13c428b409f6f68bd6f27b12cd1f95e9e4",
+     "live_url": "https://wisequest.org/purpose-of-life/"
+    }
+   ],
+   "card_ts": "1797973357.009749",
+   "pr": 100,
+   "merge_sha": "217dae13c428b409f6f68bd6f27b12cd1f95e9e4"
+  },
+  {
+   "id": 89,
+   "status": "queued",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1797972438.910429"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "theme": "content",
+   "page": "/purpose-of-life/",
+   "title": "Purpose of life page: details on the videos and a more appealing page",
+   "summary": "Purpose of life page: details on the videos and a more appealing page",
+   "todo": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx): put some details on the videos (a short introduction of each video: who speaks and what it is about, only from what the titles and the site support) and make the whole page more appealing (layout, presentation). Do not invent religious text.",
+   "steps": {
+    "received": "2026-12-22T20:47:18Z",
+    "queued": "2026-12-22T21:02:26Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Purpose of life page: details on the videos and a more appealing page",
+     "status": "queued",
+     "details": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx): put some details on the videos (a short introduction of each video: who speaks and what it is about, only from what the titles and the site support) and make the whole page more appealing (layout, presentation). Do not invent religious text."
+    }
+   ],
+   "card_ts": "1797973358.262089"
   }
  ],
  "awaiting": [
@@ -3368,7 +3437,9 @@
    "ts": "1797970186.170659"
   }
  ],
- "queue": [],
+ "queue": [
+  "89.1"
+ ],
  "recent_phrases": [
   "بوركتم وبورك سعيكم، تمّ بحمد الله",
   "أحسن الله إليكم",
@@ -3398,7 +3469,10 @@
   "أهلًا بكم، أسعد الله أوقاتكم",
   "وفّقكم الله، وجزاكم الله خيرًا",
   "بارك الله فيكم على اهتمامكم بالموقع",
-  "حيّاكم الله، وجزاكم الله خيرًا"
+  "حيّاكم الله، وجزاكم الله خيرًا",
+  "حيّاكم الله، وبارك فيكم",
+  "أسعدكم الله وبارك في وقتكم",
+  "جزاكم الله خيرًا"
  ],
  "last_checkin_date": "2026-12-06",
  "checkins": [
@@ -3419,11 +3493,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1797973306,
-  "run": "2026-12-22T21:01Z"
- },
- "last_run_at": 1797970191,
+ "lock": null,
+ "last_run_at": 1797973908,
  "health": {
   "failures": 0
  },
@@ -3460,7 +3531,7 @@
   }
  },
  "slack": {
-  "last_read": 1797970191,
+  "last_read": 1797973908,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
@@ -3499,7 +3570,7 @@
    "1797188579.229629": true,
    "1797188579.872699": true,
    "1797189095.755539": true,
-   "1797257394.385219": 1797264136,
+   "1797257394.385219": true,
    "1797271329.514639": true,
    "1797278620.726039": true,
    "1797278922.697919": true,
@@ -3512,15 +3583,15 @@
    "1797300470.552179": true,
    "1797304010.480999": true,
    "1797307821.525809": true,
-   "1797343787.365809": 1797458974,
-   "1797358023.305249": 1797361332,
-   "1797358027.953289": 1797361332,
-   "1797358030.275979": 1797361332,
-   "1797358034.197339": 1797361332,
-   "1797361322.632439": 1797361332,
-   "1797386533.093359": 1797390131,
+   "1797343787.365809": true,
+   "1797358023.305249": true,
+   "1797358027.953289": true,
+   "1797358030.275979": true,
+   "1797358034.197339": true,
+   "1797361322.632439": true,
+   "1797386533.093359": true,
    "1797429887.330529": true,
-   "1797451053.008199": 1797451330,
+   "1797451053.008199": true,
    "1797444120.822719": true,
    "1797458821.089209": true,
    "1797458908.941119": true,
@@ -3529,33 +3600,33 @@
    "1797404018.286479": true,
    "1797486265.516379": true,
    "1797516385.888949": true,
-   "1797530524.034109": 1797534123,
-   "1797530567.583919": 1797534123,
-   "1797530573.582959": 1797534123,
-   "1797530576.951099": 1797534123,
+   "1797530524.034109": true,
+   "1797530567.583919": true,
+   "1797530573.582959": true,
+   "1797530576.951099": true,
    "1797535009.621749": true,
    "1797541768.168219": true,
    "1797542985.595619": true,
    "1797546208.630409": true,
    "1797549425.685059": true,
    "1797549426.185849": true,
-   "1797537738.174899": 1797552962,
-   "1797538178.310889": 1797552962,
-   "1797545848.814719": 1797552962,
-   "1797545858.662409": 1797552962,
-   "1797545859.108519": 1797552962,
-   "1797552948.392999": 1797552962,
+   "1797537738.174899": true,
+   "1797538178.310889": true,
+   "1797545848.814719": true,
+   "1797545858.662409": true,
+   "1797545859.108519": true,
+   "1797552948.392999": true,
    "1797568680.448289": true,
    "1797569139.565219": true,
    "1797580801.370989": true,
-   "1797570147.394909": 1,
-   "1797570598.633829": 1,
-   "1797574157.809709": 1,
-   "1797584995.476199": 1,
-   "1797584995.744969": 1,
-   "1797602887.773629": 1797606147,
-   "1797602970.633799": 1797606147,
-   "1797613342.078359": 1,
+   "1797570147.394909": true,
+   "1797570598.633829": true,
+   "1797574157.809709": true,
+   "1797584995.476199": true,
+   "1797584995.744969": true,
+   "1797602887.773629": true,
+   "1797602970.633799": true,
+   "1797613342.078359": true,
    "1797620308.577379": true,
    "1797620524.283579": true,
    "1797617683.722959": true,
@@ -3575,10 +3646,10 @@
    "1797671034.206859": true,
    "1797689090.173699": true,
    "1797689098.716799": true,
-   "1797703322.069119": 1797706927,
-   "1797703355.602419": 1797706927,
-   "1797703362.660309": 1797706927,
-   "1797703366.138489": 1797706927,
+   "1797703322.069119": true,
+   "1797703355.602419": true,
+   "1797703362.660309": true,
+   "1797703366.138489": true,
    "1797728503.802989": true,
    "1797728566.710019": true,
    "1797728567.318649": true,
@@ -3592,21 +3663,31 @@
    "1797789732.167259": true,
    "1797811342.919209": true,
    "1797818544.350639": true,
-   "1797858145.676559": 1797861738,
-   "1797858530.434089": 1797861738,
-   "1797861891.765339": 1,
-   "1797868950.226299": 1,
-   "1797869849.293689": 1,
+   "1797858145.676559": true,
+   "1797858530.434089": true,
+   "1797861891.765339": true,
+   "1797868950.226299": true,
+   "1797869849.293689": true,
    "1797932240.817059": true,
    "1797932240.833239": true,
-   "1797948301.264399": 1,
+   "1797948301.264399": true,
    "1797933841.089319": true,
    "1797934273.006109": true,
    "1797961508.378259": true,
    "1797962254.797939": true,
    "1797962682.549179": true,
    "1797963563.476669": true,
-   "1797966513.996099": true
+   "1797966513.996099": true,
+   "1797962943.967589": true,
+   "1797970186.170659": true,
+   "1797962613.072739": true,
+   "1797962622.291119": true,
+   "1797962618.584689": true,
+   "1797962667.424379": true,
+   "1797962668.584169": true,
+   "1797962963.723649": true,
+   "1797970966.539669": true,
+   "1797972438.910429": true
   },
   "owners": [
    "U0CRQTX6QCC"
@@ -3727,6 +3808,14 @@
    "1797948301.264399": {
     "kind": "request",
     "id": 87
+   },
+   "1797970966.539669": {
+    "kind": "request",
+    "id": 88
+   },
+   "1797972438.910429": {
+    "kind": "request",
+    "id": 89
    }
   },
   "contact": "U0CSMKXHLQ0"
