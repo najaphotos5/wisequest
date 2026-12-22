@@ -2,7 +2,7 @@
  "offset": 109084661,
  "chat_id": -1004488348585,
  "owner_telegram_id": 5763295123,
- "next_id": 85,
+ "next_id": 88,
  "requests": [
   {
    "id": 1,
@@ -2252,6 +2252,104 @@
    "card_ts": "1797933841.089319",
    "pr": 96,
    "merge_sha": "ab5a1443b0bff582c7e5ddc69af6a2a997261291"
+  },
+  {
+   "id": 85,
+   "status": "done",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1797961508.378259"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "theme": "content",
+   "page": "/learn/search-for-truth/",
+   "title": "Search for Truth page: add the ERP section and card",
+   "summary": "ERP section and card on the Search for Truth page",
+   "steps": {
+    "received": "2026-12-22T17:45:08Z",
+    "queued": "2026-12-22T18:04:20Z",
+    "live": "2026-12-22T18:09:15Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Add the ERP section and a card to the ERP page on the Search for Truth page",
+     "status": "done",
+     "details": "On /learn/search-for-truth (content/pages/learn/search-for-truth.mdx): insert, after the opening discussion and before 'Recommended videos', the section 'Have You Done Your ERP? (Eternal Retirement Planning)' with the requester's supplied text (We spend years preparing for retirement... Don't leave eternity to chance.), edited to blend in, plus a card linked to /learn/erp (titled 'Eternal Retirement Planning (ERP): Have You Planned for Forever?', 'Explore our thought-provoking article').",
+     "steps": {
+      "started": "2026-12-22T18:04:26Z",
+      "checked": "2026-12-22T18:09:15Z",
+      "live": "2026-12-22T18:09:15Z"
+     },
+     "version_before": "v01.66.00",
+     "pr": 97,
+     "merge_sha": "0a7b8817504f950a53659491cc022bd5f7857711",
+     "version": "v01.66.01",
+     "live_url": "https://wisequest.org/learn/search-for-truth/"
+    }
+   ],
+   "pr": 97,
+   "merge_sha": "0a7b8817504f950a53659491cc022bd5f7857711",
+   "card_ts": "1797962667.424379"
+  },
+  {
+   "id": 86,
+   "status": "needs-info",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1797962254.797939"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "theme": "navigation",
+   "page": "/",
+   "title": "Question: ERP as the start page of the site",
+   "summary": "Thoughts on making ERP the doorway page",
+   "steps": {
+    "received": "2026-12-22T17:57:34Z",
+    "queued": "2026-12-22T18:04:20Z",
+    "question": "2026-12-22T18:04:20Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Restructure the start of the site around the ERP page (awaiting the requester's choice)",
+     "status": "needs-info",
+     "details": "Question (not yet a change): requester asks for thoughts on making the ERP page the start/door page, then Search for Truth as the intellectual journey, then the current WiseQuest home as the directory of cards. Open to suggestions. Homepage/navigation structure is a big owner-level decision: give recommendation and ask which option before changing."
+    }
+   ],
+   "card_ts": "1797962668.584169",
+   "question_ts": "1797962682.549179"
+  },
+  {
+   "id": 87,
+   "status": "queued",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1797948301.264399"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "from_suggestion": "1797948301.264399",
+   "theme": "navigation",
+   "page": "/start/",
+   "title": "Link the new ERP page from the Start page",
+   "summary": "Link the ERP page from the Start page",
+   "todo": "On https://wisequest.org/start/ (content/pages/start.mdx): at the end of the \"Why it matters\" section, right after the paragraph ending \"...turn sincerely to your Creator and ask Him to guide you.\" and before the \"## A personal journey\" heading, add one new short paragraph: \"We plan carefully for retirement; [have you planned for what comes after this life?](/learn/erp)\". Change nothing else: do not touch the Quran/hadith Verse block, videos or any other text. Check the build and links.",
+   "steps": {
+    "received": "2026-12-22T14:05:05Z",
+    "queued": "2026-12-22T18:09:15Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Link the new ERP page from the Start page",
+     "status": "queued",
+     "details": "On https://wisequest.org/start/ (content/pages/start.mdx): at the end of the \"Why it matters\" section, right after the paragraph ending \"...turn sincerely to your Creator and ask Him to guide you.\" and before the \"## A personal journey\" heading, add one new short paragraph: \"We plan carefully for retirement; [have you planned for what comes after this life?](/learn/erp)\". Change nothing else: do not touch the Quran/hadith Verse block, videos or any other text. Check the build and links."
+    }
+   ],
+   "card_ts": "1797962963.723649"
   }
  ],
  "awaiting": [
@@ -3215,10 +3313,21 @@
    "key": "m1797948301.264399",
    "ts": "1797948301.264399",
    "sent_at": 1797948305,
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "r86",
+   "ts": "1797962682.549179",
+   "request_id": 86,
+   "kind": "question",
+   "sent_at": 1797962955,
    "reminders": 0
   }
  ],
- "queue": [],
+ "queue": [
+  "87.1"
+ ],
  "recent_phrases": [
   "\u0628\u0648\u0631\u0643\u062a\u0645 \u0648\u0628\u0648\u0631\u0643 \u0633\u0639\u064a\u0643\u0645\u060c \u062a\u0645\u0651 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647",
   "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
@@ -3269,11 +3378,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1797962514,
-  "run": "2026-12-22T18:01Z"
- },
- "last_run_at": 1797958945,
+ "lock": null,
+ "last_run_at": 1797962970,
  "health": {
   "failures": 0
  },
@@ -3310,7 +3416,7 @@
   }
  },
  "slack": {
-  "last_read": 1797958945,
+  "last_read": 1797962970,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
@@ -3451,7 +3557,10 @@
    "1797932240.833239": true,
    "1797948301.264399": 1,
    "1797933841.089319": true,
-   "1797934273.006109": true
+   "1797934273.006109": true,
+   "1797961508.378259": true,
+   "1797962254.797939": true,
+   "1797962682.549179": true
   },
   "owners": [
    "U0CRQTX6QCC"
@@ -3560,6 +3669,18 @@
    "1797932240.817059": {
     "kind": "request",
     "id": 84
+   },
+   "1797961508.378259": {
+    "kind": "request",
+    "id": 85
+   },
+   "1797962254.797939": {
+    "kind": "request",
+    "id": 86
+   },
+   "1797948301.264399": {
+    "kind": "request",
+    "id": 87
    }
   },
   "contact": "U0CSMKXHLQ0"
