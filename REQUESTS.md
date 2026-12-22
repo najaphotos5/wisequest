@@ -2,7 +2,17 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-22 19:08 UTC._
+_Updated 2026-12-22 21:11 UTC._
+
+## Request 88
+
+**Purpose of life page: fixed empty chapter, clearer text, next steps**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-22 | [v01.67.00](https://github.com/najaphotos5/wisequest/commit/3251f80e1733a780811b22029ebdb162f849a4c4) → [v01.67.01](https://github.com/najaphotos5/wisequest/commit/217dae13c428b409f6f68bd6f27b12cd1f95e9e4) | Purpose of life page: fixed empty chapter, clearer text, next steps | [changes](https://github.com/najaphotos5/wisequest/compare/3251f80e1733...217dae13c428) · [PR #100](https://github.com/najaphotos5/wisequest/pull/100) |
 
 ## Request 87
 
@@ -20,15 +30,17 @@ Status: ✅ Done
 
 ## Request 86
 
-**Start-your-journey card, next-step cards and /journey address**
+**Start your journey card on the homepage, next-step card, and the short address /journey**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
 **Asked:** Asked for thoughts on making the ERP page the start page; chose option B (journey card on the homepage plus a short /journey address).
 
 **Timeline (Pacific):** received Dec 22, 9:57 AM → queued Dec 22, 11:02 AM → question Dec 22, 10:04 AM → answered Dec 22, 11:02 AM
 
-- Task 1: ⏳ Waiting.
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-22 | [v01.66.02](https://github.com/najaphotos5/wisequest/commit/dc9bbc82603b8c334bffe719ec35ea8aeacde46d) → [v01.67.00](https://github.com/najaphotos5/wisequest/commit/3251f80e1733a780811b22029ebdb162f849a4c4) | Added a Start your journey card to the homepage, a next-step card on the Search for Truth page, and the /journey address to the ERP page | [changes](https://github.com/najaphotos5/wisequest/compare/dc9bbc82603b...3251f80e1733) · [PR #99](https://github.com/najaphotos5/wisequest/pull/99) |
 
 ## Request 85
 

@@ -3,10 +3,12 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-22 19:08 UTC._
+_Updated 2026-12-22 21:11 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.67.01](https://github.com/najaphotos5/wisequest/commit/217dae13c428b409f6f68bd6f27b12cd1f95e9e4) | 2026-12-22 | Purpose of life page: fixed empty chapter, clearer text, next steps | [#88.1](REQUESTS.md#request-88) |
+| [v01.67.00](https://github.com/najaphotos5/wisequest/commit/3251f80e1733a780811b22029ebdb162f849a4c4) | 2026-12-22 | Start your journey card on the homepage, next-step card, and the short address /journey | [#86.1](REQUESTS.md#request-86) |
 | [v01.66.02](https://github.com/najaphotos5/wisequest/commit/dc9bbc82603b8c334bffe719ec35ea8aeacde46d) | 2026-12-22 | Start page: link to the ERP page | [#87.1](REQUESTS.md#request-87) |
 | [v01.66.01](https://github.com/najaphotos5/wisequest/commit/0a7b8817504f950a53659491cc022bd5f7857711) | 2026-12-22 | Search for Truth page: added the ERP section with a card to the ERP page | [#85.1](REQUESTS.md#request-85) |
 | [v01.66.00](https://github.com/najaphotos5/wisequest/commit/ab5a1443b0bff582c7e5ddc69af6a2a997261291) | 2026-12-22 | New Learn page: Have You Done Your ERP? (Eternal Retirement Planning) | [#84.1](REQUESTS.md#request-84) |
@@ -56,5 +58,3 @@ _Updated 2026-12-22 19:08 UTC._
 | [v01.52.01](https://github.com/najaphotos5/wisequest/commit/00187b2968904ca441764379026cb0eca1cded4b) | 2026-12-10 | Telegram bot: full help guide pinned in Slack #announcements |  |
 | [v01.52.00](https://github.com/najaphotos5/wisequest/commit/da25aad184e5bc25d0d05fbbffe6abab2dc535bd) | 2026-12-10 | Telegram bot: Slack trial alongside Telegram (#requests and #announcements, one card per request with progress in its thread, reactions instead of buttons; slack-send and slack-updates scripts) |  |
 | [v01.51.01](https://github.com/najaphotos5/wisequest/commit/3a1ca695524aea84d523c569d30ed26ea6263424) | 2026-12-10 | Telegram bot: the channel is now called Announcements; fuller pinned guide in the channel |  |
-| [v01.51.00](https://github.com/najaphotos5/wisequest/commit/8d841ce0ddae7221dfee9a1ecc38b675992d048f) | 2026-12-10 | Telegram bot: new WiseQuest channel for ideas, reports, stories and one post per request (progress in its comments); the group is for requests and commands and is the channel's comments group; Topics retired |  |
-| [v01.50.00](https://github.com/najaphotos5/wisequest/commit/a646acc2848819ba02afd0bf3f98bdbd0194d972) | 2026-12-10 | Telegram bot: WiseQuest channel trial alongside the group (ideas, reports, stories and request posts in the channel; requests from comments and private chats; comment threads) |  |
