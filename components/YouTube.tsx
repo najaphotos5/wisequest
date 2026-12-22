@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 /** Lightweight YouTube embed: shows a thumbnail and only loads the player on click. */
-export function YouTube({ id, title = "YouTube video" }: { id: string; title?: string }) {
+export function YouTube({ id, title = "YouTube video", note }: { id: string; title?: string; note?: string }) {
   const [play, setPlay] = useState(false);
   return (
     <figure className="not-prose my-6">
@@ -28,7 +28,12 @@ export function YouTube({ id, title = "YouTube video" }: { id: string; title?: s
           </button>
         )}
       </div>
-      {title !== "YouTube video" && <figcaption className="mt-2 text-sm text-muted">{title}</figcaption>}
+      {title !== "YouTube video" && (
+        <figcaption className="mt-2 text-sm text-muted">
+          {note ? <span className="block font-semibold text-ink">{title}</span> : title}
+          {note && <span className="mt-1 block leading-relaxed">{note}</span>}
+        </figcaption>
+      )}
     </figure>
   );
 }

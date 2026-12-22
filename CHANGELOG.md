@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.68.00 — 2026-12-22 (minor)
+
+- Purpose of life page: short introductions under each video, a welcome note and a clearer audio card
+
 ## v01.67.01 — 2026-12-22 (patch)
 
 - Purpose of life page: fixed the empty Who are we chapter and made the text clearer and more persuasive
