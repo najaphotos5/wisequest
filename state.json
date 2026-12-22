@@ -3079,7 +3079,8 @@
    "sent_at": 1797602887,
    "read_by": [],
    "reminders": 1,
-   "reminded_at": 1797613350
+   "reminded_at": 1797613350,
+   "closed": true
   },
   {
    "key": "d76.1",
@@ -3213,11 +3214,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1797912101,
-  "run": "2026-12-22 04:01"
- },
- "last_run_at": 1797908583,
+ "lock": null,
+ "last_run_at": 1797912122,
  "health": {
   "failures": 0
  },
@@ -3254,7 +3252,7 @@
   }
  },
  "slack": {
-  "last_read": 1797908583,
+  "last_read": 1797912122,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
