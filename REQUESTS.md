@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-22 21:11 UTC._
+_Updated 2026-12-22 22:11 UTC._
+
+## Request 89
+
+**Purpose of life page: short introductions under each video, a welcome note and a clearer audio card**
+
+Status: ✅ Done
+
+**Asked:** Add details about the videos on the purpose of life page and make it more appealing.
+
+**Timeline (Pacific):** received Dec 22, 12:47 PM → queued Dec 22, 1:02 PM
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-22 | [v01.67.01](https://github.com/najaphotos5/wisequest/commit/217dae13c428b409f6f68bd6f27b12cd1f95e9e4) → [v01.68.00](https://github.com/najaphotos5/wisequest/commit/f5c00ea10e16c434a8824d42a48575c324339b1b) | Purpose of life page: short introductions under each video, a welcome note and a clearer audio card | [changes](https://github.com/najaphotos5/wisequest/compare/217dae13c428...f5c00ea10e16) · [PR #101](https://github.com/najaphotos5/wisequest/pull/101) |
 
 ## Request 88
 
@@ -10,9 +24,13 @@ _Updated 2026-12-22 21:11 UTC._
 
 Status: ✅ Done
 
+**Asked:** Fix the blank "Who are we?" chapter on the purpose of life page and make it more persuasive.
+
+**Timeline (Pacific):** received Dec 22, 12:22 PM → queued Dec 22, 1:02 PM → started Dec 22, 1:02 PM → checked Dec 22, 1:11 PM → live Dec 22, 1:11 PM (49 min to live)
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-22 | [v01.67.00](https://github.com/najaphotos5/wisequest/commit/3251f80e1733a780811b22029ebdb162f849a4c4) → [v01.67.01](https://github.com/najaphotos5/wisequest/commit/217dae13c428b409f6f68bd6f27b12cd1f95e9e4) | Purpose of life page: fixed empty chapter, clearer text, next steps | [changes](https://github.com/najaphotos5/wisequest/compare/3251f80e1733...217dae13c428) · [PR #100](https://github.com/najaphotos5/wisequest/pull/100) |
+| task 1 | 2026-12-22 | [v01.67.00](https://github.com/najaphotos5/wisequest/commit/3251f80e1733a780811b22029ebdb162f849a4c4) → [v01.67.01](https://github.com/najaphotos5/wisequest/commit/217dae13c428b409f6f68bd6f27b12cd1f95e9e4) | Fixed the empty chapter, edited the text lightly, added a reflection and a "Where to go from here" chapter. | [changes](https://github.com/najaphotos5/wisequest/compare/3251f80e1733...217dae13c428) · [PR #100](https://github.com/najaphotos5/wisequest/pull/100) |
 
 ## Request 87
 

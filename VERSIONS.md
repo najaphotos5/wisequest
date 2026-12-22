@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-22 21:11 UTC._
+_Updated 2026-12-22 22:11 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.68.00](https://github.com/najaphotos5/wisequest/commit/f5c00ea10e16c434a8824d42a48575c324339b1b) | 2026-12-22 | Purpose of life page: short introductions under each video, a welcome note and a clearer audio card | [#89.1](REQUESTS.md#request-89) |
 | [v01.67.01](https://github.com/najaphotos5/wisequest/commit/217dae13c428b409f6f68bd6f27b12cd1f95e9e4) | 2026-12-22 | Purpose of life page: fixed empty chapter, clearer text, next steps | [#88.1](REQUESTS.md#request-88) |
 | [v01.67.00](https://github.com/najaphotos5/wisequest/commit/3251f80e1733a780811b22029ebdb162f849a4c4) | 2026-12-22 | Start your journey card on the homepage, next-step card, and the short address /journey | [#86.1](REQUESTS.md#request-86) |
 | [v01.66.02](https://github.com/najaphotos5/wisequest/commit/dc9bbc82603b8c334bffe719ec35ea8aeacde46d) | 2026-12-22 | Start page: link to the ERP page | [#87.1](REQUESTS.md#request-87) |
@@ -57,4 +58,3 @@ _Updated 2026-12-22 21:11 UTC._
 | [v01.53.00](https://github.com/najaphotos5/wisequest/commit/91854870a66cfb0689394eba7f756a805e4b6016) | 2026-12-11 | Telegram bot: Slack uses one channel (#requests), each feature in its own thread with follow-ups there, ideas discussed in their threads, commands start with @WiseQuest |  |
 | [v01.52.01](https://github.com/najaphotos5/wisequest/commit/00187b2968904ca441764379026cb0eca1cded4b) | 2026-12-10 | Telegram bot: full help guide pinned in Slack #announcements |  |
 | [v01.52.00](https://github.com/najaphotos5/wisequest/commit/da25aad184e5bc25d0d05fbbffe6abab2dc535bd) | 2026-12-10 | Telegram bot: Slack trial alongside Telegram (#requests and #announcements, one card per request with progress in its thread, reactions instead of buttons; slack-send and slack-updates scripts) |  |
-| [v01.51.01](https://github.com/najaphotos5/wisequest/commit/3a1ca695524aea84d523c569d30ed26ea6263424) | 2026-12-10 | Telegram bot: the channel is now called Announcements; fuller pinned guide in the channel |  |
