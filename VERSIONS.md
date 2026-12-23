@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-23 10:02 UTC._
+_Updated 2026-12-23 23:10 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.71.01](https://github.com/najaphotos5/wisequest/commit/ffe94e2287694924ee525ef571132273fa460ac8) | 2026-12-23 | Why can't we see God page rewritten for a general audience | [#95.1](REQUESTS.md#request-95) |
 | [v01.71.00](https://github.com/najaphotos5/wisequest/commit/11d8a1fe0a86a56f3957873ee631afb3f77d39c0) | 2026-12-23 | New WiseQuest logo across the site | [#94.1](REQUESTS.md#request-94) |
 | [v01.70.01](https://github.com/najaphotos5/wisequest/commit/3ca8987580223b4bede85c071b108c32886129a4) | 2026-12-23 | Contact and Quran forms: show the contact address with a Copy button | [#92.1](REQUESTS.md#request-92) |
 | [v01.70.00](https://github.com/najaphotos5/wisequest/commit/12d01de0b8d5279616cdd0b6285bbeaec4cc0089) | 2026-12-23 | ERP page: new cover picture, navy and gold colours and related photos | [#93.1](REQUESTS.md#request-93) |

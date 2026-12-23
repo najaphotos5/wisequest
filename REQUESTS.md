@@ -2,7 +2,49 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-23 10:02 UTC._
+_Updated 2026-12-23 23:10 UTC._
+
+## Request 98
+
+**ERP card moved above Search for the truth**
+
+Status: ⏳ Waiting
+
+**Asked:** Move the ERP card to the top of Learn.
+
+- Task 1: ⏳ Waiting.
+
+## Request 97
+
+**Removed AI Insights and Palestine cards and pages**
+
+Status: ⏳ Waiting
+
+**Asked:** Remove the AI Insights and Palestine cards and pages from Learn.
+
+- Task 1: ⏳ Waiting.
+
+## Request 96
+
+**Prayer video added to How to Pray**
+
+Status: ⏳ Waiting
+
+**Asked:** Add the supplied prayer video to How to Pray.
+
+- Task 1: ⏳ Waiting.
+
+## Request 95
+
+**Why can't we see God page rewritten for a general audience**
+
+Status: ✅ Done
+
+**Asked:** Rewrite the why-we-cannot-see-God page for a general audience, more persuasive.
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-23 | [v01.71.00](https://github.com/najaphotos5/wisequest/commit/11d8a1fe0a86a56f3957873ee631afb3f77d39c0) → [v01.71.01](https://github.com/najaphotos5/wisequest/commit/ffe94e2287694924ee525ef571132273fa460ac8) | Rewrote the page, its description and cards for everyone. | [changes](https://github.com/najaphotos5/wisequest/compare/11d8a1fe0a86...ffe94e228769) · [PR #107](https://github.com/najaphotos5/wisequest/pull/107) |
 
 ## Request 94
 
