@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 93,
+  "next_id": 94,
   "requests": [
     {
       "id": 1,
@@ -2542,7 +2542,7 @@
     },
     {
       "id": 92,
-      "status": "answered",
+      "status": "queued",
       "source": "slack",
       "slack": {
         "channel": "C0CRK8CL3QE",
@@ -2554,8 +2554,59 @@
       "summary": "Whole-site review: suggestions posted in thread, awaiting choice",
       "steps": {
         "received": "2026-12-22T23:52:45Z",
-        "answered": "2026-12-23T05:02:38Z"
-      }
+        "answered": "2026-12-23T07:06:27Z",
+        "queued": "2026-12-23T07:14:09Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Contact and Quran forms: show the contact address with a Copy button as fallback",
+          "status": "queued",
+          "details": "Follow-up 'reply 7' on the site review: improve the Contact and Quran form fallback so the page also shows the contact address with a Copy button (the form-service endpoint is an owner setting, not changed)."
+        }
+      ],
+      "title": "Contact and Quran forms: copyable address fallback",
+      "card_ts": "1798009600.856349"
+    },
+    {
+      "id": 93,
+      "status": "done",
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1798006781.088699"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "theme": "photos",
+      "page": "/learn/erp/",
+      "title": "ERP page: new background picture and matching colours",
+      "summary": "ERP page new hero image, navy and gold theme, related photos",
+      "steps": {
+        "received": "2026-12-23T06:19:41Z",
+        "queued": "2026-12-23T07:06:27Z",
+        "live": "2026-12-23T07:14:09Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "New ERP cover picture, navy and gold colours, related photos",
+          "status": "done",
+          "details": "On /learn/erp: change the background (cover) image to the attached picture (man at sunrise with the WiseQuest emblem, navy and gold wave); make the whole page match its colour scheme (navy and gold); add similar or related images on the page for more visual impact.",
+          "pr": 104,
+          "merge_sha": "12d01de0b8d5279616cdd0b6285bbeaec4cc0089",
+          "version_before": "v01.69.01",
+          "version": "v01.70.00",
+          "live_url": "https://wisequest.org/learn/erp/",
+          "steps": {
+            "started": "2026-12-23T07:14:09Z",
+            "checked": "2026-12-23T07:14:09Z",
+            "live": "2026-12-23T07:14:09Z"
+          }
+        }
+      ],
+      "card_ts": "1798009594.812629",
+      "pr": 104,
+      "merge_sha": "12d01de0b8d5279616cdd0b6285bbeaec4cc0089"
     }
   ],
   "awaiting": [
@@ -3571,7 +3622,9 @@
       "closed": true
     }
   ],
-  "queue": [],
+  "queue": [
+    "92.1"
+  ],
   "recent_phrases": [
     "\u0628\u0648\u0631\u0643\u062a\u0645 \u0648\u0628\u0648\u0631\u0643 \u0633\u0639\u064a\u0643\u0645\u060c \u062a\u0645\u0651 \u0628\u062d\u0645\u062f \u0627\u0644\u0644\u0647",
     "\u0623\u062d\u0633\u0646 \u0627\u0644\u0644\u0647 \u0625\u0644\u064a\u0643\u0645",
@@ -3630,11 +3683,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798009314,
-    "run": "2026-12-23T07:01Z"
-  },
-  "last_run_at": 1798005748,
+  "lock": null,
+  "last_run_at": 1798010062,
   "health": {
     "failures": 0
   },
@@ -3671,7 +3721,7 @@
     }
   },
   "slack": {
-    "last_read": 1798005748,
+    "last_read": 1798010049,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -3844,7 +3894,10 @@
       "1797999078.688389": true,
       "1798002152.983689": true,
       "1798002532.331509": true,
-      "1798005739.305059": true
+      "1798005739.305059": true,
+      "1798006781.088699": true,
+      "1798006807.414719": true,
+      "1798007945.371279": true
     },
     "owners": [
       "U0CRQTX6QCC"
@@ -3981,6 +4034,10 @@
       "1797984862.160179": {
         "kind": "request",
         "id": 91
+      },
+      "1798006781.088699": {
+        "kind": "request",
+        "id": 93
       }
     },
     "contact": "U0CSMKXHLQ0"

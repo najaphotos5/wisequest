@@ -550,6 +550,17 @@
         "queued": "2026-12-23T04:11:08Z",
         "live": "2026-12-23T04:11:08Z"
       }
+    },
+    "93": {
+      "asked": "New cover picture for the ERP page, matching colours and related photos.",
+      "tasks": {
+        "1": "ERP page: new cover picture, navy and gold theme, two related photos."
+      },
+      "steps": {
+        "received": "2026-12-23T06:19:41Z",
+        "queued": "2026-12-23T07:06:27Z",
+        "live": "2026-12-23T07:14:09Z"
+      }
     }
   }
 }
