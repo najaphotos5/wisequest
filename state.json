@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 92,
+  "next_id": 93,
   "requests": [
     {
       "id": 1,
@@ -2539,6 +2539,23 @@
       "pr": 103,
       "merge_sha": "23f2633dc2343966ae8e4e6cf5e66b083397db76",
       "card_ts": "1797999073.140599"
+    },
+    {
+      "id": 92,
+      "status": "answered",
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1797983565.993349"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "theme": "other",
+      "page": "",
+      "summary": "Whole-site review: suggestions posted in thread, awaiting choice",
+      "steps": {
+        "received": "2026-12-22T23:52:45Z",
+        "answered": "2026-12-23T05:02:38Z"
+      }
     }
   ],
   "awaiting": [
@@ -3611,11 +3628,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798002104,
-    "run": "2026-12-23T05:01Z"
-  },
-  "last_run_at": 1797999083,
+  "lock": null,
+  "last_run_at": 1798002158,
   "health": {
     "failures": 0
   },
@@ -3652,7 +3666,7 @@
     }
   },
   "slack": {
-    "last_read": 1797999083,
+    "last_read": 1798002158,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -3816,7 +3830,14 @@
       "1797983662.784489": true,
       "1797984146.346199": true,
       "1797984862.160179": true,
-      "1797996026.604869": true
+      "1797996026.604869": true,
+      "1797983565.993349": true,
+      "1797984705.504459": true,
+      "1797984708.172539": true,
+      "1797984710.353569": true,
+      "1797999073.140599": true,
+      "1797999078.688389": true,
+      "1798002152.983689": true
     },
     "owners": [
       "U0CRQTX6QCC"
