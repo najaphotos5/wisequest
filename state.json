@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 94,
+  "next_id": 95,
   "requests": [
     {
       "id": 1,
@@ -2607,6 +2607,33 @@
       "card_ts": "1798009594.812629",
       "pr": 104,
       "merge_sha": "12d01de0b8d5279616cdd0b6285bbeaec4cc0089"
+    },
+    {
+      "id": 94,
+      "status": "queued",
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1798012035.715329"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "theme": "photos",
+      "page": "",
+      "title": "Replace the logo across the whole website",
+      "summary": "Replace the logo sitewide with the attached image",
+      "steps": {
+        "received": "2026-12-23T07:47:15Z",
+        "queued": "2026-12-23T08:02:15Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Replace the logo everywhere on the site with the attached picture",
+          "status": "queued",
+          "details": "Request: replace the logo in the entire website with the attached image. The image is a PNG attached by the requester in this request's thread (reply ts 1798012073.811189). Replace the logo everywhere it appears (header, footer, favicon/share images where it is the logo), keeping accessibility and alt text."
+        }
+      ],
+      "card_ts": "1798012940.441229"
     }
   ],
   "awaiting": [
@@ -3623,7 +3650,8 @@
     }
   ],
   "queue": [
-    "92.1"
+    "92.1",
+    "94.1"
   ],
   "recent_phrases": [
     "بوركتم وبورك سعيكم، تمّ بحمد الله",
@@ -3900,7 +3928,9 @@
       "1798005739.305059": true,
       "1798006781.088699": true,
       "1798006807.414719": true,
-      "1798007945.371279": true
+      "1798007945.371279": true,
+      "1798012035.715329": true,
+      "1798012073.811189": true
     },
     "owners": [
       "U0CRQTX6QCC"
@@ -4041,6 +4071,10 @@
       "1798006781.088699": {
         "kind": "request",
         "id": 93
+      },
+      "1798012035.715329": {
+        "kind": "request",
+        "id": 94
       }
     },
     "contact": "U0CSMKXHLQ0"
