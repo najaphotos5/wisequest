@@ -6,6 +6,30 @@ import { site } from "@/lib/site";
 
 type Status = "idle" | "sending" | "sent" | "error";
 
+/** Shows the contact address with a Copy button, for visitors whose email app does not open. */
+function CopyAddress({ email }: { email: string }) {
+  const [copied, setCopied] = useState(false);
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2500);
+    } catch {
+      setCopied(false);
+    }
+  }
+  return (
+    <div className="flex flex-wrap items-center gap-3 rounded-xl border border-line bg-surface p-3 text-sm">
+      <span className="text-muted">Email app did not open? Write to us at</span>
+      <a href={`mailto:${email}`} className="font-semibold underline">{email}</a>
+      <button type="button" onClick={copy} className="rounded-lg border border-line px-3 py-1 text-sm font-semibold hover:bg-brand-soft" aria-label={`Copy the email address ${email}`}>
+        {copied ? "Copied ✓" : "Copy"}
+      </button>
+      <span role="status" className="sr-only">{copied ? "Email address copied" : ""}</span>
+    </div>
+  );
+}
+
 /**
  * Posts form fields as JSON to site.formEndpoint (Formspree, Web3Forms, …).
  * With no endpoint configured, it opens the visitor's email app instead.
@@ -37,6 +61,8 @@ export function Form({ subject, children, submitLabel = "Send" }: { subject: str
     }
   }
 
+  const fallbackEmail = site.contact.email || site.formRecipients[0] || "";
+
   if (status === "sent") {
     return (
       <div role="status" className="rounded-2xl bg-brand-soft p-8 text-center">
@@ -63,6 +89,7 @@ export function Form({ subject, children, submitLabel = "Send" }: { subject: str
           We only use your details to reply to you. <Link href="/privacy" className="underline">Privacy</Link>
         </p>
       </div>
+      {!site.formEndpoint && fallbackEmail && <CopyAddress email={fallbackEmail} />}
     </form>
   );
 }
