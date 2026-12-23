@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.70.01 — 2026-12-23 (patch)
+
+- Contact and Quran forms: show the contact address with a Copy button
+
 ## v01.70.00 — 2026-12-23 (minor)
 
 - ERP page: new cover picture, navy and gold colours and related photos
