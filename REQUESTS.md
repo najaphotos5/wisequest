@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-23 01:02 UTC._
+_Updated 2026-12-23 04:11 UTC._
+
+## Request 91
+
+**Short address wisequest.org/erp for the ERP page**
+
+Status: ✅ Done
+
+**Asked:** Add the short address wisequest.org/erp for the ERP page.
+
+**Timeline (Pacific):** received Dec 22, 4:14 PM → queued Dec 22, 8:11 PM → live Dec 22, 8:11 PM (4 h to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-23 | [v01.69.00](https://github.com/najaphotos5/wisequest/commit/b2812d2cce03ddbedb990cc7f1679d40895eb881) → [v01.69.01](https://github.com/najaphotos5/wisequest/commit/23f2633dc2343966ae8e4e6cf5e66b083397db76) | Added the /erp short address that redirects to the ERP page. | [changes](https://github.com/najaphotos5/wisequest/compare/b2812d2cce03...23f2633dc234) · [PR #103](https://github.com/najaphotos5/wisequest/pull/103) |
 
 ## Request 90
 
