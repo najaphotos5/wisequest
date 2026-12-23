@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-23 08:09 UTC._
+_Updated 2026-12-23 09:07 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.71.00](https://github.com/najaphotos5/wisequest/commit/11d8a1fe0a86a56f3957873ee631afb3f77d39c0) | 2026-12-23 | New WiseQuest logo across the site | [#94.1](REQUESTS.md#request-94) |
 | [v01.70.01](https://github.com/najaphotos5/wisequest/commit/3ca8987580223b4bede85c071b108c32886129a4) | 2026-12-23 | Contact and Quran forms: show the contact address with a Copy button | [#92.1](REQUESTS.md#request-92) |
 | [v01.70.00](https://github.com/najaphotos5/wisequest/commit/12d01de0b8d5279616cdd0b6285bbeaec4cc0089) | 2026-12-23 | ERP page: new cover picture, navy and gold colours and related photos | [#93.1](REQUESTS.md#request-93) |
 | [v01.69.01](https://github.com/najaphotos5/wisequest/commit/23f2633dc2343966ae8e4e6cf5e66b083397db76) | 2026-12-23 | Short address wisequest.org/erp for the ERP page | [#91.1](REQUESTS.md#request-91) |
@@ -57,4 +58,3 @@ _Updated 2026-12-23 08:09 UTC._
 | [v01.55.00](https://github.com/najaphotos5/wisequest/commit/3bc78b3e7d615de790777b80791f2aa4e091b010) | 2026-12-11 | Bot: Slack slash commands /todo, /queue and /progress through the Google relay (jadnaja15); #status is now #progress |  |
 | [v01.54.00](https://github.com/najaphotos5/wisequest/commit/09655d697cfc3fff864b6f22e4dfa48a760be7cf) | 2026-12-11 | Bot: Telegram retired; Slack #main is the only place (skills, routine, scripts and the dev-mode request dialog) |  |
 | [v01.53.03](https://github.com/najaphotos5/wisequest/commit/303264c2140ea1f57193fb121e64080239b66587) | 2026-12-11 | Telegram bot: the one Slack channel is now #main |  |
-| [v01.53.02](https://github.com/najaphotos5/wisequest/commit/7e88eacf7f68ebeb4641949370b21cdc5166f5c9) | 2026-12-11 | Telegram bot: Slack posts no longer depend on Telegram (ideas, reports, stories and alerts still reach #requests while Telegram fails) |  |

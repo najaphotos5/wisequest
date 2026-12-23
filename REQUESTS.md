@@ -2,15 +2,19 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-23 08:09 UTC._
+_Updated 2026-12-23 09:07 UTC._
 
 ## Request 94
 
-**Replace the logo sitewide with the attached image**
+**New WiseQuest logo across the site**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
-- Task 1: ⏳ Waiting.
+**Asked:** Replace the logo across the whole website with an attached picture.
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-23 | [v01.70.01](https://github.com/najaphotos5/wisequest/commit/3ca8987580223b4bede85c071b108c32886129a4) → [v01.71.00](https://github.com/najaphotos5/wisequest/commit/11d8a1fe0a86a56f3957873ee631afb3f77d39c0) | New WiseQuest logo across the site | [changes](https://github.com/najaphotos5/wisequest/compare/3ca898758022...11d8a1fe0a86) · [PR #106](https://github.com/najaphotos5/wisequest/pull/106) |
 
 ## Request 93
 
@@ -30,13 +34,11 @@ Status: ✅ Done
 
 **Contact and Quran forms: show the contact address with a Copy button**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-23 | [v01.70.00](https://github.com/najaphotos5/wisequest/commit/12d01de0b8d5279616cdd0b6285bbeaec4cc0089) → [v01.70.01](https://github.com/najaphotos5/wisequest/commit/3ca8987580223b4bede85c071b108c32886129a4) | Contact and Quran forms: show the contact address with a Copy button | [changes](https://github.com/najaphotos5/wisequest/compare/12d01de0b8d5...3ca898758022) · [PR #105](https://github.com/najaphotos5/wisequest/pull/105) |
-
-- Task 1: ⏳ Waiting.
+| task 1 | 2026-12-23 | [v01.70.00](https://github.com/najaphotos5/wisequest/commit/12d01de0b8d5279616cdd0b6285bbeaec4cc0089) → [v01.70.01](https://github.com/najaphotos5/wisequest/commit/3ca8987580223b4bede85c071b108c32886129a4) | Contact and Quran forms now show the contact address with a Copy button. | [changes](https://github.com/najaphotos5/wisequest/compare/12d01de0b8d5...3ca898758022) · [PR #105](https://github.com/najaphotos5/wisequest/pull/105) |
 
 ## Request 91
 
