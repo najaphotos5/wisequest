@@ -180,6 +180,11 @@
       "source": "/journey",
       "destination": "/learn/erp/",
       "permanent": true
+    },
+    {
+      "source": "/erp",
+      "destination": "/learn/erp/",
+      "permanent": true
     }
   ]
 }
