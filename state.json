@@ -2542,7 +2542,7 @@
     },
     {
       "id": 92,
-      "status": "queued",
+      "status": "done",
       "source": "slack",
       "slack": {
         "channel": "C0CRK8CL3QE",
@@ -2551,7 +2551,7 @@
       "slack_user": "U0CSMKXHLQ0",
       "theme": "other",
       "page": "",
-      "summary": "Whole-site review: suggestions posted in thread, awaiting choice",
+      "summary": "Contact and Quran forms show the contact address with a Copy button (v01.70.01)",
       "steps": {
         "received": "2026-12-22T23:52:45Z",
         "answered": "2026-12-23T07:06:27Z",
@@ -2561,12 +2561,24 @@
         {
           "n": 1,
           "title": "Contact and Quran forms: show the contact address with a Copy button as fallback",
-          "status": "queued",
-          "details": "Follow-up 'reply 7' on the site review: improve the Contact and Quran form fallback so the page also shows the contact address with a Copy button (the form-service endpoint is an owner setting, not changed)."
+          "status": "done",
+          "details": "Follow-up 'reply 7' on the site review: improve the Contact and Quran form fallback so the page also shows the contact address with a Copy button (the form-service endpoint is an owner setting, not changed).",
+          "pr": 105,
+          "merge_sha": "3ca8987580223b4bede85c071b108c32886129a4",
+          "version_before": "v01.70.00",
+          "version": "v01.70.01",
+          "live_url": "https://wisequest.org/contact/",
+          "steps": {
+            "started": "2026-12-23T08:09:11Z",
+            "checked": "2026-12-23T08:09:11Z",
+            "live": "2026-12-23T08:09:11Z"
+          }
         }
       ],
       "title": "Contact and Quran forms: copyable address fallback",
-      "card_ts": "1798009600.856349"
+      "card_ts": "1798009600.856349",
+      "pr": 105,
+      "merge_sha": "3ca8987580223b4bede85c071b108c32886129a4"
     },
     {
       "id": 93,
@@ -3650,7 +3662,6 @@
     }
   ],
   "queue": [
-    "92.1",
     "94.1"
   ],
   "recent_phrases": [
@@ -3711,11 +3722,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798012905,
-    "run": "08:01"
-  },
-  "last_run_at": 1798010062,
+  "lock": null,
+  "last_run_at": 1798013365,
   "health": {
     "failures": 0
   },
@@ -3752,7 +3760,7 @@
     }
   },
   "slack": {
-    "last_read": 1798010049,
+    "last_read": 1798013365,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
