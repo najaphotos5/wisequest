@@ -298,5 +298,18 @@
     "sent_at": 1797948305,
     "reminder": "D2",
     "todo": "On https://wisequest.org/start/ (content/pages/start.mdx): at the end of the \"Why it matters\" section, right after the paragraph ending \"...turn sincerely to your Creator and ask Him to guide you.\" and before the \"## A personal journey\" heading, add one new short paragraph: \"We plan carefully for retirement; [have you planned for what comes after this life?](/learn/erp)\". Change nothing else: do not touch the Quran/hadith Verse block, videos or any other text. Check the build and links."
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "content",
+    "page": "/new-muslims/how-to-pray/",
+    "title": "A step-by-step prayer video for How to Pray",
+    "kind": "input",
+    "input_type": "video",
+    "slack_ts": "1798034689.705319",
+    "sent_at": 1798034695,
+    "reminder": "D7",
+    "backlog_id": "B25",
+    "todo": "On https://wisequest.org/new-muslims/how-to-pray/ (content/pages/new-muslims/how-to-pray.mdx): add the YouTube video whose link was sent in reply to this request, as one embedded video in a new short section titled \"Watch: how to pray step by step\" placed after the intro and before \"## Prayer booklet\", with a clear plain title. Add the video only if it is calm, short, English or with English subtitles, from a trusted teacher; otherwise ask in the thread. Do not change any other text or the booklet and app links. Check build and links."
   }
 ]

@@ -389,9 +389,9 @@
       "priority": "P2",
       "needs_owner": false,
       "needs_input": "video",
-      "status": "open",
+      "status": "suggested",
       "first_seen": "2026-12-11",
-      "last_suggested": null,
+      "last_suggested": "2026-12-23",
       "snooze_until": null,
       "next_step": 0
     },
