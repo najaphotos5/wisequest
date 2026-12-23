@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 91,
+  "next_id": 92,
   "requests": [
     {
       "id": 1,
@@ -2499,6 +2499,46 @@
       "card_ts": "1797984146.346199",
       "pr": 102,
       "merge_sha": "b2812d2cce03ddbedb990cc7f1679d40895eb881"
+    },
+    {
+      "id": 91,
+      "status": "done",
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1797984862.160179"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "theme": "navigation",
+      "page": "/learn/erp/",
+      "title": "Short address wisequest.org/erp for the ERP page",
+      "summary": "Short address /erp for the ERP page",
+      "steps": {
+        "received": "2026-12-23T00:14:22Z",
+        "queued": "2026-12-23T04:11:08Z",
+        "live": "2026-12-23T04:11:08Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Add the short address wisequest.org/erp (redirects to the ERP page)",
+          "status": "done",
+          "details": "Add the short address /erp that opens https://wisequest.org/learn/erp/, like /journey.",
+          "steps": {
+            "started": "2026-12-23T04:11:08Z",
+            "checked": "2026-12-23T04:11:08Z",
+            "live": "2026-12-23T04:11:08Z"
+          },
+          "pr": 103,
+          "merge_sha": "23f2633dc2343966ae8e4e6cf5e66b083397db76",
+          "version_before": "v01.69.00",
+          "version": "v01.69.01",
+          "live_url": "https://wisequest.org/erp"
+        }
+      ],
+      "pr": 103,
+      "merge_sha": "23f2633dc2343966ae8e4e6cf5e66b083397db76",
+      "card_ts": "1797999073.140599"
     }
   ],
   "awaiting": [
@@ -3504,6 +3544,14 @@
       "ts": null,
       "request_id": 90,
       "sent_at": 1797984704
+    },
+    {
+      "key": "d91.1",
+      "kind": "done",
+      "ts": "1797999078.688389",
+      "request_id": 91,
+      "sent_at": 1797999083,
+      "closed": true
     }
   ],
   "queue": [],
@@ -3563,11 +3611,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1797998515,
-    "run": "2026-12-23T04:01Z"
-  },
-  "last_run_at": 1797994926,
+  "lock": null,
+  "last_run_at": 1797999083,
   "health": {
     "failures": 0
   },
@@ -3604,7 +3649,7 @@
     }
   },
   "slack": {
-    "last_read": 1797994926,
+    "last_read": 1797999083,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -3766,7 +3811,9 @@
       "1797973910.368669": true,
       "1797977475.226569": true,
       "1797983662.784489": true,
-      "1797984146.346199": true
+      "1797984146.346199": true,
+      "1797984862.160179": true,
+      "1797996026.604869": true
     },
     "owners": [
       "U0CRQTX6QCC"
@@ -3899,6 +3946,10 @@
       "1797983662.784489": {
         "kind": "request",
         "id": 90
+      },
+      "1797984862.160179": {
+        "kind": "request",
+        "id": 91
       }
     },
     "contact": "U0CSMKXHLQ0"
