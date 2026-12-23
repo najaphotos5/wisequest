@@ -27,7 +27,7 @@ export async function ArticleBody({ page, section, footer }: { page: Page; secti
         chapters={chapters}
         summary={page.meta.summary}
         minutes={Math.max(1, Math.round(wordCount(page.body) / 200))}
-        color={sectionColor(section ?? page.meta.section)}
+        color={page.slug === "learn/erp" ? "#14306b" : sectionColor(section ?? page.meta.section)}
       >
         {content}
       </ChapterReader>

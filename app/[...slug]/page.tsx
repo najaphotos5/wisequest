@@ -41,7 +41,7 @@ export default async function ContentPage({ params }: Props) {
     .map((c) => ({ href: `/${c.path}`, label: c.label }));
 
   return (
-    <article lang={page.meta.lang}>
+    <article lang={page.meta.lang} className={page.slug === "learn/erp" ? "theme-erp" : undefined}>
       <PageHeader path={`/${page.slug}`} meta={page.meta} crumbs={crumbs.length ? [{ label: "Home", href: "/" }, ...crumbs] : []} />
       <ArticleBody
         page={page}
