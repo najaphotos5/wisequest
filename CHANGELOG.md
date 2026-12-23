@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.69.00 — 2026-12-23 (minor)
+
+- ERP page: printable business card with a QR code
+
 ## v01.68.00 — 2026-12-22 (minor)
 
 - Purpose of life page: short introductions under each video, a welcome note and a clearer audio card
