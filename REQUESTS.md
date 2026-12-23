@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-22 23:02 UTC._
+_Updated 2026-12-23 00:12 UTC._
+
+## Request 90
+
+**ERP page: printable business card with a QR code**
+
+Status: ✅ Done
+
+**Asked:** A printable business card promoting the ERP page with a QR code.
+
+**Timeline (Pacific):** received Dec 22, 3:54 PM → queued Dec 22, 4:02 PM → live Dec 22, 4:11 PM (17 min to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-23 | [v01.68.00](https://github.com/najaphotos5/wisequest/commit/f5c00ea10e16c434a8824d42a48575c324339b1b) → [v01.69.00](https://github.com/najaphotos5/wisequest/commit/b2812d2cce03ddbedb990cc7f1679d40895eb881) | Added a printable card (PDF, front and back, QR code to /journey) and a download section on the ERP page. | [changes](https://github.com/najaphotos5/wisequest/compare/f5c00ea10e16...b2812d2cce03) · [PR #102](https://github.com/najaphotos5/wisequest/pull/102) |
 
 ## Request 89
 

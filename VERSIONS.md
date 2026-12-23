@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-22 23:02 UTC._
+_Updated 2026-12-23 00:12 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.69.00](https://github.com/najaphotos5/wisequest/commit/b2812d2cce03ddbedb990cc7f1679d40895eb881) | 2026-12-23 | ERP page: printable business card with a QR code | [#90.1](REQUESTS.md#request-90) |
 | [v01.68.00](https://github.com/najaphotos5/wisequest/commit/f5c00ea10e16c434a8824d42a48575c324339b1b) | 2026-12-22 | Purpose of life page: short introductions under each video, a welcome note and a clearer audio card | [#89.1](REQUESTS.md#request-89) |
 | [v01.67.01](https://github.com/najaphotos5/wisequest/commit/217dae13c428b409f6f68bd6f27b12cd1f95e9e4) | 2026-12-22 | Purpose of life page: fixed empty chapter, clearer text, next steps | [#88.1](REQUESTS.md#request-88) |
 | [v01.67.00](https://github.com/najaphotos5/wisequest/commit/3251f80e1733a780811b22029ebdb162f849a4c4) | 2026-12-22 | Start your journey card on the homepage, next-step card, and the short address /journey | [#86.1](REQUESTS.md#request-86) |
