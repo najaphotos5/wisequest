@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-23 09:07 UTC._
+_Updated 2026-12-23 10:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-23 09:07 UTC._
 | [v01.56.00](https://github.com/najaphotos5/wisequest/commit/7392ee90a97bd1b460aa86ccd150a7969e367def) | 2026-12-11 | Bot: every command is a real Slack slash command (/todo, /progress, /queue, /stats…; /quiet and /helpful replace reserved names) |  |
 | [v01.55.00](https://github.com/najaphotos5/wisequest/commit/3bc78b3e7d615de790777b80791f2aa4e091b010) | 2026-12-11 | Bot: Slack slash commands /todo, /queue and /progress through the Google relay (jadnaja15); #status is now #progress |  |
 | [v01.54.00](https://github.com/najaphotos5/wisequest/commit/09655d697cfc3fff864b6f22e4dfa48a760be7cf) | 2026-12-11 | Bot: Telegram retired; Slack #main is the only place (skills, routine, scripts and the dev-mode request dialog) |  |
-| [v01.53.03](https://github.com/najaphotos5/wisequest/commit/303264c2140ea1f57193fb121e64080239b66587) | 2026-12-11 | Telegram bot: the one Slack channel is now #main |  |
