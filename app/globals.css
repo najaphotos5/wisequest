@@ -212,3 +212,16 @@ html.wq-dev header.sticky { top: 34px; }
 
 /* Page feedback: show only one bar per page (the inline one after an article wins over the bottom fallback). */
 body:has([data-feedback="inline"]) [data-feedback="global"] { display: none; }
+
+/* ERP page: navy and gold, matching its cover picture. */
+.theme-erp {
+  --brand: #14306b;
+  --brand-soft: #e8edf8;
+  --accent: #d9a62e;
+  --focus: #d9a62e;
+  --tw-prose-links: #14306b;
+}
+.theme-erp .bg-ink > img:first-child { object-position: 75% 62%; }
+.theme-erp .bg-ink > div.h-1\.5 { background: #d9a62e !important; }
+.theme-erp .bg-ink span.inline-block { background: #d9a62e !important; color: #0b1b3f; }
+.theme-erp .prose h2 { border-left: 4px solid var(--accent); padding-left: 0.75rem; }

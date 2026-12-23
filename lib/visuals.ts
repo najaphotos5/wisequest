@@ -39,7 +39,7 @@ const images: Record<string, string> = {
   "/learn/ai-insights": "ai",
   "/learn/why-cant-we-see-god": "unseen",
   "/learn/search-for-truth": "sunrise",
-  "/learn/erp": "sky",
+  "/learn/erp": "erp",
   "/stories": "stories",
   "/new-muslims": "new-muslims",
   "/new-muslims/how-to-pray": "prayer",
