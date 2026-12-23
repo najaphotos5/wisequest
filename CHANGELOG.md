@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.69.01 — 2026-12-23 (patch)
+
+- Short address wisequest.org/erp for the ERP page
+
 ## v01.69.00 — 2026-12-23 (minor)
 
 - ERP page: printable business card with a QR code
