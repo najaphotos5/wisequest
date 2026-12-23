@@ -42,7 +42,7 @@ const learn = [
   { title: "Women in Islam", body: "Equal reward, equal accountability, honored roles.", href: "/learn/women" },
   { title: "Sample Teachings of the Prophet ﷺ", body: "Mercy, love, charity, character, and care for creation.", href: "/learn/muhammad/teachings" },
   { title: "The Search for Truth", body: "Two talks for anyone asking why Islam.", href: "/learn/search-for-truth" },
-  { title: "Why can't we see God?", body: "Why God remains unseen in this life.", href: "/learn/why-cant-we-see-god" },
+  { title: "Why can't we see God?", body: "Seven reasons why God remains unseen in this life.", href: "/learn/why-cant-we-see-god" },
 ];
 
 const stories = [

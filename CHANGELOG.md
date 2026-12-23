@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.71.01 — 2026-12-23 (patch)
+
+- Why can't we see God page rewritten for a general audience
+
 ## v01.71.00 — 2026-12-23 (minor)
 
 - New WiseQuest logo (tree and open book) across the site, tab icon and phone icon

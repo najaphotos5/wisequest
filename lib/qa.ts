@@ -6,7 +6,7 @@ export type QaEntry = { title: string; description: string; category: string; hr
 /** Related articles elsewhere on the site that answer common questions. */
 const linked: Omit<QaEntry, "image">[] = [
   { title: "What is the purpose of life?", description: "Who are we, why are we here, and what happens next?", category: "Life & purpose", href: "/purpose-of-life" },
-  { title: "Why can't we see God in this life?", description: "A response to Dr. Todd Phillips.", category: "God", href: "/learn/why-cant-we-see-god" },
+  { title: "Why can't we see God in this life?", description: "Seven reasons why God remains unseen, and how we can still recognize Him.", category: "God", href: "/learn/why-cant-we-see-god" },
   { title: "What do Muslims believe about Jesus?", description: "A mighty messenger of God, born of the Virgin Mary.", category: "Prophets", href: "/learn/jesus" },
   { title: "Is the Quran really from God?", description: "Five reasons the Quran is a divine revelation.", category: "Quran", href: "/learn/quran" },
   { title: "Are women equal in Islam?", description: "Equal reward, equal accountability, and honored roles.", category: "Society", href: "/learn/women" },
