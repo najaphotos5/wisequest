@@ -2,7 +2,17 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-23 05:02 UTC._
+_Updated 2026-12-23 07:14 UTC._
+
+## Request 93
+
+**ERP page: new cover picture, navy and gold colours and related photos**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-23 | [v01.69.01](https://github.com/najaphotos5/wisequest/commit/23f2633dc2343966ae8e4e6cf5e66b083397db76) → [v01.70.00](https://github.com/najaphotos5/wisequest/commit/12d01de0b8d5279616cdd0b6285bbeaec4cc0089) | ERP page: new cover picture, navy and gold colours and related photos | [changes](https://github.com/najaphotos5/wisequest/compare/23f2633dc234...12d01de0b8d5) · [PR #104](https://github.com/najaphotos5/wisequest/pull/104) |
 
 ## Request 92
 
