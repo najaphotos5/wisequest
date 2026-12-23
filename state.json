@@ -2622,7 +2622,7 @@
     },
     {
       "id": 94,
-      "status": "queued",
+      "status": "done",
       "source": "slack",
       "slack": {
         "channel": "C0CRK8CL3QE",
@@ -2635,14 +2635,25 @@
       "summary": "Replace the logo sitewide with the attached image",
       "steps": {
         "received": "2026-12-23T07:47:15Z",
-        "queued": "2026-12-23T08:02:15Z"
+        "queued": "2026-12-23T08:02:15Z",
+        "live": "2026-12-23T09:07:06Z"
       },
       "tasks": [
         {
           "n": 1,
           "title": "Replace the logo everywhere on the site with the attached picture",
-          "status": "queued",
-          "details": "Request: replace the logo in the entire website with the attached image. The image is a PNG attached by the requester in this request's thread (reply ts 1798012073.811189). Replace the logo everywhere it appears (header, footer, favicon/share images where it is the logo), keeping accessibility and alt text."
+          "status": "done",
+          "details": "Request: replace the logo in the entire website with the attached image. The image is a PNG attached by the requester in this request's thread (reply ts 1798012073.811189). Replace the logo everywhere it appears (header, footer, favicon/share images where it is the logo), keeping accessibility and alt text.",
+          "pr": 106,
+          "merge_sha": "11d8a1fe0a86a56f3957873ee631afb3f77d39c0",
+          "version": "v01.71.00",
+          "version_before": "v01.70.01",
+          "live_url": "https://wisequest.org/",
+          "steps": {
+            "started": "2026-12-23T09:04:31Z",
+            "checked": "2026-12-23T09:07:06Z",
+            "live": "2026-12-23T09:07:06Z"
+          }
         }
       ],
       "card_ts": "1798012940.441229"
@@ -3659,11 +3670,16 @@
       "request_id": 91,
       "sent_at": 1797999083,
       "closed": true
+    },
+    {
+      "key": "d94.1",
+      "kind": "done",
+      "ts": "1798016834.290129",
+      "request_id": 94,
+      "sent_at": 1798016840
     }
   ],
-  "queue": [
-    "94.1"
-  ],
+  "queue": [],
   "recent_phrases": [
     "بوركتم وبورك سعيكم، تمّ بحمد الله",
     "أحسن الله إليكم",
@@ -3701,7 +3717,8 @@
     "جزاكم الله خيرًا، وبارك الله فيكم",
     "أهلًا بكم، أسعد الله أوقاتكم",
     "حيّاكم الله",
-    "وفقكم الله وبارك فيكم"
+    "وفقكم الله وبارك فيكم",
+    "بارك الله فيكم"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -3722,11 +3739,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798016506,
-    "run": "2026-12-23T09:01"
-  },
-  "last_run_at": 1798013365,
+  "lock": null,
+  "last_run_at": 1798016840,
   "health": {
     "failures": 0
   },
@@ -3763,7 +3777,7 @@
     }
   },
   "slack": {
-    "last_read": 1798013365,
+    "last_read": 1798016840,
     "seen": {
       "1796974606.893289": true,
       "1796974634.643989": true,
@@ -3941,7 +3955,12 @@
       "1798006807.414719": true,
       "1798007945.371279": true,
       "1798012035.715329": true,
-      "1798012073.811189": true
+      "1798012073.811189": true,
+      "1798009594.812629": 1,
+      "1798009600.856349": 1,
+      "1798010051.116179": 1,
+      "1798012940.441229": 1,
+      "1798013352.760769": 1
     },
     "owners": [
       "U0CRQTX6QCC"
