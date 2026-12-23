@@ -2,7 +2,15 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-23 07:14 UTC._
+_Updated 2026-12-23 08:09 UTC._
+
+## Request 94
+
+**Replace the logo sitewide with the attached image**
+
+Status: ⏳ Waiting
+
+- Task 1: ⏳ Waiting.
 
 ## Request 93
 
@@ -10,15 +18,25 @@ _Updated 2026-12-23 07:14 UTC._
 
 Status: ✅ Done
 
+**Asked:** New cover picture for the ERP page, matching colours and related photos.
+
+**Timeline (Pacific):** received Dec 22, 10:19 PM → queued Dec 22, 11:06 PM → live Dec 22, 11:14 PM (54 min to live)
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-23 | [v01.69.01](https://github.com/najaphotos5/wisequest/commit/23f2633dc2343966ae8e4e6cf5e66b083397db76) → [v01.70.00](https://github.com/najaphotos5/wisequest/commit/12d01de0b8d5279616cdd0b6285bbeaec4cc0089) | ERP page: new cover picture, navy and gold colours and related photos | [changes](https://github.com/najaphotos5/wisequest/compare/23f2633dc234...12d01de0b8d5) · [PR #104](https://github.com/najaphotos5/wisequest/pull/104) |
+| task 1 | 2026-12-23 | [v01.69.01](https://github.com/najaphotos5/wisequest/commit/23f2633dc2343966ae8e4e6cf5e66b083397db76) → [v01.70.00](https://github.com/najaphotos5/wisequest/commit/12d01de0b8d5279616cdd0b6285bbeaec4cc0089) | ERP page: new cover picture, navy and gold theme, two related photos. | [changes](https://github.com/najaphotos5/wisequest/compare/23f2633dc234...12d01de0b8d5) · [PR #104](https://github.com/najaphotos5/wisequest/pull/104) |
 
 ## Request 92
 
-**Whole-site review: suggestions posted in thread, awaiting choice**
+**Contact and Quran forms: show the contact address with a Copy button**
 
-Status: 💬 Answered, no change needed
+Status: ⏳ Waiting
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-23 | [v01.70.00](https://github.com/najaphotos5/wisequest/commit/12d01de0b8d5279616cdd0b6285bbeaec4cc0089) → [v01.70.01](https://github.com/najaphotos5/wisequest/commit/3ca8987580223b4bede85c071b108c32886129a4) | Contact and Quran forms: show the contact address with a Copy button | [changes](https://github.com/najaphotos5/wisequest/compare/12d01de0b8d5...3ca898758022) · [PR #105](https://github.com/najaphotos5/wisequest/pull/105) |
+
+- Task 1: ⏳ Waiting.
 
 ## Request 91
 
