@@ -2657,6 +2657,125 @@
     }
    ],
    "card_ts": "1798012940.441229"
+  },
+  {
+   "id": 95,
+   "status": "done",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1798063500.133959"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "theme": "content",
+   "page": "/learn/why-cant-we-see-god/",
+   "title": "Rewrite 'Why can't we see God' for a general audience",
+   "summary": "Why can't we see God page rewritten for everyone",
+   "steps": {
+    "received": "2026-12-23T22:05:00Z",
+    "queued": "2026-12-23T23:10:31Z",
+    "live": "2026-12-23T23:10:31Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Rewrite 'Why can't we see God' for a general audience",
+     "status": "done",
+     "details": "Re-edit /learn/why-cant-we-see-god and its related cards for a general audience (not a reply to one person), more persuasive.",
+     "pr": 107,
+     "merge_sha": "ffe94e2287694924ee525ef571132273fa460ac8",
+     "version_before": "v01.71.00",
+     "version": "v01.71.01",
+     "live_url": "https://wisequest.org/learn/why-cant-we-see-god/",
+     "steps": {
+      "started": "2026-12-23T23:10:31Z",
+      "checked": "2026-12-23T23:10:31Z",
+      "live": "2026-12-23T23:10:31Z"
+     }
+    }
+   ],
+   "card_ts": "1798067438.363869"
+  },
+  {
+   "id": 96,
+   "status": "queued",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1798034689.705319"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "theme": "content",
+   "page": "/new-muslims/how-to-pray/",
+   "title": "Add a prayer video to How to Pray",
+   "summary": "Prayer video added to How to Pray",
+   "steps": {
+    "received": "2026-12-23T14:04:49Z",
+    "queued": "2026-12-23T23:10:31Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Add a prayer video to How to Pray",
+     "status": "queued",
+     "details": "On /new-muslims/how-to-pray/ add the YouTube video https://www.youtube.com/watch?v=IDcuJ5CTyC4 (id IDcuJ5CTyC4) in a new short section 'Watch: how to pray step by step' after the intro and before '## Prayer booklet'. Bot cannot watch it; ask the requester to check."
+    }
+   ],
+   "card_ts": "1798067439.443189"
+  },
+  {
+   "id": 97,
+   "status": "queued",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1798065992.908099"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "theme": "navigation",
+   "page": "/learn/",
+   "title": "Remove the AI Insights and Palestine cards and their pages",
+   "summary": "Removed AI Insights and Palestine cards and pages",
+   "steps": {
+    "received": "2026-12-23T22:46:32Z",
+    "queued": "2026-12-23T23:10:31Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Remove the AI Insights and Palestine cards and their pages",
+     "status": "queued",
+     "details": "On /learn/ remove the cards 'AI Insights' and 'Palestine..' and their related pages (add redirects from the old addresses, remove menu/homepage links)."
+    }
+   ],
+   "card_ts": "1798067440.540719"
+  },
+  {
+   "id": 98,
+   "status": "queued",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1798066797.618749"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "theme": "navigation",
+   "page": "/learn/",
+   "title": "Move the ERP card to the top of the Learn page",
+   "summary": "ERP card moved above Search for the truth",
+   "steps": {
+    "received": "2026-12-23T22:59:57Z",
+    "queued": "2026-12-23T23:10:31Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Move the ERP card to the top of the Learn page",
+     "status": "queued",
+     "details": "On /learn/ move the ERP card to the top of the page, just before the 'Search for the truth' card."
+    }
+   ],
+   "card_ts": "1798067441.835569"
   }
  ],
  "awaiting": [
@@ -3688,10 +3807,12 @@
    "reminded_at": 1798045353
   }
  ],
- "queue": [],
+ "queue": [
+  "96.1",
+  "97.1",
+  "98.1"
+ ],
  "recent_phrases": [
-  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
-  "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647 \u0648\u0645\u0646\u0651\u0647",
   "\u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0639\u0644\u0649 \u0628\u0631\u0643\u0629 \u0627\u0644\u0644\u0647",
   "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647\u060c \u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
   "\u062c\u0645\u0639\u0629 \u0645\u0628\u0627\u0631\u0643\u0629\u060c \u0637\u0627\u0628\u062a \u0623\u0648\u0642\u0627\u062a\u0643\u0645",
@@ -3719,7 +3840,9 @@
   "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a\u0643\u0645",
   "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
   "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
-  "\u064a\u0633\u0651\u0631 \u0627\u0644\u0644\u0647 \u0623\u0645\u0631\u0643\u0645"
+  "\u064a\u0633\u0651\u0631 \u0627\u0644\u0644\u0647 \u0623\u0645\u0631\u0643\u0645",
+  "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0648\u0646\u0641\u0639 \u0628\u0643\u0645"
  ],
  "last_checkin_date": "2026-12-06",
  "checkins": [
@@ -3740,11 +3863,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798066930,
-  "run": "2026-12-23T23:02Z"
- },
- "last_run_at": 1798063333,
+ "lock": null,
+ "last_run_at": 1798067453,
  "health": {
   "failures": 0
  },
@@ -3781,7 +3901,7 @@
   }
  },
  "slack": {
-  "last_read": 1798063333,
+  "last_read": 1798067453,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
@@ -3964,7 +4084,15 @@
    "1798009600.856349": 1,
    "1798010051.116179": 1,
    "1798012940.441229": 1,
-   "1798013352.760769": 1
+   "1798013352.760769": 1,
+   "1798063500.133959": 1,
+   "1798064103.961109": 1,
+   "1798065992.908099": 1,
+   "1798066667.966359": 1,
+   "1798066797.618749": 1,
+   "1798034689.705319": 1,
+   "1798045341.866519": 1,
+   "1798016834.290129": 1
   },
   "owners": [
    "U0CRQTX6QCC"
@@ -4109,6 +4237,23 @@
    "1798012035.715329": {
     "kind": "request",
     "id": 94
+   },
+   "1798063500.133959": {
+    "kind": "request",
+    "id": 95
+   },
+   "1798034689.705319": {
+    "kind": "idea",
+    "id": 96,
+    "request_id": 96
+   },
+   "1798065992.908099": {
+    "kind": "request",
+    "id": 97
+   },
+   "1798066797.618749": {
+    "kind": "request",
+    "id": 98
    }
   },
   "contact": "U0CSMKXHLQ0"
