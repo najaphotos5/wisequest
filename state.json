@@ -2,7 +2,7 @@
  "offset": 109084661,
  "chat_id": -1004488348585,
  "owner_telegram_id": 5763295123,
- "next_id": 95,
+ "next_id": 100,
  "requests": [
   {
    "id": 1,
@@ -2822,6 +2822,34 @@
     }
    ],
    "card_ts": "1798067441.835569"
+  },
+  {
+   "id": 99,
+   "status": "needs-info",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1798096779.210749"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "theme": "other",
+   "page": "",
+   "title": "Build a new restructured site in a temporary location for approval",
+   "summary": "",
+   "steps": {
+    "received": "2026-12-24T07:19:39Z",
+    "question": "2026-12-24T08:02:46Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Build the new restructured site in a temporary location",
+     "status": "needs-info",
+     "details": "Owner-contact request (relay /todo + follow-up 'take your time, deep extensive research, best possible Dawah site for the majority'): WITHOUT changing the current site, build a restructured NEW version of the whole site using best industry design and technique: attractive, persuasive, beneficial, seamless logical flow, little distraction, elegant trendy design, honest content. May add, remove, rearrange and reuse current content. Q&A: add a section on the marriage of Prophet Muhammad (peace be upon him) to Aisha in the most convincing way; add other hot topics; refute misinformation about Islam and Muslims. Make the Prophet Muhammad section a major section: logical evidences, his beautiful character and manners so readers truly understand his greatness and love him; refute false claims about him; examples of true prophecies he made; a link to download Martin Lings' book about him (earliest sources) and recommended reads. Place the new site in a TEMPORARY hosting location for the owner to check and approve, later linked to a new domain. Purpose: convey the message and present Allah's religion in the best way, build bridges of love and understanding, help people find the truth without pressure, combat ignorance and hate; do not state the conversion goal explicitly on the site."
+    }
+   ],
+   "card_ts": "1798099375.034959",
+   "question_ts": "1798099375.716439"
   }
  ],
  "awaiting": [
@@ -3861,6 +3889,13 @@
    "sent_at": 1798074640,
    "closed": true,
    "followed_up": true
+  },
+  {
+   "key": "q99",
+   "ts": "1798099375.716439",
+   "sent_at": 1798099384,
+   "request_id": 99,
+   "reminders": 0
   }
  ],
  "queue": [],
@@ -3915,11 +3950,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798099321,
-  "run": "2026-12-24T08:01Z"
- },
- "last_run_at": 1798095746,
+ "lock": null,
+ "last_run_at": 1798099384,
  "health": {
   "failures": 0
  },
@@ -3956,7 +3988,7 @@
   }
  },
  "slack": {
-  "last_read": 1798095746,
+  "last_read": 1798099384,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -4149,7 +4181,9 @@
    "1798045341.866519",
    "1798016834.290129",
    "1798069246.112289",
-   "1798081714.457159"
+   "1798081714.457159",
+   "1798096779.210749",
+   "1798096952.701759"
   ],
   "owners": [
    "U0CRQTX6QCC"
@@ -4311,6 +4345,10 @@
    "1798066797.618749": {
     "kind": "request",
     "id": 98
+   },
+   "1798096779.210749": {
+    "kind": "request",
+    "id": 99
    }
   },
   "contact": "U0CSMKXHLQ0"

@@ -257,7 +257,7 @@
   "56": {
    "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
    "tasks": {
-    "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+    "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
    }
   },
   "58": {
@@ -607,6 +607,13 @@
     "1": "Moved the ERP card to the first position on the Learn page, before The Search for Truth card."
    },
    "steps": {}
+  },
+  "99": {
+   "asked": "Build a new, restructured WiseQuest site (Prophet section, new Q&A topics) in a temporary location for approval.",
+   "steps": {
+    "received": "2026-12-24T07:19:39Z",
+    "question": "2026-12-24T08:02:46Z"
+   }
   }
  }
 }
