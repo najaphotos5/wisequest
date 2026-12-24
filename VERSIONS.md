@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-24 21:02 UTC._
+_Updated 2026-12-24 22:08 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.76.02](https://github.com/najaphotos5/wisequest/commit/79cdb8dca5733f4d8945369c7b2d5f9491607377) | 2026-12-24 | Request #99: /next/ home: real section titles, removed the how-it-works steps and the 'open about who we are' card | [#99.4](REQUESTS.md#request-99) |
 | [v01.76.01](https://github.com/najaphotos5/wisequest/commit/48482cba86692052d49da12352937e60cbc02196) | 2026-12-24 | What is Islam?: warmer photo under The Five Pillars of Islam | [#101.1](REQUESTS.md#request-101) |
 | [v01.76.00](https://github.com/najaphotos5/wisequest/commit/582ccf73f57481091b14dc20a5f3cac5bc53de36) | 2026-12-24 | Request #99 stage 3: new bright 'Sunrise' design for the private /next/ preview | [#99.3](REQUESTS.md#request-99) |
 | [v01.75.00](https://github.com/najaphotos5/wisequest/commit/8662de3f123134cd6f17e5df15104afef13870c1) | 2026-12-24 | Request #99 stage 2: question-led journeys and the Aisha answer in the /next/ preview | [#99.2](REQUESTS.md#request-99) |

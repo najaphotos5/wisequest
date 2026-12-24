@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-24 21:02 UTC._
+_Updated 2026-12-24 22:08 UTC._
 
 ## Request 101
 
@@ -39,6 +39,7 @@ Status: ✅ Done
 | task 1 | 2026-12-24 | [v01.73.02](https://github.com/najaphotos5/wisequest/commit/991a819943b7d243003dc050deebf4fb691965af) → [v01.74.00](https://github.com/najaphotos5/wisequest/commit/2fd7b518432729ed6e7b0cfccc89ffe8d6bf0e54) | Request #99 stage 1: private noindex preview at /next/ with Prophet Muhammad section | [changes](https://github.com/najaphotos5/wisequest/compare/991a819943b7...2fd7b5184327) · [PR #112](https://github.com/najaphotos5/wisequest/pull/112) |
 | task 2 | 2026-12-24 | [v01.74.01](https://github.com/najaphotos5/wisequest/commit/04a8799a5adf990c04d89b2bb98f9c766c19e6f2) → [v01.75.00](https://github.com/najaphotos5/wisequest/commit/8662de3f123134cd6f17e5df15104afef13870c1) | Private /next/ preview: question-led home, first journey, eight hooks page and a sourced Aisha answer. | [changes](https://github.com/najaphotos5/wisequest/compare/04a8799a5adf...8662de3f1231) · [PR #114](https://github.com/najaphotos5/wisequest/pull/114) |
 | task 3 | 2026-12-24 | [v01.75.00](https://github.com/najaphotos5/wisequest/commit/8662de3f123134cd6f17e5df15104afef13870c1) → [v01.76.00](https://github.com/najaphotos5/wisequest/commit/582ccf73f57481091b14dc20a5f3cac5bc53de36) | Gave the private /next/ preview its own bright Sunrise design with light photos. | [changes](https://github.com/najaphotos5/wisequest/compare/8662de3f1231...582ccf73f574) · [PR #115](https://github.com/najaphotos5/wisequest/pull/115) |
+| task 4 | 2026-12-24 | [v01.76.01](https://github.com/najaphotos5/wisequest/commit/48482cba86692052d49da12352937e60cbc02196) → [v01.76.02](https://github.com/najaphotos5/wisequest/commit/79cdb8dca5733f4d8945369c7b2d5f9491607377) | Request #99: /next/ home: real section titles, removed the how-it-works steps and the 'open about who we are' card | [changes](https://github.com/najaphotos5/wisequest/compare/48482cba8669...79cdb8dca573) · [PR #117](https://github.com/najaphotos5/wisequest/pull/117) |
 
 ## Request 98
 
