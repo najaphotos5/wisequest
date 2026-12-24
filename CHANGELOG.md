@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.73.02 — 2026-12-24 (patch)
+
+- Why can't we see God: removed first-person wording and point 7, added a new point, and a next-step card
+
 ## v01.73.01 — 2026-12-24 (patch)
 
 - Moved the ERP card to the top of the Learn page, before The Search for Truth
