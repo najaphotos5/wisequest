@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.74.00 — 2026-12-24 (minor)
+
+- Request #99 stage 1: private noindex preview of the new site at /next/ with a Prophet Muhammad section
+
 ## v01.73.02 — 2026-12-24 (patch)
 
 - Why can't we see God: removed first-person wording and point 7, added a new point, and a next-step card
