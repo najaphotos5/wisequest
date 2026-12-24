@@ -86,5 +86,20 @@
       "stat",
       "closing"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "weekly",
+    "theme": "improvements",
+    "period": "18 – 24 Dec 2026",
+    "reason": "Improvements: ERP page, prayer video, God page rewrite, new logo; visitors was the last theme",
+    "posted": true,
+    "slack_ts": "1798135375.181049",
+    "slides": [
+      "cover",
+      "list",
+      "ranking",
+      "closing"
+    ]
   }
 ]
