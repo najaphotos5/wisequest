@@ -2,7 +2,19 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-24 04:02 UTC._
+_Updated 2026-12-24 08:03 UTC._
+
+## Request 99
+
+**Build a new, restructured WiseQuest site (Prophet section, new Q&A topics) in a temporary location for approval.**
+
+Status: 🤔 On hold
+
+**Asked:** Build a new, restructured WiseQuest site (Prophet section, new Q&A topics) in a temporary location for approval.
+
+**Timeline (Pacific):** received Dec 23, 11:19 PM → question Dec 24, 12:02 AM
+
+- Task 1: 🤔 On hold.
 
 ## Request 98
 
