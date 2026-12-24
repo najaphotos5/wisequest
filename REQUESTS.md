@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-23 23:10 UTC._
+_Updated 2026-12-24 00:08 UTC._
 
 ## Request 98
 
@@ -26,25 +26,31 @@ Status: ⏳ Waiting
 
 ## Request 96
 
-**Prayer video added to How to Pray**
+**Added a step-by-step prayer video to How to Pray**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
 **Asked:** Add the supplied prayer video to How to Pray.
 
-- Task 1: ⏳ Waiting.
+**Timeline (Pacific):** received Dec 23, 6:04 AM → queued Dec 23, 3:10 PM → live Dec 23, 4:08 PM (10.1 h to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-24 | [v01.71.01](https://github.com/najaphotos5/wisequest/commit/ffe94e2287694924ee525ef571132273fa460ac8) → [v01.72.00](https://github.com/najaphotos5/wisequest/commit/807495c0b158a4e952c5004b459d3ba56ceffe56) | Added a "Watch: how to pray step by step" video section to How to Pray. | [changes](https://github.com/najaphotos5/wisequest/compare/ffe94e228769...807495c0b158) · [PR #108](https://github.com/najaphotos5/wisequest/pull/108) |
 
 ## Request 95
 
 **Why can't we see God page rewritten for a general audience**
 
-Status: ✅ Done
+Status: ⏳ Waiting
 
 **Asked:** Rewrite the why-we-cannot-see-God page for a general audience, more persuasive.
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
 | task 1 | 2026-12-23 | [v01.71.00](https://github.com/najaphotos5/wisequest/commit/11d8a1fe0a86a56f3957873ee631afb3f77d39c0) → [v01.71.01](https://github.com/najaphotos5/wisequest/commit/ffe94e2287694924ee525ef571132273fa460ac8) | Rewrote the page, its description and cards for everyone. | [changes](https://github.com/najaphotos5/wisequest/compare/11d8a1fe0a86...ffe94e228769) · [PR #107](https://github.com/najaphotos5/wisequest/pull/107) |
+
+- Task 2: ⏳ Waiting.
 
 ## Request 94
 

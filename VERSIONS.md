@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-23 23:10 UTC._
+_Updated 2026-12-24 00:08 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.72.00](https://github.com/najaphotos5/wisequest/commit/807495c0b158a4e952c5004b459d3ba56ceffe56) | 2026-12-24 | Added a step-by-step prayer video to How to Pray | [#96.1](REQUESTS.md#request-96) |
 | [v01.71.01](https://github.com/najaphotos5/wisequest/commit/ffe94e2287694924ee525ef571132273fa460ac8) | 2026-12-23 | Why can't we see God page rewritten for a general audience | [#95.1](REQUESTS.md#request-95) |
 | [v01.71.00](https://github.com/najaphotos5/wisequest/commit/11d8a1fe0a86a56f3957873ee631afb3f77d39c0) | 2026-12-23 | New WiseQuest logo across the site | [#94.1](REQUESTS.md#request-94) |
 | [v01.70.01](https://github.com/najaphotos5/wisequest/commit/3ca8987580223b4bede85c071b108c32886129a4) | 2026-12-23 | Contact and Quran forms: show the contact address with a Copy button | [#92.1](REQUESTS.md#request-92) |
@@ -57,4 +58,3 @@ _Updated 2026-12-23 23:10 UTC._
 | [v01.56.01](https://github.com/najaphotos5/wisequest/commit/118d11d74dce2806595a807535cf0ee23377538e) | 2026-12-11 | Bot: Slack /todo wakes the hourly assistant at once (comment on the locked wake-up issue #70 fires its GitHub trigger) |  |
 | [v01.56.00](https://github.com/najaphotos5/wisequest/commit/7392ee90a97bd1b460aa86ccd150a7969e367def) | 2026-12-11 | Bot: every command is a real Slack slash command (/todo, /progress, /queue, /stats…; /quiet and /helpful replace reserved names) |  |
 | [v01.55.00](https://github.com/najaphotos5/wisequest/commit/3bc78b3e7d615de790777b80791f2aa4e091b010) | 2026-12-11 | Bot: Slack slash commands /todo, /queue and /progress through the Google relay (jadnaja15); #status is now #progress |  |
-| [v01.54.00](https://github.com/najaphotos5/wisequest/commit/09655d697cfc3fff864b6f22e4dfa48a760be7cf) | 2026-12-11 | Bot: Telegram retired; Slack #main is the only place (skills, routine, scripts and the dev-mode request dialog) |  |
