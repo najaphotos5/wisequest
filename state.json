@@ -2,7 +2,7 @@
  "offset": 109084661,
  "chat_id": -1004488348585,
  "owner_telegram_id": 5763295123,
- "next_id": 101,
+ "next_id": 102,
  "requests": [
   {
    "id": 1,
@@ -2935,6 +2935,45 @@
    ],
    "card_ts": "1798128176.303329",
    "summary": "Search for Truth page: added a search description"
+  },
+  {
+   "id": 101,
+   "status": "done",
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1798140710.762849"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "theme": "photos",
+   "page": "/start/",
+   "title": "What is Islam?: a more inviting photo under the Five Pillars",
+   "steps": {
+    "received": "2026-12-24T19:31:50Z",
+    "queued": "2026-12-24T20:09:21Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Replace the photo under The Five Pillars of Islam with a warmer, more inviting one",
+     "status": "done",
+     "details": "On /start/ (content/pages/start.mdx) replace prayer.jpg under the Five Pillars heading with a more inviting, licensed photo.",
+     "pr": 116,
+     "merge_sha": "48482cba86692052d49da12352937e60cbc02196",
+     "version_before": "v01.76.00",
+     "version": "v01.76.01",
+     "live_url": "https://wisequest.org/start/",
+     "steps": {
+      "started": "2026-12-24T20:09:21Z",
+      "checked": "2026-12-24T20:09:21Z",
+      "live": "2026-12-24T20:09:21Z"
+     }
+    }
+   ],
+   "summary": "What is Islam?: warmer photo under the Five Pillars",
+   "merge_sha": "48482cba86692052d49da12352937e60cbc02196",
+   "pr": 116,
+   "card_ts": "1798142969.102439"
   }
  ],
  "awaiting": [
@@ -3997,12 +4036,17 @@
    "request_id": 99,
    "sent_at": 1798139492,
    "closed": false
+  },
+  {
+   "key": "d101.1",
+   "kind": "done",
+   "request_id": 101,
+   "sent_at": 1798142974,
+   "closed": false
   }
  ],
  "queue": [],
  "recent_phrases": [
-  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u062f\u0645\u062a\u0645 \u0628\u062e\u064a\u0631",
-  "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u0637\u0644\u0628",
   "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645\u060c \u0648\u062c\u0639\u0644\u0647 \u0641\u064a \u0645\u064a\u0632\u0627\u0646 \u062d\u0633\u0646\u0627\u062a\u0643\u0645",
   "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647\u060c \u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
   "\u0646\u0641\u0639 \u0627\u0644\u0644\u0647 \u0628\u0643\u0645\u060c \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u062c\u0647\u0648\u062f\u0643\u0645",
@@ -4030,7 +4074,9 @@
   "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
   "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a\u0643\u0645",
   "\u062a\u0645\u0651 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647\u060c \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
-  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u062c\u0639\u0644\u0647 \u0641\u064a \u0645\u064a\u0632\u0627\u0646 \u062d\u0633\u0646\u0627\u062a\u0643\u0645"
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u062c\u0639\u0644\u0647 \u0641\u064a \u0645\u064a\u0632\u0627\u0646 \u062d\u0633\u0646\u0627\u062a\u0643\u0645",
+  "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645\u060c \u0648\u0623\u062d\u0633\u0646 \u0625\u0644\u064a\u0643\u0645",
+  "\u062a\u0642\u0628\u0651\u0644 \u0627\u0644\u0644\u0647 \u0645\u0646\u0643\u0645\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645"
  ],
  "last_checkin_date": "2026-12-06",
  "checkins": [
@@ -4051,11 +4097,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798142508,
-  "run": "2026-12-24T20:01Z"
- },
- "last_run_at": 1798139506,
+ "lock": null,
+ "last_run_at": 1798142974,
  "health": {
   "failures": 0
  },
@@ -4092,7 +4135,7 @@
   }
  },
  "slack": {
-  "last_read": 1798139506,
+  "last_read": 1798142974,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -4299,7 +4342,8 @@
    "1798134796.474319",
    "1798137367.101309",
    "1798137814.464319",
-   "1798138269.105829"
+   "1798138269.105829",
+   "1798140710.762849"
   ],
   "owners": [
    "U0CRQTX6QCC"
@@ -4469,6 +4513,10 @@
    "1798121196.903749": {
     "kind": "idea",
     "id": 100
+   },
+   "1798140710.762849": {
+    "kind": "request",
+    "id": 101
    }
   },
   "contact": "U0CSMKXHLQ0"
