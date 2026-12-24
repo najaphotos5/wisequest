@@ -2876,7 +2876,7 @@
   },
   {
    "id": 100,
-   "status": "queued",
+   "status": "done",
    "source": "slack",
    "slack": {
     "channel": "C0CRK8CL3QE",
@@ -2889,17 +2889,29 @@
    "title": "Give “The Search for Truth” a search description (with SEO)",
    "steps": {
     "received": "2026-12-24T14:06:44Z",
-    "queued": "2026-12-24T16:02:41Z"
+    "queued": "2026-12-24T16:02:41Z",
+    "live": "2026-12-24T17:16:32Z"
    },
    "tasks": [
     {
      "n": 1,
      "title": "Add an SEO search description to The Search for Truth",
-     "status": "queued",
-     "details": "On https://wisequest.org/learn/search-for-truth/ (content/pages/learn/search-for-truth.mdx): the front matter has an empty description. Replace it with: description: 'Choosing a religion should be a search for truth, not a matter of taste. Explore a personal journey and two talks made for sincere seekers of truth.' (148 characters). Keep title, summary, text, videos and Quran/hadith unchanged. Person asked in the thread to also include SEO: confirm the built page has the meta description, og:description and twitter description using it, canonical URL, and that nothing else is missing for search (no keyword stuffing). Backlog B15 step 1 of 3."
+     "status": "done",
+     "details": "On https://wisequest.org/learn/search-for-truth/ (content/pages/learn/search-for-truth.mdx): the front matter has an empty description. Replace it with: description: 'Choosing a religion should be a search for truth, not a matter of taste. Explore a personal journey and two talks made for sincere seekers of truth.' (148 characters). Keep title, summary, text, videos and Quran/hadith unchanged. Person asked in the thread to also include SEO: confirm the built page has the meta description, og:description and twitter description using it, canonical URL, and that nothing else is missing for search (no keyword stuffing). Backlog B15 step 1 of 3.",
+     "pr": 113,
+     "merge_sha": "04a8799a5adf990c04d89b2bb98f9c766c19e6f2",
+     "version_before": "v01.74.00",
+     "version": "v01.74.01",
+     "live_url": "https://wisequest.org/learn/search-for-truth/",
+     "steps": {
+      "started": "2026-12-24T17:05:00Z",
+      "checked": "2026-12-24T17:12:00Z",
+      "live": "2026-12-24T17:16:32Z"
+     }
     }
    ],
-   "card_ts": "1798128176.303329"
+   "card_ts": "1798128176.303329",
+   "summary": "Search for Truth page: added a search description"
   }
  ],
  "awaiting": [
@@ -3945,17 +3957,18 @@
    "ts": "1798099375.716439",
    "sent_at": 1798099384,
    "request_id": 99,
-   "reminders": 0
+   "reminders": 0,
+   "closed": true
   },
   {
    "key": "m1798121196.903749",
    "ts": "1798121196.903749",
    "sent_at": 1798121204,
-   "reminders": 0
+   "reminders": 0,
+   "closed": true
   }
  ],
  "queue": [
-  "100.1",
   "99.2",
   "99.3"
  ],
@@ -4010,11 +4023,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798131714,
-  "run": "2026-12-24T17:01Z"
- },
- "last_run_at": 1798128771,
+ "lock": null,
+ "last_run_at": 1798132600,
  "health": {
   "failures": 0
  },
@@ -4051,7 +4061,7 @@
   }
  },
  "slack": {
-  "last_read": 1798128771,
+  "last_read": 1798132600,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -4250,7 +4260,8 @@
    "1798125851.369289",
    "1798126072.984659",
    "1798126444.541369",
-   "1798127117.772489"
+   "1798127117.772489",
+   "1798078211.901089"
   ],
   "owners": [
    "U0CRQTX6QCC"
