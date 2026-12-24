@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-24 17:16 UTC._
+_Updated 2026-12-24 18:12 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.75.00](https://github.com/najaphotos5/wisequest/commit/8662de3f123134cd6f17e5df15104afef13870c1) | 2026-12-24 | Request #99 stage 2: question-led journeys and the Aisha answer in the /next/ preview | [#99.2](REQUESTS.md#request-99) |
 | [v01.74.01](https://github.com/najaphotos5/wisequest/commit/04a8799a5adf990c04d89b2bb98f9c766c19e6f2) | 2026-12-24 | Search for Truth page: added a search description | [#100.1](REQUESTS.md#request-100) |
 | [v01.74.00](https://github.com/najaphotos5/wisequest/commit/2fd7b518432729ed6e7b0cfccc89ffe8d6bf0e54) | 2026-12-24 | Request #99 stage 1: private noindex preview at /next/ with Prophet Muhammad section | [#99.1](REQUESTS.md#request-99) |
 | [v01.73.02](https://github.com/najaphotos5/wisequest/commit/991a819943b7d243003dc050deebf4fb691965af) | 2026-12-24 | Why can't we see God: no first-person wording, new point 7, next-step card (request #95) | [#95.2](REQUESTS.md#request-95) |
@@ -57,4 +58,3 @@ _Updated 2026-12-24 17:16 UTC._
 | [v01.58.01](https://github.com/najaphotos5/wisequest/commit/7fe0ce22fd36e86991bc46b4ac943feaca423ac5) | 2026-12-12 | Clearer download titles and picture descriptions on the Prophet Muhammad page | [#64.1](REQUESTS.md#request-64) |
 | [v01.58.00](https://github.com/najaphotos5/wisequest/commit/86bc1bc14cf5991eefd01228dfa15fa87ff48b2f) | 2026-12-11 | Bot: new #reports channel for the weekly report and /report PDFs (read like #general) |  |
 | [v01.57.01](https://github.com/najaphotos5/wisequest/commit/7a72d0fd8a80e5afb09ff66d0dfee2dc841ad234) | 2026-12-11 | Bot: #main deleted; the bot reads and posts only in #general |  |
-| [v01.57.00](https://github.com/najaphotos5/wisequest/commit/355d4faab50b3c393c8549e8939e4d8bb0af1d29) | 2026-12-11 | Bot: moved from #main to #general (Slack's permanent channel); guide re-pinned, relay, scripts, skills and cloud tasks updated |  |

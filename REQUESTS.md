@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-24 17:16 UTC._
+_Updated 2026-12-24 18:12 UTC._
 
 ## Request 100
 
@@ -27,6 +27,7 @@ Status: ⏳ Waiting
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
 | task 1 | 2026-12-24 | [v01.73.02](https://github.com/najaphotos5/wisequest/commit/991a819943b7d243003dc050deebf4fb691965af) → [v01.74.00](https://github.com/najaphotos5/wisequest/commit/2fd7b518432729ed6e7b0cfccc89ffe8d6bf0e54) | Request #99 stage 1: private noindex preview at /next/ with Prophet Muhammad section | [changes](https://github.com/najaphotos5/wisequest/compare/991a819943b7...2fd7b5184327) · [PR #112](https://github.com/najaphotos5/wisequest/pull/112) |
+| task 2 | 2026-12-24 | [v01.74.01](https://github.com/najaphotos5/wisequest/commit/04a8799a5adf990c04d89b2bb98f9c766c19e6f2) → [v01.75.00](https://github.com/najaphotos5/wisequest/commit/8662de3f123134cd6f17e5df15104afef13870c1) | Request #99 stage 2: question-led journeys and the Aisha answer in the /next/ preview | [changes](https://github.com/najaphotos5/wisequest/compare/04a8799a5adf...8662de3f1231) · [PR #114](https://github.com/najaphotos5/wisequest/pull/114) |
 
 - Task 2: ⏳ Waiting.
 - Task 3: ⏳ Waiting.
