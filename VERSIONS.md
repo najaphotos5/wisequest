@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-24 01:10 UTC._
+_Updated 2026-12-24 02:10 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.73.01](https://github.com/najaphotos5/wisequest/commit/f90f45a79a70b162f29cefab509aee634ca07938) | 2026-12-24 | Moved the ERP card to the top of the Learn page | [#98.1](REQUESTS.md#request-98) |
 | [v01.73.00](https://github.com/najaphotos5/wisequest/commit/0f279081dfb113a2bbe08467aef77ebfd0ea9123) | 2026-12-24 | Removed the AI Insights and Palestine pages and cards from Learn | [#97.1](REQUESTS.md#request-97) |
 | [v01.72.00](https://github.com/najaphotos5/wisequest/commit/807495c0b158a4e952c5004b459d3ba56ceffe56) | 2026-12-24 | Added a step-by-step prayer video to How to Pray | [#96.1](REQUESTS.md#request-96) |
 | [v01.71.01](https://github.com/najaphotos5/wisequest/commit/ffe94e2287694924ee525ef571132273fa460ac8) | 2026-12-23 | Why can't we see God page rewritten for a general audience | [#95.1](REQUESTS.md#request-95) |
@@ -57,4 +58,3 @@ _Updated 2026-12-24 01:10 UTC._
 | [v01.56.03](https://github.com/najaphotos5/wisequest/commit/f6747ec8438cae0966f1afda72740319d776ece0) | 2026-12-11 | Bot: new #resources channel with the pinned links message (website, guide, GitHub, logs, analytics, admin) |  |
 | [v01.56.02](https://github.com/najaphotos5/wisequest/commit/de7b00a031f1ae4444af1cf991c4ae011fbe1ca3) | 2026-12-11 | Bot: the hourly run also checks replies and reactions on posts from the last 14 days; old channel name restored in notes |  |
 | [v01.56.01](https://github.com/najaphotos5/wisequest/commit/118d11d74dce2806595a807535cf0ee23377538e) | 2026-12-11 | Bot: Slack /todo wakes the hourly assistant at once (comment on the locked wake-up issue #70 fires its GitHub trigger) |  |
-| [v01.56.00](https://github.com/najaphotos5/wisequest/commit/7392ee90a97bd1b460aa86ccd150a7969e367def) | 2026-12-11 | Bot: every command is a real Slack slash command (/todo, /progress, /queue, /stats…; /quiet and /helpful replace reserved names) |  |

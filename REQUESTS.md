@@ -2,17 +2,19 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-24 01:10 UTC._
+_Updated 2026-12-24 02:10 UTC._
 
 ## Request 98
 
-**ERP card moved above Search for the truth**
+**Moved the ERP card to the top of the Learn page**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
 **Asked:** Move the ERP card to the top of Learn.
 
-- Task 1: ⏳ Waiting.
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-24 | [v01.73.00](https://github.com/najaphotos5/wisequest/commit/0f279081dfb113a2bbe08467aef77ebfd0ea9123) → [v01.73.01](https://github.com/najaphotos5/wisequest/commit/f90f45a79a70b162f29cefab509aee634ca07938) | Moved the ERP card to the first position on the Learn page, before The Search for Truth card. | [changes](https://github.com/najaphotos5/wisequest/compare/0f279081dfb1...f90f45a79a70) · [PR #110](https://github.com/najaphotos5/wisequest/pull/110) |
 
 ## Request 97
 
