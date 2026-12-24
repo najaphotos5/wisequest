@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.75.00 — 2026-12-24 (minor)
+
+- Request #99 stage 2: question-led journeys and the Aisha answer in the /next/ preview
+
 ## v01.74.01 — 2026-12-24 (patch)
 
 - Search for Truth page: added a search description
