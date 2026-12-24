@@ -6,6 +6,7 @@ import { PageFeedback } from "@/components/PageFeedback";
 import { DevPageInfo } from "@/components/DevPageInfo";
 import { ArticleBody } from "@/components/ArticleBody";
 import { PageHeader } from "@/components/PageShell";
+import { NxPageHero } from "@/components/nx";
 import { getPage, listSlugs } from "@/lib/content";
 import { renderMdx } from "@/lib/mdx";
 import { shareMetadata } from "@/lib/share";
@@ -41,8 +42,12 @@ export default async function ContentPage({ params }: Props) {
     .map((c) => ({ href: `/${c.path}`, label: c.label }));
 
   return (
-    <article lang={page.meta.lang} className={page.slug === "learn/erp" ? "theme-erp" : undefined}>
-      <PageHeader path={`/${page.slug}`} meta={page.meta} crumbs={crumbs.length ? [{ label: "Home", href: "/" }, ...crumbs] : []} />
+    <article lang={page.meta.lang} className={page.slug === "learn/erp" ? "theme-erp" : page.slug.startsWith("next/") ? "nx" : undefined}>
+      {page.slug.startsWith("next/") ? (
+        <NxPageHero slug={page.slug} title={page.meta.title} description={page.meta.description} />
+      ) : (
+        <PageHeader path={`/${page.slug}`} meta={page.meta} crumbs={crumbs.length ? [{ label: "Home", href: "/" }, ...crumbs] : []} />
+      )}
       <ArticleBody
         page={page}
         footer={
