@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.76.01 — 2026-12-24 (patch)
+
+- What is Islam?: warmer photo under The Five Pillars of Islam
+
 ## v01.76.00 — 2026-12-24 (minor)
 
 - Request #99 stage 3: new bright 'Sunrise' design for the private /next/ preview
