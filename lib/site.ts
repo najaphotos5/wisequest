@@ -54,7 +54,6 @@ export const nav: NavItem[] = [
       { label: "Have You Done Your ERP?", href: "/learn/erp" },
       { label: "Women in Islam", href: "/learn/women" },
       { label: "History", href: "/learn/history" },
-      { label: "AI Insights", href: "/learn/ai-insights" },
     ],
   },
   { label: "Q&A", href: "/qa" },

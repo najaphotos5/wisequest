@@ -35,8 +35,6 @@ const images: Record<string, string> = {
   "/learn/jesus": "jesus",
   "/learn/women": "women",
   "/learn/history": "history",
-  "/learn/palestine": "palestine",
-  "/learn/ai-insights": "ai",
   "/learn/why-cant-we-see-god": "unseen",
   "/learn/search-for-truth": "sunrise",
   "/learn/erp": "erp",

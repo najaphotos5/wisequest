@@ -4,8 +4,8 @@
 /quran/ /learn/quran/ 301
 /the-holy-quran /learn/quran/ 301
 /the-holy-quran/ /learn/quran/ 301
-/ai /learn/ai-insights/ 301
-/ai/ /learn/ai-insights/ 301
+/ai /learn/ 301
+/ai/ /learn/ 301
 /muhammad /learn/muhammad/ 301
 /muhammad/ /learn/muhammad/ 301
 /muhammad/understanding-the-mercy-of-prophet-muhammad-pbuh /learn/muhammad/teachings/ 301
@@ -30,8 +30,12 @@
 /women-in-islam/ /learn/women/ 301
 /history /learn/history/ 301
 /history/ /learn/history/ 301
-/peace /learn/palestine/ 301
-/peace/ /learn/palestine/ 301
+/peace /learn/ 301
+/peace/ /learn/ 301
+/learn/palestine /learn/ 301
+/learn/palestine/ /learn/ 301
+/learn/ai-insights /learn/ 301
+/learn/ai-insights/ /learn/ 301
 /resources-for-new-muslim /new-muslims/ 301
 /resources-for-new-muslim/ /new-muslims/ 301
 /links-and-resources /new-muslims/ 301

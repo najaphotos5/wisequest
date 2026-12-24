@@ -18,7 +18,7 @@
     },
     {
       "source": "/ai",
-      "destination": "/learn/ai-insights/",
+      "destination": "/learn/",
       "permanent": true
     },
     {
@@ -83,7 +83,17 @@
     },
     {
       "source": "/peace",
-      "destination": "/learn/palestine/",
+      "destination": "/learn/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/palestine",
+      "destination": "/learn/",
+      "permanent": true
+    },
+    {
+      "source": "/learn/ai-insights",
+      "destination": "/learn/",
       "permanent": true
     },
     {
