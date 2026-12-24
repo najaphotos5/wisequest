@@ -2841,8 +2841,8 @@
         "question": "2026-12-24T08:02:46Z",
         "answered": "2026-12-24T16:02:41Z",
         "queued": "2026-12-24T16:02:41Z",
-        "followup": "2026-12-24T19:12:00Z",
-        "live": "2026-12-24T19:44:00Z"
+        "followup": "2026-12-24T22:02:00Z",
+        "live": "2026-12-24T22:20:00Z"
       },
       "tasks": [
         {
@@ -2893,6 +2893,23 @@
           "version_before": "v01.75.00",
           "version": "v01.76.00",
           "live_url": "https://wisequest.org/next/"
+        },
+        {
+          "n": 4,
+          "title": "Stage 3b: /next/ home: real section titles, remove the 'how every journey works' steps and the 'We are open about who we are' card",
+          "status": "done",
+          "details": "Contact follow-up: do not use the three phrases as visible titles (they are guidance to apply to structure); remove the 'We are open about who we are' card; keep the Islamic identity open; pattern (universal question -> reflection -> deeper question -> Islamic perspective -> invitation) is applied, not shown to readers.",
+          "pr": 117,
+          "merge_sha": "79cdb8dca5733f4d8945369c7b2d5f9491607377",
+          "version_before": "v01.76.01",
+          "version": "v01.76.02",
+          "live_url": "https://wisequest.org/next/",
+          "steps": {
+            "started": "2026-12-24T22:05:00Z",
+            "checked": "2026-12-24T22:12:00Z",
+            "live": "2026-12-24T22:20:00Z"
+          },
+          "low": true
         }
       ],
       "card_ts": "1798099375.034959"
@@ -4035,13 +4052,21 @@
       "ts": "1798139492.152519",
       "request_id": 99,
       "sent_at": 1798139492,
-      "closed": false
+      "closed": true
     },
     {
       "key": "d101.1",
       "kind": "done",
       "request_id": 101,
       "sent_at": 1798142974,
+      "closed": false
+    },
+    {
+      "key": "d99.4",
+      "kind": "done",
+      "ts": "1798150096.869919",
+      "request_id": 99,
+      "sent_at": 1798150104,
       "closed": false
     }
   ],
@@ -4097,11 +4122,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798149715,
-    "run": "2026-12-24T22:01Z"
-  },
-  "last_run_at": 1798146131,
+  "lock": null,
+  "last_run_at": 1798150104,
   "health": {
     "failures": 0
   },
@@ -4138,7 +4160,7 @@
     }
   },
   "slack": {
-    "last_read": 1798146131,
+    "last_read": 1798150104,
     "seen": [
       "1796974606.893289",
       "1796974634.643989",
@@ -4346,7 +4368,8 @@
       "1798137367.101309",
       "1798137814.464319",
       "1798138269.105829",
-      "1798140710.762849"
+      "1798140710.762849",
+      "1798146570.887939"
     ],
     "owners": [
       "U0CRQTX6QCC"
