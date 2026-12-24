@@ -2779,7 +2779,7 @@
   },
   {
    "id": 98,
-   "status": "queued",
+   "status": "done",
    "source": "slack",
    "slack": {
     "channel": "C0CRK8CL3QE",
@@ -2798,8 +2798,18 @@
     {
      "n": 1,
      "title": "Move the ERP card to the top of the Learn page",
-     "status": "queued",
-     "details": "On /learn/ move the ERP card to the top of the page, just before the 'Search for the truth' card."
+     "status": "done",
+     "details": "On /learn/ move the ERP card to the top of the page, just before the 'Search for the truth' card.",
+     "pr": 110,
+     "merge_sha": "f90f45a79a70b162f29cefab509aee634ca07938",
+     "version_before": "v01.73.00",
+     "version": "v01.73.01",
+     "live_url": "https://wisequest.org/learn/",
+     "steps": {
+      "started": "2026-12-24T02:10:04Z",
+      "checked": "2026-12-24T02:10:04Z",
+      "live": "2026-12-24T02:10:04Z"
+     }
     }
    ],
    "card_ts": "1798067441.835569"
@@ -3831,7 +3841,8 @@
    "ts": "1798034689.705319",
    "sent_at": 1798034695,
    "reminders": 1,
-   "reminded_at": 1798045353
+   "reminded_at": 1798045353,
+   "closed": true
   },
   {
    "key": "d97.1",
@@ -3842,13 +3853,9 @@
   }
  ],
  "queue": [
-  "98.1",
   "95.2"
  ],
  "recent_phrases": [
-  "حياكم الله، على بركة الله",
-  "تم بفضل الله، جزاكم الله خيرًا",
-  "جمعة مباركة، طابت أوقاتكم",
   "جزاكم الله خيرًا، ودمتم بخير",
   "حيّاكم الله، وجزاكم الله خيرًا على هذا الطلب",
   "بارك الله فيكم، وجعله في ميزان حسناتكم",
@@ -3876,7 +3883,9 @@
   "يسّر الله أمركم",
   "حيّاكم الله، وبارك الله فيكم",
   "جزاكم الله خيرًا ونفع بكم",
-  "وفقكم الله وبارك فيكم"
+  "وفقكم الله وبارك فيكم",
+  "تمّ بفضل الله، ونفع بكم",
+  "جزاكم الله خيرًا، وجعله في ميزان حسناتكم"
  ],
  "last_checkin_date": "2026-12-06",
  "checkins": [
@@ -3897,11 +3906,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798077704,
-  "run": "2026-12-24T02:01Z"
- },
- "last_run_at": 1798074640,
+ "lock": null,
+ "last_run_at": 1798078224,
  "health": {
   "failures": 0
  },
@@ -3938,7 +3944,7 @@
   }
  },
  "slack": {
-  "last_read": 1798074640,
+  "last_read": 1798078224,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
