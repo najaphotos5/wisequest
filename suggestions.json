@@ -1,315 +1,326 @@
 [
-  {
-    "date": "2026-11-23",
-    "theme": "accessibility",
-    "page": "/new-muslims/how-to-pray/",
-    "title": "Make How to Pray friendlier for new Muslims",
-    "message_id": 36,
-    "todo": "On https://wisequest.org/new-muslims/how-to-pray/ add a short 2-3 sentence introduction, replace the two raw app web addresses with buttons \"Get the Salah app for Android\" and \"Get the Salah app for iPhone\", add alt text to the two app images, and give the prayer booklet download a readable title and one-line description."
-  },
-  {
-    "date": "2026-11-24",
-    "theme": "clarity",
-    "page": "/learn/jesus/",
-    "title": "Fix the broken comparison chart on the Jesus page",
-    "message_id": 42,
-    "todo": "On https://wisequest.org/learn/jesus/ rebuild the flattened comparison (the loose lines starting at \"Aspect / Islamic View / Jesus' View / Paul & Church\") as a proper chart with one block per topic: Monotheism, Jesus was sent by God, Miracles, Salvation Through Righteous Deeds, God Alone Has Supreme Authority, Worship, Prophet Muhammad. Each block shows Islamic view, Jesus' view, Paul & Church in that order (cards on phones). Move every Quran and Bible quote exactly as it is now, never reword. Add alt text to the two chart images (e.g. 'Chart comparing the Islamic view, Jesus' view and the Paul and Church view'). Fix the spelling 'Mathew' to 'Matthew' in the Worship reference."
-  },
-  {
-    "date": "2026-11-24",
-    "theme": "content",
-    "page": "/learn/jesus/",
-    "title": "Jesus page: 'Jesus in Islam' section",
-    "message_id": 56,
-    "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): directly under the two embedded videos (the video grid; do NOT add or change the videos) and before the comparison table, add this section exactly (Markdown; keep every Quran/hadith quote word for word):\n\n## Jesus in Islam (peace be upon him)\n\nMuslims love and honour Jesus, known in Arabic as ʿĪsā ibn Maryam (\"Jesus, son of Mary\"). He is one of the greatest messengers God ever sent, and believing in him is part of the Islamic faith itself: a person cannot be a Muslim while rejecting Jesus. The Quran mentions him by name 25 times and gives him special titles found for no other prophet. It calls him the Messiah (al-Masīḥ), \"a word from Him\" and \"a soul [created at a command] from Him\" (Quran 3:45, 4:171). Muslims count him among the five greatest messengers, the prophets of \"firm resolve\": Noah, Abraham, Moses, Jesus and Muhammad.\n\n### His mother, Mary\n\nMary holds a place of honour in Islam that few people realise. She is the only woman mentioned by name in the Quran, and she is mentioned more often there than in the entire New Testament. The angels told her: \"Indeed Allah has chosen you and purified you and chosen you above the women of the worlds\" (Quran 3:42).\n\nThe Quran tells her story from before her birth. Her mother, from the family of ʿImrān, dedicated her unborn child to God's service. Mary grew up devoted to worship in the temple in Jerusalem, under the care of the prophet Zechariah. A whole chapter of the Quran, Surah Maryam, is named after her, and another, Āl ʿImrān, is named after her family. Muslims see her as a model of faith, purity and patience for all believers, men and women.\n\n### A miraculous birth\n\nThe angels brought Mary the good news of \"a word from Him, whose name will be the Messiah, Jesus, the son of Mary – distinguished in this world and the Hereafter\" (Quran 3:45). Jesus was born to her without a father, and Muslims believe this completely. Yet a miraculous birth does not make him divine. The Quran explains: \"The example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, 'Be,' and he was\" (Quran 3:59). Adam had neither father nor mother, and no one considers him God.\n\nWhen Mary brought the baby to her people, they accused her. She pointed to the child, and the newborn Jesus spoke from the cradle to defend her: \"Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet\" (Quran 19:30). His very first words were that he is God's servant. He also said: \"Peace is on me the day I was born and the day I will die and the day I am raised alive\" (Quran 19:33).\n\n### His message\n\nJesus was sent as a messenger to the Children of Israel. He confirmed the Torah that Moses had brought before him, and God gave him a scripture of his own, the Gospel (Injīl), \"in which was guidance and light\" (Quran 3:49, 5:46). Muslims believe in the original Gospel revealed to Jesus as the word of God.\n\nHis message was the same one every prophet brought, from Adam to Muhammad: worship the One God alone. In the Quran he tells his people to \"worship Allah, my Lord and your Lord\" (Quran 5:117). He called them back to sincere faith, obedience to God's law and good character. When most of his people turned away, a small group of disciples (al-Ḥawāriyyūn) stood with him: \"We have believed in Allah and testify that we are Muslims [submitting to Him]\" (Quran 3:52). In Islam, a \"Muslim\" is anyone who submits to God, so Jesus and his true followers were Muslims in this original sense.\n\n### His miracles, by God's permission\n\nGod supported Jesus with clear miracles, so that people would know he was truly His messenger. The Quran lists them:\n\n- He formed the shape of a bird from clay, breathed into it, and it became a living bird.\n- He healed people born blind and people with leprosy.\n- He brought the dead back to life.\n- He told people what they had eaten and what they had stored in their homes.\n\nEach time, the Quran adds that it happened \"by permission of Allah\" (Quran 3:49, 5:110). Jesus never claimed this power as his own. Moses parting the sea and Muhammad receiving the Quran were also miracles from God, and none of them made a prophet divine.\n\n### A human messenger, not God\n\nThe Quran is clear that Jesus was a human being and a servant of God: \"The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food\" (Quran 5:75). Someone who needs food to live depends on God, just like every other human being.\n\nThe Quran also describes a conversation on the Day of Judgment. God will ask Jesus whether he told people to worship him and his mother. Jesus will answer: \"It was not for me to say that to which I have no right… I said not to them except what You commanded me – to worship Allah, my Lord and your Lord\" (Quran 5:116–117). Muslims therefore see the belief in Jesus as God, or as the Son of God, as a later addition that Jesus himself never taught. Honouring him truly means following what he actually taught.\n\n### The cross\n\nMuslims believe Jesus was not killed and not crucified. The Quran says: \"They did not kill him, nor did they crucify him; but [another] was made to resemble him to them… Rather, Allah raised him to Himself\" (Quran 4:157–158). God had promised him: \"I will take you and raise you to Myself\" (Quran 3:55).\n\nSo in Islam, the story of Jesus does not end in defeat. God saved His messenger from his enemies and raised him up alive. Muslims also do not believe that anyone needs to die to pay for the sins of others. Each person is responsible for their own deeds, and God forgives whoever sincerely turns back to Him.\n\n### His return\n\nMuslims believe Jesus is alive with God and will return to earth before the Day of Judgment. According to authentic reports from Prophet Muhammad, recorded in Sahih al-Bukhari and Sahih Muslim, he will come back as a just ruler. He will defeat the False Messiah (al-Dajjāl), end oppression and fill the earth with justice and peace. He will live a full life, and then die like every other human being.\n\n### Jesus and Muhammad\n\nJesus and Muhammad, peace be upon them both, are closely linked in Islam. Jesus gave good news of the prophet who would come after him: \"a messenger to come after me, whose name is Aḥmad\" (Quran 61:6), and Aḥmad is another name of Muhammad. Prophet Muhammad in turn said: \"I am the closest of people to Jesus, son of Mary… The prophets are brothers; their mothers are different, but their religion is one\" (Sahih al-Bukhari 3442–3443).\n\nThis is why Muslims always say \"peace be upon him\" after the name of Jesus. To follow Islam is to follow the same message Jesus brought: believe in the One God, worship Him alone, and live a life of faith and good deeds.",
-    "request_id": 9
-  },
-  {
-    "date": "2026-11-24",
-    "theme": "content",
-    "page": "/learn/jesus/",
-    "title": "Jesus page: 'Jesus in Islam' section (part 2)",
-    "message_id": 58,
-    "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): directly under the two embedded videos (the video grid; do NOT add or change the videos) and before the comparison table, add this section exactly (Markdown; keep every Quran/hadith quote word for word):\n\n## Jesus in Islam (peace be upon him)\n\nMuslims love and honour Jesus, known in Arabic as ʿĪsā ibn Maryam (\"Jesus, son of Mary\"). He is one of the greatest messengers God ever sent, and believing in him is part of the Islamic faith itself: a person cannot be a Muslim while rejecting Jesus. The Quran mentions him by name 25 times and gives him special titles found for no other prophet. It calls him the Messiah (al-Masīḥ), \"a word from Him\" and \"a soul [created at a command] from Him\" (Quran 3:45, 4:171). Muslims count him among the five greatest messengers, the prophets of \"firm resolve\": Noah, Abraham, Moses, Jesus and Muhammad.\n\n### His mother, Mary\n\nMary holds a place of honour in Islam that few people realise. She is the only woman mentioned by name in the Quran, and she is mentioned more often there than in the entire New Testament. The angels told her: \"Indeed Allah has chosen you and purified you and chosen you above the women of the worlds\" (Quran 3:42).\n\nThe Quran tells her story from before her birth. Her mother, from the family of ʿImrān, dedicated her unborn child to God's service. Mary grew up devoted to worship in the temple in Jerusalem, under the care of the prophet Zechariah. A whole chapter of the Quran, Surah Maryam, is named after her, and another, Āl ʿImrān, is named after her family. Muslims see her as a model of faith, purity and patience for all believers, men and women.\n\n### A miraculous birth\n\nThe angels brought Mary the good news of \"a word from Him, whose name will be the Messiah, Jesus, the son of Mary – distinguished in this world and the Hereafter\" (Quran 3:45). Jesus was born to her without a father, and Muslims believe this completely. Yet a miraculous birth does not make him divine. The Quran explains: \"The example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, 'Be,' and he was\" (Quran 3:59). Adam had neither father nor mother, and no one considers him God.\n\nWhen Mary brought the baby to her people, they accused her. She pointed to the child, and the newborn Jesus spoke from the cradle to defend her: \"Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet\" (Quran 19:30). His very first words were that he is God's servant. He also said: \"Peace is on me the day I was born and the day I will die and the day I am raised alive\" (Quran 19:33).\n\n### His message\n\nJesus was sent as a messenger to the Children of Israel. He confirmed the Torah that Moses had brought before him, and God gave him a scripture of his own, the Gospel (Injīl), \"in which was guidance and light\" (Quran 3:49, 5:46). Muslims believe in the original Gospel revealed to Jesus as the word of God.\n\nHis message was the same one every prophet brought, from Adam to Muhammad: worship the One God alone. In the Quran he tells his people to \"worship Allah, my Lord and your Lord\" (Quran 5:117). He called them back to sincere faith, obedience to God's law and good character. When most of his people turned away, a small group of disciples (al-Ḥawāriyyūn) stood with him: \"We have believed in Allah and testify that we are Muslims [submitting to Him]\" (Quran 3:52). In Islam, a \"Muslim\" is anyone who submits to God, so Jesus and his true followers were Muslims in this original sense.\n\n### His miracles, by God's permission\n\nGod supported Jesus with clear miracles, so that people would know he was truly His messenger. The Quran lists them:\n\n- He formed the shape of a bird from clay, breathed into it, and it became a living bird.\n- He healed people born blind and people with leprosy.\n- He brought the dead back to life.\n- He told people what they had eaten and what they had stored in their homes.\n\nEach time, the Quran adds that it happened \"by permission of Allah\" (Quran 3:49, 5:110). Jesus never claimed this power as his own. Moses parting the sea and Muhammad receiving the Quran were also miracles from God, and none of them made a prophet divine.\n\n### A human messenger, not God\n\nThe Quran is clear that Jesus was a human being and a servant of God: \"The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food\" (Quran 5:75). Someone who needs food to live depends on God, just like every other human being.\n\nThe Quran also describes a conversation on the Day of Judgment. God will ask Jesus whether he told people to worship him and his mother. Jesus will answer: \"It was not for me to say that to which I have no right… I said not to them except what You commanded me – to worship Allah, my Lord and your Lord\" (Quran 5:116–117). Muslims therefore see the belief in Jesus as God, or as the Son of God, as a later addition that Jesus himself never taught. Honouring him truly means following what he actually taught.\n\n### The cross\n\nMuslims believe Jesus was not killed and not crucified. The Quran says: \"They did not kill him, nor did they crucify him; but [another] was made to resemble him to them… Rather, Allah raised him to Himself\" (Quran 4:157–158). God had promised him: \"I will take you and raise you to Myself\" (Quran 3:55).\n\nSo in Islam, the story of Jesus does not end in defeat. God saved His messenger from his enemies and raised him up alive. Muslims also do not believe that anyone needs to die to pay for the sins of others. Each person is responsible for their own deeds, and God forgives whoever sincerely turns back to Him.\n\n### His return\n\nMuslims believe Jesus is alive with God and will return to earth before the Day of Judgment. According to authentic reports from Prophet Muhammad, recorded in Sahih al-Bukhari and Sahih Muslim, he will come back as a just ruler. He will defeat the False Messiah (al-Dajjāl), end oppression and fill the earth with justice and peace. He will live a full life, and then die like every other human being.\n\n### Jesus and Muhammad\n\nJesus and Muhammad, peace be upon them both, are closely linked in Islam. Jesus gave good news of the prophet who would come after him: \"a messenger to come after me, whose name is Aḥmad\" (Quran 61:6), and Aḥmad is another name of Muhammad. Prophet Muhammad in turn said: \"I am the closest of people to Jesus, son of Mary… The prophets are brothers; their mothers are different, but their religion is one\" (Sahih al-Bukhari 3442–3443).\n\nThis is why Muslims always say \"peace be upon him\" after the name of Jesus. To follow Islam is to follow the same message Jesus brought: believe in the One God, worship Him alone, and live a life of faith and good deeds.",
-    "request_id": 9
-  },
-  {
-    "date": "2026-11-25",
-    "theme": "engagement",
-    "page": "/get-involved/",
-    "title": "A warm welcome at the top of Get Involved",
-    "message_id": 60,
-    "sent_at": "2026-11-25T14:13:26+00:00",
-    "todo": "On https://wisequest.org/get-involved/ (content/pages/get-involved.mdx): (1) add a 2-sentence welcome right under the title, e.g. \"Every little bit helps share the message of the prophets. Pick whichever way suits you: your time, your support, or your voice.\" (2) right after it, add a short list of links that jump to the existing sections: Volunteer, Donate, Dawah toolkit (For volunteers). (3) at the bottom add the line \"Not sure where to start? Tell us a bit about yourself and we'll find something that fits.\" with a button \"Contact us\" linking to /contact. Do not change the existing Volunteer/Donate text or links."
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "trust",
-    "page": "/about/",
-    "title": "Help visitors find Quran 101 from the About page",
-    "message_id": 77,
-    "sent_at": "2026-11-26T16:12:37Z",
-    "todo": "On https://wisequest.org/about/ (content/pages/about.mdx): (1) in the \"What we do\" list, make the words \"Quran 101\" in the bullet \"Host Quran 101, a relaxed weekly gathering…\" a link to /local/quran-101/. (2) Directly after that list add one sentence: \"Everyone is welcome, and no one will pressure you. Find the next session on our Visit Us page, or write to us first and we will gladly answer.\" with \"Visit Us page\" linking to /local/ and \"write to us\" linking to /contact/. (3) Next to the existing \"Get involved →\" button add a second button \"Visit us →\" linking to /local/. Leave all other wording unchanged; do not touch the Quran quotation."
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "navigation",
-    "page": "/stories/",
-    "title": "Help visitors find a story on From Doubt to Faith",
-    "message_id": 105,
-    "sent_at": "2026-11-27T16:11:55Z",
-    "todo": "On https://wisequest.org/stories/ (content/pages/stories.mdx): (1) add a warm two-sentence introduction at the top, above the videos, e.g. \"People from every background have found peace in Islam. Choose a story below that sounds like yours.\"; (2) under it add a short row of jump links to the groups below: Former pastors and ministers, Jehovah's Witnesses and other faiths, Jewish journeys, Journeys of young people and families; (3) split the existing VideoGrid into those groups, each under its own heading, placing every video by its title; do not add, remove or change any video and keep every video title as is; (4) replace the heading \"Click the here link below for many more amazing stories...\" with \"More stories at AllAmericanMuslim.com\" linking to https://www.allamericanmuslim.com/ and remove the repeated raw web address line beneath it."
-  },
-  {
-    "date": "2026-11-28",
-    "theme": "photos",
-    "page": "/",
-    "title": "Two more photos in the homepage slideshow",
-    "message_id": 131,
-    "sent_at": "2026-11-28T16:11:04Z",
-    "todo": "On https://wisequest.org/ (app/page.tsx, components/visual.tsx, and the slideshow animation in the global CSS): add two more photos to the homepage top slideshow, /img/sunrise.jpg and /img/calligraphy.jpg, after the existing hero-1, hero-2, hero-3 so it shows 5 photos. Adjust the cross-fade timing (animation length and each slide's delay) so every photo stays visible about as long as today and the loop is smooth with no gaps. Keep the headline readable over every photo, keep the slideshow still for reduced-motion visitors, and do not change any text. Photo credits already exist in data/image-credits.json."
-  },
-  {
-    "date": "2026-11-29",
-    "theme": "accessibility",
-    "page": "/learn/muhammad/",
-    "title": "Clear link names on the Prophet Muhammad page",
-    "message_id": 143,
-    "sent_at": "2026-11-29T16:13:35Z",
-    "todo": "On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx): (1) replace each pasted raw web address shown as link text with a short descriptive title keeping the same URL: under \"Biography by Martin Lings\" -> \"Read: Muhammad: His Life Based on the Earliest Sources (Martin Lings)\"; under \"More resources\" the gainpeace.com link -> \"Read: About Muhammad (GainPeace)\"; under \"His forgiveness toward non-Muslims\" -> \"Read: The forgiveness of Muhammad shown to non-Muslims\". (2) Replace \"Click [here](...) to listen to the book:\" and the raw address line under it with a single link \"Listen to the audiobook of this biography\" to the same URL. (3) Rename the Download title \"farwell sermon prophet eng\" to \"The Farewell Sermon of the Prophet (English, PDF)\". Do not remove any link, and do not change any Quran, hadith or other quoted text."
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "clarity",
-    "page": "/local/quran-101/handouts/",
-    "title": "Give the Quran 101 handouts readable names",
-    "message_id": 154,
-    "sent_at": "2026-11-30T16:12:40Z",
-    "todo": "On https://wisequest.org/local/quran-101/handouts/ (content/pages/local/quran-101/handouts.mdx): add a 2-3 sentence introduction at the top (e.g. 'Each week our Quran 101 gathering studies a part of the Quran together. Here are the handouts from each session. Everyone is welcome to download and share them.'). Change each Download title from the file-name style to its date, e.g. 'Quran 101 02 19 2025' -> 'Quran 101: February 19, 2025' (keep '(short)' for the 04-16 one), and add a one-line description under each, e.g. 'Handout from the April 9 session (PDF)'. List newest first. Do not change any file path or href."
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "content",
-    "page": "/learn/history/",
-    "title": "A short introduction for the History page",
-    "message_id": 176,
-    "sent_at": "2026-12-01T16:13:17Z",
-    "todo": "On https://wisequest.org/learn/history/ (content/pages/learn/history.mdx): (1) add a short introduction of 2-3 plain sentences above the first heading, e.g. 'This page gathers talks, a film and a reading on the history of Islam and of Muslims. Some are by historians who explored the subject, and one describes the long history of Palestine. Everyone is welcome to watch and share.' (2) Change the heading and the Download title 'The Hundred Years War on PALESTINE' to normal case: 'The Hundred Years\\' War on Palestine' (keep the href). (3) Add one short neutral line under each of the four videos saying what it is about, based only on its existing title. Do not change any video id or file path, and do not add political claims."
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "engagement",
-    "page": "/get-involved/dawah-toolkit/",
-    "title": "Make the Dawah Volunteer Toolkit easier to use",
-    "message_id": 177,
-    "sent_at": "2026-12-02T16:12:17+00:00",
-    "todo": "On https://wisequest.org/get-involved/dawah-toolkit/ (content/pages/get-involved/dawah-toolkit.mdx): add a short introduction at the top, e.g. \"This toolkit gathers handbooks, Free Quran signs and welcome notes for volunteers who share the message of Islam. Each item below opens or downloads on its own.\" Rename unclear download titles (keep the files and links unchanged): \"2025 06 wp 1749543139159\" -> \"Detailed Dawah Guide (PDF)\", \"Copy of Free Quran sign WhyIslam\" -> \"Free Quran Sign: Why Islam (PDF)\", \"Free Quran sign Creator msg 2\" -> \"Free Quran Sign: Creator Message (PDF)\", and similar readable titles for the other downloads, based on what each file is. Add a one-line description under each download saying what it is. Change the ### headings to ## so the page has proper section headings. Do not alter any quoted Quran or hadith text."
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "content",
-    "page": "/learn/quran/",
-    "title": "Weekly site check: spelling fixes",
-    "message_id": 181,
-    "sent_at": "2026-12-03T16:12:20Z",
-    "todo": "Fix these spelling mistakes (do not touch any Quran or hadith text): (1) On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx line 54) change 'gramatic styles' to 'grammatical styles'. (2) On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx line 62) in the YouTube title attribute change 'Ortodox' to 'Orthodox'. (3) On https://wisequest.org/learn/ai-insights/ (content/pages/learn/ai-insights.mdx line 16) in the YouTube title change 'Devine design' to 'Divine design'. (4) On https://wisequest.org/stories/ (content/pages/stories.mdx line 28) in the YouTube title change 'Saudia Arabia' to 'Saudi Arabia'. (5) On https://wisequest.org/qa/is-life-a-punishment-for-original-sin/ (content/qa/is-life-a-punishment-for-original-sin.mdx) remove the leftover first line 'for the sin of our father?' under the front matter."
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "accessibility",
-    "page": "/qa/how-to-find-inner-peace/",
-    "title": "Tidy up the 'How do we find inner peace?' page",
-    "message_id": 222,
-    "sent_at": "2026-12-05T14:11:02Z",
-    "todo": "On https://wisequest.org/qa/how-to-find-inner-peace/ (content/qa/how-to-find-inner-peace.mdx): (1) remove the leftover first line 'and tranquility?' under the front matter; (2) turn the line starting '### It is a process, and a process requires steps…' into a normal paragraph (remove the ###); (3) change the five step headings ('### 1- Understand the Majesty of Allah' through '### 5- Be Content with Allah’s Decree') from ### to ##; (4) give the final image (/wp/2022-11-491994_0c5bab8a.jpg) a short alt text that truthfully describes the picture (look at it first; if unclear use a neutral description). Do not touch any Quran or hadith text."
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "clarity",
-    "page": "/learn/jesus/",
-    "title": "Key points at the top of the Jesus page (Step 1 of 3)",
-    "message_id": 256,
-    "sent_at": 1796566262,
-    "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): add a 'summary:' list of 3-5 short key points to the page's front matter (the same way content/pages/learn/muhammad.mdx does), so a Key points box appears at the top. Write each point only from the page's own existing text, e.g. that Muslims love and honour Jesus (peace be upon him) as one of the greatest messengers of God; that he was born miraculously to Mary; that he is a human messenger and servant of God, not God; that his message was to worship the One God. Do not add, move, or reword any Quran or Bible quote, and do not change the videos, the comparison chart or any other content. This is step 1 of 3 of backlog item B1.",
-    "reminder": "Q10",
-    "backlog_id": "B1"
-  },
-  {
-    "date": "2026-12-07",
-    "theme": "seo",
-    "page": "/",
-    "title": "Show a picture when our links are shared",
-    "message_id": 289,
-    "sent_at": 1796652583,
-    "reminder": "D9",
-    "backlog_id": "B6",
-    "todo": "On https://wisequest.org/ (app/layout.tsx and the per-page metadata, using the cover photos in lib/visuals.ts): add a share image (og:image and twitter:image, with alt text) so links shared in WhatsApp, Telegram and social media show a picture. Each page uses its own existing cover photo; pages without one use one default WiseQuest image (existing logo/emblem or an existing site photo, no new photos). Start with the homepage, /learn/jesus/ and /resources/free-quran/, then apply the same rule to all pages. Use absolute https://wisequest.org URLs, set twitter card to summary_large_image, keep the image under about 300 KB. No visible change on the pages and no religious text touched. Verify in the built HTML (out/<path>/index.html) that og:image is present."
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "trust",
-    "page": "/learn/quran/",
-    "title": "Remove a dead link on the Quran page",
-    "message_id": 333,
-    "sent_at": 1796738979,
-    "reminder": "D12",
-    "backlog_id": "B4",
-    "todo": "On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx, around line 108), under 'Get a free printed copy', remove the line '- [The Deen Show](https://thedeenshow.com/product/free-quran-english-translation/) (ships within the US & UK)' because the link returns a 404 error. Keep the Sacramento area request and WhyIslam lines exactly as they are. Do not touch the YouTube videos on the Stories page."
-  },
-  {
-    "date": "2026-12-09",
-    "theme": "seo",
-    "page": "/resources/free-quran/",
-    "title": "Better Google title for the Free Quran page",
-    "message_id": 400,
-    "sent_at": 1796825468,
-    "todo": "On https://wisequest.org/resources/free-quran/ (app/resources/free-quran/page.tsx): change the search title constant from \"Get a Free Quran\" to \"Get a Free English Quran by Mail\", and the description constant to \"Request a free English translation of the Quran by mail, at no cost and with no obligation. You can also read, listen to and download it online today.\" Change only the page metadata (title and description); the visible page header, form and links stay exactly as they are.",
-    "reminder": "Q19",
-    "backlog_id": "B15"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "content",
-    "page": "/qa/is-this-life-like-a-dream/",
-    "title": "Weekly site check: 4 grammar fixes",
-    "message_id": 425,
-    "sent_at": 1796911889,
-    "reminder": "D3",
-    "todo": "Fix these 4 grammar slips (do not touch Quran verses, hadith, Arabic or names): (1) https://wisequest.org/qa/is-this-life-like-a-dream/ (content/qa/is-this-life-like-a-dream.mdx line 23): change 'the little bit of water we pull out of it almost nothing compared to the entire sea' to 'the little bit of water we pull out of it is almost nothing compared to the entire sea'; (2) https://wisequest.org/qa/how-to-find-inner-peace/ (content/qa/how-to-find-inner-peace.mdx line 23): change 'One of the advice of the Prophet Muhammad (peace be upon him) was:' to 'One piece of advice from the Prophet Muhammad (peace be upon him) was:'; (3) https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx line 30): change 'our both humble origins' to 'both our humble origins'; (4) https://wisequest.org/qa/does-god-care-about-us/ (content/qa/does-god-care-about-us.mdx line 96): change 'The all mighty God, is the most Merciful' to 'The all-mighty God is the most Merciful'."
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "clarity",
-    "page": "/learn/muhammad/",
-    "title": "Clearer titles and picture descriptions on the Prophet Muhammad page (Step 1 of 3)",
-    "slack_ts": "1797014769.483779",
-    "sent_at": 1797014776,
-    "todo": "On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx) change only these titles and alt texts, no other change (Step 1 of 3 of backlog B3). (1) Download titles: line 71 'muhammad bible eng' -> 'Prophet Muhammad ﷺ in the Bible (English, PDF)'; line 79 '300 authentic miracles of muhammad pbuh eng' -> '300 Authentic Miracles of Prophet Muhammad ﷺ (English, PDF)'; line 75 'Noor Book.com 200 حديث ذهبي 2' -> '200 حديث ذهبي (200 Golden Hadith, Arabic, PDF)'; line 26 'When the Moon Split PDF' -> 'When the Moon Split (PDF)'. Keep every href unchanged. (2) Alt text: look at each image and write a short accurate description (under 125 characters, starting with what is shown): line 69 /wp/2025-03-prophet-mohammad-sample-teachings-1.jpg and line 85 /wp/2022-08-chinese-emperor-poem-about-prophet-mohammad.jpeg. Do not describe text you cannot read, and do not alter or add any Quran or hadith wording.",
-    "reminder": "Q4",
-    "backlog_id": "B3"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "accessibility",
-    "page": "/purpose-of-life/",
-    "title": "Fix the Purpose of Life page on phones (Step 1 of 2)",
-    "slack_ts": "1797084581.320499",
-    "sent_at": 1797084594,
-    "todo": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx lines 18-20) make this change only (Step 1 of 2 of backlog B5): replace the raw link line '[http://www.islamicbulletin.org/audio/english/purpose\\_english.mp3](http://www.islamicbulletin.org/audio/english/purpose\\_english.mp3)' with a short link '[Listen to the talk (audio)](http://www.islamicbulletin.org/audio/english/purpose_english.mp3)' keeping the same address, and turn the heading '## Click below to listen to a very interesting talk about the purpose of life:' into a plain sentence 'Listen to a talk about the purpose of life:'. Then check at 390 px width that the page no longer scrolls sideways. Do not change any Quran quote or other text.",
-    "reminder": "D4",
-    "backlog_id": "B5"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "engagement",
-    "page": "/learn/jesus/",
-    "title": "A \"Have a question?\" box at the end of the Jesus page (Step 1 of 2)",
-    "slack_ts": "1797170983.080219",
-    "sent_at": 1797170989,
-    "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx) add, at the very end after the \"Finding Jesus through Islam\" list, a short closing box (Step 1 of 2 of backlog B12) titled \"Have a question?\" with one calm sentence such as \"If something here raised a question, we are glad to help.\" and two links with descriptive text: \"Contact us\" (https://wisequest.org/contact/) and \"Questions & Answers\" (https://wisequest.org/qa/). Reuse an existing callout/card style from the site so it looks consistent, and check it at 390 px width. Do not add or change any Quran, hadith or other religious text.",
-    "reminder": "Q14",
-    "backlog_id": "B12"
-  },
-  {
-    "date": "2026-12-14",
-    "theme": "navigation",
-    "page": "/get-involved/dawah-toolkit/",
-    "title": "An \"In this toolkit\" list at the top of the Dawah Toolkit",
-    "slack_ts": "1797257394.385219",
-    "sent_at": 1797257401,
-    "todo": "On https://wisequest.org/get-involved/dawah-toolkit/ (content/pages/get-involved/dawah-toolkit.mdx) add, directly under the introduction paragraph and before the first ## heading, a short \"In this toolkit\" list (bold line or plain sentence, not a ## heading) with 5 jump links using the existing heading anchors: Daees Handbook (#daees-handbook), Detailed Dawah guide (#detailed-dawah-guide), Free Quran signs (#free-quran-signs), Welcome notes for new Muslims (#welcome-notes-for-new-muslims), Prayer and supplication (#prayer-and-supplication). Confirm each anchor works in the built page and the list looks good at 390 px width. Do not change any download, title, file or religious text.",
-    "reminder": "Q18",
-    "backlog_id": "B27"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "seo",
-    "page": "/qa/is-life-a-punishment-for-original-sin/",
-    "title": "Link the two sin-and-forgiveness answers to each other and to the Jesus page",
-    "slack_ts": "1797343787.365809",
-    "sent_at": 1797343794,
-    "reminder": "D5",
-    "backlog_id": "B23",
-    "todo": "On https://wisequest.org/qa/is-life-a-punishment-for-original-sin/ (content/qa/is-life-a-punishment-for-original-sin.mdx) add, at the very end (after the last image), one short line: 'Related: [Does God forgive sins without a blood sacrifice?](/qa/does-god-forgive-without-blood-sacrifice) and [What Muslims believe about Jesus (peace be upon him)](/learn/jesus)'. Then on https://wisequest.org/qa/does-god-forgive-without-blood-sacrifice/ (content/qa/does-god-forgive-without-blood-sacrifice.mdx) add after the existing 'See [Is this life a punishment for the sin of Adam?]' sentence a new line: 'Related: [What Muslims believe about Jesus (peace be upon him)](/learn/jesus)'. Use descriptive link text only; do not change any Quran text, verses, images or other wording. Match how internal links are written elsewhere in the file (no trailing-slash change needed if the build link check passes)."
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "seo",
-    "page": "/",
-    "title": "Register wisequest.org with Google and Bing",
-    "slack_ts": "1797429887.330529",
-    "sent_at": 1797429892,
-    "kind": "input",
-    "input_type": "decision",
-    "reminder": "D14",
-    "backlog_id": "B22",
-    "todo": "On https://wisequest.org/ : an owner replied about registering the site in Google Search Console and Bing Webmaster Tools. If the reply is C with a verification tag, add that tag to the homepage metadata (app/layout.tsx metadata.verification, google and/or other.msvalidate.01) and release; if A or B, just mark backlog B22 done/step progressed and thank them. Do not invent tag values."
-  },
-  {
-    "date": "2026-12-17",
-    "theme": "accessibility",
-    "page": "/learn/quran/",
-    "title": "Make two links on the Quran page clearer",
-    "slack_ts": "1797516385.888949",
-    "sent_at": 1797516393,
-    "reminder": "D8",
-    "backlog_id": "B7",
-    "todo": "On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx) make two link fixes. (1) Line ~21: change '[Join our Quran Study Group – Explore timeless wisdom in a respectful, enriching environment. Click here](/local)' so only 'Join our Quran Study Group' is the link and the rest is plain text, e.g. '[Join our Quran Study Group](/local): explore timeless wisdom in a respectful, enriching environment.' (keep the sentence 'Interested in learning more about the Holy Quran?' before it; no 'Click here'). (2) Last line (~124): change '\\*credit: [https://www.islamfaith.com/prove-the-quran-from-god/](https://www.islamfaith.com/prove-the-quran-from-god/)' to 'Credit: [islamfaith.com, Prove the Quran is from God](https://www.islamfaith.com/prove-the-quran-from-god/)', same URL. Do not change any Quran text, verses, videos or other wording."
-  },
-  {
-    "date": "2026-12-19",
-    "theme": "clarity",
-    "page": "/purpose-of-life/",
-    "title": "Fill the empty Key points box on Purpose of Life",
-    "slack_ts": "1797689090.173699",
-    "sent_at": 1797689098,
-    "todo": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx): add a 'summary:' list of 4 short key points to the page's front matter (the same way content/pages/learn/muhammad.mdx does) so the Key points box is no longer empty. Write them only from the page's own text: (1) We were once nothing to speak of, which leads us to ask who brought us into being. (2) Everyone asks who they are, why they are here and what happens after death. (3) The Quran says we were created to worship God, and worship covers every part of life, not only rituals. (4) Knowing this gives purpose and a responsibility to take care of the world. Do not add, move or reword any Quran quote, and do not change the videos or other content. Backlog item B28.",
-    "reminder": "Q13",
-    "backlog_id": "B28"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "seo",
-    "page": "/learn/muhammad/teachings/",
-    "title": "Send an old teachings link to the right page",
-    "slack_ts": "1797775588.013889",
-    "sent_at": 1797775595,
-    "reminder": "D9",
-    "backlog_id": "B29",
-    "todo": "On https://wisequest.org/learn/muhammad/teachings/ : add the old WordPress address \"/sample-teachings-of-proph-mohammad\" to lib/redirects.ts (OLD_TO_NEW) pointing to \"/learn/muhammad/teachings\", next to the existing \"/muhammad/understanding-the-mercy-of-prophet-muhammad-pbuh\" entry. Then run the build and confirm the built redirect page exists for the old address (with and without the trailing slash) and that it leads to the teachings page. No visible change to the page, no change to Quran or hadith text."
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "engagement",
-    "page": "/learn/jesus/",
-    "title": "Lead Jesus page readers to the questions they ask next",
-    "slack_ts": "1797861891.765339",
-    "sent_at": 1797861898,
-    "reminder": "D12",
-    "backlog_id": "B12",
-    "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): at the very end of the page, after the \"Finding Jesus through Islam\" list, add a short closing section with the heading \"## Questions readers often ask next\" (an H2). Under it add one introductory sentence, then a list of two links: [Does God forgive sins without a blood sacrifice?](/qa/does-god-forgive-without-blood-sacrifice) and [Is life a punishment for original sin?](/qa/is-life-a-punishment-for-original-sin). Then one line: \"Have your own question? [Ask us](/contact), we will gladly answer.\" Use only plain links, no new Quran or Bible text, and do not change any existing content, videos or the comparison chart. Check the build and links. Backlog item B12 step 1."
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "navigation",
-    "page": "/start/",
-    "title": "Link the new ERP page from the Start page",
-    "slack_ts": "1797948301.264399",
-    "sent_at": 1797948305,
-    "reminder": "D2",
-    "todo": "On https://wisequest.org/start/ (content/pages/start.mdx): at the end of the \"Why it matters\" section, right after the paragraph ending \"...turn sincerely to your Creator and ask Him to guide you.\" and before the \"## A personal journey\" heading, add one new short paragraph: \"We plan carefully for retirement; [have you planned for what comes after this life?](/learn/erp)\". Change nothing else: do not touch the Quran/hadith Verse block, videos or any other text. Check the build and links."
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "content",
-    "page": "/new-muslims/how-to-pray/",
-    "title": "A step-by-step prayer video for How to Pray",
-    "kind": "input",
-    "input_type": "video",
-    "slack_ts": "1798034689.705319",
-    "sent_at": 1798034695,
-    "reminder": "D7",
-    "backlog_id": "B25",
-    "todo": "On https://wisequest.org/new-muslims/how-to-pray/ (content/pages/new-muslims/how-to-pray.mdx): add the YouTube video whose link was sent in reply to this request, as one embedded video in a new short section titled \"Watch: how to pray step by step\" placed after the intro and before \"## Prayer booklet\", with a clear plain title. Add the video only if it is calm, short, English or with English subtitles, from a trusted teacher; otherwise ask in the thread. Do not change any other text or the booklet and app links. Check build and links."
-  }
+ {
+  "date": "2026-11-23",
+  "theme": "accessibility",
+  "page": "/new-muslims/how-to-pray/",
+  "title": "Make How to Pray friendlier for new Muslims",
+  "message_id": 36,
+  "todo": "On https://wisequest.org/new-muslims/how-to-pray/ add a short 2-3 sentence introduction, replace the two raw app web addresses with buttons \"Get the Salah app for Android\" and \"Get the Salah app for iPhone\", add alt text to the two app images, and give the prayer booklet download a readable title and one-line description."
+ },
+ {
+  "date": "2026-11-24",
+  "theme": "clarity",
+  "page": "/learn/jesus/",
+  "title": "Fix the broken comparison chart on the Jesus page",
+  "message_id": 42,
+  "todo": "On https://wisequest.org/learn/jesus/ rebuild the flattened comparison (the loose lines starting at \"Aspect / Islamic View / Jesus' View / Paul & Church\") as a proper chart with one block per topic: Monotheism, Jesus was sent by God, Miracles, Salvation Through Righteous Deeds, God Alone Has Supreme Authority, Worship, Prophet Muhammad. Each block shows Islamic view, Jesus' view, Paul & Church in that order (cards on phones). Move every Quran and Bible quote exactly as it is now, never reword. Add alt text to the two chart images (e.g. 'Chart comparing the Islamic view, Jesus' view and the Paul and Church view'). Fix the spelling 'Mathew' to 'Matthew' in the Worship reference."
+ },
+ {
+  "date": "2026-11-24",
+  "theme": "content",
+  "page": "/learn/jesus/",
+  "title": "Jesus page: 'Jesus in Islam' section",
+  "message_id": 56,
+  "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): directly under the two embedded videos (the video grid; do NOT add or change the videos) and before the comparison table, add this section exactly (Markdown; keep every Quran/hadith quote word for word):\n\n## Jesus in Islam (peace be upon him)\n\nMuslims love and honour Jesus, known in Arabic as ʿĪsā ibn Maryam (\"Jesus, son of Mary\"). He is one of the greatest messengers God ever sent, and believing in him is part of the Islamic faith itself: a person cannot be a Muslim while rejecting Jesus. The Quran mentions him by name 25 times and gives him special titles found for no other prophet. It calls him the Messiah (al-Masīḥ), \"a word from Him\" and \"a soul [created at a command] from Him\" (Quran 3:45, 4:171). Muslims count him among the five greatest messengers, the prophets of \"firm resolve\": Noah, Abraham, Moses, Jesus and Muhammad.\n\n### His mother, Mary\n\nMary holds a place of honour in Islam that few people realise. She is the only woman mentioned by name in the Quran, and she is mentioned more often there than in the entire New Testament. The angels told her: \"Indeed Allah has chosen you and purified you and chosen you above the women of the worlds\" (Quran 3:42).\n\nThe Quran tells her story from before her birth. Her mother, from the family of ʿImrān, dedicated her unborn child to God's service. Mary grew up devoted to worship in the temple in Jerusalem, under the care of the prophet Zechariah. A whole chapter of the Quran, Surah Maryam, is named after her, and another, Āl ʿImrān, is named after her family. Muslims see her as a model of faith, purity and patience for all believers, men and women.\n\n### A miraculous birth\n\nThe angels brought Mary the good news of \"a word from Him, whose name will be the Messiah, Jesus, the son of Mary – distinguished in this world and the Hereafter\" (Quran 3:45). Jesus was born to her without a father, and Muslims believe this completely. Yet a miraculous birth does not make him divine. The Quran explains: \"The example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, 'Be,' and he was\" (Quran 3:59). Adam had neither father nor mother, and no one considers him God.\n\nWhen Mary brought the baby to her people, they accused her. She pointed to the child, and the newborn Jesus spoke from the cradle to defend her: \"Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet\" (Quran 19:30). His very first words were that he is God's servant. He also said: \"Peace is on me the day I was born and the day I will die and the day I am raised alive\" (Quran 19:33).\n\n### His message\n\nJesus was sent as a messenger to the Children of Israel. He confirmed the Torah that Moses had brought before him, and God gave him a scripture of his own, the Gospel (Injīl), \"in which was guidance and light\" (Quran 3:49, 5:46). Muslims believe in the original Gospel revealed to Jesus as the word of God.\n\nHis message was the same one every prophet brought, from Adam to Muhammad: worship the One God alone. In the Quran he tells his people to \"worship Allah, my Lord and your Lord\" (Quran 5:117). He called them back to sincere faith, obedience to God's law and good character. When most of his people turned away, a small group of disciples (al-Ḥawāriyyūn) stood with him: \"We have believed in Allah and testify that we are Muslims [submitting to Him]\" (Quran 3:52). In Islam, a \"Muslim\" is anyone who submits to God, so Jesus and his true followers were Muslims in this original sense.\n\n### His miracles, by God's permission\n\nGod supported Jesus with clear miracles, so that people would know he was truly His messenger. The Quran lists them:\n\n- He formed the shape of a bird from clay, breathed into it, and it became a living bird.\n- He healed people born blind and people with leprosy.\n- He brought the dead back to life.\n- He told people what they had eaten and what they had stored in their homes.\n\nEach time, the Quran adds that it happened \"by permission of Allah\" (Quran 3:49, 5:110). Jesus never claimed this power as his own. Moses parting the sea and Muhammad receiving the Quran were also miracles from God, and none of them made a prophet divine.\n\n### A human messenger, not God\n\nThe Quran is clear that Jesus was a human being and a servant of God: \"The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food\" (Quran 5:75). Someone who needs food to live depends on God, just like every other human being.\n\nThe Quran also describes a conversation on the Day of Judgment. God will ask Jesus whether he told people to worship him and his mother. Jesus will answer: \"It was not for me to say that to which I have no right… I said not to them except what You commanded me – to worship Allah, my Lord and your Lord\" (Quran 5:116–117). Muslims therefore see the belief in Jesus as God, or as the Son of God, as a later addition that Jesus himself never taught. Honouring him truly means following what he actually taught.\n\n### The cross\n\nMuslims believe Jesus was not killed and not crucified. The Quran says: \"They did not kill him, nor did they crucify him; but [another] was made to resemble him to them… Rather, Allah raised him to Himself\" (Quran 4:157–158). God had promised him: \"I will take you and raise you to Myself\" (Quran 3:55).\n\nSo in Islam, the story of Jesus does not end in defeat. God saved His messenger from his enemies and raised him up alive. Muslims also do not believe that anyone needs to die to pay for the sins of others. Each person is responsible for their own deeds, and God forgives whoever sincerely turns back to Him.\n\n### His return\n\nMuslims believe Jesus is alive with God and will return to earth before the Day of Judgment. According to authentic reports from Prophet Muhammad, recorded in Sahih al-Bukhari and Sahih Muslim, he will come back as a just ruler. He will defeat the False Messiah (al-Dajjāl), end oppression and fill the earth with justice and peace. He will live a full life, and then die like every other human being.\n\n### Jesus and Muhammad\n\nJesus and Muhammad, peace be upon them both, are closely linked in Islam. Jesus gave good news of the prophet who would come after him: \"a messenger to come after me, whose name is Aḥmad\" (Quran 61:6), and Aḥmad is another name of Muhammad. Prophet Muhammad in turn said: \"I am the closest of people to Jesus, son of Mary… The prophets are brothers; their mothers are different, but their religion is one\" (Sahih al-Bukhari 3442–3443).\n\nThis is why Muslims always say \"peace be upon him\" after the name of Jesus. To follow Islam is to follow the same message Jesus brought: believe in the One God, worship Him alone, and live a life of faith and good deeds.",
+  "request_id": 9
+ },
+ {
+  "date": "2026-11-24",
+  "theme": "content",
+  "page": "/learn/jesus/",
+  "title": "Jesus page: 'Jesus in Islam' section (part 2)",
+  "message_id": 58,
+  "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): directly under the two embedded videos (the video grid; do NOT add or change the videos) and before the comparison table, add this section exactly (Markdown; keep every Quran/hadith quote word for word):\n\n## Jesus in Islam (peace be upon him)\n\nMuslims love and honour Jesus, known in Arabic as ʿĪsā ibn Maryam (\"Jesus, son of Mary\"). He is one of the greatest messengers God ever sent, and believing in him is part of the Islamic faith itself: a person cannot be a Muslim while rejecting Jesus. The Quran mentions him by name 25 times and gives him special titles found for no other prophet. It calls him the Messiah (al-Masīḥ), \"a word from Him\" and \"a soul [created at a command] from Him\" (Quran 3:45, 4:171). Muslims count him among the five greatest messengers, the prophets of \"firm resolve\": Noah, Abraham, Moses, Jesus and Muhammad.\n\n### His mother, Mary\n\nMary holds a place of honour in Islam that few people realise. She is the only woman mentioned by name in the Quran, and she is mentioned more often there than in the entire New Testament. The angels told her: \"Indeed Allah has chosen you and purified you and chosen you above the women of the worlds\" (Quran 3:42).\n\nThe Quran tells her story from before her birth. Her mother, from the family of ʿImrān, dedicated her unborn child to God's service. Mary grew up devoted to worship in the temple in Jerusalem, under the care of the prophet Zechariah. A whole chapter of the Quran, Surah Maryam, is named after her, and another, Āl ʿImrān, is named after her family. Muslims see her as a model of faith, purity and patience for all believers, men and women.\n\n### A miraculous birth\n\nThe angels brought Mary the good news of \"a word from Him, whose name will be the Messiah, Jesus, the son of Mary – distinguished in this world and the Hereafter\" (Quran 3:45). Jesus was born to her without a father, and Muslims believe this completely. Yet a miraculous birth does not make him divine. The Quran explains: \"The example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, 'Be,' and he was\" (Quran 3:59). Adam had neither father nor mother, and no one considers him God.\n\nWhen Mary brought the baby to her people, they accused her. She pointed to the child, and the newborn Jesus spoke from the cradle to defend her: \"Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet\" (Quran 19:30). His very first words were that he is God's servant. He also said: \"Peace is on me the day I was born and the day I will die and the day I am raised alive\" (Quran 19:33).\n\n### His message\n\nJesus was sent as a messenger to the Children of Israel. He confirmed the Torah that Moses had brought before him, and God gave him a scripture of his own, the Gospel (Injīl), \"in which was guidance and light\" (Quran 3:49, 5:46). Muslims believe in the original Gospel revealed to Jesus as the word of God.\n\nHis message was the same one every prophet brought, from Adam to Muhammad: worship the One God alone. In the Quran he tells his people to \"worship Allah, my Lord and your Lord\" (Quran 5:117). He called them back to sincere faith, obedience to God's law and good character. When most of his people turned away, a small group of disciples (al-Ḥawāriyyūn) stood with him: \"We have believed in Allah and testify that we are Muslims [submitting to Him]\" (Quran 3:52). In Islam, a \"Muslim\" is anyone who submits to God, so Jesus and his true followers were Muslims in this original sense.\n\n### His miracles, by God's permission\n\nGod supported Jesus with clear miracles, so that people would know he was truly His messenger. The Quran lists them:\n\n- He formed the shape of a bird from clay, breathed into it, and it became a living bird.\n- He healed people born blind and people with leprosy.\n- He brought the dead back to life.\n- He told people what they had eaten and what they had stored in their homes.\n\nEach time, the Quran adds that it happened \"by permission of Allah\" (Quran 3:49, 5:110). Jesus never claimed this power as his own. Moses parting the sea and Muhammad receiving the Quran were also miracles from God, and none of them made a prophet divine.\n\n### A human messenger, not God\n\nThe Quran is clear that Jesus was a human being and a servant of God: \"The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food\" (Quran 5:75). Someone who needs food to live depends on God, just like every other human being.\n\nThe Quran also describes a conversation on the Day of Judgment. God will ask Jesus whether he told people to worship him and his mother. Jesus will answer: \"It was not for me to say that to which I have no right… I said not to them except what You commanded me – to worship Allah, my Lord and your Lord\" (Quran 5:116–117). Muslims therefore see the belief in Jesus as God, or as the Son of God, as a later addition that Jesus himself never taught. Honouring him truly means following what he actually taught.\n\n### The cross\n\nMuslims believe Jesus was not killed and not crucified. The Quran says: \"They did not kill him, nor did they crucify him; but [another] was made to resemble him to them… Rather, Allah raised him to Himself\" (Quran 4:157–158). God had promised him: \"I will take you and raise you to Myself\" (Quran 3:55).\n\nSo in Islam, the story of Jesus does not end in defeat. God saved His messenger from his enemies and raised him up alive. Muslims also do not believe that anyone needs to die to pay for the sins of others. Each person is responsible for their own deeds, and God forgives whoever sincerely turns back to Him.\n\n### His return\n\nMuslims believe Jesus is alive with God and will return to earth before the Day of Judgment. According to authentic reports from Prophet Muhammad, recorded in Sahih al-Bukhari and Sahih Muslim, he will come back as a just ruler. He will defeat the False Messiah (al-Dajjāl), end oppression and fill the earth with justice and peace. He will live a full life, and then die like every other human being.\n\n### Jesus and Muhammad\n\nJesus and Muhammad, peace be upon them both, are closely linked in Islam. Jesus gave good news of the prophet who would come after him: \"a messenger to come after me, whose name is Aḥmad\" (Quran 61:6), and Aḥmad is another name of Muhammad. Prophet Muhammad in turn said: \"I am the closest of people to Jesus, son of Mary… The prophets are brothers; their mothers are different, but their religion is one\" (Sahih al-Bukhari 3442–3443).\n\nThis is why Muslims always say \"peace be upon him\" after the name of Jesus. To follow Islam is to follow the same message Jesus brought: believe in the One God, worship Him alone, and live a life of faith and good deeds.",
+  "request_id": 9
+ },
+ {
+  "date": "2026-11-25",
+  "theme": "engagement",
+  "page": "/get-involved/",
+  "title": "A warm welcome at the top of Get Involved",
+  "message_id": 60,
+  "sent_at": "2026-11-25T14:13:26+00:00",
+  "todo": "On https://wisequest.org/get-involved/ (content/pages/get-involved.mdx): (1) add a 2-sentence welcome right under the title, e.g. \"Every little bit helps share the message of the prophets. Pick whichever way suits you: your time, your support, or your voice.\" (2) right after it, add a short list of links that jump to the existing sections: Volunteer, Donate, Dawah toolkit (For volunteers). (3) at the bottom add the line \"Not sure where to start? Tell us a bit about yourself and we'll find something that fits.\" with a button \"Contact us\" linking to /contact. Do not change the existing Volunteer/Donate text or links."
+ },
+ {
+  "date": "2026-11-26",
+  "theme": "trust",
+  "page": "/about/",
+  "title": "Help visitors find Quran 101 from the About page",
+  "message_id": 77,
+  "sent_at": "2026-11-26T16:12:37Z",
+  "todo": "On https://wisequest.org/about/ (content/pages/about.mdx): (1) in the \"What we do\" list, make the words \"Quran 101\" in the bullet \"Host Quran 101, a relaxed weekly gathering…\" a link to /local/quran-101/. (2) Directly after that list add one sentence: \"Everyone is welcome, and no one will pressure you. Find the next session on our Visit Us page, or write to us first and we will gladly answer.\" with \"Visit Us page\" linking to /local/ and \"write to us\" linking to /contact/. (3) Next to the existing \"Get involved →\" button add a second button \"Visit us →\" linking to /local/. Leave all other wording unchanged; do not touch the Quran quotation."
+ },
+ {
+  "date": "2026-11-27",
+  "theme": "navigation",
+  "page": "/stories/",
+  "title": "Help visitors find a story on From Doubt to Faith",
+  "message_id": 105,
+  "sent_at": "2026-11-27T16:11:55Z",
+  "todo": "On https://wisequest.org/stories/ (content/pages/stories.mdx): (1) add a warm two-sentence introduction at the top, above the videos, e.g. \"People from every background have found peace in Islam. Choose a story below that sounds like yours.\"; (2) under it add a short row of jump links to the groups below: Former pastors and ministers, Jehovah's Witnesses and other faiths, Jewish journeys, Journeys of young people and families; (3) split the existing VideoGrid into those groups, each under its own heading, placing every video by its title; do not add, remove or change any video and keep every video title as is; (4) replace the heading \"Click the here link below for many more amazing stories...\" with \"More stories at AllAmericanMuslim.com\" linking to https://www.allamericanmuslim.com/ and remove the repeated raw web address line beneath it."
+ },
+ {
+  "date": "2026-11-28",
+  "theme": "photos",
+  "page": "/",
+  "title": "Two more photos in the homepage slideshow",
+  "message_id": 131,
+  "sent_at": "2026-11-28T16:11:04Z",
+  "todo": "On https://wisequest.org/ (app/page.tsx, components/visual.tsx, and the slideshow animation in the global CSS): add two more photos to the homepage top slideshow, /img/sunrise.jpg and /img/calligraphy.jpg, after the existing hero-1, hero-2, hero-3 so it shows 5 photos. Adjust the cross-fade timing (animation length and each slide's delay) so every photo stays visible about as long as today and the loop is smooth with no gaps. Keep the headline readable over every photo, keep the slideshow still for reduced-motion visitors, and do not change any text. Photo credits already exist in data/image-credits.json."
+ },
+ {
+  "date": "2026-11-29",
+  "theme": "accessibility",
+  "page": "/learn/muhammad/",
+  "title": "Clear link names on the Prophet Muhammad page",
+  "message_id": 143,
+  "sent_at": "2026-11-29T16:13:35Z",
+  "todo": "On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx): (1) replace each pasted raw web address shown as link text with a short descriptive title keeping the same URL: under \"Biography by Martin Lings\" -> \"Read: Muhammad: His Life Based on the Earliest Sources (Martin Lings)\"; under \"More resources\" the gainpeace.com link -> \"Read: About Muhammad (GainPeace)\"; under \"His forgiveness toward non-Muslims\" -> \"Read: The forgiveness of Muhammad shown to non-Muslims\". (2) Replace \"Click [here](...) to listen to the book:\" and the raw address line under it with a single link \"Listen to the audiobook of this biography\" to the same URL. (3) Rename the Download title \"farwell sermon prophet eng\" to \"The Farewell Sermon of the Prophet (English, PDF)\". Do not remove any link, and do not change any Quran, hadith or other quoted text."
+ },
+ {
+  "date": "2026-11-30",
+  "theme": "clarity",
+  "page": "/local/quran-101/handouts/",
+  "title": "Give the Quran 101 handouts readable names",
+  "message_id": 154,
+  "sent_at": "2026-11-30T16:12:40Z",
+  "todo": "On https://wisequest.org/local/quran-101/handouts/ (content/pages/local/quran-101/handouts.mdx): add a 2-3 sentence introduction at the top (e.g. 'Each week our Quran 101 gathering studies a part of the Quran together. Here are the handouts from each session. Everyone is welcome to download and share them.'). Change each Download title from the file-name style to its date, e.g. 'Quran 101 02 19 2025' -> 'Quran 101: February 19, 2025' (keep '(short)' for the 04-16 one), and add a one-line description under each, e.g. 'Handout from the April 9 session (PDF)'. List newest first. Do not change any file path or href."
+ },
+ {
+  "date": "2026-12-01",
+  "theme": "content",
+  "page": "/learn/history/",
+  "title": "A short introduction for the History page",
+  "message_id": 176,
+  "sent_at": "2026-12-01T16:13:17Z",
+  "todo": "On https://wisequest.org/learn/history/ (content/pages/learn/history.mdx): (1) add a short introduction of 2-3 plain sentences above the first heading, e.g. 'This page gathers talks, a film and a reading on the history of Islam and of Muslims. Some are by historians who explored the subject, and one describes the long history of Palestine. Everyone is welcome to watch and share.' (2) Change the heading and the Download title 'The Hundred Years War on PALESTINE' to normal case: 'The Hundred Years\\' War on Palestine' (keep the href). (3) Add one short neutral line under each of the four videos saying what it is about, based only on its existing title. Do not change any video id or file path, and do not add political claims."
+ },
+ {
+  "date": "2026-12-02",
+  "theme": "engagement",
+  "page": "/get-involved/dawah-toolkit/",
+  "title": "Make the Dawah Volunteer Toolkit easier to use",
+  "message_id": 177,
+  "sent_at": "2026-12-02T16:12:17+00:00",
+  "todo": "On https://wisequest.org/get-involved/dawah-toolkit/ (content/pages/get-involved/dawah-toolkit.mdx): add a short introduction at the top, e.g. \"This toolkit gathers handbooks, Free Quran signs and welcome notes for volunteers who share the message of Islam. Each item below opens or downloads on its own.\" Rename unclear download titles (keep the files and links unchanged): \"2025 06 wp 1749543139159\" -> \"Detailed Dawah Guide (PDF)\", \"Copy of Free Quran sign WhyIslam\" -> \"Free Quran Sign: Why Islam (PDF)\", \"Free Quran sign Creator msg 2\" -> \"Free Quran Sign: Creator Message (PDF)\", and similar readable titles for the other downloads, based on what each file is. Add a one-line description under each download saying what it is. Change the ### headings to ## so the page has proper section headings. Do not alter any quoted Quran or hadith text."
+ },
+ {
+  "date": "2026-12-03",
+  "theme": "content",
+  "page": "/learn/quran/",
+  "title": "Weekly site check: spelling fixes",
+  "message_id": 181,
+  "sent_at": "2026-12-03T16:12:20Z",
+  "todo": "Fix these spelling mistakes (do not touch any Quran or hadith text): (1) On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx line 54) change 'gramatic styles' to 'grammatical styles'. (2) On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx line 62) in the YouTube title attribute change 'Ortodox' to 'Orthodox'. (3) On https://wisequest.org/learn/ai-insights/ (content/pages/learn/ai-insights.mdx line 16) in the YouTube title change 'Devine design' to 'Divine design'. (4) On https://wisequest.org/stories/ (content/pages/stories.mdx line 28) in the YouTube title change 'Saudia Arabia' to 'Saudi Arabia'. (5) On https://wisequest.org/qa/is-life-a-punishment-for-original-sin/ (content/qa/is-life-a-punishment-for-original-sin.mdx) remove the leftover first line 'for the sin of our father?' under the front matter."
+ },
+ {
+  "date": "2026-12-05",
+  "theme": "accessibility",
+  "page": "/qa/how-to-find-inner-peace/",
+  "title": "Tidy up the 'How do we find inner peace?' page",
+  "message_id": 222,
+  "sent_at": "2026-12-05T14:11:02Z",
+  "todo": "On https://wisequest.org/qa/how-to-find-inner-peace/ (content/qa/how-to-find-inner-peace.mdx): (1) remove the leftover first line 'and tranquility?' under the front matter; (2) turn the line starting '### It is a process, and a process requires steps…' into a normal paragraph (remove the ###); (3) change the five step headings ('### 1- Understand the Majesty of Allah' through '### 5- Be Content with Allah’s Decree') from ### to ##; (4) give the final image (/wp/2022-11-491994_0c5bab8a.jpg) a short alt text that truthfully describes the picture (look at it first; if unclear use a neutral description). Do not touch any Quran or hadith text."
+ },
+ {
+  "date": "2026-12-06",
+  "theme": "clarity",
+  "page": "/learn/jesus/",
+  "title": "Key points at the top of the Jesus page (Step 1 of 3)",
+  "message_id": 256,
+  "sent_at": 1796566262,
+  "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): add a 'summary:' list of 3-5 short key points to the page's front matter (the same way content/pages/learn/muhammad.mdx does), so a Key points box appears at the top. Write each point only from the page's own existing text, e.g. that Muslims love and honour Jesus (peace be upon him) as one of the greatest messengers of God; that he was born miraculously to Mary; that he is a human messenger and servant of God, not God; that his message was to worship the One God. Do not add, move, or reword any Quran or Bible quote, and do not change the videos, the comparison chart or any other content. This is step 1 of 3 of backlog item B1.",
+  "reminder": "Q10",
+  "backlog_id": "B1"
+ },
+ {
+  "date": "2026-12-07",
+  "theme": "seo",
+  "page": "/",
+  "title": "Show a picture when our links are shared",
+  "message_id": 289,
+  "sent_at": 1796652583,
+  "reminder": "D9",
+  "backlog_id": "B6",
+  "todo": "On https://wisequest.org/ (app/layout.tsx and the per-page metadata, using the cover photos in lib/visuals.ts): add a share image (og:image and twitter:image, with alt text) so links shared in WhatsApp, Telegram and social media show a picture. Each page uses its own existing cover photo; pages without one use one default WiseQuest image (existing logo/emblem or an existing site photo, no new photos). Start with the homepage, /learn/jesus/ and /resources/free-quran/, then apply the same rule to all pages. Use absolute https://wisequest.org URLs, set twitter card to summary_large_image, keep the image under about 300 KB. No visible change on the pages and no religious text touched. Verify in the built HTML (out/<path>/index.html) that og:image is present."
+ },
+ {
+  "date": "2026-12-08",
+  "theme": "trust",
+  "page": "/learn/quran/",
+  "title": "Remove a dead link on the Quran page",
+  "message_id": 333,
+  "sent_at": 1796738979,
+  "reminder": "D12",
+  "backlog_id": "B4",
+  "todo": "On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx, around line 108), under 'Get a free printed copy', remove the line '- [The Deen Show](https://thedeenshow.com/product/free-quran-english-translation/) (ships within the US & UK)' because the link returns a 404 error. Keep the Sacramento area request and WhyIslam lines exactly as they are. Do not touch the YouTube videos on the Stories page."
+ },
+ {
+  "date": "2026-12-09",
+  "theme": "seo",
+  "page": "/resources/free-quran/",
+  "title": "Better Google title for the Free Quran page",
+  "message_id": 400,
+  "sent_at": 1796825468,
+  "todo": "On https://wisequest.org/resources/free-quran/ (app/resources/free-quran/page.tsx): change the search title constant from \"Get a Free Quran\" to \"Get a Free English Quran by Mail\", and the description constant to \"Request a free English translation of the Quran by mail, at no cost and with no obligation. You can also read, listen to and download it online today.\" Change only the page metadata (title and description); the visible page header, form and links stay exactly as they are.",
+  "reminder": "Q19",
+  "backlog_id": "B15"
+ },
+ {
+  "date": "2026-12-10",
+  "theme": "content",
+  "page": "/qa/is-this-life-like-a-dream/",
+  "title": "Weekly site check: 4 grammar fixes",
+  "message_id": 425,
+  "sent_at": 1796911889,
+  "reminder": "D3",
+  "todo": "Fix these 4 grammar slips (do not touch Quran verses, hadith, Arabic or names): (1) https://wisequest.org/qa/is-this-life-like-a-dream/ (content/qa/is-this-life-like-a-dream.mdx line 23): change 'the little bit of water we pull out of it almost nothing compared to the entire sea' to 'the little bit of water we pull out of it is almost nothing compared to the entire sea'; (2) https://wisequest.org/qa/how-to-find-inner-peace/ (content/qa/how-to-find-inner-peace.mdx line 23): change 'One of the advice of the Prophet Muhammad (peace be upon him) was:' to 'One piece of advice from the Prophet Muhammad (peace be upon him) was:'; (3) https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx line 30): change 'our both humble origins' to 'both our humble origins'; (4) https://wisequest.org/qa/does-god-care-about-us/ (content/qa/does-god-care-about-us.mdx line 96): change 'The all mighty God, is the most Merciful' to 'The all-mighty God is the most Merciful'."
+ },
+ {
+  "date": "2026-12-11",
+  "theme": "clarity",
+  "page": "/learn/muhammad/",
+  "title": "Clearer titles and picture descriptions on the Prophet Muhammad page (Step 1 of 3)",
+  "slack_ts": "1797014769.483779",
+  "sent_at": 1797014776,
+  "todo": "On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx) change only these titles and alt texts, no other change (Step 1 of 3 of backlog B3). (1) Download titles: line 71 'muhammad bible eng' -> 'Prophet Muhammad ﷺ in the Bible (English, PDF)'; line 79 '300 authentic miracles of muhammad pbuh eng' -> '300 Authentic Miracles of Prophet Muhammad ﷺ (English, PDF)'; line 75 'Noor Book.com 200 حديث ذهبي 2' -> '200 حديث ذهبي (200 Golden Hadith, Arabic, PDF)'; line 26 'When the Moon Split PDF' -> 'When the Moon Split (PDF)'. Keep every href unchanged. (2) Alt text: look at each image and write a short accurate description (under 125 characters, starting with what is shown): line 69 /wp/2025-03-prophet-mohammad-sample-teachings-1.jpg and line 85 /wp/2022-08-chinese-emperor-poem-about-prophet-mohammad.jpeg. Do not describe text you cannot read, and do not alter or add any Quran or hadith wording.",
+  "reminder": "Q4",
+  "backlog_id": "B3"
+ },
+ {
+  "date": "2026-12-12",
+  "theme": "accessibility",
+  "page": "/purpose-of-life/",
+  "title": "Fix the Purpose of Life page on phones (Step 1 of 2)",
+  "slack_ts": "1797084581.320499",
+  "sent_at": 1797084594,
+  "todo": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx lines 18-20) make this change only (Step 1 of 2 of backlog B5): replace the raw link line '[http://www.islamicbulletin.org/audio/english/purpose\\_english.mp3](http://www.islamicbulletin.org/audio/english/purpose\\_english.mp3)' with a short link '[Listen to the talk (audio)](http://www.islamicbulletin.org/audio/english/purpose_english.mp3)' keeping the same address, and turn the heading '## Click below to listen to a very interesting talk about the purpose of life:' into a plain sentence 'Listen to a talk about the purpose of life:'. Then check at 390 px width that the page no longer scrolls sideways. Do not change any Quran quote or other text.",
+  "reminder": "D4",
+  "backlog_id": "B5"
+ },
+ {
+  "date": "2026-12-13",
+  "theme": "engagement",
+  "page": "/learn/jesus/",
+  "title": "A \"Have a question?\" box at the end of the Jesus page (Step 1 of 2)",
+  "slack_ts": "1797170983.080219",
+  "sent_at": 1797170989,
+  "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx) add, at the very end after the \"Finding Jesus through Islam\" list, a short closing box (Step 1 of 2 of backlog B12) titled \"Have a question?\" with one calm sentence such as \"If something here raised a question, we are glad to help.\" and two links with descriptive text: \"Contact us\" (https://wisequest.org/contact/) and \"Questions & Answers\" (https://wisequest.org/qa/). Reuse an existing callout/card style from the site so it looks consistent, and check it at 390 px width. Do not add or change any Quran, hadith or other religious text.",
+  "reminder": "Q14",
+  "backlog_id": "B12"
+ },
+ {
+  "date": "2026-12-14",
+  "theme": "navigation",
+  "page": "/get-involved/dawah-toolkit/",
+  "title": "An \"In this toolkit\" list at the top of the Dawah Toolkit",
+  "slack_ts": "1797257394.385219",
+  "sent_at": 1797257401,
+  "todo": "On https://wisequest.org/get-involved/dawah-toolkit/ (content/pages/get-involved/dawah-toolkit.mdx) add, directly under the introduction paragraph and before the first ## heading, a short \"In this toolkit\" list (bold line or plain sentence, not a ## heading) with 5 jump links using the existing heading anchors: Daees Handbook (#daees-handbook), Detailed Dawah guide (#detailed-dawah-guide), Free Quran signs (#free-quran-signs), Welcome notes for new Muslims (#welcome-notes-for-new-muslims), Prayer and supplication (#prayer-and-supplication). Confirm each anchor works in the built page and the list looks good at 390 px width. Do not change any download, title, file or religious text.",
+  "reminder": "Q18",
+  "backlog_id": "B27"
+ },
+ {
+  "date": "2026-12-15",
+  "theme": "seo",
+  "page": "/qa/is-life-a-punishment-for-original-sin/",
+  "title": "Link the two sin-and-forgiveness answers to each other and to the Jesus page",
+  "slack_ts": "1797343787.365809",
+  "sent_at": 1797343794,
+  "reminder": "D5",
+  "backlog_id": "B23",
+  "todo": "On https://wisequest.org/qa/is-life-a-punishment-for-original-sin/ (content/qa/is-life-a-punishment-for-original-sin.mdx) add, at the very end (after the last image), one short line: 'Related: [Does God forgive sins without a blood sacrifice?](/qa/does-god-forgive-without-blood-sacrifice) and [What Muslims believe about Jesus (peace be upon him)](/learn/jesus)'. Then on https://wisequest.org/qa/does-god-forgive-without-blood-sacrifice/ (content/qa/does-god-forgive-without-blood-sacrifice.mdx) add after the existing 'See [Is this life a punishment for the sin of Adam?]' sentence a new line: 'Related: [What Muslims believe about Jesus (peace be upon him)](/learn/jesus)'. Use descriptive link text only; do not change any Quran text, verses, images or other wording. Match how internal links are written elsewhere in the file (no trailing-slash change needed if the build link check passes)."
+ },
+ {
+  "date": "2026-12-16",
+  "theme": "seo",
+  "page": "/",
+  "title": "Register wisequest.org with Google and Bing",
+  "slack_ts": "1797429887.330529",
+  "sent_at": 1797429892,
+  "kind": "input",
+  "input_type": "decision",
+  "reminder": "D14",
+  "backlog_id": "B22",
+  "todo": "On https://wisequest.org/ : an owner replied about registering the site in Google Search Console and Bing Webmaster Tools. If the reply is C with a verification tag, add that tag to the homepage metadata (app/layout.tsx metadata.verification, google and/or other.msvalidate.01) and release; if A or B, just mark backlog B22 done/step progressed and thank them. Do not invent tag values."
+ },
+ {
+  "date": "2026-12-17",
+  "theme": "accessibility",
+  "page": "/learn/quran/",
+  "title": "Make two links on the Quran page clearer",
+  "slack_ts": "1797516385.888949",
+  "sent_at": 1797516393,
+  "reminder": "D8",
+  "backlog_id": "B7",
+  "todo": "On https://wisequest.org/learn/quran/ (content/pages/learn/quran.mdx) make two link fixes. (1) Line ~21: change '[Join our Quran Study Group – Explore timeless wisdom in a respectful, enriching environment. Click here](/local)' so only 'Join our Quran Study Group' is the link and the rest is plain text, e.g. '[Join our Quran Study Group](/local): explore timeless wisdom in a respectful, enriching environment.' (keep the sentence 'Interested in learning more about the Holy Quran?' before it; no 'Click here'). (2) Last line (~124): change '\\*credit: [https://www.islamfaith.com/prove-the-quran-from-god/](https://www.islamfaith.com/prove-the-quran-from-god/)' to 'Credit: [islamfaith.com, Prove the Quran is from God](https://www.islamfaith.com/prove-the-quran-from-god/)', same URL. Do not change any Quran text, verses, videos or other wording."
+ },
+ {
+  "date": "2026-12-19",
+  "theme": "clarity",
+  "page": "/purpose-of-life/",
+  "title": "Fill the empty Key points box on Purpose of Life",
+  "slack_ts": "1797689090.173699",
+  "sent_at": 1797689098,
+  "todo": "On https://wisequest.org/purpose-of-life/ (content/pages/purpose-of-life.mdx): add a 'summary:' list of 4 short key points to the page's front matter (the same way content/pages/learn/muhammad.mdx does) so the Key points box is no longer empty. Write them only from the page's own text: (1) We were once nothing to speak of, which leads us to ask who brought us into being. (2) Everyone asks who they are, why they are here and what happens after death. (3) The Quran says we were created to worship God, and worship covers every part of life, not only rituals. (4) Knowing this gives purpose and a responsibility to take care of the world. Do not add, move or reword any Quran quote, and do not change the videos or other content. Backlog item B28.",
+  "reminder": "Q13",
+  "backlog_id": "B28"
+ },
+ {
+  "date": "2026-12-20",
+  "theme": "seo",
+  "page": "/learn/muhammad/teachings/",
+  "title": "Send an old teachings link to the right page",
+  "slack_ts": "1797775588.013889",
+  "sent_at": 1797775595,
+  "reminder": "D9",
+  "backlog_id": "B29",
+  "todo": "On https://wisequest.org/learn/muhammad/teachings/ : add the old WordPress address \"/sample-teachings-of-proph-mohammad\" to lib/redirects.ts (OLD_TO_NEW) pointing to \"/learn/muhammad/teachings\", next to the existing \"/muhammad/understanding-the-mercy-of-prophet-muhammad-pbuh\" entry. Then run the build and confirm the built redirect page exists for the old address (with and without the trailing slash) and that it leads to the teachings page. No visible change to the page, no change to Quran or hadith text."
+ },
+ {
+  "date": "2026-12-21",
+  "theme": "engagement",
+  "page": "/learn/jesus/",
+  "title": "Lead Jesus page readers to the questions they ask next",
+  "slack_ts": "1797861891.765339",
+  "sent_at": 1797861898,
+  "reminder": "D12",
+  "backlog_id": "B12",
+  "todo": "On https://wisequest.org/learn/jesus/ (content/pages/learn/jesus.mdx): at the very end of the page, after the \"Finding Jesus through Islam\" list, add a short closing section with the heading \"## Questions readers often ask next\" (an H2). Under it add one introductory sentence, then a list of two links: [Does God forgive sins without a blood sacrifice?](/qa/does-god-forgive-without-blood-sacrifice) and [Is life a punishment for original sin?](/qa/is-life-a-punishment-for-original-sin). Then one line: \"Have your own question? [Ask us](/contact), we will gladly answer.\" Use only plain links, no new Quran or Bible text, and do not change any existing content, videos or the comparison chart. Check the build and links. Backlog item B12 step 1."
+ },
+ {
+  "date": "2026-12-22",
+  "theme": "navigation",
+  "page": "/start/",
+  "title": "Link the new ERP page from the Start page",
+  "slack_ts": "1797948301.264399",
+  "sent_at": 1797948305,
+  "reminder": "D2",
+  "todo": "On https://wisequest.org/start/ (content/pages/start.mdx): at the end of the \"Why it matters\" section, right after the paragraph ending \"...turn sincerely to your Creator and ask Him to guide you.\" and before the \"## A personal journey\" heading, add one new short paragraph: \"We plan carefully for retirement; [have you planned for what comes after this life?](/learn/erp)\". Change nothing else: do not touch the Quran/hadith Verse block, videos or any other text. Check the build and links."
+ },
+ {
+  "date": "2026-12-23",
+  "theme": "content",
+  "page": "/new-muslims/how-to-pray/",
+  "title": "A step-by-step prayer video for How to Pray",
+  "kind": "input",
+  "input_type": "video",
+  "slack_ts": "1798034689.705319",
+  "sent_at": 1798034695,
+  "reminder": "D7",
+  "backlog_id": "B25",
+  "todo": "On https://wisequest.org/new-muslims/how-to-pray/ (content/pages/new-muslims/how-to-pray.mdx): add the YouTube video whose link was sent in reply to this request, as one embedded video in a new short section titled \"Watch: how to pray step by step\" placed after the intro and before \"## Prayer booklet\", with a clear plain title. Add the video only if it is calm, short, English or with English subtitles, from a trusted teacher; otherwise ask in the thread. Do not change any other text or the booklet and app links. Check build and links."
+ },
+ {
+  "date": "2026-12-24",
+  "theme": "seo",
+  "page": "/learn/search-for-truth/",
+  "title": "Give “The Search for Truth” a search description",
+  "slack_ts": "1798121196.903749",
+  "sent_at": 1798121204,
+  "reminder": "D6",
+  "backlog_id": "B15",
+  "todo": "On https://wisequest.org/learn/search-for-truth/ (content/pages/learn/search-for-truth.mdx): the front matter has an empty description (description: ''). Replace it with: description: 'Choosing a religion should be a search for truth, not a matter of taste. Explore a personal journey and two talks made for sincere seekers of truth.' (148 characters, written only from the page's own summary). Keep the title, summary, all page text, videos and Quran/hadith wording unchanged. Run the build and confirm the built page has a meta description with this text. Backlog B15 step 1 of 3."
+ }
 ]
