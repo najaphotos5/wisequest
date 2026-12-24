@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.76.02 — 2026-12-24 (patch)
+
+- Request #99: /next/ home: real section titles, removed the how-it-works steps and the 'open about who we are' card
+
 ## v01.76.01 — 2026-12-24 (patch)
 
 - What is Islam?: warmer photo under The Five Pillars of Islam
