@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.74.01 — 2026-12-24 (patch)
+
+- Search for Truth page: added a search description
+
 ## v01.74.00 — 2026-12-24 (minor)
 
 - Request #99 stage 1: private noindex preview of the new site at /next/ with a Prophet Muhammad section
