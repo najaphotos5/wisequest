@@ -2825,7 +2825,7 @@
   },
   {
    "id": 99,
-   "status": "queued",
+   "status": "done",
    "source": "slack",
    "slack": {
     "channel": "C0CRK8CL3QE",
@@ -2835,13 +2835,14 @@
    "theme": "other",
    "page": "",
    "title": "Build a new restructured site in a temporary location for approval",
-   "summary": "",
+   "summary": "Private /next/ preview built in 3 stages; stage 3 gave it a new bright design",
    "steps": {
     "received": "2026-12-24T07:19:39Z",
     "question": "2026-12-24T08:02:46Z",
     "answered": "2026-12-24T16:02:41Z",
     "queued": "2026-12-24T16:02:41Z",
-    "followup": "2026-12-24T17:48:40Z"
+    "followup": "2026-12-24T19:12:00Z",
+    "live": "2026-12-24T19:44:00Z"
    },
    "tasks": [
     {
@@ -2879,8 +2880,19 @@
     {
      "n": 3,
      "title": "Stage 3: remaining pages, polish and SEO of the /next/ preview",
-     "status": "queued",
-     "details": "Continue request #99: restructure the other sections in /next/, prophecies, character stories, recommended reads; mobile and SEO check. FOLLOW-UP (2026-12-24, contact): stage 1 leaned too heavily on the existing site. Do NOT limit the new site to existing content, style or structure: research independently, choose the most current, convincing, logical sequence of topics, add/remove sections freely. Tone: warm, friendly, caring. Purpose: present Islam in the best way, supported by logic and evidence, and answer hard/hot questions convincingly. Suggested style (use if judged good): 'familiar concept -> unexpected question' hooks (career, money, retirement, health, education, time, success, legacy) and the flow universal question -> reflection -> deeper question -> Islamic perspective -> invitation to explore. Do NOT disguise the Islamic nature of the site. Stage 2 delivered: /next/ home (question-led), /next/life-success, /next/questions (eight hooks), /next/aisha. Still to do: turn the other 7 hooks into full journeys, more hot-topic answers (each with sourced wording; ask owners for sources before quoting hadith), prophecies, character stories, Martin Lings book decision, mobile+SEO check."
+     "status": "done",
+     "details": "Continue request #99: restructure the other sections in /next/, prophecies, character stories, recommended reads; mobile and SEO check. FOLLOW-UP (2026-12-24, contact): stage 1 leaned too heavily on the existing site. Do NOT limit the new site to existing content, style or structure: research independently, choose the most current, convincing, logical sequence of topics, add/remove sections freely. Tone: warm, friendly, caring. Purpose: present Islam in the best way, supported by logic and evidence, and answer hard/hot questions convincingly. Suggested style (use if judged good): 'familiar concept -> unexpected question' hooks (career, money, retirement, health, education, time, success, legacy) and the flow universal question -> reflection -> deeper question -> Islamic perspective -> invitation to explore. Do NOT disguise the Islamic nature of the site. Stage 2 delivered: /next/ home (question-led), /next/life-success, /next/questions (eight hooks), /next/aisha. Still to do: turn the other 7 hooks into full journeys, more hot-topic answers (each with sourced wording; ask owners for sources before quoting hadith), prophecies, character stories, Martin Lings book decision, mobile+SEO check. FOLLOW-UPS (2026-12-24, contact, 3 messages): (1) PHOTOS: never use grim or dark photos; always use images with a positive overall colour tone, appealing and inviting to a general audience (applies to all new work, /next/ first). (2) PRIORITY: this is an experimental task, not very high priority (mark low). (3) DESIGN: stage 2 kept the same website design. The request was to research and suggest the best trendy, appealing STYLE AND DESIGN as well as the content: give /next/ its own new visual design (bright, warm, modern; different from the live site's look), not only new text.",
+     "low": true,
+     "steps": {
+      "started": "2026-12-24T19:12:00Z",
+      "checked": "2026-12-24T19:30:00Z",
+      "live": "2026-12-24T19:44:00Z"
+     },
+     "pr": 115,
+     "merge_sha": "582ccf73f57481091b14dc20a5f3cac5bc53de36",
+     "version_before": "v01.75.00",
+     "version": "v01.76.00",
+     "live_url": "https://wisequest.org/next/"
     }
    ],
    "card_ts": "1798099375.034959"
@@ -3977,11 +3989,17 @@
    "sent_at": 1798121204,
    "reminders": 0,
    "closed": true
+  },
+  {
+   "key": "d99.3",
+   "kind": "done",
+   "ts": "1798139492.152519",
+   "request_id": 99,
+   "sent_at": 1798139492,
+   "closed": false
   }
  ],
- "queue": [
-  "99.3"
- ],
+ "queue": [],
  "recent_phrases": [
   "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u062f\u0645\u062a\u0645 \u0628\u062e\u064a\u0631",
   "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u0637\u0644\u0628",
@@ -4033,11 +4051,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798138908,
-  "run": "2026-12-24T19:01Z"
- },
- "last_run_at": 1798135920,
+ "lock": null,
+ "last_run_at": 1798139506,
  "health": {
   "failures": 0
  },
@@ -4074,7 +4089,7 @@
   }
  },
  "slack": {
-  "last_read": 1798135920,
+  "last_read": 1798139506,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -4278,7 +4293,10 @@
    "1798134520.401579",
    "1798134599.052289",
    "1798134709.068859",
-   "1798134796.474319"
+   "1798134796.474319",
+   "1798137367.101309",
+   "1798137814.464319",
+   "1798138269.105829"
   ],
   "owners": [
    "U0CRQTX6QCC"
