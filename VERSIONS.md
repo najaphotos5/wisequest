@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-24 02:10 UTC._
+_Updated 2026-12-24 03:08 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.73.02](https://github.com/najaphotos5/wisequest/commit/991a819943b7d243003dc050deebf4fb691965af) | 2026-12-24 | Why can't we see God: no first-person wording, new point 7, next-step card (request #95) | [#95.2](REQUESTS.md#request-95) |
 | [v01.73.01](https://github.com/najaphotos5/wisequest/commit/f90f45a79a70b162f29cefab509aee634ca07938) | 2026-12-24 | Moved the ERP card to the top of the Learn page | [#98.1](REQUESTS.md#request-98) |
 | [v01.73.00](https://github.com/najaphotos5/wisequest/commit/0f279081dfb113a2bbe08467aef77ebfd0ea9123) | 2026-12-24 | Removed the AI Insights and Palestine pages and cards from Learn | [#97.1](REQUESTS.md#request-97) |
 | [v01.72.00](https://github.com/najaphotos5/wisequest/commit/807495c0b158a4e952c5004b459d3ba56ceffe56) | 2026-12-24 | Added a step-by-step prayer video to How to Pray | [#96.1](REQUESTS.md#request-96) |
@@ -57,4 +58,3 @@ _Updated 2026-12-24 02:10 UTC._
 | [v01.57.00](https://github.com/najaphotos5/wisequest/commit/355d4faab50b3c393c8549e8939e4d8bb0af1d29) | 2026-12-11 | Bot: moved from #main to #general (Slack's permanent channel); guide re-pinned, relay, scripts, skills and cloud tasks updated |  |
 | [v01.56.03](https://github.com/najaphotos5/wisequest/commit/f6747ec8438cae0966f1afda72740319d776ece0) | 2026-12-11 | Bot: new #resources channel with the pinned links message (website, guide, GitHub, logs, analytics, admin) |  |
 | [v01.56.02](https://github.com/najaphotos5/wisequest/commit/de7b00a031f1ae4444af1cf991c4ae011fbe1ca3) | 2026-12-11 | Bot: the hourly run also checks replies and reactions on posts from the last 14 days; old channel name restored in notes |  |
-| [v01.56.01](https://github.com/najaphotos5/wisequest/commit/118d11d74dce2806595a807535cf0ee23377538e) | 2026-12-11 | Bot: Slack /todo wakes the hourly assistant at once (comment on the locked wake-up issue #70 fires its GitHub trigger) |  |
