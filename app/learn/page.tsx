@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default async function LearnIndex() {
   const pages = (await listPages("pages")).filter((p) => p.slug.startsWith("learn/") || p.slug === "purpose-of-life" || p.slug.startsWith("start"));
-  const order = ["start", "start/god", "purpose-of-life", "learn/quran", "learn/muhammad", "learn/muhammad/teachings", "learn/jesus", "learn/women", "learn/why-cant-we-see-god", "learn/history", "learn/erp"];
+  const order = ["learn/erp", "learn/search-for-truth", "start", "start/god", "purpose-of-life", "learn/quran", "learn/muhammad", "learn/muhammad/teachings", "learn/jesus", "learn/women", "learn/why-cant-we-see-god", "learn/history"];
   pages.sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
   return (
     <>
