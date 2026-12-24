@@ -67,6 +67,9 @@
   "1797429887.330529": {},
   "1797948301.264399": {
    "+1": 1
+  },
+  "1798121196.903749": {
+   "+1": 1
   }
  },
  "adoptions": [
@@ -212,6 +215,12 @@
    "suggestion_ts": "1797948301.264399",
    "request_id": 87,
    "date": "2026-12-22",
+   "via": "reaction"
+  },
+  {
+   "suggestion_ts": "1798121196.903749",
+   "request_id": 100,
+   "date": "2026-12-24",
    "via": "reaction"
   }
  ],
@@ -851,6 +860,13 @@
    "date": "2026-12-24",
    "theme": "other",
    "page": "",
+   "reverted": false
+  },
+  {
+   "request_id": 100,
+   "date": "2026-12-24",
+   "theme": "other",
+   "page": "/learn/search-for-truth/",
    "reverted": false
   }
  ]
