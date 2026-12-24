@@ -257,7 +257,7 @@
   "56": {
    "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
    "tasks": {
-    "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+    "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
    }
   },
   "58": {
@@ -590,8 +590,16 @@
   },
   "97": {
    "asked": "Remove the AI Insights and Palestine cards and pages from Learn.",
-   "tasks": {},
-   "steps": {}
+   "tasks": {
+    "1": "Removed the AI Insights and Palestine pages, cards, menu item and photos; old addresses now redirect to Learn."
+   },
+   "steps": {
+    "received": "2026-12-23T22:46:32Z",
+    "queued": "2026-12-23T23:10:31Z",
+    "started": "2026-12-24T01:10:29Z",
+    "checked": "2026-12-24T01:10:29Z",
+    "live": "2026-12-24T01:10:29Z"
+   }
   },
   "98": {
    "asked": "Move the ERP card to the top of Learn.",
