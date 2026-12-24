@@ -2,13 +2,23 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-24 16:12 UTC._
+_Updated 2026-12-24 17:16 UTC._
+
+## Request 100
+
+**Search for Truth page: added a search description**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-24 | [v01.74.00](https://github.com/najaphotos5/wisequest/commit/2fd7b518432729ed6e7b0cfccc89ffe8d6bf0e54) → [v01.74.01](https://github.com/najaphotos5/wisequest/commit/04a8799a5adf990c04d89b2bb98f9c766c19e6f2) | Search for Truth page: added a search description | [changes](https://github.com/najaphotos5/wisequest/compare/2fd7b5184327...04a8799a5adf) · [PR #113](https://github.com/najaphotos5/wisequest/pull/113) |
 
 ## Request 99
 
 **Request #99 stage 1: private noindex preview at /next/ with Prophet Muhammad section**
 
-Status: 🤔 On hold
+Status: ⏳ Waiting
 
 **Asked:** Build a new, restructured WiseQuest site (Prophet section, new Q&A topics) in a temporary location for approval.
 
@@ -18,7 +28,8 @@ Status: 🤔 On hold
 |---|---|---|---|---|
 | task 1 | 2026-12-24 | [v01.73.02](https://github.com/najaphotos5/wisequest/commit/991a819943b7d243003dc050deebf4fb691965af) → [v01.74.00](https://github.com/najaphotos5/wisequest/commit/2fd7b518432729ed6e7b0cfccc89ffe8d6bf0e54) | Request #99 stage 1: private noindex preview at /next/ with Prophet Muhammad section | [changes](https://github.com/najaphotos5/wisequest/compare/991a819943b7...2fd7b5184327) · [PR #112](https://github.com/najaphotos5/wisequest/pull/112) |
 
-- Task 1: 🤔 On hold.
+- Task 2: ⏳ Waiting.
+- Task 3: ⏳ Waiting.
 
 ## Request 98
 
