@@ -3858,7 +3858,9 @@
    "kind": "done",
    "ts": "1798074635.908259",
    "request_id": 97,
-   "sent_at": 1798074640
+   "sent_at": 1798074640,
+   "closed": true,
+   "followed_up": true
   }
  ],
  "queue": [],
@@ -3913,11 +3915,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798084901,
-  "run": "2026-12-24T04:01Z"
- },
- "last_run_at": 1798081724,
+ "lock": null,
+ "last_run_at": 1798084954,
  "health": {
   "failures": 0
  },
@@ -3954,7 +3953,7 @@
   }
  },
  "slack": {
-  "last_read": 1798081724,
+  "last_read": 1798084954,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
