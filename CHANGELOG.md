@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.73.01 — 2026-12-24 (patch)
+
+- Moved the ERP card to the top of the Learn page, before The Search for Truth
+
 ## v01.73.00 — 2026-12-24 (minor)
 
 - Removed the AI Insights and Palestine pages and cards from Learn
