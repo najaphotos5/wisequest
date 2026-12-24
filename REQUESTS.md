@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-24 20:09 UTC._
+_Updated 2026-12-24 21:02 UTC._
 
 ## Request 101
 
@@ -504,17 +504,13 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-12 | [v01.58.01](https://github.com/najaphotos5/wisequest/commit/7fe0ce22fd36e86991bc46b4ac943feaca423ac5) → [v01.58.02](https://github.com/najaphotos5/wisequest/commit/d61b15f1cc3cfda3fc306f73509e94e1fddf049e) | Replaced the raw audio address with a short link and turned the heading into a plain sentence. | [changes](https://github.com/najaphotos5/wisequest/compare/7fe0ce22fd36...d61b15f1cc3c) · [PR #72](https://github.com/najaphotos5/wisequest/pull/72) |
+| task 1 | 2026-12-12 | — → [v01.58.02](https://github.com/najaphotos5/wisequest/commit/d61b15f1cc3cfda3fc306f73509e94e1fddf049e) | Replaced the raw audio address with a short link and turned the heading into a plain sentence. | [changes](https://github.com/najaphotos5/wisequest/commit/d61b15f1cc3cfda3fc306f73509e94e1fddf049e) · [PR #72](https://github.com/najaphotos5/wisequest/pull/72) |
 
 ## Request 64
 
-**Clearer download titles and picture descriptions on the Prophet Muhammad page**
+**Prophet Muhammad page: clearer download titles and alt texts**
 
 Status: ✅ Done
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-12 | — → [v01.58.01](https://github.com/najaphotos5/wisequest/commit/7fe0ce22fd36e86991bc46b4ac943feaca423ac5) | Clearer download titles and picture descriptions on the Prophet Muhammad page | [changes](https://github.com/najaphotos5/wisequest/commit/7fe0ce22fd36e86991bc46b4ac943feaca423ac5) · [PR #71](https://github.com/najaphotos5/wisequest/pull/71) |
 
 ## Request 63
 

@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-24 20:09 UTC._
+_Updated 2026-12-24 21:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-24 20:09 UTC._
 | [v01.58.04](https://github.com/najaphotos5/wisequest/commit/27631f7613eb510e11f2abf544b7b40a732083fa) | 2026-12-13 | Bot: only the main developer contact is pinged on Slack (ideas, reports and analysis, replies to his messages, alerts) |  |
 | [v01.58.03](https://github.com/najaphotos5/wisequest/commit/ac10494e97c0ac57bb7b975bfb20a0d417d314c5) | 2026-12-13 | Jesus page: removed the phrase "is alive with God" from the return sentence | [#66.1](REQUESTS.md#request-66) |
 | [v01.58.02](https://github.com/najaphotos5/wisequest/commit/d61b15f1cc3cfda3fc306f73509e94e1fddf049e) | 2026-12-12 | Purpose of Life page: short audio link and plain sentence | [#65.1](REQUESTS.md#request-65) |
-| [v01.58.01](https://github.com/najaphotos5/wisequest/commit/7fe0ce22fd36e86991bc46b4ac943feaca423ac5) | 2026-12-12 | Clearer download titles and picture descriptions on the Prophet Muhammad page | [#64.1](REQUESTS.md#request-64) |
