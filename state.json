@@ -2840,7 +2840,8 @@
     "received": "2026-12-24T07:19:39Z",
     "question": "2026-12-24T08:02:46Z",
     "answered": "2026-12-24T16:02:41Z",
-    "queued": "2026-12-24T16:02:41Z"
+    "queued": "2026-12-24T16:02:41Z",
+    "followup": "2026-12-24T17:48:40Z"
    },
    "tasks": [
     {
@@ -2861,15 +2862,25 @@
     },
     {
      "n": 2,
-     "title": "Stage 2: Q&A hot topics in the /next/ preview (incl. the marriage of the Prophet \ufdfa to Aisha, misinformation), with sourced wording",
-     "status": "queued",
-     "details": "Continue request #99 in /next/ (noindex): new Q&A topics, sourced; never invent Quran/hadith; ask for sources if needed."
+     "title": "Stage 2: question-led home, journeys and the Aisha answer in /next/",
+     "status": "done",
+     "details": "Continue request #99 in /next/ (noindex): new Q&A topics, sourced; never invent Quran/hadith; ask for sources if needed. FOLLOW-UP (2026-12-24, contact): stage 1 leaned too heavily on the existing site. Do NOT limit the new site to existing content, style or structure: research independently, choose the most current, convincing, logical sequence of topics, add/remove sections freely. Tone: warm, friendly, caring. Purpose: present Islam in the best way, supported by logic and evidence, and answer hard/hot questions convincingly. Suggested style (use if judged good): 'familiar concept -> unexpected question' hooks (career, money, retirement, health, education, time, success, legacy) and the flow universal question -> reflection -> deeper question -> Islamic perspective -> invitation to explore. Do NOT disguise the Islamic nature of the site.",
+     "pr": 114,
+     "merge_sha": "8662de3f123134cd6f17e5df15104afef13870c1",
+     "version_before": "v01.74.01",
+     "version": "v01.75.00",
+     "live_url": "https://wisequest.org/next/",
+     "steps": {
+      "started": "2026-12-24T18:05:00Z",
+      "checked": "2026-12-24T18:20:00Z",
+      "live": "2026-12-24T18:11:34Z"
+     }
     },
     {
      "n": 3,
      "title": "Stage 3: remaining pages, polish and SEO of the /next/ preview",
      "status": "queued",
-     "details": "Continue request #99: restructure the other sections in /next/, prophecies, character stories, recommended reads; mobile and SEO check."
+     "details": "Continue request #99: restructure the other sections in /next/, prophecies, character stories, recommended reads; mobile and SEO check. FOLLOW-UP (2026-12-24, contact): stage 1 leaned too heavily on the existing site. Do NOT limit the new site to existing content, style or structure: research independently, choose the most current, convincing, logical sequence of topics, add/remove sections freely. Tone: warm, friendly, caring. Purpose: present Islam in the best way, supported by logic and evidence, and answer hard/hot questions convincingly. Suggested style (use if judged good): 'familiar concept -> unexpected question' hooks (career, money, retirement, health, education, time, success, legacy) and the flow universal question -> reflection -> deeper question -> Islamic perspective -> invitation to explore. Do NOT disguise the Islamic nature of the site. Stage 2 delivered: /next/ home (question-led), /next/life-success, /next/questions (eight hooks), /next/aisha. Still to do: turn the other 7 hooks into full journeys, more hot-topic answers (each with sourced wording; ask owners for sources before quoting hadith), prophecies, character stories, Martin Lings book decision, mobile+SEO check."
     }
    ],
    "card_ts": "1798099375.034959"
@@ -3969,7 +3980,6 @@
   }
  ],
  "queue": [
-  "99.2",
   "99.3"
  ],
  "recent_phrases": [
@@ -4023,11 +4033,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798135301,
-  "run": "2026-12-24T18:01Z"
- },
- "last_run_at": 1798132600,
+ "lock": null,
+ "last_run_at": 1798135920,
  "health": {
   "failures": 0
  },
@@ -4064,7 +4071,7 @@
   }
  },
  "slack": {
-  "last_read": 1798132600,
+  "last_read": 1798135920,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -4264,7 +4271,11 @@
    "1798126072.984659",
    "1798126444.541369",
    "1798127117.772489",
-   "1798078211.901089"
+   "1798078211.901089",
+   "1798134520.401579",
+   "1798134599.052289",
+   "1798134709.068859",
+   "1798134796.474319"
   ],
   "owners": [
    "U0CRQTX6QCC"
