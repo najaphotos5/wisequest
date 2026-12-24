@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.72.00 — 2026-12-24 (minor)
+
+- Added a step-by-step prayer video to How to Pray
+
 ## v01.71.01 — 2026-12-23 (patch)
 
 - Why can't we see God page rewritten for a general audience
