@@ -2,7 +2,17 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-24 19:11 UTC._
+_Updated 2026-12-24 20:09 UTC._
+
+## Request 101
+
+**What is Islam?: warmer photo under The Five Pillars of Islam**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-24 | [v01.76.00](https://github.com/najaphotos5/wisequest/commit/582ccf73f57481091b14dc20a5f3cac5bc53de36) → [v01.76.01](https://github.com/najaphotos5/wisequest/commit/48482cba86692052d49da12352937e60cbc02196) | What is Islam?: warmer photo under The Five Pillars of Islam | [changes](https://github.com/najaphotos5/wisequest/compare/582ccf73f574...48482cba8669) · [PR #116](https://github.com/najaphotos5/wisequest/pull/116) |
 
 ## Request 100
 
@@ -18,7 +28,7 @@ Status: ✅ Done
 
 **Request #99 stage 1: private noindex preview at /next/ with Prophet Muhammad section**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
 **Asked:** Build a new, restructured WiseQuest site (Prophet section, new Q&A topics) in a temporary location for approval.
 
@@ -28,9 +38,7 @@ Status: ⏳ Waiting
 |---|---|---|---|---|
 | task 1 | 2026-12-24 | [v01.73.02](https://github.com/najaphotos5/wisequest/commit/991a819943b7d243003dc050deebf4fb691965af) → [v01.74.00](https://github.com/najaphotos5/wisequest/commit/2fd7b518432729ed6e7b0cfccc89ffe8d6bf0e54) | Request #99 stage 1: private noindex preview at /next/ with Prophet Muhammad section | [changes](https://github.com/najaphotos5/wisequest/compare/991a819943b7...2fd7b5184327) · [PR #112](https://github.com/najaphotos5/wisequest/pull/112) |
 | task 2 | 2026-12-24 | [v01.74.01](https://github.com/najaphotos5/wisequest/commit/04a8799a5adf990c04d89b2bb98f9c766c19e6f2) → [v01.75.00](https://github.com/najaphotos5/wisequest/commit/8662de3f123134cd6f17e5df15104afef13870c1) | Private /next/ preview: question-led home, first journey, eight hooks page and a sourced Aisha answer. | [changes](https://github.com/najaphotos5/wisequest/compare/04a8799a5adf...8662de3f1231) · [PR #114](https://github.com/najaphotos5/wisequest/pull/114) |
-| task 3 | 2026-12-24 | [v01.75.00](https://github.com/najaphotos5/wisequest/commit/8662de3f123134cd6f17e5df15104afef13870c1) → [v01.76.00](https://github.com/najaphotos5/wisequest/commit/582ccf73f57481091b14dc20a5f3cac5bc53de36) | Request #99 stage 3: new bright 'Sunrise' design for the private /next/ preview | [changes](https://github.com/najaphotos5/wisequest/compare/8662de3f1231...582ccf73f574) · [PR #115](https://github.com/najaphotos5/wisequest/pull/115) |
-
-- Task 3: ⏳ Waiting.
+| task 3 | 2026-12-24 | [v01.75.00](https://github.com/najaphotos5/wisequest/commit/8662de3f123134cd6f17e5df15104afef13870c1) → [v01.76.00](https://github.com/najaphotos5/wisequest/commit/582ccf73f57481091b14dc20a5f3cac5bc53de36) | Gave the private /next/ preview its own bright Sunrise design with light photos. | [changes](https://github.com/najaphotos5/wisequest/compare/8662de3f1231...582ccf73f574) · [PR #115](https://github.com/najaphotos5/wisequest/pull/115) |
 
 ## Request 98
 
@@ -506,7 +514,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-12 | [v01.58.00](https://github.com/najaphotos5/wisequest/commit/86bc1bc14cf5991eefd01228dfa15fa87ff48b2f) → [v01.58.01](https://github.com/najaphotos5/wisequest/commit/7fe0ce22fd36e86991bc46b4ac943feaca423ac5) | Clearer download titles and picture descriptions on the Prophet Muhammad page | [changes](https://github.com/najaphotos5/wisequest/compare/86bc1bc14cf5...7fe0ce22fd36) · [PR #71](https://github.com/najaphotos5/wisequest/pull/71) |
+| task 1 | 2026-12-12 | — → [v01.58.01](https://github.com/najaphotos5/wisequest/commit/7fe0ce22fd36e86991bc46b4ac943feaca423ac5) | Clearer download titles and picture descriptions on the Prophet Muhammad page | [changes](https://github.com/najaphotos5/wisequest/commit/7fe0ce22fd36e86991bc46b4ac943feaca423ac5) · [PR #71](https://github.com/najaphotos5/wisequest/pull/71) |
 
 ## Request 63
 
