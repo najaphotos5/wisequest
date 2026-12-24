@@ -21,14 +21,6 @@ const hooks = [
   { lead: "Legacy", question: "Your résumé tells people what you accomplished. What will your legacy say about who you were?", tone: "peach" },
 ];
 
-const steps = [
-  ["A question we all share", "Something from ordinary life that everyone recognises."],
-  ["A moment to reflect", "What we usually do, and what we usually overlook."],
-  ["A deeper question", "The one underneath the first."],
-  ["What Islam teaches", "The answer of the prophets, with its source shown, so you can check it."],
-  ["An invitation to explore", "One next step, whenever you are ready."],
-];
-
 export default function NextHome() {
   return (
     <div className="nx">
@@ -70,7 +62,7 @@ export default function NextHome() {
 
       <section className="mx-auto max-w-6xl px-4 py-14" aria-labelledby="nx-questions">
         <p className="nx-eyebrow">Start where you are</p>
-        <h2 id="nx-questions" className="nx-display mt-2 text-3xl sm:text-4xl">Eight ordinary ideas, eight unexpected questions</h2>
+        <h2 id="nx-questions" className="nx-display mt-2 text-3xl sm:text-4xl">Questions worth asking</h2>
         <p className="mt-3 max-w-2xl text-[var(--nx-muted)]">Pick the one that speaks to you. Each is a door, not a trick.</p>
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {hooks.map((h, i) => (
@@ -82,25 +74,9 @@ export default function NextHome() {
         </p>
       </section>
 
-      <section className="nx-band">
-        <div className="mx-auto max-w-6xl px-4 py-14">
-          <p className="nx-eyebrow">How every journey works</p>
-          <h2 className="nx-display mt-2 text-3xl sm:text-4xl">Five calm steps, the same every time</h2>
-          <ol className="mt-8 grid gap-4 md:grid-cols-5">
-            {steps.map(([t, b], i) => (
-              <li key={t} className="nx-card bg-white p-5">
-                <span className="nx-chip">{i + 1}</span>
-                <p className="nx-display mt-3 text-lg leading-snug">{t}</p>
-                <p className="mt-2 text-sm text-[var(--nx-muted)]">{b}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
       <section className="mx-auto max-w-6xl px-4 py-14" aria-labelledby="nx-people">
         <p className="nx-eyebrow">Or begin with a person, or a hard question</p>
-        <h2 id="nx-people" className="nx-display mt-2 text-3xl sm:text-4xl">Honest answers, with sources</h2>
+        <h2 id="nx-people" className="nx-display mt-2 text-3xl sm:text-4xl">Meet the Prophet ﷺ and ask the hard questions</h2>
         <div className="mt-8 grid gap-6 md:grid-cols-2">
           <Link href="/next/prophet-muhammad" className="nx-card nx-lift overflow-hidden bg-white">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -126,16 +102,10 @@ export default function NextHome() {
         </p>
       </section>
 
-      <section className="mx-auto max-w-4xl px-4 pb-16">
-        <div className="nx-card nx-tone-sun p-8 text-center">
-          <h2 className="nx-display text-2xl sm:text-3xl">We are open about who we are</h2>
-          <p className="mx-auto mt-3 max-w-2xl">
-            This is a Muslim website, written to share the message of Islam with respect and care. We do not hide that, and we do not try to trick anyone into reading it.
-          </p>
-          <p className="mx-auto mt-5 max-w-2xl rounded-2xl bg-white/70 p-4 text-sm text-[var(--nx-muted)]">
-            <strong className="text-[var(--nx-ink)]">This is a private preview.</strong> It is hidden from search engines and nothing on the live site links to it. The live site at <Link className="nx-link" href="/">wisequest.org</Link> stays exactly as it is until the owners approve this one. Please tell us what to keep, change or remove.
-          </p>
-        </div>
+      <section className="mx-auto max-w-3xl px-4 pb-16">
+        <p className="rounded-2xl bg-white/70 p-4 text-center text-sm text-[var(--nx-muted)]">
+          <strong className="text-[var(--nx-ink)]">Private preview.</strong> Hidden from search engines, and nothing on the live site links to it. The live site at <Link className="nx-link" href="/">wisequest.org</Link> stays as it is until the owners approve this one. Please tell us what to keep, change or remove.
+        </p>
       </section>
     </div>
   );
