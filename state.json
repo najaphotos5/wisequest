@@ -2660,7 +2660,7 @@
   },
   {
    "id": 95,
-   "status": "done",
+   "status": "queued",
    "source": "slack",
    "slack": {
     "channel": "C0CRK8CL3QE",
@@ -2673,8 +2673,7 @@
    "summary": "Why can't we see God page rewritten for everyone",
    "steps": {
     "received": "2026-12-23T22:05:00Z",
-    "queued": "2026-12-23T23:10:31Z",
-    "live": "2026-12-23T23:10:31Z"
+    "queued": "2026-12-24T00:08:38Z"
    },
    "tasks": [
     {
@@ -2692,13 +2691,20 @@
       "checked": "2026-12-23T23:10:31Z",
       "live": "2026-12-23T23:10:31Z"
      }
+    },
+    {
+     "n": 2,
+     "title": "Remove first-person wording from 'Why can't we see God', add researched points, remove point 7, add a next-step card",
+     "status": "queued",
+     "details": "Follow-up on /learn/why-cant-we-see-god/ (request #95 thread): (1) still remove first-person wording such as 'I' and 'me'; (2) research the topic and add more information and points to make it better; (3) remove point number 7; (4) show a card for the next logical step at the end of the page. Religious text only from sources already on the site or properly sourced.",
+     "steps": {}
     }
    ],
    "card_ts": "1798067438.363869"
   },
   {
    "id": 96,
-   "status": "queued",
+   "status": "done",
    "source": "slack",
    "slack": {
     "channel": "C0CRK8CL3QE",
@@ -2711,14 +2717,25 @@
    "summary": "Prayer video added to How to Pray",
    "steps": {
     "received": "2026-12-23T14:04:49Z",
-    "queued": "2026-12-23T23:10:31Z"
+    "queued": "2026-12-23T23:10:31Z",
+    "live": "2026-12-24T00:08:38Z"
    },
    "tasks": [
     {
      "n": 1,
      "title": "Add a prayer video to How to Pray",
-     "status": "queued",
-     "details": "On /new-muslims/how-to-pray/ add the YouTube video https://www.youtube.com/watch?v=IDcuJ5CTyC4 (id IDcuJ5CTyC4) in a new short section 'Watch: how to pray step by step' after the intro and before '## Prayer booklet'. Bot cannot watch it; ask the requester to check."
+     "status": "done",
+     "details": "On /new-muslims/how-to-pray/ add the YouTube video https://www.youtube.com/watch?v=IDcuJ5CTyC4 (id IDcuJ5CTyC4) in a new short section 'Watch: how to pray step by step' after the intro and before '## Prayer booklet'. Bot cannot watch it; ask the requester to check.",
+     "pr": 108,
+     "merge_sha": "807495c0b158a4e952c5004b459d3ba56ceffe56",
+     "version_before": "v01.71.01",
+     "version": "v01.72.00",
+     "live_url": "https://wisequest.org/new-muslims/how-to-pray/",
+     "steps": {
+      "started": "2026-12-24T00:08:38Z",
+      "checked": "2026-12-24T00:08:38Z",
+      "live": "2026-12-24T00:08:38Z"
+     }
     }
    ],
    "card_ts": "1798067439.443189"
@@ -3808,9 +3825,9 @@
   }
  ],
  "queue": [
-  "96.1",
   "97.1",
-  "98.1"
+  "98.1",
+  "95.2"
  ],
  "recent_phrases": [
   "حياكم الله، على بركة الله",
@@ -3842,7 +3859,8 @@
   "حيّاكم الله",
   "يسّر الله أمركم",
   "حيّاكم الله، وبارك الله فيكم",
-  "جزاكم الله خيرًا ونفع بكم"
+  "جزاكم الله خيرًا ونفع بكم",
+  "وفقكم الله وبارك فيكم"
  ],
  "last_checkin_date": "2026-12-06",
  "checkins": [
@@ -3863,11 +3881,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798070507,
-  "run": "2026-12-24T00:01Z"
- },
- "last_run_at": 1798067453,
+ "lock": null,
+ "last_run_at": 1798070929,
  "health": {
   "failures": 0
  },
@@ -3904,7 +3919,7 @@
   }
  },
  "slack": {
-  "last_read": 1798067453,
+  "last_read": 1798070929,
   "seen": {
    "1796974606.893289": true,
    "1796974634.643989": true,
@@ -4095,7 +4110,8 @@
    "1798066797.618749": 1,
    "1798034689.705319": 1,
    "1798045341.866519": 1,
-   "1798016834.290129": 1
+   "1798016834.290129": 1,
+   "1798069246.112289": 1
   },
   "owners": [
    "U0CRQTX6QCC"

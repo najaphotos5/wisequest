@@ -257,7 +257,7 @@
   "56": {
    "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
    "tasks": {
-    "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
+    "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
    }
   },
   "58": {
@@ -579,8 +579,14 @@
   },
   "96": {
    "asked": "Add the supplied prayer video to How to Pray.",
-   "tasks": {},
-   "steps": {}
+   "tasks": {
+    "1": "Added a \"Watch: how to pray step by step\" video section to How to Pray."
+   },
+   "steps": {
+    "received": "2026-12-23T14:04:49Z",
+    "queued": "2026-12-23T23:10:31Z",
+    "live": "2026-12-24T00:08:38Z"
+   }
   },
   "97": {
    "asked": "Remove the AI Insights and Palestine cards and pages from Learn.",
