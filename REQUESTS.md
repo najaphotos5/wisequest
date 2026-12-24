@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-24 00:08 UTC._
+_Updated 2026-12-24 01:10 UTC._
 
 ## Request 98
 
@@ -16,13 +16,17 @@ Status: ⏳ Waiting
 
 ## Request 97
 
-**Removed AI Insights and Palestine cards and pages**
+**Removed the AI Insights and Palestine pages and cards from Learn**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
 **Asked:** Remove the AI Insights and Palestine cards and pages from Learn.
 
-- Task 1: ⏳ Waiting.
+**Timeline (Pacific):** received Dec 23, 2:46 PM → queued Dec 23, 3:10 PM → started Dec 23, 5:10 PM → checked Dec 23, 5:10 PM → live Dec 23, 5:10 PM (2.4 h to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-24 | [v01.72.00](https://github.com/najaphotos5/wisequest/commit/807495c0b158a4e952c5004b459d3ba56ceffe56) → [v01.73.00](https://github.com/najaphotos5/wisequest/commit/0f279081dfb113a2bbe08467aef77ebfd0ea9123) | Removed the AI Insights and Palestine pages, cards, menu item and photos; old addresses now redirect to Learn. | [changes](https://github.com/najaphotos5/wisequest/compare/807495c0b158...0f279081dfb1) · [PR #109](https://github.com/najaphotos5/wisequest/pull/109) |
 
 ## Request 96
 
