@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-24 03:08 UTC._
+_Updated 2026-12-24 04:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-24 03:08 UTC._
 | [v01.57.01](https://github.com/najaphotos5/wisequest/commit/7a72d0fd8a80e5afb09ff66d0dfee2dc841ad234) | 2026-12-11 | Bot: #main deleted; the bot reads and posts only in #general |  |
 | [v01.57.00](https://github.com/najaphotos5/wisequest/commit/355d4faab50b3c393c8549e8939e4d8bb0af1d29) | 2026-12-11 | Bot: moved from #main to #general (Slack's permanent channel); guide re-pinned, relay, scripts, skills and cloud tasks updated |  |
 | [v01.56.03](https://github.com/najaphotos5/wisequest/commit/f6747ec8438cae0966f1afda72740319d776ece0) | 2026-12-11 | Bot: new #resources channel with the pinned links message (website, guide, GitHub, logs, analytics, admin) |  |
-| [v01.56.02](https://github.com/najaphotos5/wisequest/commit/de7b00a031f1ae4444af1cf991c4ae011fbe1ca3) | 2026-12-11 | Bot: the hourly run also checks replies and reactions on posts from the last 14 days; old channel name restored in notes |  |

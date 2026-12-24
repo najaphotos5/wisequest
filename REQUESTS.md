@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-24 03:08 UTC._
+_Updated 2026-12-24 04:02 UTC._
 
 ## Request 98
 
@@ -48,7 +48,7 @@ Status: ✅ Done
 
 **Why can't we see God page rewritten for a general audience**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
 **Asked:** Rewrite the why-we-cannot-see-God page for a general audience, more persuasive.
 
@@ -56,8 +56,6 @@ Status: ⏳ Waiting
 |---|---|---|---|---|
 | task 1 | 2026-12-23 | [v01.71.00](https://github.com/najaphotos5/wisequest/commit/11d8a1fe0a86a56f3957873ee631afb3f77d39c0) → [v01.71.01](https://github.com/najaphotos5/wisequest/commit/ffe94e2287694924ee525ef571132273fa460ac8) | Rewrote the page, its description and cards for everyone. | [changes](https://github.com/najaphotos5/wisequest/compare/11d8a1fe0a86...ffe94e228769) · [PR #107](https://github.com/najaphotos5/wisequest/pull/107) |
 | task 2 | 2026-12-24 | [v01.73.01](https://github.com/najaphotos5/wisequest/commit/f90f45a79a70b162f29cefab509aee634ca07938) → [v01.73.02](https://github.com/najaphotos5/wisequest/commit/991a819943b7d243003dc050deebf4fb691965af) | Why can't we see God: no first-person wording, new point 7, next-step card (request #95) | [changes](https://github.com/najaphotos5/wisequest/compare/f90f45a79a70...991a819943b7) · [PR #111](https://github.com/najaphotos5/wisequest/pull/111) |
-
-- Task 2: ⏳ Waiting.
 
 ## Request 94
 
