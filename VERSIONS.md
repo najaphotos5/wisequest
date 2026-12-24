@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-24 08:03 UTC._
+_Updated 2026-12-24 16:12 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.74.00](https://github.com/najaphotos5/wisequest/commit/2fd7b518432729ed6e7b0cfccc89ffe8d6bf0e54) | 2026-12-24 | Request #99 stage 1: private noindex preview at /next/ with Prophet Muhammad section | [#99.1](REQUESTS.md#request-99) |
 | [v01.73.02](https://github.com/najaphotos5/wisequest/commit/991a819943b7d243003dc050deebf4fb691965af) | 2026-12-24 | Why can't we see God: no first-person wording, new point 7, next-step card (request #95) | [#95.2](REQUESTS.md#request-95) |
 | [v01.73.01](https://github.com/najaphotos5/wisequest/commit/f90f45a79a70b162f29cefab509aee634ca07938) | 2026-12-24 | Moved the ERP card to the top of the Learn page | [#98.1](REQUESTS.md#request-98) |
 | [v01.73.00](https://github.com/najaphotos5/wisequest/commit/0f279081dfb113a2bbe08467aef77ebfd0ea9123) | 2026-12-24 | Removed the AI Insights and Palestine pages and cards from Learn | [#97.1](REQUESTS.md#request-97) |

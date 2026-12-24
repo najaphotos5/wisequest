@@ -2,17 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-24 08:03 UTC._
+_Updated 2026-12-24 16:12 UTC._
 
 ## Request 99
 
-**Build a new, restructured WiseQuest site (Prophet section, new Q&A topics) in a temporary location for approval.**
+**Request #99 stage 1: private noindex preview at /next/ with Prophet Muhammad section**
 
 Status: 🤔 On hold
 
 **Asked:** Build a new, restructured WiseQuest site (Prophet section, new Q&A topics) in a temporary location for approval.
 
 **Timeline (Pacific):** received Dec 23, 11:19 PM → question Dec 24, 12:02 AM
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-24 | [v01.73.02](https://github.com/najaphotos5/wisequest/commit/991a819943b7d243003dc050deebf4fb691965af) → [v01.74.00](https://github.com/najaphotos5/wisequest/commit/2fd7b518432729ed6e7b0cfccc89ffe8d6bf0e54) | Request #99 stage 1: private noindex preview at /next/ with Prophet Muhammad section | [changes](https://github.com/najaphotos5/wisequest/compare/991a819943b7...2fd7b5184327) · [PR #112](https://github.com/najaphotos5/wisequest/pull/112) |
 
 - Task 1: 🤔 On hold.
 
