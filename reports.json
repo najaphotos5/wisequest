@@ -216,5 +216,215 @@
       "New Muslims 12s reading time",
       "Phones 5 visitors (was 7)"
     ]
+  },
+  {
+    "week_end": "2026-12-24",
+    "slack_ts": "1798207686.830279",
+    "video_sent": true,
+    "pdf_sent": true,
+    "totals": {
+      "visitors": 97,
+      "pageViews": 291,
+      "engagedSecPerVisitor": 98
+    },
+    "pages": {
+      "/": {
+        "views": 70,
+        "engagedSec": 28
+      },
+      "/start/": {
+        "views": 34,
+        "engagedSec": 62
+      },
+      "/resources/free-quran/": {
+        "views": 19,
+        "engagedSec": 73
+      },
+      "/learn/": {
+        "views": 14,
+        "engagedSec": 75
+      },
+      "/resources/": {
+        "views": 14,
+        "engagedSec": 416
+      },
+      "/learn/erp/": {
+        "views": 12,
+        "engagedSec": 190
+      },
+      "/learn/quran/": {
+        "views": 11,
+        "engagedSec": 49
+      },
+      "/stories/": {
+        "views": 10,
+        "engagedSec": 10
+      },
+      "/purpose-of-life/": {
+        "views": 9,
+        "engagedSec": 178
+      },
+      "/learn/search-for-truth/": {
+        "views": 8,
+        "engagedSec": 353
+      },
+      "/new-muslims/": {
+        "views": 8,
+        "engagedSec": 4
+      },
+      "/next/": {
+        "views": 7,
+        "engagedSec": 302
+      },
+      "/contact/": {
+        "views": 6,
+        "engagedSec": 33
+      },
+      "/learn/history/": {
+        "views": 5,
+        "engagedSec": 13
+      },
+      "/learn/why-cant-we-see-god/": {
+        "views": 5,
+        "engagedSec": 134
+      },
+      "/learn/women/": {
+        "views": 5,
+        "engagedSec": 99
+      },
+      "/new-muslims/how-to-pray/": {
+        "views": 5,
+        "engagedSec": 11
+      },
+      "/qa/": {
+        "views": 5,
+        "engagedSec": 56
+      },
+      "/learn/jesus/": {
+        "views": 4,
+        "engagedSec": 33
+      },
+      "/become-muslim/": {
+        "views": 3,
+        "engagedSec": 26
+      },
+      "/es/": {
+        "views": 3,
+        "engagedSec": 14
+      },
+      "/learn/muhammad/teachings/": {
+        "views": 3,
+        "engagedSec": 69
+      },
+      "/local/quran-101/handouts/": {
+        "views": 3,
+        "engagedSec": 0
+      },
+      "/get-involved/": {
+        "views": 2,
+        "engagedSec": 36
+      },
+      "/learn/ai-insights/": {
+        "views": 2,
+        "engagedSec": 6
+      },
+      "/learn/muhammad/": {
+        "views": 2,
+        "engagedSec": 59
+      },
+      "/lite/": {
+        "views": 2,
+        "engagedSec": 0
+      },
+      "/login": {
+        "views": 2,
+        "engagedSec": 0
+      },
+      "/next/aisha/": {
+        "views": 2,
+        "engagedSec": 33
+      },
+      "/next/prophet-muhammad/": {
+        "views": 2,
+        "engagedSec": 236
+      },
+      "/reg/": {
+        "views": 2,
+        "engagedSec": 0
+      },
+      "/sample-teachings-of-proph-mohammad/": {
+        "views": 2,
+        "engagedSec": 0
+      },
+      "/start/god/": {
+        "views": 2,
+        "engagedSec": 6
+      },
+      "/blank": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/glossary/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/local/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/next/life-success/": {
+        "views": 1,
+        "engagedSec": 64
+      },
+      "/privacy/": {
+        "views": 1,
+        "engagedSec": 3
+      },
+      "/qa/does-god-forgive-without-blood-sacrifice/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/qa/how-to-find-inner-peace/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/qa/why-is-there-suffering/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/get-involved/dawah-toolkit/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/learn/palestine/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/qa/is-life-a-punishment-for-original-sin/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/sample-teachings-of-proph-mohammad": {
+        "views": 0,
+        "engagedSec": 0
+      }
+    },
+    "quality": {
+      "averageText": 9.4,
+      "averagePage": 94.4,
+      "pages": {}
+    },
+    "going_well": [
+      "Home 35 → 70 views, 5s → 28s",
+      "Free Quran 3 → 19 views",
+      "ChatGPT 18 → 33 visits; Bing 0 → 17; Google 0 → 5",
+      "Phone visitors 5 → 14"
+    ],
+    "not_going_well": [
+      "New Muslims 8 views, 4s",
+      "Quran page 15 → 11 views, 230s → 49s",
+      "Stories 10 views, 10s",
+      "Direct visits 84, 7% engaged"
+    ]
   }
 ]
