@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-25 09:08 UTC._
+_Updated 2026-12-25 10:02 UTC._
 
 ## Request 104
 
@@ -10,9 +10,13 @@ _Updated 2026-12-25 09:08 UTC._
 
 Status: ✅ Done
 
+**Asked:** Give the Q&A answer cards the same style as the four big-question cards and keep the page uniform.
+
+**Timeline (Pacific):** received Dec 25, 12:47 AM → queued Dec 25, 1:02 AM → live Dec 25, 1:08 AM (22 min to live)
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-25 | [v01.79.00](https://github.com/najaphotos5/wisequest/commit/4e2bd1e8614e7383f66d47c4175fb95e7ea90a82) → [v01.79.01](https://github.com/najaphotos5/wisequest/commit/fa13a8de8e345dc3bf6f2cc1d35aaba20fb08466) | Q&A page: answer cards now match the four big-question cards | [changes](https://github.com/najaphotos5/wisequest/compare/4e2bd1e8614e...fa13a8de8e34) · [PR #122](https://github.com/najaphotos5/wisequest/pull/122) |
+| task 1 | 2026-12-25 | [v01.79.00](https://github.com/najaphotos5/wisequest/commit/4e2bd1e8614e7383f66d47c4175fb95e7ea90a82) → [v01.79.01](https://github.com/najaphotos5/wisequest/commit/fa13a8de8e345dc3bf6f2cc1d35aaba20fb08466) | Q&A answer cards now use the big-question card style, with a matching 'More questions and answers' section heading. | [changes](https://github.com/najaphotos5/wisequest/compare/4e2bd1e8614e...fa13a8de8e34) · [PR #122](https://github.com/najaphotos5/wisequest/pull/122) |
 
 ## Request 103
 
@@ -499,19 +503,15 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-15 | [v01.58.07](https://github.com/najaphotos5/wisequest/commit/073387e8387baaebe432a30017c581038d55108c) → [v01.58.08](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) | Moved the Prayer and supplication section (three files) to a new section on the New Muslims page and removed it from the Dawah Toolkit. | [changes](https://github.com/najaphotos5/wisequest/compare/073387e8387b...2b2678c3321c) · [PR #76](https://github.com/najaphotos5/wisequest/pull/76) |
+| task 1 | 2026-12-15 | — → [v01.58.08](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) | Moved the Prayer and supplication section (three files) to a new section on the New Muslims page and removed it from the Dawah Toolkit. | [changes](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) · [PR #76](https://github.com/najaphotos5/wisequest/pull/76) |
 
 ## Request 68
 
-**Dawah Toolkit: removed the Welcome notes for new Muslims section**
+**Remove the Welcome notes section from the Dawah toolkit**
 
 Status: ✅ Done
 
 **Asked:** Remove the two Welcome notes files from the Dawah Toolkit page.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-15 | — → [v01.58.07](https://github.com/najaphotos5/wisequest/commit/073387e8387baaebe432a30017c581038d55108c) | Removed the Welcome notes for new Muslims section and its jump-list entry. | [changes](https://github.com/najaphotos5/wisequest/commit/073387e8387baaebe432a30017c581038d55108c) · [PR #75](https://github.com/najaphotos5/wisequest/pull/75) |
 
 ## Request 67
 
