@@ -2,13 +2,13 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-25 02:09 UTC._
+_Updated 2026-12-25 03:08 UTC._
 
 ## Request 103
 
 **What is Islam?: clickable five pillars cards and the Self-discipline video; moved off the main page**
 
-Status: ⏳ Waiting
+Status: ✅ Done
 
 **Asked:** Restructure the main page: move the Self-discipline video and clickable five pillars cards to What is Islam?, remove the pillars section from the main page, add a Q&A pointer card and answer cards for big questions.
 
@@ -18,8 +18,7 @@ Status: ⏳ Waiting
 |---|---|---|---|---|
 | task 1 | 2026-12-25 | [v01.76.03](https://github.com/najaphotos5/wisequest/commit/8d1c063fc49a415cdd03e65c4c8e08311485b65c) → [v01.77.00](https://github.com/najaphotos5/wisequest/commit/9f462f0c986a9cf3a06c1e837a34c7aaacc52c1b) | Moved the Self-discipline video and the five pillars to What is Islam? as clickable cards and removed the section from the main page. | [changes](https://github.com/najaphotos5/wisequest/compare/8d1c063fc49a...9f462f0c986a) · [PR #119](https://github.com/najaphotos5/wisequest/pull/119) |
 | task 2 | 2026-12-25 | [v01.77.00](https://github.com/najaphotos5/wisequest/commit/9f462f0c986a9cf3a06c1e837a34c7aaacc52c1b) → [v01.78.00](https://github.com/najaphotos5/wisequest/commit/4b1fab22ed006494c268c6a6708303d66d901648) | Main page: four big-question answer cards and a Q&A pointer card | [changes](https://github.com/najaphotos5/wisequest/compare/9f462f0c986a...4b1fab22ed00) · [PR #120](https://github.com/najaphotos5/wisequest/pull/120) |
-
-- Task 2: ⏳ Waiting.
+| task 3 | 2026-12-25 | [v01.78.00](https://github.com/najaphotos5/wisequest/commit/4b1fab22ed006494c268c6a6708303d66d901648) → [v01.79.00](https://github.com/najaphotos5/wisequest/commit/4e2bd1e8614e7383f66d47c4175fb95e7ea90a82) | Big questions moved to the Q&A page; one teaser card on the main page | [changes](https://github.com/najaphotos5/wisequest/compare/4b1fab22ed00...4e2bd1e8614e) · [PR #121](https://github.com/najaphotos5/wisequest/pull/121) |
 
 ## Request 102
 
@@ -514,7 +513,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-14 | [v01.58.05](https://github.com/najaphotos5/wisequest/commit/33a2aacb0d1680fbbe79dd1b8bb28fdd28030848) → [v01.58.06](https://github.com/najaphotos5/wisequest/commit/68e52bd2aab0668dc2b6c64f9a8ea325d33d4556) | Added the jump list under the introduction and anchors on the five headings. | [changes](https://github.com/najaphotos5/wisequest/compare/33a2aacb0d16...68e52bd2aab0) · [PR #74](https://github.com/najaphotos5/wisequest/pull/74) |
+| task 1 | 2026-12-14 | — → [v01.58.06](https://github.com/najaphotos5/wisequest/commit/68e52bd2aab0668dc2b6c64f9a8ea325d33d4556) | Added the jump list under the introduction and anchors on the five headings. | [changes](https://github.com/najaphotos5/wisequest/commit/68e52bd2aab0668dc2b6c64f9a8ea325d33d4556) · [PR #74](https://github.com/najaphotos5/wisequest/pull/74) |
 
 ## Request 66
 
