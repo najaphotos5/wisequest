@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.79.03 — 2026-12-25 (patch)
+
+- Q&A page: the four big-question cards now use the photo card style of the cards below
+
 ## v01.79.02 — 2026-12-25 (patch)
 
 - Reverted request #104: Q&A page card style
