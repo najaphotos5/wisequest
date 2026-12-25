@@ -3,6 +3,7 @@ import { ImageCard, PhotoHero, SectionTitle, Tag } from "@/components/visual";
 import { YouTube } from "@/components/YouTube";
 import sessions from "@/data/sessions.json";
 import { getQaEntries } from "@/lib/qa";
+import { bigQuestions } from "@/lib/bigQuestions";
 import { imageFor, sectionColor } from "@/lib/visuals";
 import { asset } from "@/lib/asset";
 
@@ -26,37 +27,6 @@ const startJourney = [
   { title: "Explore the message of Islam", body: "What Islam teaches, in simple words.", href: "/start" },
 ];
 
-const bigQuestions = [
-  {
-    question: "Does God exist?",
-    answer:
-      "Everything that begins has a cause, and the universe had a beginning. Its order, from the laws of nature to the exact conditions that make life possible, points to a Creator who is wise, powerful and purposeful, and not to blind chance. Reason says something that was once nothing could not make itself. Most people feel this deep down.",
-    href: "/start/god",
-    cta: "Read more about God",
-  },
-  {
-    question: "Why are there so many religions?",
-    answer:
-      "Many beliefs can look different on the surface and still come from one source. Islam teaches that God sent prophets to every people with the same core message: worship the One Creator alone. Over time people added to it, lost parts of it or mixed it with their own ideas, and that is how so many paths appeared.",
-    href: "/start",
-    cta: "See the one message of all prophets",
-  },
-  {
-    question: "How can we know which religion is true?",
-    answer:
-      "Truth does not depend on taste, family or culture. Common sense gives us a test: a true message from the Creator must be consistent, must call to One God without partners, must make sense to a sincere mind, and must stay preserved so that people can still read it today. Ask these questions honestly of every religion, and follow the evidence wherever it leads.",
-    href: "/learn/search-for-truth",
-    cta: "Begin the search for truth",
-  },
-  {
-    question: "What happens after death?",
-    answer:
-      "If a wise Creator made us with purpose, it makes sense that life does not end in nothing. Our sense of justice shows why: in this world, good people are sometimes wronged and wrongdoers sometimes escape. A final accounting would put everything right. Islam teaches that this life is a test and that we will return to God. That is why planning for what comes next matters.",
-    href: "/learn/erp",
-    cta: "Plan for what comes next",
-  },
-];
-
 const learn = [
   { title: "Prophet Muhammad ﷺ", body: "His life, mercy, and what historians say about him.", href: "/learn/muhammad" },
   { title: "Jesus in Islam", body: "A mighty messenger of God, born of the Virgin Mary.", href: "/learn/jesus" },
@@ -73,9 +43,11 @@ const stories = [
 
 export default async function Home() {
   const qa = await getQaEntries();
-  const featured = qa.find((e) => e.href === "/qa/why-is-there-suffering");
-  const moreQa = qa.filter((e) => e.href.startsWith("/qa/") && e !== featured).slice(0, 3);
-  const previewQa = qa.filter((e) => e.href.startsWith("/qa/")).slice(0, 3);
+  const suffering = qa.find((e) => e.href === "/qa/why-is-there-suffering");
+  const teasers = [
+    ...bigQuestions.map((q) => ({ title: q.question, href: "/qa#big-questions" })),
+    ...(suffering ? [{ title: suffering.title, href: suffering.href }] : []),
+  ];
   const weekly = sessions.find((s) => s.status === "weekly");
 
   return (
@@ -119,31 +91,6 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Big questions */}
-      <section aria-labelledby="big-questions" className="mx-auto max-w-6xl px-4 pt-20">
-        <SectionTitle id="big-questions">Big questions, clear answers</SectionTitle>
-        <p className="mx-auto mt-4 max-w-2xl text-center text-lg text-muted">
-          Four questions almost everyone asks, answered with plain logic and common sense.
-        </p>
-        <div className="mt-10 grid gap-6 sm:grid-cols-2">
-          {bigQuestions.map((q) => (
-            <Link key={q.href} href={q.href} className="group flex h-full flex-col rounded-xl border-t-4 border-accent bg-white p-6 shadow-[0_4px_24px_rgba(0,0,0,0.08)] transition hover:-translate-y-1 hover:shadow-[0_10px_32px_rgba(0,0,0,0.14)]">
-              <h3 className="font-display text-2xl font-semibold leading-tight text-ink">{q.question}</h3>
-              <p className="mt-3 flex-1 text-base">{q.answer}</p>
-              <span className="mt-4 font-semibold text-brand underline-offset-4 group-hover:underline">{q.cta} →</span>
-            </Link>
-          ))}
-        </div>
-        <Link href="/qa" className="mt-6 block rounded-xl bg-surface-2 p-6 transition hover:-translate-y-1 sm:p-8">
-          <span className="font-display text-sm font-semibold uppercase tracking-wide text-brand">More questions and answers</span>
-          <span className="mt-1 block font-display text-2xl font-semibold text-ink">Have a different question? Ask us anything.</span>
-          <ul className="mt-3 list-disc space-y-1 pl-5 text-base">
-            {previewQa.map((q) => <li key={q.href}>{q.title}</li>)}
-          </ul>
-          <span className="mt-4 inline-block font-semibold text-brand">See all questions →</span>
-        </Link>
-      </section>
-
       {/* Essentials */}
       <section aria-labelledby="essentials" className="mx-auto max-w-6xl px-4 py-20">
         <SectionTitle id="essentials">Start with the essentials</SectionTitle>
@@ -180,22 +127,21 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* More Q&A */}
+      {/* Questions people ask: one card, the answers live on the Q&A page */}
       <section aria-labelledby="questions" className="mx-auto max-w-6xl px-4 py-20">
         <SectionTitle id="questions">Questions people ask</SectionTitle>
-        <div className="mt-10 grid gap-8 md:grid-cols-3">
-          {moreQa.map((q) => <ImageCard key={q.href} href={q.href} image={imageFor(q.href)} section="Q&A" title={q.title} body={q.description} />)}
+        <div className="mx-auto mt-10 max-w-3xl rounded-2xl border-t-4 border-accent bg-white p-6 shadow-[0_4px_24px_rgba(0,0,0,0.08)] sm:p-10">
+          <p className="font-display text-sm font-semibold uppercase tracking-wide text-brand">Big questions, clear answers</p>
+          <ul className="mt-4 space-y-3 font-display text-xl font-semibold leading-snug text-ink">
+            {teasers.map((t) => (
+              <li key={t.href}>
+                <Link href={t.href} className="underline-offset-4 hover:text-brand hover:underline">{t.title}</Link>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 text-lg">Find clear answers to all these questions and more here.</p>
+          <Link href="/qa" className="btn-primary mt-6 inline-block px-7 py-3 text-base">Go to Questions &amp; answers</Link>
         </div>
-        {featured && (
-          <div className="mt-10 overflow-hidden rounded-2xl" aria-label="Featured question">
-            <PhotoHero titleAs="h2" image={imageFor(featured.href)} section="Q&A" title={featured.title} description={featured.description}>
-              <Link href={featured.href} className="btn-light mt-8 self-start px-7 py-3 text-base">Read the answer</Link>
-            </PhotoHero>
-          </div>
-        )}
-        <p className="mt-10 text-center">
-          <Link href="/qa" className="btn-ghost px-7 py-3 text-base">See all questions</Link>
-        </p>
       </section>
 
       {/* Learn grid */}
