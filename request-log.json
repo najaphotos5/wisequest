@@ -639,6 +639,17 @@
    "tasks": {
     "1": "Moved the Self-discipline video and the five pillars to What is Islam? as clickable cards and removed the section from the main page."
    }
+  },
+  "104": {
+   "asked": "Give the Q&A answer cards the same style as the four big-question cards and keep the page uniform.",
+   "steps": {
+    "received": "2026-12-25T08:47:04Z",
+    "queued": "2026-12-25T09:02:18Z",
+    "live": "2026-12-25T09:08:48Z"
+   },
+   "tasks": {
+    "1": "Q&A answer cards now use the big-question card style, with a matching 'More questions and answers' section heading."
+   }
   }
  }
 }
