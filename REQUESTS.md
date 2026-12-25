@@ -2,7 +2,23 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-25 17:11 UTC._
+_Updated 2026-12-25 18:09 UTC._
+
+## Request 105
+
+**Q&A page: the four big-question cards now use the photo card style of the cards below**
+
+Status: ✅ Done
+
+**Asked:** Q&A page: give the four cards at the top the style of the cards at the bottom.
+
+**Changed:** The four big-question cards now use the same photo card style as the answer cards below.
+
+**Timeline (Pacific):** received Dec 25, 9:18 AM → queued Dec 25, 10:09 AM → live Dec 25, 10:09 AM (50 min to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-25 | [v01.79.02](https://github.com/najaphotos5/wisequest/commit/a96ba9d0be8f4b62caded039fcbdb3c9e86a4827) → [v01.79.03](https://github.com/najaphotos5/wisequest/commit/4b9ae5c9254d0d7d6161988a67e43b41b9074aa3) | The four big-question cards now use the same photo card style as the answer cards below. | [changes](https://github.com/najaphotos5/wisequest/compare/a96ba9d0be8f...4b9ae5c9254d) · [PR #124](https://github.com/najaphotos5/wisequest/pull/124) |
 
 ## Request 104
 
@@ -492,19 +508,15 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-15 | [v01.58.08](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) → [v01.59.00](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) | Removed the For volunteers section from Get Involved and moved the Dawah Toolkit to an unlisted noindex address. | [changes](https://github.com/najaphotos5/wisequest/compare/2b2678c3321c...69f34b6e11de) · [PR #77](https://github.com/najaphotos5/wisequest/pull/77) |
+| task 1 | 2026-12-15 | — → [v01.59.00](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) | Removed the For volunteers section from Get Involved and moved the Dawah Toolkit to an unlisted noindex address. | [changes](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) · [PR #77](https://github.com/najaphotos5/wisequest/pull/77) |
 
 ## Request 69
 
-**Moved Prayer and supplication from the Dawah Toolkit to the New Muslims page**
+**Move Prayer and supplication to the New Muslims page**
 
 Status: ✅ Done
 
 **Asked:** Move the Prayer and supplication files from the Dawah Toolkit to the New Muslims page.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-15 | — → [v01.58.08](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) | Moved the Prayer and supplication section (three files) to a new section on the New Muslims page and removed it from the Dawah Toolkit. | [changes](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) · [PR #76](https://github.com/najaphotos5/wisequest/pull/76) |
 
 ## Request 68
 

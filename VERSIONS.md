@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-25 17:11 UTC._
+_Updated 2026-12-25 18:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.79.03](https://github.com/najaphotos5/wisequest/commit/4b9ae5c9254d0d7d6161988a67e43b41b9074aa3) | 2026-12-25 | Q&A page: the four big-question cards now use the photo card style of the cards below | [#105.1](REQUESTS.md#request-105) |
 | [v01.79.02](https://github.com/najaphotos5/wisequest/commit/a96ba9d0be8f4b62caded039fcbdb3c9e86a4827) | 2026-12-25 | Reverted request #104: Q&A page card style | [#104](REQUESTS.md#request-104) ↩️ |
 | [v01.79.01](https://github.com/najaphotos5/wisequest/commit/fa13a8de8e345dc3bf6f2cc1d35aaba20fb08466) | 2026-12-25 | Q&A page: answer cards now match the four big-question cards | [#104.1](REQUESTS.md#request-104) |
 | [v01.79.00](https://github.com/najaphotos5/wisequest/commit/4e2bd1e8614e7383f66d47c4175fb95e7ea90a82) | 2026-12-25 | Big questions moved to the Q&A page; one teaser card on the main page | [#103.3](REQUESTS.md#request-103) |
@@ -57,4 +58,3 @@ _Updated 2026-12-25 17:11 UTC._
 | [v01.60.00](https://github.com/najaphotos5/wisequest/commit/d6c22524649358cf29573eab47dbc0712d1a6213) | 2026-12-16 | Bot: reads the private #internal_dev channel; its requests are low priority (done after #general's) and stay in their threads there |  |
 | [v01.59.01](https://github.com/najaphotos5/wisequest/commit/44eac6337163744faec05ca74a8dd64d2747ec97) | 2026-12-16 | Linked the two sin-and-forgiveness answers to each other and to the Jesus page | [#71.1](REQUESTS.md#request-71) |
 | [v01.59.00](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) | 2026-12-15 | Dawah Toolkit is now private | [#70.1](REQUESTS.md#request-70) |
-| [v01.58.08](https://github.com/najaphotos5/wisequest/commit/2b2678c3321ceda6c60642aed07e705bb09b7034) | 2026-12-15 | Moved Prayer and supplication from the Dawah Toolkit to the New Muslims page | [#69.1](REQUESTS.md#request-69) |
