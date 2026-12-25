@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.79.01 — 2026-12-25 (patch)
+
+- Q&A page: answer cards now match the four big-question cards
+
 ## v01.79.00 — 2026-12-25 (minor)
 
 - Big questions moved to the Q&A page; one teaser card on the main page

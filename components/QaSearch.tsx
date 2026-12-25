@@ -2,7 +2,6 @@
 
 import Fuse from "fuse.js";
 import Link from "next/link";
-import { ImageCard } from "./visual";
 import { useMemo, useState } from "react";
 import type { QaEntry } from "@/lib/qa";
 
@@ -40,10 +39,15 @@ export function QaSearch({ entries }: { entries: QaEntry[] }) {
         ))}
       </div>
       <p className="sr-only" aria-live="polite">{results.length} questions found</p>
-      <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-10 grid gap-6 sm:grid-cols-2">
         {results.map((e) => (
           <li key={e.href}>
-            <ImageCard href={e.href} image={e.image} section="Q&A" title={e.title} body={e.description} />
+            <Link href={e.href} className="group flex h-full flex-col rounded-xl border-t-4 border-accent bg-white p-6 shadow-[0_4px_24px_rgba(0,0,0,0.08)] transition hover:-translate-y-1 hover:shadow-[0_10px_32px_rgba(0,0,0,0.14)]">
+              <span className="text-sm font-semibold uppercase tracking-wide text-muted">{e.category}</span>
+              <h3 className="mt-1 font-display text-2xl font-semibold leading-tight text-ink">{e.title}</h3>
+              <p className="mt-3 flex-1 text-base">{e.description}</p>
+              <span className="mt-4 font-semibold text-brand underline-offset-4 group-hover:underline">Read the answer →</span>
+            </Link>
           </li>
         ))}
       </ul>
