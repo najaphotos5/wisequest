@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-25 04:02 UTC._
+_Updated 2026-12-25 09:08 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.79.01](https://github.com/najaphotos5/wisequest/commit/fa13a8de8e345dc3bf6f2cc1d35aaba20fb08466) | 2026-12-25 | Q&A page: answer cards now match the four big-question cards | [#104.1](REQUESTS.md#request-104) |
 | [v01.79.00](https://github.com/najaphotos5/wisequest/commit/4e2bd1e8614e7383f66d47c4175fb95e7ea90a82) | 2026-12-25 | Big questions moved to the Q&A page; one teaser card on the main page | [#103.3](REQUESTS.md#request-103) |
 | [v01.78.00](https://github.com/najaphotos5/wisequest/commit/4b1fab22ed006494c268c6a6708303d66d901648) | 2026-12-25 | Main page: four big-question answer cards and a Q&A pointer card | [#103.2](REQUESTS.md#request-103) |
 | [v01.77.00](https://github.com/najaphotos5/wisequest/commit/9f462f0c986a9cf3a06c1e837a34c7aaacc52c1b) | 2026-12-25 | What is Islam?: clickable five pillars cards and the Self-discipline video; moved off the main page | [#103.1](REQUESTS.md#request-103) |
