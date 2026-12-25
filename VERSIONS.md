@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-25 18:09 UTC._
+_Updated 2026-12-25 19:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2026-12-25 18:09 UTC._
 | [v01.61.00](https://github.com/najaphotos5/wisequest/commit/41290ecddfa04fd9b23dcb5b7f76d1883f9164a2) | 2026-12-16 | Bot: one status card per request, edited at each step with its time; one short reply when live |  |
 | [v01.60.00](https://github.com/najaphotos5/wisequest/commit/d6c22524649358cf29573eab47dbc0712d1a6213) | 2026-12-16 | Bot: reads the private #internal_dev channel; its requests are low priority (done after #general's) and stay in their threads there |  |
 | [v01.59.01](https://github.com/najaphotos5/wisequest/commit/44eac6337163744faec05ca74a8dd64d2747ec97) | 2026-12-16 | Linked the two sin-and-forgiveness answers to each other and to the Jesus page | [#71.1](REQUESTS.md#request-71) |
-| [v01.59.00](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) | 2026-12-15 | Dawah Toolkit is now private | [#70.1](REQUESTS.md#request-70) |

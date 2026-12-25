@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-25 18:09 UTC._
+_Updated 2026-12-25 19:02 UTC._
 
 ## Request 105
 
@@ -496,19 +496,15 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-16 | [v01.59.00](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) → [v01.59.01](https://github.com/najaphotos5/wisequest/commit/44eac6337163744faec05ca74a8dd64d2747ec97) | Added a Related line at the end of both answers linking each other and the Jesus page. | [changes](https://github.com/najaphotos5/wisequest/compare/69f34b6e11de...44eac6337163) · [PR #78](https://github.com/najaphotos5/wisequest/pull/78) |
+| task 1 | 2026-12-16 | — → [v01.59.01](https://github.com/najaphotos5/wisequest/commit/44eac6337163744faec05ca74a8dd64d2747ec97) | Added a Related line at the end of both answers linking each other and the Jesus page. | [changes](https://github.com/najaphotos5/wisequest/commit/44eac6337163744faec05ca74a8dd64d2747ec97) · [PR #78](https://github.com/najaphotos5/wisequest/pull/78) |
 
 ## Request 70
 
-**Dawah Toolkit is now private**
+**Make the toolkit private**
 
 Status: ✅ Done
 
 **Asked:** Remove For volunteers from Get Involved and make the toolkit reachable only by a private link.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-15 | — → [v01.59.00](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) | Removed the For volunteers section from Get Involved and moved the Dawah Toolkit to an unlisted noindex address. | [changes](https://github.com/najaphotos5/wisequest/commit/69f34b6e11deb63e9e929a104ce364d70949f567) · [PR #77](https://github.com/najaphotos5/wisequest/pull/77) |
 
 ## Request 69
 
