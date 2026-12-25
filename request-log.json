@@ -257,7 +257,7 @@
   "56": {
    "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
    "tasks": {
-    "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+    "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
    }
   },
   "58": {
@@ -633,9 +633,12 @@
    "asked": "Restructure the main page: move the Self-discipline video and clickable five pillars cards to What is Islam?, remove the pillars section from the main page, add a Q&A pointer card and answer cards for big questions.",
    "steps": {
     "received": "2026-12-24T22:35:00Z",
-    "queued": "2026-12-25T00:02:47Z"
+    "queued": "2026-12-25T00:02:47Z",
+    "live": "2026-12-25T01:08:56Z"
    },
-   "tasks": {}
+   "tasks": {
+    "1": "Moved the Self-discipline video and the five pillars to What is Islam? as clickable cards and removed the section from the main page."
+   }
   }
  }
 }

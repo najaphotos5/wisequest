@@ -3051,14 +3051,24 @@
     {
      "n": 1,
      "title": "Move the Self-discipline video and the clickable five pillars cards to What is Islam?, then remove the section from the main page",
-     "status": "queued",
-     "details": "On the main page https://wisequest.org/ (app/page.tsx) and the What is Islam? page https://wisequest.org/start/ (content/pages/start.mdx): (1) Move the video 'Self discipline' (the Instagram reel DgvJY70APDN shown under The Five Pillars of Islam on the main page) to the What is Islam? page, under the section 'The five pillars of Islam'. (2) Give the section 'The five pillars of Islam' on the What is Islam? page the same look as the section of that name on the main page, with cards that can be clicked for details (use the pillars' existing text on the site for the details; invent no religious text). (3) After items 1 and 2 are done, remove the section 'The Five Pillars of Islam' from the main page (keep a link to it from the What is Islam? page where sensible; add a redirect/anchor only if needed)."
+     "status": "done",
+     "details": "On the main page https://wisequest.org/ (app/page.tsx) and the What is Islam? page https://wisequest.org/start/ (content/pages/start.mdx): (1) Move the video 'Self discipline' (the Instagram reel DgvJY70APDN shown under The Five Pillars of Islam on the main page) to the What is Islam? page, under the section 'The five pillars of Islam'. (2) Give the section 'The five pillars of Islam' on the What is Islam? page the same look as the section of that name on the main page, with cards that can be clicked for details (use the pillars' existing text on the site for the details; invent no religious text). (3) After items 1 and 2 are done, remove the section 'The Five Pillars of Islam' from the main page (keep a link to it from the What is Islam? page where sensible; add a redirect/anchor only if needed).",
+     "pr": 119,
+     "merge_sha": "9f462f0c986a9cf3a06c1e837a34c7aaacc52c1b",
+     "version_before": "v01.76.03",
+     "version": "v01.77.00",
+     "live_url": "https://wisequest.org/start/",
+     "steps": {
+      "started": "2026-12-25T01:05:00Z",
+      "checked": "2026-12-25T01:20:00Z",
+      "live": "2026-12-25T01:08:56Z"
+     }
     },
     {
      "n": 2,
      "title": "Main page: Q&A pointer card and answer cards for four big questions",
      "status": "queued",
-     "details": "On the main page https://wisequest.org/ (app/page.tsx): (4) Place a pointer card with a preview of questions that links to the Q&A page (/qa). (5) Place cards with convincing answers, from an Islamic perspective, about: Does God exist? \u00b7 Why are there so many religions? \u00b7 How can we know which religion is true? \u00b7 What happens after death? Use only wording that already exists on the site (existing Q&A and learn pages, e.g. /start/god, /learn/search-for-truth, /learn/erp, /qa) and link each card to the page that answers it; invent no religious text and no Quran or hadith wording. The requester's message appears to be cut off after the fourth question: say in the thread that more questions can be added by replying there."
+     "details": "On the main page https://wisequest.org/ (app/page.tsx): (4) Place a pointer card with a preview of questions that links to the Q&A page (/qa). (5) Place cards with convincing answers, from an Islamic perspective, about: Does God exist? \u00b7 Why are there so many religions? \u00b7 How can we know which religion is true? \u00b7 What happens after death? Use only wording that already exists on the site (existing Q&A and learn pages, e.g. /start/god, /learn/search-for-truth, /learn/erp, /qa) and link each card to the page that answers it; invent no religious text and no Quran or hadith wording. The requester's message appears to be cut off after the fourth question: say in the thread that more questions can be added by replying there.\n\nFollow-up from the requester (thread reply, 2026-12-25): the four answer cards should give convincing answers 'from a logical common sense that leads to the Islamic perspective' about: 1. Does God exist? 2. Why are there so many religions? 3. How can we know which religion is true? 4. What happens after death? (Same wording rule: use only text that already exists on the site; invent no religious text.)"
     }
    ],
    "card_ts": "1798156975.119769"
@@ -4149,29 +4159,9 @@
   }
  ],
  "queue": [
-  "103.1",
   "103.2"
  ],
  "recent_phrases": [
-  "\u062a\u0645 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647\u060c \u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
-  "\u0646\u0641\u0639 \u0627\u0644\u0644\u0647 \u0628\u0643\u0645\u060c \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u062c\u0647\u0648\u062f\u0643\u0645",
-  "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0627\u0647\u062a\u0645\u0627\u0645\u0643\u0645 \u0628\u0627\u0644\u0645\u0648\u0642\u0639",
-  "\u062c\u0639\u0644 \u0623\u0639\u0645\u0627\u0644\u0643\u0645 \u062e\u0627\u0644\u0635\u0629 \u0644\u0648\u062c\u0647\u0647",
-  "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645\u060c \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
-  "\u0648\u0641\u0651\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0633\u062f\u0651\u062f \u062e\u0637\u0627\u0643\u0645",
-  "\u0645\u0633\u0627\u0621 \u0627\u0644\u062e\u064a\u0631\u060c \u062d\u064a\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
-  "\u0623\u0647\u0644\u064b\u0627 \u0628\u0643\u0645\u060c \u0623\u0633\u0639\u062f \u0627\u0644\u0644\u0647 \u0623\u0648\u0642\u0627\u062a\u0643\u0645",
-  "\u0648\u0641\u0651\u0642\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
-  "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645 \u0639\u0644\u0649 \u0627\u0647\u062a\u0645\u0627\u0645\u0643\u0645 \u0628\u0627\u0644\u0645\u0648\u0642\u0639",
-  "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
-  "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0641\u064a\u0643\u0645",
-  "\u0623\u0633\u0639\u062f\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
-  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
-  "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645 \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
-  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
-  "\u0623\u0647\u0644\u064b\u0627 \u0628\u0643\u0645\u060c \u0623\u0633\u0639\u062f \u0627\u0644\u0644\u0647 \u0623\u0648\u0642\u0627\u062a\u0643\u0645",
-  "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
-  "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a\u0643\u0645",
   "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
   "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
   "\u064a\u0633\u0651\u0631 \u0627\u0644\u0644\u0647 \u0623\u0645\u0631\u0643\u0645",
@@ -4182,7 +4172,8 @@
   "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u062c\u0639\u0644\u0647 \u0641\u064a \u0645\u064a\u0632\u0627\u0646 \u062d\u0633\u0646\u0627\u062a\u0643\u0645",
   "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645\u060c \u0648\u0623\u062d\u0633\u0646 \u0625\u0644\u064a\u0643\u0645",
   "\u062a\u0642\u0628\u0651\u0644 \u0627\u0644\u0644\u0647 \u0645\u0646\u0643\u0645\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
-  "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645"
+  "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
+  "\u062a\u0645\u0651 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645"
  ],
  "last_checkin_date": "2026-12-06",
  "checkins": [
@@ -4203,11 +4194,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798160507,
-  "run": "2026-12-25T01:01Z"
- },
- "last_run_at": 1798157357,
+ "lock": null,
+ "last_run_at": 1798160949,
  "health": {
   "failures": 0
  },
@@ -4244,7 +4232,7 @@
   }
  },
  "slack": {
-  "last_read": 1798157357,
+  "last_read": 1798160949,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -4458,7 +4446,8 @@
    "1798151700.329189",
    "1798150096.869919",
    "1798156974.140129",
-   "1798156975.119769"
+   "1798156975.119769",
+   "1798157444.408819"
   ],
   "owners": [
    "U0CRQTX6QCC"
