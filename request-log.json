@@ -257,7 +257,7 @@
   "56": {
    "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
    "tasks": {
-    "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
+    "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
    }
   },
   "58": {
@@ -551,6 +551,11 @@
     "live": "2026-12-23T04:11:08Z"
    }
   },
+  "92": {
+   "tasks": {
+    "1": "Contact and Quran forms now show the contact address with a Copy button."
+   }
+  },
   "93": {
    "asked": "New cover picture for the ERP page, matching colours and related photos.",
    "tasks": {
@@ -564,11 +569,6 @@
   },
   "94": {
    "asked": "Replace the logo across the whole website with an attached picture."
-  },
-  "92": {
-   "tasks": {
-    "1": "Contact and Quran forms now show the contact address with a Copy button."
-   }
   },
   "95": {
    "asked": "Rewrite the why-we-cannot-see-God page for a general audience, more persuasive.",
@@ -618,6 +618,24 @@
     "2": "Private /next/ preview: question-led home, first journey, eight hooks page and a sourced Aisha answer.",
     "3": "Gave the private /next/ preview its own bright Sunrise design with light photos."
    }
+  },
+  "102": {
+   "asked": "Remove the 2-minute \"What is Islam?\" video from the What is Islam? page.",
+   "steps": {
+    "received": "2026-12-24T22:05:57Z",
+    "queued": "2026-12-25T00:02:47Z"
+   },
+   "tasks": {
+    "1": "Removed the 2-minute video from the What is Islam? page; the other video stays."
+   }
+  },
+  "103": {
+   "asked": "Restructure the main page: move the Self-discipline video and clickable five pillars cards to What is Islam?, remove the pillars section from the main page, add a Q&A pointer card and answer cards for big questions.",
+   "steps": {
+    "received": "2026-12-24T22:35:00Z",
+    "queued": "2026-12-25T00:02:47Z"
+   },
+   "tasks": {}
   }
  }
 }
