@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.76.03 — 2026-12-25 (patch)
+
+- What is Islam?: removed the 2-minute video
+
 ## v01.76.02 — 2026-12-24 (patch)
 
 - Request #99: /next/ home: real section titles, removed the how-it-works steps and the 'open about who we are' card
