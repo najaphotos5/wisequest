@@ -3107,20 +3107,21 @@
     "ts": "1798184824.245359"
    },
    "slack_user": "U0CSMKXHLQ0",
-   "status": "done",
+   "status": "reverted",
    "theme": "clarity",
    "page": "/qa",
    "title": "Q&A page: same card style as the four big questions",
    "steps": {
     "received": "2026-12-25T08:47:04Z",
     "queued": "2026-12-25T09:02:18Z",
-    "live": "2026-12-25T09:08:48Z"
+    "live": "2026-12-25T09:08:48Z",
+    "reverted": "2026-12-25T17:11:40Z"
    },
    "tasks": [
     {
      "n": 1,
      "title": "Give the Q&A answer cards the same style as the four big-question cards, and tidy the page for uniformity",
-     "status": "done",
+     "status": "reverted",
      "details": "On https://wisequest.org/qa/ (app/qa/page.tsx, components/QaSearch.tsx): apply the same card style as the four big-question cards recently added at the top (white card, accent top border, shadow, large title, short description, link line) to the Q&A answer cards below the search box, and make any other adjustments needed so the whole page has one uniform style.",
      "pr": 122,
      "merge_sha": "fa13a8de8e345dc3bf6f2cc1d35aaba20fb08466",
@@ -3130,8 +3131,10 @@
      "steps": {
       "started": "2026-12-25T09:08:48Z",
       "checked": "2026-12-25T09:08:48Z",
-      "live": "2026-12-25T09:08:48Z"
-     }
+      "live": "2026-12-25T09:08:48Z",
+      "reverted": "2026-12-25T17:11:40Z"
+     },
+     "revert_merge_sha": "a96ba9d0be8f4b62caded039fcbdb3c9e86a4827"
     }
    ],
    "card_ts": "1798189343.807499"
@@ -4272,11 +4275,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798218112,
-  "run": "2026-12-25 17:01Z"
- },
- "last_run_at": 1798214536,
+ "lock": null,
+ "last_run_at": 1798218714,
  "health": {
   "failures": 0
  },
@@ -4313,7 +4313,7 @@
   }
  },
  "slack": {
-  "last_read": 1798214536,
+  "last_read": 1798218714,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -4536,7 +4536,8 @@
    "1798189343.807499",
    "1798189729.737369",
    "1798207686.830279",
-   "1798207922.065669"
+   "1798207922.065669",
+   "1798215884.964929"
   ],
   "owners": [
    "U0CRQTX6QCC"
