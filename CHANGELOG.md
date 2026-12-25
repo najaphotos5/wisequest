@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.78.00 — 2026-12-25 (minor)
+
+- Main page: four big-question answer cards and a Q&A pointer card
+
 ## v01.77.00 — 2026-12-25 (minor)
 
 - What is Islam?: clickable five pillars cards and the Self-discipline video; section removed from the main page
