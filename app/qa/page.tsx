@@ -37,13 +37,7 @@ export default async function QaIndex() {
             ))}
           </div>
         </section>
-        <section aria-labelledby="all-answers" className="scroll-mt-24">
-          <SectionTitle id="all-answers">More questions and answers</SectionTitle>
-          <p className="mx-auto mb-10 mt-4 max-w-2xl text-center text-lg text-muted">
-            Search by topic or keyword to find an answer.
-          </p>
-          <QaSearch entries={entries} />
-        </section>
+        <QaSearch entries={entries} />
         <div className="mt-16 rounded-2xl bg-brand-soft p-8 text-center">
           <p className="font-serif text-2xl font-semibold">Didn&apos;t find your question?</p>
           <p className="mt-2 text-muted">Ask a friendly, knowledgeable volunteer. We reply personally.</p>
