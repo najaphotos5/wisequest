@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.77.00 — 2026-12-25 (minor)
+
+- What is Islam?: clickable five pillars cards and the Self-discipline video; section removed from the main page
+
 ## v01.76.03 — 2026-12-25 (patch)
 
 - What is Islam?: removed the 2-minute video

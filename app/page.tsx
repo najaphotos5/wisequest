@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { ImageCard, PhotoHero, SectionTitle, Tag } from "@/components/visual";
 import { YouTube } from "@/components/YouTube";
-import { InstagramReel } from "@/components/InstagramReel";
 import sessions from "@/data/sessions.json";
 import { getQaEntries } from "@/lib/qa";
 import { imageFor, sectionColor } from "@/lib/visuals";
@@ -25,14 +24,6 @@ const startJourney = [
   { title: "Eternal Retirement Planning", body: "We plan for retirement. Have you planned for forever?", href: "/learn/erp" },
   { title: "The Search for Truth", body: "Ask the big questions with an open mind.", href: "/learn/search-for-truth" },
   { title: "Explore the message of Islam", body: "What Islam teaches, in simple words.", href: "/start" },
-];
-
-const pillars = [
-  ["Shahada", "Declaration of faith"],
-  ["Salah", "Five daily prayers"],
-  ["Zakat", "Annual charity"],
-  ["Sawm", "Fasting in Ramadan"],
-  ["Hajj", "Pilgrimage to Mecca"],
 ];
 
 const learn = [
@@ -148,31 +139,6 @@ export default async function Home() {
         <p className="mt-10 text-center">
           <Link href="/qa" className="btn-ghost px-7 py-3 text-base">See all questions</Link>
         </p>
-      </section>
-
-      {/* Five pillars */}
-      <section aria-labelledby="pillars" className="relative isolate overflow-hidden">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={asset("/img/prayer.jpg")} alt="" loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover" />
-        <div className="absolute inset-0 -z-10 bg-[#0b5f4b]/85" />
-        <div className="mx-auto max-w-6xl px-4 py-20 text-white">
-          <SectionTitle id="pillars" light>The Five Pillars of Islam</SectionTitle>
-          <ol className="mt-10 grid gap-4 sm:grid-cols-3 lg:grid-cols-5">
-            {pillars.map(([name, desc], i) => (
-              <li key={name} className="rounded-xl border border-white/20 bg-white/10 p-6 text-center backdrop-blur-sm">
-                <span className="mx-auto grid h-10 w-10 place-items-center rounded-full bg-accent font-display font-bold">{i + 1}</span>
-                <p className="mt-3 font-display text-2xl font-semibold">{name}</p>
-                <p className="mt-1 text-sm text-white/85">{desc}</p>
-              </li>
-            ))}
-          </ol>
-          <div className="mx-auto mt-10 max-w-sm rounded-2xl bg-surface px-4 text-ink shadow-lg">
-            <InstagramReel id="DgvJY70APDN" title="Self-discipline" cover={false} />
-          </div>
-          <p className="mt-10 text-center">
-            <Link href="/start#five-pillars" className="btn-light px-7 py-3 text-base">Learn about each pillar</Link>
-          </p>
-        </div>
       </section>
 
       {/* Learn grid */}
