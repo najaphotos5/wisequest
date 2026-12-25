@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-24 23:02 UTC._
+_Updated 2026-12-25 00:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.76.03](https://github.com/najaphotos5/wisequest/commit/8d1c063fc49a415cdd03e65c4c8e08311485b65c) | 2026-12-25 | What is Islam?: removed the 2-minute video | [#102.1](REQUESTS.md#request-102) |
 | [v01.76.02](https://github.com/najaphotos5/wisequest/commit/79cdb8dca5733f4d8945369c7b2d5f9491607377) | 2026-12-24 | Request #99: /next/ home: real section titles, removed the how-it-works steps and the 'open about who we are' card | [#99.4](REQUESTS.md#request-99) |
 | [v01.76.01](https://github.com/najaphotos5/wisequest/commit/48482cba86692052d49da12352937e60cbc02196) | 2026-12-24 | What is Islam?: warmer photo under The Five Pillars of Islam | [#101.1](REQUESTS.md#request-101) |
 | [v01.76.00](https://github.com/najaphotos5/wisequest/commit/582ccf73f57481091b14dc20a5f3cac5bc53de36) | 2026-12-24 | Request #99 stage 3: new bright 'Sunrise' design for the private /next/ preview | [#99.3](REQUESTS.md#request-99) |

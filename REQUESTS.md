@@ -2,7 +2,17 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-24 23:02 UTC._
+_Updated 2026-12-25 00:09 UTC._
+
+## Request 102
+
+**What is Islam?: removed the 2-minute video**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-25 | [v01.76.02](https://github.com/najaphotos5/wisequest/commit/79cdb8dca5733f4d8945369c7b2d5f9491607377) → [v01.76.03](https://github.com/najaphotos5/wisequest/commit/8d1c063fc49a415cdd03e65c4c8e08311485b65c) | What is Islam?: removed the 2-minute video | [changes](https://github.com/najaphotos5/wisequest/compare/79cdb8dca573...8d1c063fc49a) · [PR #118](https://github.com/najaphotos5/wisequest/pull/118) |
 
 ## Request 101
 
