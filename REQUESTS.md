@@ -2,13 +2,13 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-25 10:02 UTC._
+_Updated 2026-12-25 17:11 UTC._
 
 ## Request 104
 
 **Q&A page: answer cards now match the four big-question cards**
 
-Status: ✅ Done
+Status: ↩️ Reverted
 
 **Asked:** Give the Q&A answer cards the same style as the four big-question cards and keep the page uniform.
 
@@ -17,6 +17,7 @@ Status: ✅ Done
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
 | task 1 | 2026-12-25 | [v01.79.00](https://github.com/najaphotos5/wisequest/commit/4e2bd1e8614e7383f66d47c4175fb95e7ea90a82) → [v01.79.01](https://github.com/najaphotos5/wisequest/commit/fa13a8de8e345dc3bf6f2cc1d35aaba20fb08466) | Q&A answer cards now use the big-question card style, with a matching 'More questions and answers' section heading. | [changes](https://github.com/najaphotos5/wisequest/compare/4e2bd1e8614e...fa13a8de8e34) · [PR #122](https://github.com/najaphotos5/wisequest/pull/122) |
+| ↩️ revert | 2026-12-25 | [v01.79.01](https://github.com/najaphotos5/wisequest/commit/fa13a8de8e345dc3bf6f2cc1d35aaba20fb08466) → [v01.79.02](https://github.com/najaphotos5/wisequest/commit/a96ba9d0be8f4b62caded039fcbdb3c9e86a4827) | Reverted request #104: Q&A page card style | [changes](https://github.com/najaphotos5/wisequest/compare/fa13a8de8e34...a96ba9d0be8f) · [PR #123](https://github.com/najaphotos5/wisequest/pull/123) |
 
 ## Request 103
 
