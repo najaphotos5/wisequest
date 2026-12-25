@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-25 03:08 UTC._
+_Updated 2026-12-25 04:02 UTC._
 
 ## Request 103
 
@@ -501,19 +501,15 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-15 | [v01.58.06](https://github.com/najaphotos5/wisequest/commit/68e52bd2aab0668dc2b6c64f9a8ea325d33d4556) → [v01.58.07](https://github.com/najaphotos5/wisequest/commit/073387e8387baaebe432a30017c581038d55108c) | Removed the Welcome notes for new Muslims section and its jump-list entry. | [changes](https://github.com/najaphotos5/wisequest/compare/68e52bd2aab0...073387e8387b) · [PR #75](https://github.com/najaphotos5/wisequest/pull/75) |
+| task 1 | 2026-12-15 | — → [v01.58.07](https://github.com/najaphotos5/wisequest/commit/073387e8387baaebe432a30017c581038d55108c) | Removed the Welcome notes for new Muslims section and its jump-list entry. | [changes](https://github.com/najaphotos5/wisequest/commit/073387e8387baaebe432a30017c581038d55108c) · [PR #75](https://github.com/najaphotos5/wisequest/pull/75) |
 
 ## Request 67
 
-**Dawah Toolkit: "In this toolkit" jump list**
+**In this toolkit jump list on the Dawah Toolkit**
 
 Status: ✅ Done
 
 **Asked:** Add an "In this toolkit" list of jump links at the top of the Dawah Toolkit.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-14 | — → [v01.58.06](https://github.com/najaphotos5/wisequest/commit/68e52bd2aab0668dc2b6c64f9a8ea325d33d4556) | Added the jump list under the introduction and anchors on the five headings. | [changes](https://github.com/najaphotos5/wisequest/commit/68e52bd2aab0668dc2b6c64f9a8ea325d33d4556) · [PR #74](https://github.com/najaphotos5/wisequest/pull/74) |
 
 ## Request 66
 
