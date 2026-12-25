@@ -650,6 +650,15 @@
    "tasks": {
     "1": "Q&A answer cards now use the big-question card style, with a matching 'More questions and answers' section heading."
    }
+  },
+  "105": {
+   "asked": "Q&A page: give the four cards at the top the style of the cards at the bottom.",
+   "changed": "The four big-question cards now use the same photo card style as the answer cards below.",
+   "steps": {
+    "received": "2026-12-25T17:18:39Z",
+    "queued": "2026-12-25T18:09:05Z",
+    "live": "2026-12-25T18:09:05Z"
+   }
   }
  }
 }

@@ -2,7 +2,7 @@
  "offset": 109084661,
  "chat_id": -1004488348585,
  "owner_telegram_id": 5763295123,
- "next_id": 105,
+ "next_id": 106,
  "requests": [
   {
    "id": 1,
@@ -3138,6 +3138,43 @@
     }
    ],
    "card_ts": "1798189343.807499"
+  },
+  {
+   "id": 105,
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1798219119.272149"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "status": "done",
+   "theme": "clarity",
+   "page": "/qa",
+   "title": "Q&A page: top four cards use the style of the cards below",
+   "steps": {
+    "received": "2026-12-25T17:18:39Z",
+    "queued": "2026-12-25T18:09:05Z",
+    "live": "2026-12-25T18:09:05Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Give the four big-question cards the photo card style of the Q&A answer cards below",
+     "status": "done",
+     "details": "On https://wisequest.org/qa/ use the style of the cards at the bottom of the page and apply it to the four cards at the top.",
+     "pr": 124,
+     "merge_sha": "4b9ae5c9254d0d7d6161988a67e43b41b9074aa3",
+     "version_before": "v01.79.02",
+     "version": "v01.79.03",
+     "live_url": "https://wisequest.org/qa/",
+     "steps": {
+      "started": "2026-12-25T18:09:05Z",
+      "checked": "2026-12-25T18:09:05Z",
+      "live": "2026-12-25T18:09:05Z"
+     }
+    }
+   ],
+   "card_ts": "1798222156.598469"
   }
  ],
  "awaiting": [
@@ -4237,6 +4274,12 @@
    "sent_at": 1798207686,
    "read_by": [],
    "reminders": 0
+  },
+  {
+   "key": "m1798222157.500039",
+   "ts": "1798222157.500039",
+   "sent_at": 1798222163,
+   "reminders": 0
   }
  ],
  "queue": [],
@@ -4275,11 +4318,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798221706,
-  "run": "2026-12-25 18:01Z"
- },
- "last_run_at": 1798218714,
+ "lock": null,
+ "last_run_at": 1798222163,
  "health": {
   "failures": 0
  },
@@ -4316,7 +4356,7 @@
   }
  },
  "slack": {
-  "last_read": 1798218714,
+  "last_read": 1798222163,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -4540,7 +4580,9 @@
    "1798189729.737369",
    "1798207686.830279",
    "1798207922.065669",
-   "1798215884.964929"
+   "1798215884.964929",
+   "1798219119.272149",
+   "1798220044.588569"
   ],
   "owners": [
    "U0CRQTX6QCC"
@@ -4726,6 +4768,14 @@
    "1798184824.245359": {
     "kind": "request",
     "id": 104
+   },
+   "1798219119.272149": {
+    "kind": "request",
+    "id": 105
+   },
+   "1798220044.588569": {
+    "kind": "command",
+    "id": null
    }
   },
   "contact": "U0CSMKXHLQ0"
