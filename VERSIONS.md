@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-25 00:09 UTC._
+_Updated 2026-12-25 01:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.77.00](https://github.com/najaphotos5/wisequest/commit/9f462f0c986a9cf3a06c1e837a34c7aaacc52c1b) | 2026-12-25 | What is Islam?: clickable five pillars cards and the Self-discipline video; moved off the main page | [#103.1](REQUESTS.md#request-103) |
 | [v01.76.03](https://github.com/najaphotos5/wisequest/commit/8d1c063fc49a415cdd03e65c4c8e08311485b65c) | 2026-12-25 | What is Islam?: removed the 2-minute video | [#102.1](REQUESTS.md#request-102) |
 | [v01.76.02](https://github.com/najaphotos5/wisequest/commit/79cdb8dca5733f4d8945369c7b2d5f9491607377) | 2026-12-24 | Request #99: /next/ home: real section titles, removed the how-it-works steps and the 'open about who we are' card | [#99.4](REQUESTS.md#request-99) |
 | [v01.76.01](https://github.com/najaphotos5/wisequest/commit/48482cba86692052d49da12352937e60cbc02196) | 2026-12-24 | What is Islam?: warmer photo under The Five Pillars of Islam | [#101.1](REQUESTS.md#request-101) |
@@ -57,4 +58,3 @@ _Updated 2026-12-25 00:09 UTC._
 | [v01.58.06](https://github.com/najaphotos5/wisequest/commit/68e52bd2aab0668dc2b6c64f9a8ea325d33d4556) | 2026-12-14 | Dawah Toolkit: "In this toolkit" jump list | [#67.1](REQUESTS.md#request-67) |
 | [v01.58.05](https://github.com/najaphotos5/wisequest/commit/33a2aacb0d1680fbbe79dd1b8bb28fdd28030848) | 2026-12-14 | Daily suggestion: weekly lessons |  |
 | [v01.58.04](https://github.com/najaphotos5/wisequest/commit/27631f7613eb510e11f2abf544b7b40a732083fa) | 2026-12-13 | Bot: only the main developer contact is pinged on Slack (ideas, reports and analysis, replies to his messages, alerts) |  |
-| [v01.58.03](https://github.com/najaphotos5/wisequest/commit/ac10494e97c0ac57bb7b975bfb20a0d417d314c5) | 2026-12-13 | Jesus page: removed the phrase "is alive with God" from the return sentence | [#66.1](REQUESTS.md#request-66) |

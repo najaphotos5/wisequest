@@ -2,7 +2,23 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-25 00:09 UTC._
+_Updated 2026-12-25 01:09 UTC._
+
+## Request 103
+
+**What is Islam?: clickable five pillars cards and the Self-discipline video; moved off the main page**
+
+Status: ⏳ Waiting
+
+**Asked:** Restructure the main page: move the Self-discipline video and clickable five pillars cards to What is Islam?, remove the pillars section from the main page, add a Q&A pointer card and answer cards for big questions.
+
+**Timeline (Pacific):** received Dec 24, 2:35 PM → queued Dec 24, 4:02 PM → live Dec 24, 5:08 PM (2.6 h to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-25 | [v01.76.03](https://github.com/najaphotos5/wisequest/commit/8d1c063fc49a415cdd03e65c4c8e08311485b65c) → [v01.77.00](https://github.com/najaphotos5/wisequest/commit/9f462f0c986a9cf3a06c1e837a34c7aaacc52c1b) | Moved the Self-discipline video and the five pillars to What is Islam? as clickable cards and removed the section from the main page. | [changes](https://github.com/najaphotos5/wisequest/compare/8d1c063fc49a...9f462f0c986a) · [PR #119](https://github.com/najaphotos5/wisequest/pull/119) |
+
+- Task 2: ⏳ Waiting.
 
 ## Request 102
 
@@ -10,9 +26,13 @@ _Updated 2026-12-25 00:09 UTC._
 
 Status: ✅ Done
 
+**Asked:** Remove the 2-minute "What is Islam?" video from the What is Islam? page.
+
+**Timeline (Pacific):** received Dec 24, 2:05 PM → queued Dec 24, 4:02 PM
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-25 | [v01.76.02](https://github.com/najaphotos5/wisequest/commit/79cdb8dca5733f4d8945369c7b2d5f9491607377) → [v01.76.03](https://github.com/najaphotos5/wisequest/commit/8d1c063fc49a415cdd03e65c4c8e08311485b65c) | What is Islam?: removed the 2-minute video | [changes](https://github.com/najaphotos5/wisequest/compare/79cdb8dca573...8d1c063fc49a) · [PR #118](https://github.com/najaphotos5/wisequest/pull/118) |
+| task 1 | 2026-12-25 | [v01.76.02](https://github.com/najaphotos5/wisequest/commit/79cdb8dca5733f4d8945369c7b2d5f9491607377) → [v01.76.03](https://github.com/najaphotos5/wisequest/commit/8d1c063fc49a415cdd03e65c4c8e08311485b65c) | Removed the 2-minute video from the What is Islam? page; the other video stays. | [changes](https://github.com/najaphotos5/wisequest/compare/79cdb8dca573...8d1c063fc49a) · [PR #118](https://github.com/najaphotos5/wisequest/pull/118) |
 
 ## Request 101
 
@@ -497,13 +517,9 @@ Status: ✅ Done
 
 ## Request 66
 
-**Jesus page: removed the phrase "is alive with God" from the return sentence**
+**Jesus page: removed the phrase "is alive with God"**
 
 Status: ✅ Done
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-13 | — → [v01.58.03](https://github.com/najaphotos5/wisequest/commit/ac10494e97c0ac57bb7b975bfb20a0d417d314c5) | Jesus page: removed the phrase "is alive with God" from the return sentence | [changes](https://github.com/najaphotos5/wisequest/commit/ac10494e97c0ac57bb7b975bfb20a0d417d314c5) · [PR #73](https://github.com/najaphotos5/wisequest/pull/73) |
 
 ## Request 65
 
