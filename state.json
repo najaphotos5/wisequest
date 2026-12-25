@@ -3079,6 +3079,22 @@
       "checked": "2026-12-25T02:09:00Z",
       "live": "2026-12-25T02:09:31Z"
      }
+    },
+    {
+     "n": 3,
+     "title": "Move Big questions answers to the Q&A page; keep one teaser card on the main page",
+     "status": "done",
+     "details": "Merge main-page sections \"Big questions, clear answers\" and \"Questions people ask\"; move the whole section to /qa; keep one card with sample question teasers and \"Find clear answers to all these questions and more here\" linking to /qa.",
+     "pr": 121,
+     "merge_sha": "4e2bd1e8614e7383f66d47c4175fb95e7ea90a82",
+     "version_before": "v01.78.00",
+     "version": "v01.79.00",
+     "live_url": "https://wisequest.org/qa/",
+     "steps": {
+      "started": "2026-12-25T03:05:00Z",
+      "checked": "2026-12-25T03:12:00Z",
+      "live": "2026-12-25T03:08:38Z"
+     }
     }
    ],
    "card_ts": "1798156975.119769"
@@ -4209,11 +4225,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798167714,
-  "run": "2026-12-25T03:01Z"
- },
- "last_run_at": 1798164589,
+ "lock": null,
+ "last_run_at": 1798168134,
  "health": {
   "failures": 0
  },
@@ -4250,7 +4263,7 @@
   }
  },
  "slack": {
-  "last_read": 1798164589,
+  "last_read": 1798168134,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -4466,7 +4479,8 @@
    "1798156974.140129",
    "1798156975.119769",
    "1798157444.408819",
-   "1798163066.136639"
+   "1798163066.136639",
+   "1798166891.330409"
   ],
   "owners": [
    "U0CRQTX6QCC"
