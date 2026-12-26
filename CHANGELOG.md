@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.79.04 — 2026-12-26 (patch)
+
+- Prophet Muhammad page: shorter sentences in the opening section
+
 ## v01.79.03 — 2026-12-25 (patch)
 
 - Q&A page: the four big-question cards now use the photo card style of the cards below
