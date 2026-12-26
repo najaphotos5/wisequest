@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-26 22:10 UTC._
+_Updated 2026-12-26 23:02 UTC._
 
 ## Request 106
 
@@ -10,9 +10,15 @@ _Updated 2026-12-26 22:10 UTC._
 
 Status: ✅ Done
 
+**Asked:** Prophet Muhammad page: shorten the very long sentences in the opening section (accepted daily idea).
+
+**Changed:** One 41-word sentence in the opening section was split into three shorter sentences; meaning unchanged.
+
+**Timeline (Pacific):** received Dec 26, 2:02 PM → queued Dec 26, 2:02 PM → live Dec 26, 2:09 PM (7 min to live)
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-26 | [v01.79.03](https://github.com/najaphotos5/wisequest/commit/4b9ae5c9254d0d7d6161988a67e43b41b9074aa3) → [v01.79.04](https://github.com/najaphotos5/wisequest/commit/ad930e686e06341eba1c411bbe094c64821a3a04) | Prophet Muhammad page: shorter sentences in the opening section | [changes](https://github.com/najaphotos5/wisequest/compare/4b9ae5c9254d...ad930e686e06) · [PR #125](https://github.com/najaphotos5/wisequest/pull/125) |
+| task 1 | 2026-12-26 | [v01.79.03](https://github.com/najaphotos5/wisequest/commit/4b9ae5c9254d0d7d6161988a67e43b41b9074aa3) → [v01.79.04](https://github.com/najaphotos5/wisequest/commit/ad930e686e06341eba1c411bbe094c64821a3a04) | One 41-word sentence in the opening section was split into three shorter sentences; meaning unchanged. | [changes](https://github.com/najaphotos5/wisequest/compare/4b9ae5c9254d...ad930e686e06) · [PR #125](https://github.com/najaphotos5/wisequest/pull/125) |
 
 ## Request 105
 
@@ -503,10 +509,6 @@ Status: ✅ Done
 Status: ✅ Done
 
 **Asked:** Accepted idea: link the two sin-and-forgiveness Q&A answers to each other and to the Jesus page.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-16 | — → [v01.59.01](https://github.com/najaphotos5/wisequest/commit/44eac6337163744faec05ca74a8dd64d2747ec97) | Added a Related line at the end of both answers linking each other and the Jesus page. | [changes](https://github.com/najaphotos5/wisequest/commit/44eac6337163744faec05ca74a8dd64d2747ec97) · [PR #78](https://github.com/najaphotos5/wisequest/pull/78) |
 
 ## Request 70
 
