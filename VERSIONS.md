@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-25 19:02 UTC._
+_Updated 2026-12-26 22:10 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.79.04](https://github.com/najaphotos5/wisequest/commit/ad930e686e06341eba1c411bbe094c64821a3a04) | 2026-12-26 | Prophet Muhammad page: shorter sentences in the opening section | [#106.1](REQUESTS.md#request-106) |
 | [v01.79.03](https://github.com/najaphotos5/wisequest/commit/4b9ae5c9254d0d7d6161988a67e43b41b9074aa3) | 2026-12-25 | Q&A page: the four big-question cards now use the photo card style of the cards below | [#105.1](REQUESTS.md#request-105) |
 | [v01.79.02](https://github.com/najaphotos5/wisequest/commit/a96ba9d0be8f4b62caded039fcbdb3c9e86a4827) | 2026-12-25 | Reverted request #104: Q&A page card style | [#104](REQUESTS.md#request-104) ↩️ |
 | [v01.79.01](https://github.com/najaphotos5/wisequest/commit/fa13a8de8e345dc3bf6f2cc1d35aaba20fb08466) | 2026-12-25 | Q&A page: answer cards now match the four big-question cards | [#104.1](REQUESTS.md#request-104) |
