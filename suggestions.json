@@ -322,5 +322,16 @@
   "reminder": "D6",
   "backlog_id": "B15",
   "todo": "On https://wisequest.org/learn/search-for-truth/ (content/pages/learn/search-for-truth.mdx): the front matter has an empty description (description: ''). Replace it with: description: 'Choosing a religion should be a search for truth, not a matter of taste. Explore a personal journey and two talks made for sincere seekers of truth.' (148 characters, written only from the page's own summary). Keep the title, summary, all page text, videos and Quran/hadith wording unchanged. Run the build and confirm the built page has a meta description with this text. Backlog B15 step 1 of 3."
+ },
+ {
+  "date": "2026-12-26",
+  "theme": "clarity",
+  "page": "/learn/muhammad/",
+  "title": "Shorter sentences on the Prophet Muhammad page",
+  "slack_ts": "1798293981.040159",
+  "sent_at": 1798293986,
+  "reminder": "D5",
+  "backlog_id": "B3",
+  "todo": "On https://wisequest.org/learn/muhammad/ (content/pages/learn/muhammad.mdx), in the opening section \"Was Muhammad ﷺ a true prophet of God?\" (the four paragraphs before the quotes section), split every sentence over 35 words into two or three shorter sentences, e.g. \"His companions, who lived with him day and night, were intelligent, rational people; they would have immediately recognized delusion, yet instead they bore witness to his truth, sacrificed their wealth and lives for him, and transmitted his teachings with utmost conviction.\" becomes \"His companions lived with him day and night. They were intelligent, rational people, and they would have recognized delusion at once. Yet they bore witness to his truth, sacrificed their wealth and lives for him, and transmitted his teachings with utmost conviction.\" Keep the meaning and all quotes (Shaw, Hart, Michener), Arabic words, Quran/hadith text, videos and links unchanged. Do not add the Show more video change (that is step 2). Check build and links. Backlog B3 step 1 of 2."
  }
 ]

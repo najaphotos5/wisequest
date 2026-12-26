@@ -125,9 +125,9 @@
    "effort": "medium",
    "priority": "P1",
    "needs_owner": false,
-   "status": "open",
+   "status": "suggested",
    "first_seen": "2026-12-05",
-   "last_suggested": "2026-12-11",
+   "last_suggested": "2026-12-26",
    "snooze_until": null
   },
   {
