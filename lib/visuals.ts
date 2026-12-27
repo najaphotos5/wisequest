@@ -61,6 +61,7 @@ const images: Record<string, string> = {
   "/es": "es",
   "/become-muslim": "become-muslim",
   "/privacy": "qa",
+  "/ask": "qa",
 };
 
 export function imageFor(path: string) {

@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.80.00 — 2026-12-27 (minor)
+
+- New Ask a question page at /ask
+
 ## v01.79.04 — 2026-12-26 (patch)
 
 - Prophet Muhammad page: shorter sentences in the opening section
