@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-26 23:02 UTC._
+_Updated 2026-12-27 09:10 UTC._
+
+## Request 107
+
+**New Ask a question page at /ask**
+
+Status: ✅ Done
+
+**Asked:** Create a page at /ask and provide two different links to it for link tracking.
+
+**Timeline (Pacific):** received Dec 26, 11:10 PM → queued Dec 27, 1:09 AM → live Dec 27, 1:09 AM (2 h to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-27 | [v01.79.04](https://github.com/najaphotos5/wisequest/commit/ad930e686e06341eba1c411bbe094c64821a3a04) → [v01.80.00](https://github.com/najaphotos5/wisequest/commit/c15137c88eb3c7a2e25d55093fff4bf574d05cb0) | Added the Ask a question page at /ask with two utm tracking links given in the thread. | [changes](https://github.com/najaphotos5/wisequest/compare/ad930e686e06...c15137c88eb3) · [PR #126](https://github.com/najaphotos5/wisequest/pull/126) |
 
 ## Request 106
 
