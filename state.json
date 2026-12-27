@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 107,
+  "next_id": 108,
   "requests": [
     {
       "id": 1,
@@ -3214,6 +3214,43 @@
       ],
       "card_ts": "1798322545.418089",
       "summary": "Prophet Muhammad page: shortened one long sentence"
+    },
+    {
+      "id": 107,
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1798356629.289869"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "status": "done",
+      "theme": "navigation",
+      "page": "/ask",
+      "title": "New page /ask with two tracking links",
+      "steps": {
+        "received": "2026-12-27T07:10:29Z",
+        "queued": "2026-12-27T09:09:46Z",
+        "live": "2026-12-27T09:09:46Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Create the /ask page",
+          "status": "done",
+          "steps": {
+            "started": "2026-12-27T09:09:46Z",
+            "checked": "2026-12-27T09:09:46Z",
+            "live": "2026-12-27T09:09:46Z"
+          },
+          "pr": 126,
+          "merge_sha": "c15137c88eb3c7a2e25d55093fff4bf574d05cb0",
+          "version_before": "v01.79.04",
+          "version": "v01.80.00",
+          "live_url": "https://wisequest.org/ask/"
+        }
+      ],
+      "summary": "New Ask a question page at /ask (v01.80.00)",
+      "card_ts": "1798362592.601109"
     }
   ],
   "awaiting": [
@@ -4382,11 +4419,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798362120,
-    "run": "2026-12-27T09:02Z"
-  },
-  "last_run_at": 1798358591,
+  "lock": null,
+  "last_run_at": 1798362597,
   "health": {
     "failures": 0
   },
@@ -4423,7 +4457,7 @@
     }
   },
   "slack": {
-    "last_read": 1798358591,
+    "last_read": 1798362597,
     "seen": [
       "1796974606.893289",
       "1796974634.643989",
@@ -4694,7 +4728,8 @@
       "1798293981.040159",
       "1798322545.418089",
       "1798322994.757469",
-      "1798336938.189409"
+      "1798336938.189409",
+      "1798356629.289869"
     ],
     "owners": [
       "U0CRQTX6QCC"
@@ -4892,6 +4927,10 @@
       "1798293981.040159": {
         "kind": "request",
         "id": 106
+      },
+      "1798356629.289869": {
+        "kind": "request",
+        "id": 107
       }
     },
     "contact": "U0CSMKXHLQ0"

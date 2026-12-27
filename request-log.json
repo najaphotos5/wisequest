@@ -668,6 +668,17 @@
         "queued": "2026-12-26T22:02:20Z",
         "live": "2026-12-26T22:09:46Z"
       }
+    },
+    "107": {
+      "asked": "Create a page at /ask and provide two different links to it for link tracking.",
+      "tasks": {
+        "1": "Added the Ask a question page at /ask with two utm tracking links given in the thread."
+      },
+      "steps": {
+        "received": "2026-12-27T07:10:29Z",
+        "queued": "2026-12-27T09:09:46Z",
+        "live": "2026-12-27T09:09:46Z"
+      }
     }
   }
 }
