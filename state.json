@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 108,
+  "next_id": 109,
   "requests": [
     {
       "id": 1,
@@ -3251,6 +3251,34 @@
       ],
       "summary": "New Ask a question page at /ask (v01.80.00)",
       "card_ts": "1798362592.601109"
+    },
+    {
+      "id": 108,
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1798380286.307879"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "from_suggestion": "1798380286.307879",
+      "status": "queued",
+      "theme": "accessibility",
+      "page": "/resources/",
+      "title": "Show the file size on download buttons",
+      "steps": {
+        "received": "2026-12-27T17:44:46Z",
+        "queued": "2026-12-27T18:02:30Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Show the file size on download cards",
+          "status": "queued",
+          "details": "On https://wisequest.org/resources/ , https://wisequest.org/new-muslims/ and https://wisequest.org/learn/muhammad/ : on every download card (the Download component in components/mdx.tsx) show the file size next to the note, e.g. 'Read online or download (PDF \u00b7 38 MB)'. Compute the size at build time from the file in public/ (round to whole MB, or KB for files under 1 MB) so it never goes out of date; skip links to files not in public/. Keep wording and thumbnails otherwise unchanged."
+        }
+      ],
+      "summary": "Download cards: show the file size",
+      "card_ts": "1798394555.762489"
     }
   ],
   "awaiting": [
@@ -4383,7 +4411,9 @@
       "reminders": 0
     }
   ],
-  "queue": [],
+  "queue": [
+    "108.1"
+  ],
   "recent_phrases": [
     "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647",
     "\u064a\u0633\u0651\u0631 \u0627\u0644\u0644\u0647 \u0623\u0645\u0631\u0643\u0645",
@@ -4943,6 +4973,10 @@
       "1798356629.289869": {
         "kind": "request",
         "id": 107
+      },
+      "1798380286.307879": {
+        "kind": "request",
+        "id": 108
       }
     },
     "contact": "U0CSMKXHLQ0"
