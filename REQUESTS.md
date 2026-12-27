@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-27 10:02 UTC._
+_Updated 2026-12-27 18:09 UTC._
+
+## Request 108
+
+**Download cards now show the file size**
+
+Status: ✅ Done
+
+**Asked:** Accepted idea: show the file size on download cards.
+
+**Timeline (Pacific):** received Dec 27, 9:44 AM → queued Dec 27, 10:02 AM → live Dec 27, 10:09 AM (25 min to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-27 | [v01.80.00](https://github.com/najaphotos5/wisequest/commit/c15137c88eb3c7a2e25d55093fff4bf574d05cb0) → [v01.81.00](https://github.com/najaphotos5/wisequest/commit/4da40f3e9aa5c133866ac900ca8d611b505ca0b6) | Download cards now show the file size, read from the file at build time. | [changes](https://github.com/najaphotos5/wisequest/compare/c15137c88eb3...4da40f3e9aa5) · [PR #127](https://github.com/najaphotos5/wisequest/pull/127) |
 
 ## Request 107
 

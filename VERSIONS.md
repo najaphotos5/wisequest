@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-27 10:02 UTC._
+_Updated 2026-12-27 18:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.81.00](https://github.com/najaphotos5/wisequest/commit/4da40f3e9aa5c133866ac900ca8d611b505ca0b6) | 2026-12-27 | Download cards now show the file size | [#108.1](REQUESTS.md#request-108) |
 | [v01.80.00](https://github.com/najaphotos5/wisequest/commit/c15137c88eb3c7a2e25d55093fff4bf574d05cb0) | 2026-12-27 | New Ask a question page at /ask | [#107.1](REQUESTS.md#request-107) |
 | [v01.79.04](https://github.com/najaphotos5/wisequest/commit/ad930e686e06341eba1c411bbe094c64821a3a04) | 2026-12-26 | Prophet Muhammad page: shorter sentences in the opening section | [#106.1](REQUESTS.md#request-106) |
 | [v01.79.03](https://github.com/najaphotos5/wisequest/commit/4b9ae5c9254d0d7d6161988a67e43b41b9074aa3) | 2026-12-25 | Q&A page: the four big-question cards now use the photo card style of the cards below | [#105.1](REQUESTS.md#request-105) |
