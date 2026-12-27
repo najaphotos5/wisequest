@@ -4314,7 +4314,7 @@
       "read_by": [],
       "reminders": 1,
       "reminded_at": 1798225342,
-      "listed_in_note": 1
+      "listed_in_note": 2
     },
     {
       "key": "m1798222157.500039",
@@ -4322,7 +4322,7 @@
       "sent_at": 1798222163,
       "reminders": 1,
       "reminded_at": 1798236138,
-      "listed_in_note": 1
+      "listed_in_note": 2
     },
     {
       "key": "m1798293981.040159",
@@ -4336,7 +4336,8 @@
       "key": "d106.1",
       "kind": "done",
       "request_id": 106,
-      "sent_at": 1798322986
+      "sent_at": 1798322986,
+      "closed": true
     }
   ],
   "queue": [],
@@ -4381,11 +4382,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798336908,
-    "run": "2026-12-27T02:01Z"
-  },
-  "last_run_at": 1798333334,
+  "lock": null,
+  "last_run_at": 1798336943,
   "health": {
     "failures": 0
   },
@@ -4422,7 +4420,7 @@
     }
   },
   "slack": {
-    "last_read": 1798333334,
+    "last_read": 1798336943,
     "seen": [
       "1796974606.893289",
       "1796974634.643989",
@@ -4894,5 +4892,5 @@
     },
     "contact": "U0CSMKXHLQ0"
   },
-  "last_waiting_note_date": "2026-12-25"
+  "last_waiting_note_date": "2026-12-26"
 }
