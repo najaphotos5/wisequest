@@ -4419,7 +4419,10 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": null,
+  "lock": {
+    "started_at": 1798380105,
+    "run": "20261227T1401Z"
+  },
   "last_run_at": 1798376529,
   "health": {
     "failures": 0
