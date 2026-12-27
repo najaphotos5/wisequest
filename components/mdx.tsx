@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import Link from "next/link";
 import { Children, isValidElement } from "react";
 import type { ComponentProps, ReactNode } from "react";
@@ -38,9 +40,27 @@ function VideoGrid({ children, show }: { children: ReactNode; show?: number }) {
   );
 }
 
+/** File size of a local download, read at build time from public/ so it never goes out of date. Empty for links to other sites or files not in public/. */
+function fileSize(href: string): string {
+  if (/^https?:\/\//.test(href)) return "";
+  try {
+    const bytes = fs.statSync(path.join(process.cwd(), "public", href)).size;
+    return bytes < 1024 * 1024 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${Math.round(bytes / (1024 * 1024))} MB`;
+  } catch {
+    return "";
+  }
+}
+
+/** Puts the size inside the note's "(PDF)" label, e.g. "(PDF · 38 MB)"; otherwise adds it at the end. */
+function withSize(note: string, size: string): string {
+  if (!size) return note;
+  return /\((PDF|MP3|image)\b/.test(note) ? note.replace(/\((PDF|MP3|image)\b/, `($1 · ${size}`) : `${note.replace(/[.\s]+$/, "")} (${size})`;
+}
+
 export function Download({ href, title, note, thumb, badge }: { href: string; title: string; note?: string; thumb?: string; badge?: string }) {
   const ext = href.split(".").pop()?.toUpperCase() ?? "FILE";
   const external = /^https?:\/\//.test(href);
+  const size = fileSize(href);
   return (
     <a
       href={external ? href : asset(href)}
@@ -56,7 +76,7 @@ export function Download({ href, title, note, thumb, badge }: { href: string; ti
       )}
       <span className="min-w-0">
         <span className="block font-semibold text-ink">{title}</span>
-        <span className="block text-sm text-muted">{note ?? `Read online or download (${ext})`}</span>
+        <span className="block text-sm text-muted">{withSize(note ?? `Read online or download (${ext})`, size)}</span>
       </span>
     </a>
   );
