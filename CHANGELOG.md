@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.81.00 — 2026-12-27 (minor)
+
+- Download cards now show the file size (e.g. PDF · 38 MB)
+
 ## v01.80.00 — 2026-12-27 (minor)
 
 - New Ask a question page at /ask
