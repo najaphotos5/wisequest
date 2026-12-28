@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.81.02 — 2026-12-28 (patch)
+
+- Free Quran page: a plain answer at the top
+
 ## v01.81.01 — 2026-12-28 (patch)
 
 - Daily suggestion: weekly lessons
