@@ -76,6 +76,12 @@
     },
     "1798380286.307879": {
       "+1": 1
+    },
+    "1798466699.621189": {
+      "+1": 1
+    },
+    "1798477334.732079": {
+      "+1": 1
     }
   },
   "adoptions": [
@@ -239,6 +245,12 @@
       "suggestion_ts": "1798380286.307879",
       "request_id": 108,
       "date": "2026-12-27",
+      "via": "reaction"
+    },
+    {
+      "suggestion_ts": "1798466699.621189",
+      "request_id": 109,
+      "date": "2026-12-28",
       "via": "reaction"
     }
   ],
@@ -927,6 +939,13 @@
       "date": "2026-12-27",
       "theme": "accessibility",
       "page": "/resources/",
+      "reverted": false
+    },
+    {
+      "request_id": 109,
+      "date": "2026-12-28",
+      "theme": "clarity",
+      "page": "/resources/free-quran/",
       "reverted": false
     }
   ]

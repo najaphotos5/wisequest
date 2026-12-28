@@ -690,6 +690,17 @@
         "queued": "2026-12-27T18:02:30Z",
         "live": "2026-12-27T18:09:19Z"
       }
+    },
+    "109": {
+      "asked": "Accepted idea: a short plain answer at the top of the Free Quran page.",
+      "tasks": {
+        "1": "Added a short plain paragraph answering the page question above the request form."
+      },
+      "steps": {
+        "received": "2026-12-28T21:02:09Z",
+        "queued": "2026-12-28T21:02:09Z",
+        "live": "2026-12-28T21:09:58Z"
+      }
     }
   }
 }

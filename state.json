@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 109,
+  "next_id": 110,
   "requests": [
     {
       "id": 1,
@@ -3290,6 +3290,45 @@
       ],
       "summary": "Download cards now show the file size",
       "card_ts": "1798394555.762489"
+    },
+    {
+      "id": 109,
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1798466699.621189"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "from_suggestion": "1798466699.621189",
+      "status": "done",
+      "theme": "clarity",
+      "page": "/resources/free-quran/",
+      "title": "A plain answer at the top of the Free Quran page",
+      "steps": {
+        "received": "2026-12-28T21:02:09Z",
+        "queued": "2026-12-28T21:02:09Z",
+        "live": "2026-12-28T21:09:58Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Add a short plain answer at the top of the Free Quran page",
+          "status": "done",
+          "details": "On https://wisequest.org/resources/free-quran/ (app/resources/free-quran/page.tsx): directly under the page header and above the 'Request a copy by mail' form section, add one short plain paragraph that answers the page's main question in 2-3 sentences using only what the page already says, e.g. \"Yes, you can get a free English Quran. Request a copy of the English translation of the meanings of the Quran by mail at no cost and with no obligation, or read, listen to and download it online today.\" Do not add claims about delivery areas, times or numbers. Keep the form, the 'Can't wait? Read it now' links and all other text unchanged. Verify in out/resources/free-quran/index.html that the paragraph appears in the text.",
+          "pr": 128,
+          "merge_sha": "25d8af3d1be74706951fb9188075aec7a586c6b3",
+          "version_before": "v01.81.01",
+          "version": "v01.81.02",
+          "live_url": "https://wisequest.org/resources/free-quran/",
+          "steps": {
+            "started": "2026-12-28T21:09:58Z",
+            "checked": "2026-12-28T21:09:58Z",
+            "live": "2026-12-28T21:09:58Z"
+          }
+        }
+      ],
+      "summary": "Free Quran page: plain answer added at the top",
+      "card_ts": "1798491733.048069"
     }
   ],
   "awaiting": [
@@ -4437,7 +4476,16 @@
       "ts": "1798466699.621189",
       "sent_at": 1798466699,
       "reminders": 1,
-      "reminded_at": 1798477342
+      "reminded_at": 1798477342,
+      "closed": true
+    },
+    {
+      "key": "d109.1",
+      "kind": "done",
+      "ts": "1798492199.884779",
+      "request_id": 109,
+      "sent_at": 1798492205,
+      "closed": true
     }
   ],
   "queue": [],
@@ -4463,7 +4511,9 @@
     "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
     "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
     "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
-    "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0627\u0642\u062a\u0631\u0627\u062d\u0643\u0645"
+    "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0627\u0642\u062a\u0631\u0627\u062d\u0643\u0645",
+    "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645 \u0639\u0644\u0649 \u0647\u0630\u0647 \u0627\u0644\u0641\u0643\u0631\u0629 \u0627\u0644\u0637\u064a\u0628\u0629",
+    "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -4484,11 +4534,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798491697,
-    "run": "2026-12-28T21:01Z"
-  },
-  "last_run_at": 1798488129,
+  "lock": null,
+  "last_run_at": 1798492205,
   "health": {
     "failures": 0
   },
@@ -4525,7 +4572,7 @@
     }
   },
   "slack": {
-    "last_read": 1798488129,
+    "last_read": 1798492205,
     "seen": [
       "1796974606.893289",
       "1796974634.643989",
@@ -4805,7 +4852,9 @@
       "1798394961.104079",
       "1798402021.916149",
       "1798405365.498289",
-      "1798423342.438139"
+      "1798423342.438139",
+      "1798466699.621189",
+      "1798477334.732079"
     ],
     "owners": [
       "U0CRQTX6QCC"
@@ -5011,6 +5060,10 @@
       "1798380286.307879": {
         "kind": "request",
         "id": 108
+      },
+      "1798466699.621189": {
+        "kind": "request",
+        "id": 109
       }
     },
     "contact": "U0CSMKXHLQ0"
