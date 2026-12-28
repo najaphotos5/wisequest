@@ -378,10 +378,10 @@
       "priority": "P2",
       "needs_owner": false,
       "first_seen": "2026-12-25",
-      "last_suggested": null,
+      "last_suggested": "2026-12-28",
       "snooze_until": null,
-      "status": "open",
-      "next_step": 0
+      "status": "suggested",
+      "next_step": 1
     },
     {
       "id": "B33",
@@ -477,7 +477,7 @@
       "id": "B34",
       "lens": "ux",
       "theme": "accessibility",
-      "title": "Check the \u2018peace be upon him\u2019 symbol is readable",
+      "title": "Check the ‘peace be upon him’ symbol is readable",
       "pages": [
         "/",
         "/start/"
@@ -591,8 +591,8 @@
       "pages": [
         "/purpose-of-life/"
       ],
-      "evidence": "Still broken on 11 Dec: on a 390 px phone the page scrolls 197 px sideways (raw .mp3 address), and the chapter picker shows 'Chapter 1 of 5: Click below to listen to a ve\u2026'. Page score 86 (1 raw web address, 5 ALL-CAPS words).",
-      "change": "Replace the raw audio address with a short button 'Listen to the talk (audio)', turn the 'Click below\u2026' heading into plain text, and remove the WordPress leftovers. Keep every Quran quote unchanged.",
+      "evidence": "Still broken on 11 Dec: on a 390 px phone the page scrolls 197 px sideways (raw .mp3 address), and the chapter picker shows 'Chapter 1 of 5: Click below to listen to a ve…'. Page score 86 (1 raw web address, 5 ALL-CAPS words).",
+      "change": "Replace the raw audio address with a short button 'Listen to the talk (audio)', turn the 'Click below…' heading into plain text, and remove the WordPress leftovers. Keep every Quran quote unchanged.",
       "steps": [
         "Replace the raw .mp3 address with a labelled link and check no sideways scroll",
         "Remove the 'read time' leftovers and fix the 'Click below' heading"

@@ -344,5 +344,16 @@
   "reminder": "D9",
   "backlog_id": "B24",
   "todo": "On https://wisequest.org/resources/ , https://wisequest.org/new-muslims/ and https://wisequest.org/learn/muhammad/ : on every download card (the Download component in components/mdx.tsx) show the file size next to the note, e.g. 'Read online or download (PDF · 38 MB)'. Compute the size at build time from the file in public/ (round to whole MB, or KB for files under 1 MB) so it never goes out of date; skip links to files not in public/. Keep wording and thumbnails otherwise unchanged."
+ },
+ {
+  "date": "2026-12-28",
+  "theme": "seo",
+  "page": "/resources/free-quran/",
+  "title": "A plain answer at the top of the Free Quran page",
+  "slack_ts": "1798466699.621189",
+  "sent_at": 1798466705,
+  "reminder": "Q10",
+  "backlog_id": "B32",
+  "todo": "On https://wisequest.org/resources/free-quran/ (app/resources/free-quran/page.tsx): directly under the page header and above the 'Request a copy by mail' form section, add one short plain paragraph that answers the page's main question in 2-3 sentences using only what the page already says, e.g. \"Yes, you can get a free English Quran. Request a copy of the English translation of the meanings of the Quran by mail at no cost and with no obligation, or read, listen to and download it online today.\" Do not add claims about delivery areas, times or numbers. Keep the form, the 'Can't wait? Read it now' links and all other text unchanged. Verify in out/resources/free-quran/index.html that the paragraph appears in the text."
  }
 ]
