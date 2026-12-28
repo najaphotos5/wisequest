@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-28 15:02 UTC._
+_Updated 2026-12-28 21:10 UTC._
+
+## Request 109
+
+**Free Quran page: a plain answer at the top**
+
+Status: ✅ Done
+
+**Asked:** Accepted idea: a short plain answer at the top of the Free Quran page.
+
+**Timeline (Pacific):** received Dec 28, 1:02 PM → queued Dec 28, 1:02 PM → live Dec 28, 1:09 PM (8 min to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-28 | [v01.81.01](https://github.com/najaphotos5/wisequest/commit/9b93900b9a3a8d091922430bb12f33730f1a4eff) → [v01.81.02](https://github.com/najaphotos5/wisequest/commit/25d8af3d1be74706951fb9188075aec7a586c6b3) | Added a short plain paragraph answering the page question above the request form. | [changes](https://github.com/najaphotos5/wisequest/compare/9b93900b9a3a...25d8af3d1be7) · [PR #128](https://github.com/najaphotos5/wisequest/pull/128) |
 
 ## Request 108
 

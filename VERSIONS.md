@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-28 15:02 UTC._
+_Updated 2026-12-28 21:10 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.81.02](https://github.com/najaphotos5/wisequest/commit/25d8af3d1be74706951fb9188075aec7a586c6b3) | 2026-12-28 | Free Quran page: a plain answer at the top | [#109.1](REQUESTS.md#request-109) |
 | [v01.81.01](https://github.com/najaphotos5/wisequest/commit/9b93900b9a3a8d091922430bb12f33730f1a4eff) | 2026-12-28 | Daily suggestion: weekly lessons |  |
 | [v01.81.00](https://github.com/najaphotos5/wisequest/commit/4da40f3e9aa5c133866ac900ca8d611b505ca0b6) | 2026-12-27 | Download cards now show the file size | [#108.1](REQUESTS.md#request-108) |
 | [v01.80.00](https://github.com/najaphotos5/wisequest/commit/c15137c88eb3c7a2e25d55093fff4bf574d05cb0) | 2026-12-27 | New Ask a question page at /ask | [#107.1](REQUESTS.md#request-107) |
