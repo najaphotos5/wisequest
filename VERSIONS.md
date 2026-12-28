@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-27 19:02 UTC._
+_Updated 2026-12-28 15:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.81.01](https://github.com/najaphotos5/wisequest/commit/9b93900b9a3a8d091922430bb12f33730f1a4eff) | 2026-12-28 | Daily suggestion: weekly lessons |  |
 | [v01.81.00](https://github.com/najaphotos5/wisequest/commit/4da40f3e9aa5c133866ac900ca8d611b505ca0b6) | 2026-12-27 | Download cards now show the file size | [#108.1](REQUESTS.md#request-108) |
 | [v01.80.00](https://github.com/najaphotos5/wisequest/commit/c15137c88eb3c7a2e25d55093fff4bf574d05cb0) | 2026-12-27 | New Ask a question page at /ask | [#107.1](REQUESTS.md#request-107) |
 | [v01.79.04](https://github.com/najaphotos5/wisequest/commit/ad930e686e06341eba1c411bbe094c64821a3a04) | 2026-12-26 | Prophet Muhammad page: shorter sentences in the opening section | [#106.1](REQUESTS.md#request-106) |
@@ -56,4 +57,3 @@ _Updated 2026-12-27 19:02 UTC._
 | [v01.61.04](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) | 2026-12-18 | Quran page: reworded the QR download sentence | [#73.2](REQUESTS.md#request-73) |
 | [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) | 2026-12-17 | Quran page: study-group link is now a button in a card | [#72.2](REQUESTS.md#request-72) |
 | [v01.61.02](https://github.com/najaphotos5/wisequest/commit/caa649588888404c65488c46fe69f3b66ed3be5a) | 2026-12-17 | Quran page: QR chart section retitled, chart uncropped and clickable, audio card merged | [#73.1](REQUESTS.md#request-73) |
-| [v01.61.01](https://github.com/najaphotos5/wisequest/commit/28fb692749009c83a2675bc64e9f9447a026a7bc) | 2026-12-17 | Quran page: clearer study-group and credit link text | [#72.1](REQUESTS.md#request-72) |
