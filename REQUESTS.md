@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-28 21:10 UTC._
+_Updated 2026-12-28 22:02 UTC._
 
 ## Request 109
 
@@ -515,7 +515,7 @@ Status: ✅ Done
 
 ## Request 73
 
-**Quran page: QR chart section retitled, chart uncropped and clickable, audio card merged**
+**Quran page: reworded the QR download sentence**
 
 Status: ✅ Done
 
@@ -525,7 +525,6 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-17 | — → [v01.61.02](https://github.com/najaphotos5/wisequest/commit/caa649588888404c65488c46fe69f3b66ed3be5a) | Quran page: QR chart section retitled, chart uncropped and clickable, audio card merged | [changes](https://github.com/najaphotos5/wisequest/commit/caa649588888404c65488c46fe69f3b66ed3be5a) · [PR #80](https://github.com/najaphotos5/wisequest/pull/80) |
 | task 2 | 2026-12-18 | [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) → [v01.61.04](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) | Reworded the QR download sentence on the Quran page so it says the codes in the PDF can be clicked or scanned. | [changes](https://github.com/najaphotos5/wisequest/compare/5ecd6fcbfded...e7d3e0f3c512) · [PR #82](https://github.com/najaphotos5/wisequest/pull/82) |
 | task 3 | 2026-12-18 | [v01.61.05](https://github.com/najaphotos5/wisequest/commit/7ac9d5933ffefb546c10963c6ef8e6ee6c17c493) → [v01.61.06](https://github.com/najaphotos5/wisequest/commit/f130139fcf709cb30d30f990a55fe35b43431449) | Replaced the QR chart preview on the Quran page with a clickable download card for the PDF. | [changes](https://github.com/najaphotos5/wisequest/compare/7ac9d5933ffe...f130139fcf70) · [PR #84](https://github.com/najaphotos5/wisequest/pull/84) |
 
@@ -541,7 +540,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 2 | 2026-12-17 | [v01.61.02](https://github.com/najaphotos5/wisequest/commit/caa649588888404c65488c46fe69f3b66ed3be5a) → [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) | Study-group invitation is now a card with a "Join our Quran Study Group" button. | [changes](https://github.com/najaphotos5/wisequest/compare/caa649588888...5ecd6fcbfded) · [PR #81](https://github.com/najaphotos5/wisequest/pull/81) |
+| task 2 | 2026-12-17 | — → [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) | Study-group invitation is now a card with a "Join our Quran Study Group" button. | [changes](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) · [PR #81](https://github.com/najaphotos5/wisequest/pull/81) |
 
 ## Request 71
 
