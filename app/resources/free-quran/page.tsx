@@ -17,7 +17,10 @@ export default function FreeQuranPage() {
   return (
     <>
       <PageHeader path={"/resources/free-quran"} meta={{ section: "Resources", title: "Get a free Quran", description: "We'll mail you a free English translation of the meanings of the Quran. No cost, no obligation." }} />
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[2fr_1fr]">
+      <p className="mx-auto max-w-6xl px-4 pt-10 text-lg leading-relaxed">
+        Yes, you can get a free English Quran. Request a copy of the English translation of the meanings of the Quran by mail at no cost and with no obligation, or read, listen to and download it online today.
+      </p>
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-12 pt-8 lg:grid-cols-[2fr_1fr]">
         <section aria-labelledby="by-mail">
           <h2 id="by-mail" className="mb-6 font-serif text-2xl font-semibold">Request a copy by mail</h2>
           <QuranRequestForm />
