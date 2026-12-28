@@ -184,6 +184,9 @@ Writing tips:
 ## Lessons
 
 <!-- Owners or the daily routine (on Mondays) add short lessons here. Newest first. -->
+- ChatGPT became the biggest real source of visitors, so SEO ideas about plain first paragraphs on key pages (Free Quran, Start, Quran) are worth offering one step at a time.
+- Small download and link-text fixes (file sizes, clearer link names) were adopted quickly, so keep accessibility ideas this concrete.
+- Pages that changed a lot in the last week (homepage, Q&A) are poor targets for a new idea; pick a page that has been quiet.
 - Every page already ends with a generic next-steps strip, so "add a next step" ideas should name something specific the strip lacks, like links to the Q&A answers on the same topic.
 - When SEO already filled 3 days of the week, engagement, photos and content are the themes to rotate in; the page-in-last-7-days rule often blocks the homepage, so check it early.
 - 14 of 15 ideas in the last three weeks were adopted, with one 👎 (a History page introduction), so keep picking small, concrete backlog steps; pages that need an owner's decision, like History, are better as input requests.
