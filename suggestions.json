@@ -355,5 +355,16 @@
   "reminder": "Q10",
   "backlog_id": "B32",
   "todo": "On https://wisequest.org/resources/free-quran/ (app/resources/free-quran/page.tsx): directly under the page header and above the 'Request a copy by mail' form section, add one short plain paragraph that answers the page's main question in 2-3 sentences using only what the page already says, e.g. \"Yes, you can get a free English Quran. Request a copy of the English translation of the meanings of the Quran by mail at no cost and with no obligation, or read, listen to and download it online today.\" Do not add claims about delivery areas, times or numbers. Keep the form, the 'Can't wait? Read it now' links and all other text unchanged. Verify in out/resources/free-quran/index.html that the paragraph appears in the text."
+ },
+ {
+  "date": "2026-12-29",
+  "theme": "engagement",
+  "page": "/",
+  "title": "Show the first step sooner on phones",
+  "slack_ts": "1798553099.732859",
+  "sent_at": 1798553108,
+  "reminder": "D4",
+  "backlog_id": "B33",
+  "todo": "On https://wisequest.org/ (app/page.tsx, PhotoHero in components/visual.tsx): on phone screens only (narrower than 640px), make the top hero shorter: change the tall hero min-height from 78vh to about 55vh on small screens (keep 78vh from the sm breakpoint up) and reduce its vertical padding (py-20 to about py-10 on small screens), so the Start learning button, the Or ask us a question link and the top of the Start your journey card are visible on a 390x844 phone without scrolling. Keep every word, button, the Quran 2:136 quotation, the photos and the desktop and tablet layout unchanged. Check at 390px and 1280px that nothing overlaps. Backlog B33 step 1."
  }
 ]
