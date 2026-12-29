@@ -116,5 +116,20 @@
       "ranking",
       "closing"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "weekly",
+    "theme": "improvements",
+    "period": "23 – 29 Dec 2026",
+    "reason": "Improvements: Ask a question page, Free Quran answer, file sizes, Q&A; visitors was the last theme",
+    "posted": true,
+    "slack_ts": "1798567363.664129",
+    "slides": [
+      "cover",
+      "list",
+      "ranking",
+      "closing"
+    ]
   }
 ]
