@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-30 03:09 UTC._
+_Updated 2026-12-30 04:02 UTC._
 
 ## Request 111
 
@@ -535,11 +535,11 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-18 | [v01.61.04](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) → [v01.61.05](https://github.com/najaphotos5/wisequest/commit/7ac9d5933ffefb546c10963c6ef8e6ee6c17c493) | Removed the "Can't find your language" line and the credit line from the Quran page. | [changes](https://github.com/najaphotos5/wisequest/compare/e7d3e0f3c512...7ac9d5933ffe) · [PR #83](https://github.com/najaphotos5/wisequest/pull/83) |
+| task 1 | 2026-12-18 | — → [v01.61.05](https://github.com/najaphotos5/wisequest/commit/7ac9d5933ffefb546c10963c6ef8e6ee6c17c493) | Removed the "Can't find your language" line and the credit line from the Quran page. | [changes](https://github.com/najaphotos5/wisequest/commit/7ac9d5933ffefb546c10963c6ef8e6ee6c17c493) · [PR #83](https://github.com/najaphotos5/wisequest/pull/83) |
 
 ## Request 73
 
-**Quran page: reworded the QR download sentence**
+**Quran page: replaced the QR chart preview with a clickable download card**
 
 Status: ✅ Done
 
@@ -549,7 +549,6 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 2 | 2026-12-18 | — → [v01.61.04](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) | Reworded the QR download sentence on the Quran page so it says the codes in the PDF can be clicked or scanned. | [changes](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) · [PR #82](https://github.com/najaphotos5/wisequest/pull/82) |
 | task 3 | 2026-12-18 | [v01.61.05](https://github.com/najaphotos5/wisequest/commit/7ac9d5933ffefb546c10963c6ef8e6ee6c17c493) → [v01.61.06](https://github.com/najaphotos5/wisequest/commit/f130139fcf709cb30d30f990a55fe35b43431449) | Replaced the QR chart preview on the Quran page with a clickable download card for the PDF. | [changes](https://github.com/najaphotos5/wisequest/compare/7ac9d5933ffe...f130139fcf70) · [PR #84](https://github.com/najaphotos5/wisequest/pull/84) |
 
 ## Request 72
