@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-30 04:02 UTC._
+_Updated 2026-12-30 20:09 UTC._
 
 ## Request 111
 
@@ -13,6 +13,7 @@ Status: ✅ Done
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
 | task 1 | 2026-12-30 | [v01.81.03](https://github.com/najaphotos5/wisequest/commit/7e394bc4c61c9340dcd95b37b694a232e68721f7) → [v01.81.04](https://github.com/najaphotos5/wisequest/commit/f3a141071864ad0705e27fab676de241dc455ff7) | Old Daees Resources link now opens the Dawah Volunteer Toolkit | [changes](https://github.com/najaphotos5/wisequest/compare/7e394bc4c61c...f3a141071864) · [PR #130](https://github.com/najaphotos5/wisequest/pull/130) |
+| task 2 | 2026-12-30 | [v01.81.04](https://github.com/najaphotos5/wisequest/commit/f3a141071864ad0705e27fab676de241dc455ff7) → [v01.81.05](https://github.com/najaphotos5/wisequest/commit/f7773cfa79bb12b069209e6d7da590ee30bf341b) | Dawah Volunteer Toolkit: added the New Muslim handouts and prayer files from the old page | [changes](https://github.com/najaphotos5/wisequest/compare/f3a141071864...f7773cfa79bb) · [PR #131](https://github.com/najaphotos5/wisequest/pull/131) |
 
 ## Request 110
 

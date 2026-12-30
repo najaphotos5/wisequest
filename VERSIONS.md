@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-30 04:02 UTC._
+_Updated 2026-12-30 20:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.81.05](https://github.com/najaphotos5/wisequest/commit/f7773cfa79bb12b069209e6d7da590ee30bf341b) | 2026-12-30 | Dawah Volunteer Toolkit: added the New Muslim handouts and prayer files from the old page | [#111.2](REQUESTS.md#request-111) |
 | [v01.81.04](https://github.com/najaphotos5/wisequest/commit/f3a141071864ad0705e27fab676de241dc455ff7) | 2026-12-30 | Old Daees Resources link now opens the Dawah Volunteer Toolkit | [#111.1](REQUESTS.md#request-111) |
 | [v01.81.03](https://github.com/najaphotos5/wisequest/commit/7e394bc4c61c9340dcd95b37b694a232e68721f7) | 2026-12-30 | Homepage: shorter top picture on phones so the first step shows sooner | [#110.1](REQUESTS.md#request-110) |
 | [v01.81.02](https://github.com/najaphotos5/wisequest/commit/25d8af3d1be74706951fb9188075aec7a586c6b3) | 2026-12-28 | Free Quran page: a plain answer at the top | [#109.1](REQUESTS.md#request-109) |
