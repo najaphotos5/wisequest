@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-30 02:08 UTC._
+_Updated 2026-12-30 03:09 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.81.04](https://github.com/najaphotos5/wisequest/commit/f3a141071864ad0705e27fab676de241dc455ff7) | 2026-12-30 | Old Daees Resources link now opens the Dawah Volunteer Toolkit | [#111.1](REQUESTS.md#request-111) |
 | [v01.81.03](https://github.com/najaphotos5/wisequest/commit/7e394bc4c61c9340dcd95b37b694a232e68721f7) | 2026-12-30 | Homepage: shorter top picture on phones so the first step shows sooner | [#110.1](REQUESTS.md#request-110) |
 | [v01.81.02](https://github.com/najaphotos5/wisequest/commit/25d8af3d1be74706951fb9188075aec7a586c6b3) | 2026-12-28 | Free Quran page: a plain answer at the top | [#109.1](REQUESTS.md#request-109) |
 | [v01.81.01](https://github.com/najaphotos5/wisequest/commit/9b93900b9a3a8d091922430bb12f33730f1a4eff) | 2026-12-28 | Daily suggestion: weekly lessons |  |
@@ -57,4 +58,3 @@ _Updated 2026-12-30 02:08 UTC._
 | [v01.61.06](https://github.com/najaphotos5/wisequest/commit/f130139fcf709cb30d30f990a55fe35b43431449) | 2026-12-18 | Quran page: replaced the QR chart preview with a clickable download card | [#73.3](REQUESTS.md#request-73) |
 | [v01.61.05](https://github.com/najaphotos5/wisequest/commit/7ac9d5933ffefb546c10963c6ef8e6ee6c17c493) | 2026-12-18 | Quran page: removed the 'Can't find your language' and credit lines | [#74.1](REQUESTS.md#request-74) |
 | [v01.61.04](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) | 2026-12-18 | Quran page: reworded the QR download sentence | [#73.2](REQUESTS.md#request-73) |
-| [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) | 2026-12-17 | Quran page: study-group link is now a button in a card | [#72.2](REQUESTS.md#request-72) |

@@ -2,7 +2,17 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-30 02:08 UTC._
+_Updated 2026-12-30 03:09 UTC._
+
+## Request 111
+
+**Old Daees Resources link now opens the Dawah Volunteer Toolkit**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-30 | [v01.81.03](https://github.com/najaphotos5/wisequest/commit/7e394bc4c61c9340dcd95b37b694a232e68721f7) → [v01.81.04](https://github.com/najaphotos5/wisequest/commit/f3a141071864ad0705e27fab676de241dc455ff7) | Old Daees Resources link now opens the Dawah Volunteer Toolkit | [changes](https://github.com/najaphotos5/wisequest/compare/7e394bc4c61c...f3a141071864) · [PR #130](https://github.com/najaphotos5/wisequest/pull/130) |
 
 ## Request 110
 
@@ -10,9 +20,13 @@ _Updated 2026-12-30 02:08 UTC._
 
 Status: ✅ Done
 
+**Asked:** Accepted idea: make the homepage top picture shorter on phones so the first step shows sooner.
+
+**Timeline (Pacific):** received Dec 29, 9:00 AM → queued Dec 29, 6:06 PM → started Dec 29, 6:06 PM → live Dec 29, 6:08 PM (9.2 h to live)
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-30 | [v01.81.02](https://github.com/najaphotos5/wisequest/commit/25d8af3d1be74706951fb9188075aec7a586c6b3) → [v01.81.03](https://github.com/najaphotos5/wisequest/commit/7e394bc4c61c9340dcd95b37b694a232e68721f7) | Homepage: shorter top picture on phones so the first step shows sooner | [changes](https://github.com/najaphotos5/wisequest/compare/25d8af3d1be7...7e394bc4c61c) · [PR #129](https://github.com/najaphotos5/wisequest/pull/129) |
+| task 1 | 2026-12-30 | [v01.81.02](https://github.com/najaphotos5/wisequest/commit/25d8af3d1be74706951fb9188075aec7a586c6b3) → [v01.81.03](https://github.com/najaphotos5/wisequest/commit/7e394bc4c61c9340dcd95b37b694a232e68721f7) | Homepage top picture is about 55% of screen height on phones (was 78%), with less padding; desktop unchanged. | [changes](https://github.com/najaphotos5/wisequest/compare/25d8af3d1be7...7e394bc4c61c) · [PR #129](https://github.com/najaphotos5/wisequest/pull/129) |
 
 ## Request 109
 
@@ -535,7 +549,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 2 | 2026-12-18 | [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) → [v01.61.04](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) | Reworded the QR download sentence on the Quran page so it says the codes in the PDF can be clicked or scanned. | [changes](https://github.com/najaphotos5/wisequest/compare/5ecd6fcbfded...e7d3e0f3c512) · [PR #82](https://github.com/najaphotos5/wisequest/pull/82) |
+| task 2 | 2026-12-18 | — → [v01.61.04](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) | Reworded the QR download sentence on the Quran page so it says the codes in the PDF can be clicked or scanned. | [changes](https://github.com/najaphotos5/wisequest/commit/e7d3e0f3c51248c294fd15bf3c7973e4972d423c) · [PR #82](https://github.com/najaphotos5/wisequest/pull/82) |
 | task 3 | 2026-12-18 | [v01.61.05](https://github.com/najaphotos5/wisequest/commit/7ac9d5933ffefb546c10963c6ef8e6ee6c17c493) → [v01.61.06](https://github.com/najaphotos5/wisequest/commit/f130139fcf709cb30d30f990a55fe35b43431449) | Replaced the QR chart preview on the Quran page with a clickable download card for the PDF. | [changes](https://github.com/najaphotos5/wisequest/compare/7ac9d5933ffe...f130139fcf70) · [PR #84](https://github.com/najaphotos5/wisequest/pull/84) |
 
 ## Request 72
@@ -547,10 +561,6 @@ Status: ✅ Done
 **Asked:** Accepted idea: make two links on the Quran page clearer.
 
 **Timeline (Pacific):** received Dec 17, 11:16 AM → queued Dec 17, 12:02 PM → live Dec 17, 3:19 PM (4 h to live)
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 2 | 2026-12-17 | — → [v01.61.03](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) | Study-group invitation is now a card with a "Join our Quran Study Group" button. | [changes](https://github.com/najaphotos5/wisequest/commit/5ecd6fcbfdedfcbb141c8f4a71d76dc2cdaefcb2) · [PR #81](https://github.com/najaphotos5/wisequest/pull/81) |
 
 ## Request 71
 
