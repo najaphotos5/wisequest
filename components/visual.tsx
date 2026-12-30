@@ -79,7 +79,7 @@ export function PhotoHero({
       ) : (
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/80 via-black/45 to-black/15" />
       )}
-      <div className={`mx-auto flex max-w-6xl flex-col justify-end px-4 ${tall ? "min-h-[78vh] py-20" : "min-h-[46vh] py-14"}`}>
+      <div className={`mx-auto flex max-w-6xl flex-col justify-end px-4 ${tall ? "min-h-[55vh] py-10 sm:min-h-[78vh] sm:py-20" : "min-h-[46vh] py-14"}`}>
         {crumbs.length > 0 && (
           <nav aria-label="Breadcrumb" className="mb-4 text-sm text-white/80">
             <ol className="flex flex-wrap gap-1">

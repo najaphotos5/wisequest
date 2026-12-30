@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.81.03 — 2026-12-30 (patch)
+
+- Homepage: shorter top picture on phones so the first step shows sooner
+
 ## v01.81.02 — 2026-12-28 (patch)
 
 - Free Quran page: a plain answer at the top
