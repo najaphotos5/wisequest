@@ -2,7 +2,7 @@
  "offset": 109084661,
  "chat_id": -1004488348585,
  "owner_telegram_id": 5763295123,
- "next_id": 111,
+ "next_id": 112,
  "requests": [
   {
    "id": 1,
@@ -3369,6 +3369,46 @@
    ],
    "card_ts": "1798596370.793739",
    "summary": "Homepage top picture shortened on phones"
+  },
+  {
+   "id": 111,
+   "source": "slack",
+   "slack": {
+    "channel": "D0CRM2C7X9R",
+    "ts": "1798598710.065009"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "status": "done",
+   "theme": "navigation",
+   "page": "/daees-resources/",
+   "title": "Old Daees Resources link: open the toolkit with the PDF",
+   "steps": {
+    "received": "2026-12-30T02:45:10Z",
+    "queued": "2026-12-30T03:02:00Z",
+    "started": "2026-12-30T03:02:00Z",
+    "live": "2026-12-30T03:14:00Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Redirect the old Daees Resources link to the Dawah Volunteer Toolkit",
+     "status": "done",
+     "details": "Old URL /daees-resources/ hosted the Global Daees Toolbox PDF; the PDF already exists on the toolkit page. Point the redirect there.",
+     "pr": 130,
+     "merge_sha": "f3a141071864ad0705e27fab676de241dc455ff7",
+     "version_before": "v01.81.03",
+     "version": "v01.81.04",
+     "live_url": "https://wisequest.org/get-involved/dawah-toolkit-569cda88f9a00dea/",
+     "steps": {
+      "started": "2026-12-30T03:02:00Z",
+      "checked": "2026-12-30T03:08:00Z",
+      "live": "2026-12-30T03:14:00Z"
+     }
+    }
+   ],
+   "pr": 130,
+   "merge_sha": "f3a141071864ad0705e27fab676de241dc455ff7",
+   "card_ts": "1798600181.990769"
   }
  ],
  "awaiting": [
@@ -4584,11 +4624,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798599706,
-  "run": "2026-12-30T03:01Z"
- },
- "last_run_at": 1798596517,
+ "lock": null,
+ "last_run_at": 1798600190,
  "health": {
   "failures": 0
  },
@@ -4625,7 +4662,7 @@
   }
  },
  "slack": {
-  "last_read": 1798596517,
+  "last_read": 1798600190,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -4916,7 +4953,8 @@
    "1798567363.664129",
    "1798567376.098289",
    "1798567378.310019",
-   "1798567381.330039"
+   "1798567381.330039",
+   "1798598710.065009"
   ],
   "owners": [
    "U0CRQTX6QCC"
@@ -5130,6 +5168,10 @@
    "1798553099.732859": {
     "kind": "idea",
     "id": 110
+   },
+   "1798598710.065009": {
+    "kind": "request",
+    "id": 111
    }
   },
   "contact": "U0CSMKXHLQ0"
