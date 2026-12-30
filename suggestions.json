@@ -366,5 +366,15 @@
   "reminder": "D4",
   "backlog_id": "B33",
   "todo": "On https://wisequest.org/ (app/page.tsx, PhotoHero in components/visual.tsx): on phone screens only (narrower than 640px), make the top hero shorter: change the tall hero min-height from 78vh to about 55vh on small screens (keep 78vh from the sm breakpoint up) and reduce its vertical padding (py-20 to about py-10 on small screens), so the Start learning button, the Or ask us a question link and the top of the Start your journey card are visible on a 390x844 phone without scrolling. Keep every word, button, the Quran 2:136 quotation, the photos and the desktop and tablet layout unchanged. Check at 390px and 1280px that nothing overlaps. Backlog B33 step 1."
+ },
+ {
+  "date": "2026-12-30",
+  "theme": "navigation",
+  "page": "/qa/",
+  "title": "Link the new Ask a question page from the Q&A page",
+  "slack_ts": "1798639588.928229",
+  "sent_at": 1798639596,
+  "todo": "On https://wisequest.org/qa/ (app/qa/page.tsx and components/QaSearch.tsx): the new page https://wisequest.org/ask (content/pages/ask.mdx, published in v01.80.00) is not linked from anywhere on the site. 1) In app/qa/page.tsx, in the \"Didn't find your question?\" box at the bottom, change the \"Ask a question\" button's link from /contact?reason=questions to /ask (keep the button text and style). 2) In components/QaSearch.tsx, in the \"No matches yet\" message, change the \"Ask us your question\" link from /contact to /ask. Do not change the Ask page itself (its own button already opens the contact form with reason=questions). Check that /ask/ is reachable from /qa/ in the built site and that npm run check-links passes.",
+  "reminder": "D3"
  }
 ]
