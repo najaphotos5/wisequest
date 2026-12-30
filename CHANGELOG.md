@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.81.05 — 2026-12-30 (patch)
+
+- Dawah Volunteer Toolkit: added the New Muslim handouts and prayer files from the old page
+
 ## v01.81.04 — 2026-12-30 (patch)
 
 - Old Daees Resources link now opens the Dawah Volunteer Toolkit with the PDF downloads
