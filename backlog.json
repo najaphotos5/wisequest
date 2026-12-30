@@ -404,8 +404,8 @@
    "first_seen": "2026-12-25",
    "last_suggested": "2026-12-29",
    "snooze_until": null,
-   "status": "suggested",
-   "next_step": 0
+   "status": "open",
+   "next_step": 1
   },
   {
    "id": "B19",

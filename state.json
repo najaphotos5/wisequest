@@ -2,7 +2,7 @@
  "offset": 109084661,
  "chat_id": -1004488348585,
  "owner_telegram_id": 5763295123,
- "next_id": 110,
+ "next_id": 111,
  "requests": [
   {
    "id": 1,
@@ -3329,6 +3329,46 @@
    ],
    "summary": "Free Quran page: plain answer added at the top",
    "card_ts": "1798491733.048069"
+  },
+  {
+   "id": 110,
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1798553099.732859"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "from_suggestion": "1798553099.732859",
+   "status": "done",
+   "theme": "engagement",
+   "page": "/",
+   "title": "Homepage: show the first step sooner on phones",
+   "steps": {
+    "received": "2026-12-29T17:00:00Z",
+    "queued": "2026-12-30T02:06:06Z",
+    "started": "2026-12-30T02:06:06Z",
+    "live": "2026-12-30T02:08:30Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Shorten the homepage top picture on phones",
+     "status": "done",
+     "details": "On https://wisequest.org/ (app/page.tsx, PhotoHero in components/visual.tsx): on phone screens only (narrower than 640px), make the top hero shorter: change the tall hero min-height from 78vh to about 55vh on small screens (keep 78vh from the sm breakpoint up) and reduce its vertical padding (py-20 to about py-10 on small screens), so the Start learning button, the Or ask us a question link and the top of the Start your journey card are visible on a 390x844 phone without scrolling. Keep every word, button, the Quran 2:136 quotation, the photos and the desktop and tablet layout unchanged. Check at 390px and 1280px that nothing overlaps. Backlog B33 step 1.",
+     "steps": {
+      "started": "2026-12-30T02:06:06Z",
+      "checked": "2026-12-30T02:06:10Z",
+      "live": "2026-12-30T02:08:30Z"
+     },
+     "pr": 129,
+     "merge_sha": "7e394bc4c61c9340dcd95b37b694a232e68721f7",
+     "version_before": "v01.81.02",
+     "version": "v01.81.03",
+     "live_url": "https://wisequest.org/"
+    }
+   ],
+   "card_ts": "1798596370.793739",
+   "summary": "Homepage top picture shortened on phones"
   }
  ],
  "awaiting": [
@@ -4492,7 +4532,8 @@
    "ts": "1798553099.732859",
    "sent_at": 1798553108,
    "reminders": 1,
-   "reminded_at": 1798563741
+   "reminded_at": 1798563741,
+   "closed": true
   }
  ],
  "queue": [],
@@ -4520,7 +4561,9 @@
   "جزاكم الله خيرًا ونفع بكم",
   "حيّاكم الله، وبارك الله في اقتراحكم",
   "بارك الله فيكم على هذه الفكرة الطيبة",
-  "جزاكم الله خيرًا"
+  "جزاكم الله خيرًا",
+  "بارك الله فيكم، تمّ قبول الفكرة",
+  "جزاكم الله خيرًا، وبارك الله فيكم"
  ],
  "last_checkin_date": "2026-12-06",
  "checkins": [
@@ -4541,11 +4584,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798596105,
-  "run": "2026-12-30T02:01Z"
- },
- "last_run_at": 1798592523,
+ "lock": null,
+ "last_run_at": 1798596517,
  "health": {
   "failures": 0
  },
@@ -4582,7 +4622,7 @@
   }
  },
  "slack": {
-  "last_read": 1798592523,
+  "last_read": 1798596517,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -5083,6 +5123,10 @@
    "1798466699.621189": {
     "kind": "request",
     "id": 109
+   },
+   "1798553099.732859": {
+    "kind": "idea",
+    "id": 110
    }
   },
   "contact": "U0CSMKXHLQ0"
