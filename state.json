@@ -4596,7 +4596,8 @@
       "ts": "1798639588.928229",
       "sent_at": 1798639596,
       "reminders": 1,
-      "reminded_at": 1798650135
+      "reminded_at": 1798650135,
+      "closed": true
     }
   ],
   "queue": [],
@@ -4648,11 +4649,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798668106,
-    "run": "2026-12-30T22:01Z"
-  },
-  "last_run_at": 1798664528,
+  "lock": null,
+  "last_run_at": 1798668122,
   "health": {
     "failures": 0
   },
@@ -4689,7 +4687,7 @@
     }
   },
   "slack": {
-    "last_read": 1798664528,
+    "last_read": 1798668122,
     "seen": [
       "1796974606.893289",
       "1796974634.643989",
