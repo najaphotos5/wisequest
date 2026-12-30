@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.81.04 — 2026-12-30 (patch)
+
+- Old Daees Resources link now opens the Dawah Volunteer Toolkit with the PDF downloads
+
 ## v01.81.03 — 2026-12-30 (patch)
 
 - Homepage: shorter top picture on phones so the first step shows sooner
