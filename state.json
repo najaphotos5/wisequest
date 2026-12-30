@@ -3404,10 +3404,26 @@
             "checked": "2026-12-30T03:08:00Z",
             "live": "2026-12-30T03:14:00Z"
           }
+        },
+        {
+          "n": 2,
+          "title": "Add the remaining old Daees Resources files (New Muslim message, welcome guide, Salah meanings, prayer booklet, dua image) to the toolkit page",
+          "status": "done",
+          "details": "Follow-up: yes, add the other files from the old page to the Dawah Volunteer Toolkit page.",
+          "pr": 131,
+          "merge_sha": "f7773cfa79bb12b069209e6d7da590ee30bf341b",
+          "version_before": "v01.81.04",
+          "version": "v01.81.05",
+          "live_url": "https://wisequest.org/get-involved/dawah-toolkit-569cda88f9a00dea/",
+          "steps": {
+            "started": "2026-12-30T20:05:00Z",
+            "checked": "2026-12-30T20:12:00Z",
+            "live": "2026-12-30T20:08:50Z"
+          }
         }
       ],
-      "pr": 130,
-      "merge_sha": "f3a141071864ad0705e27fab676de241dc455ff7",
+      "pr": 131,
+      "merge_sha": "f7773cfa79bb12b069209e6d7da590ee30bf341b",
       "card_ts": "1798600181.990769"
     }
   ],
@@ -4632,11 +4648,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798660900,
-    "run": "20:01"
-  },
-  "last_run_at": 1798657330,
+  "lock": null,
+  "last_run_at": 1798661349,
   "health": {
     "failures": 0
   },
@@ -4673,7 +4686,7 @@
     }
   },
   "slack": {
-    "last_read": 1798657330,
+    "last_read": 1798661349,
     "seen": [
       "1796974606.893289",
       "1796974634.643989",
@@ -4971,7 +4984,8 @@
       "1798639588.928229",
       "1798600181.990769",
       "1798600182.432459",
-      "1798650127.009899"
+      "1798650127.009899",
+      "1798659157.171879"
     ],
     "owners": [
       "U0CRQTX6QCC"
