@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-31 20:08 UTC._
+_Updated 2026-12-31 21:11 UTC._
 
 ## Request 113
 
@@ -10,9 +10,13 @@ _Updated 2026-12-31 20:08 UTC._
 
 Status: ✅ Done
 
+**Asked:** Accepted idea: make the four promises on the About page clickable.
+
+**Timeline (Pacific):** received Dec 31, 6:06 AM → queued Dec 31, 12:06 PM → started Dec 31, 12:06 PM → checked Dec 31, 12:08 PM → live Dec 31, 12:08 PM (6 h to live)
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-31 | [v01.82.00](https://github.com/najaphotos5/wisequest/commit/5413b2984ef6c1911a11f90700a5503da0fceb3f) → [v01.82.01](https://github.com/najaphotos5/wisequest/commit/16593f0d4ba8257dda95189491e51c8d1cb2e205) | About page: the What we do promises now link to the matching pages | [changes](https://github.com/najaphotos5/wisequest/compare/5413b2984ef6...16593f0d4ba8) · [PR #133](https://github.com/najaphotos5/wisequest/pull/133) |
+| task 1 | 2026-12-31 | [v01.82.00](https://github.com/najaphotos5/wisequest/commit/5413b2984ef6c1911a11f90700a5503da0fceb3f) → [v01.82.01](https://github.com/najaphotos5/wisequest/commit/16593f0d4ba8257dda95189491e51c8d1cb2e205) | The four What we do items on the About page now link to Contact, Quran 101, Free Quran and New Muslims; wording unchanged. | [changes](https://github.com/najaphotos5/wisequest/compare/5413b2984ef6...16593f0d4ba8) · [PR #133](https://github.com/najaphotos5/wisequest/pull/133) |
 
 ## Request 112
 
@@ -23,6 +27,7 @@ Status: ✅ Done
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
 | task 1 | 2026-12-31 | [v01.81.05](https://github.com/najaphotos5/wisequest/commit/f7773cfa79bb12b069209e6d7da590ee30bf341b) → [v01.82.00](https://github.com/najaphotos5/wisequest/commit/5413b2984ef6c1911a11f90700a5503da0fceb3f) | Jesus page: added the article Discover what Islam really says about Jesus, with images and cards | [changes](https://github.com/najaphotos5/wisequest/compare/f7773cfa79bb...5413b2984ef6) · [PR #132](https://github.com/najaphotos5/wisequest/pull/132) |
+| task 2 | 2026-12-31 | [v01.82.01](https://github.com/najaphotos5/wisequest/commit/16593f0d4ba8257dda95189491e51c8d1cb2e205) → [v01.83.00](https://github.com/najaphotos5/wisequest/commit/0f5f815299e1529343b1a95a8dda3807a272a740) | Jesus page merged into one flowing article, plus the first miracle of Jesus in the Quran | [changes](https://github.com/najaphotos5/wisequest/compare/16593f0d4ba8...0f5f815299e1) · [PR #134](https://github.com/najaphotos5/wisequest/pull/134) |
 
 ## Request 111
 
@@ -528,21 +533,17 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-18 | [v01.61.07](https://github.com/najaphotos5/wisequest/commit/cc8185e470fcb01bdf6ab787e715444c564965f0) → [v01.62.00](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) | changed | [changes](https://github.com/najaphotos5/wisequest/compare/cc8185e470fc...916a95b610d8) · [PR #86](https://github.com/najaphotos5/wisequest/pull/86) |
+| task 1 | 2026-12-18 | — → [v01.62.00](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) | changed | [changes](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) · [PR #86](https://github.com/najaphotos5/wisequest/pull/86) |
 
 ## Request 75
 
-**Quran page: free copy and listen links as cards**
+**Remove 'ships within the US' and redesign the Read & listen section as cards**
 
 Status: ✅ Done
 
 **Asked:** Remove 'ships within the US' next to WhyIslam and redesign the Read & listen section like the study-group card.
 
 **Timeline (Pacific):** received Dec 18, 12:00 AM → queued Dec 18, 1:03 AM
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-18 | — → [v01.61.07](https://github.com/najaphotos5/wisequest/commit/cc8185e470fcb01bdf6ab787e715444c564965f0) | Free copy and listen links on the Quran page are now cards with buttons; the US-shipping note was removed. | [changes](https://github.com/najaphotos5/wisequest/commit/cc8185e470fcb01bdf6ab787e715444c564965f0) · [PR #85](https://github.com/najaphotos5/wisequest/pull/85) |
 
 ## Request 74
 
