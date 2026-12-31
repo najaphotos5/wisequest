@@ -131,5 +131,20 @@
       "ranking",
       "closing"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "kind": "weekly",
+    "theme": "visitors",
+    "period": "24 – 30 Dec 2026",
+    "reason": "Visitors up 36% (117 vs 86); improvements was the last theme",
+    "posted": true,
+    "slack_ts": "1798740171.288489",
+    "slides": [
+      "cover",
+      "stat",
+      "ranking",
+      "closing"
+    ]
   }
 ]
