@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.82.01 — 2026-12-31 (patch)
+
+- About page: the What we do promises now link to Contact, Quran 101, Free Quran and New Muslims
+
 ## v01.82.00 — 2026-12-31 (minor)
 
 - Jesus page: added the article Discover what Islam really says about Jesus, with images and cards
