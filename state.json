@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 112,
+  "next_id": 113,
   "requests": [
     {
       "id": 1,
@@ -3425,6 +3425,45 @@
       "pr": 131,
       "merge_sha": "f7773cfa79bb12b069209e6d7da590ee30bf341b",
       "card_ts": "1798600181.990769"
+    },
+    {
+      "id": 112,
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1798682596.620179"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "status": "done",
+      "theme": "content",
+      "page": "/learn/jesus/",
+      "title": "Jesus page: add the PDF text as an article with images and cards",
+      "steps": {
+        "received": "2026-12-31T08:57:22Z",
+        "queued": "2026-12-31T09:02:40Z",
+        "live": "2026-12-31T09:10:11Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Add the PDF article to the Jesus page, with images and cards",
+          "status": "done",
+          "details": "Add the text of the attached PDF 'Discover What Islam Really Says About Jesus' as an article on /learn/jesus/ (content/pages/learn/jesus.mdx). Import suitable images (public domain/CC0/Pexels, credited). Use cards in the article if needed. Sections: intro; 1 Jesus: a figure Muslims deeply love and honor; 2 Did Jesus teach people to worship him, or God?; 3 Gethsemane: did God answer Jesus?; 4 What does the Quran say about the crucifixion; 5 Did all early followers hold the same beliefs?; 6 What did the Prophet Muhammad teach about Jesus; 7 Common ground; 8 An invitation; message to church leaders; invitation to visit. Quotes copied from the PDF exactly as provided by the requester.",
+          "steps": {
+            "started": "2026-12-31T09:02:44Z",
+            "checked": "2026-12-31T09:10:11Z",
+            "live": "2026-12-31T09:10:11Z"
+          },
+          "version_before": "v01.81.05",
+          "pr": 132,
+          "merge_sha": "5413b2984ef6c1911a11f90700a5503da0fceb3f",
+          "version": "v01.82.00",
+          "live_url": "https://wisequest.org/learn/jesus/"
+        }
+      ],
+      "pr": 132,
+      "merge_sha": "5413b2984ef6c1911a11f90700a5503da0fceb3f",
+      "card_ts": "1798707764.905519"
     }
   ],
   "awaiting": [
@@ -4630,7 +4669,8 @@
     "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
     "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
     "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
-    "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645"
+    "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
+    "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -4651,11 +4691,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798707707,
-    "run": "2026-12-31T09:01Z"
-  },
-  "last_run_at": 1798704133,
+  "lock": null,
+  "last_run_at": 1798708211,
   "health": {
     "failures": 0
   },
@@ -4692,7 +4729,7 @@
     }
   },
   "slack": {
-    "last_read": 1798704133,
+    "last_read": 1798708211,
     "seen": [
       "1796974606.893289",
       "1796974634.643989",
@@ -4996,7 +5033,8 @@
       "1798661338.344579",
       "1798689726.045869",
       "1798701016.476639",
-      "1798704130.377319"
+      "1798704130.377319",
+      "1798707442.886729"
     ],
     "owners": [
       "U0CRQTX6QCC"
@@ -5214,6 +5252,10 @@
       "1798598710.065009": {
         "kind": "request",
         "id": 111
+      },
+      "1798682596.620179": {
+        "kind": "request",
+        "id": 112
       }
     },
     "contact": "U0CSMKXHLQ0"
