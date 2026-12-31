@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-31 10:02 UTC._
+_Updated 2026-12-31 20:08 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.82.01](https://github.com/najaphotos5/wisequest/commit/16593f0d4ba8257dda95189491e51c8d1cb2e205) | 2026-12-31 | About page: the What we do promises now link to the matching pages | [#113.1](REQUESTS.md#request-113) |
 | [v01.82.00](https://github.com/najaphotos5/wisequest/commit/5413b2984ef6c1911a11f90700a5503da0fceb3f) | 2026-12-31 | Jesus page: added the article Discover what Islam really says about Jesus, with images and cards | [#112.1](REQUESTS.md#request-112) |
 | [v01.81.05](https://github.com/najaphotos5/wisequest/commit/f7773cfa79bb12b069209e6d7da590ee30bf341b) | 2026-12-30 | Dawah Volunteer Toolkit: added the New Muslim handouts and prayer files from the old page | [#111.2](REQUESTS.md#request-111) |
 | [v01.81.04](https://github.com/najaphotos5/wisequest/commit/f3a141071864ad0705e27fab676de241dc455ff7) | 2026-12-30 | Old Daees Resources link now opens the Dawah Volunteer Toolkit | [#111.1](REQUESTS.md#request-111) |

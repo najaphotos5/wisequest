@@ -2,7 +2,17 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-31 10:02 UTC._
+_Updated 2026-12-31 20:08 UTC._
+
+## Request 113
+
+**About page: the What we do promises now link to the matching pages**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-31 | [v01.82.00](https://github.com/najaphotos5/wisequest/commit/5413b2984ef6c1911a11f90700a5503da0fceb3f) → [v01.82.01](https://github.com/najaphotos5/wisequest/commit/16593f0d4ba8257dda95189491e51c8d1cb2e205) | About page: the What we do promises now link to the matching pages | [changes](https://github.com/najaphotos5/wisequest/compare/5413b2984ef6...16593f0d4ba8) · [PR #133](https://github.com/najaphotos5/wisequest/pull/133) |
 
 ## Request 112
 
