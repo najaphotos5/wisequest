@@ -2,7 +2,7 @@
  "offset": 109084661,
  "chat_id": -1004488348585,
  "owner_telegram_id": 5763295123,
- "next_id": 113,
+ "next_id": 114,
  "requests": [
   {
    "id": 1,
@@ -3464,6 +3464,47 @@
    "pr": 132,
    "merge_sha": "5413b2984ef6c1911a11f90700a5503da0fceb3f",
    "card_ts": "1798707764.905519"
+  },
+  {
+   "id": 113,
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1798725995.400289"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "from_suggestion": "1798725995.400289",
+   "status": "done",
+   "theme": "trust",
+   "page": "/about/",
+   "title": "About page: make the promises clickable",
+   "steps": {
+    "received": "2026-12-31T14:06:41Z",
+    "queued": "2026-12-31T20:06:24Z",
+    "started": "2026-12-31T20:06:24Z",
+    "checked": "2026-12-31T20:08:09Z",
+    "live": "2026-12-31T20:08:09Z"
+   },
+   "tasks": [
+    {
+     "n": 1,
+     "title": "Link the four What we do promises to their pages",
+     "status": "done",
+     "details": "On https://wisequest.org/about/ (content/pages/about.mdx, the 'What we do' list) add links without changing any other wording: in the first bullet link the words 'by email, phone, or in person' to /contact; in the second link 'Quran 101' to /local; in the third link 'free Qurans' to /resources/free-quran; in the fourth link 'new Muslims' to /new-muslims. Leave the TODO(owner) comment and all Quran text untouched.",
+     "steps": {
+      "started": "2026-12-31T20:06:24Z",
+      "checked": "2026-12-31T20:08:09Z",
+      "live": "2026-12-31T20:08:09Z"
+     },
+     "version_before": "v01.82.00",
+     "pr": 133,
+     "merge_sha": "16593f0d4ba8257dda95189491e51c8d1cb2e205",
+     "version": "v01.82.01",
+     "live_url": "https://wisequest.org/about/"
+    }
+   ],
+   "summary": "About page promises made clickable",
+   "card_ts": "1798747589.877229"
   }
  ],
  "awaiting": [
@@ -4643,12 +4684,12 @@
    "ts": "1798725995.400289",
    "sent_at": 1798726001,
    "reminders": 1,
-   "reminded_at": 1798740123
+   "reminded_at": 1798740123,
+   "closed": true
   }
  ],
  "queue": [],
  "recent_phrases": [
-  "\u064a\u0633\u0651\u0631 \u0627\u0644\u0644\u0647 \u0623\u0645\u0631\u0643\u0645",
   "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
   "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
   "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a\u0643\u0645",
@@ -4677,7 +4718,8 @@
   "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
   "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
   "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
-  "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645"
+  "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645"
  ],
  "last_checkin_date": "2026-12-06",
  "checkins": [
@@ -4698,11 +4740,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798747309,
-  "run": "2026-12-31 20:01"
- },
- "last_run_at": 1798743734,
+ "lock": null,
+ "last_run_at": 1798747703,
  "health": {
   "failures": 0
  },
@@ -4739,7 +4778,7 @@
   }
  },
  "slack": {
-  "last_read": 1798743734,
+  "last_read": 1798747703,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -5049,7 +5088,14 @@
    "1798708212.312339",
    "1798725995.400289",
    "1798726001.021669",
-   "1798740115.736029"
+   "1798740115.736029",
+   "1798740171.288489",
+   "1798740175.970379",
+   "1798740178.240429",
+   "1798740181.494709",
+   "1798740115.736029",
+   "1798747695.868639",
+   "1798747589.877229"
   ],
   "owners": [
    "U0CRQTX6QCC"
@@ -5271,6 +5317,10 @@
    "1798682596.620179": {
     "kind": "request",
     "id": 112
+   },
+   "1798725995.400289": {
+    "kind": "idea",
+    "id": 113
    }
   },
   "contact": "U0CSMKXHLQ0"
