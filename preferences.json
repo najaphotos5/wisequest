@@ -1,27 +1,28 @@
 {
- "weights": {
-  "clarity": 3,
-  "photos": 1.3,
-  "engagement": 3,
-  "content": 2,
-  "navigation": 3,
-  "accessibility": 3,
-  "trust": 1,
-  "seo": 2
- },
- "updated": "2026-12-30",
- "notes": [
-  "clarity picked 2026-12-19: backlog B28 (Purpose of Life empty Key points box, confirmed still empty); clarity last used 12-11, jesus/home items blocked by 7-day page/theme rule; Saturday so no sweep; reminder Q13",
-  "seo picked 2026-12-20: backlog B29 (old WordPress address /sample-teachings-of-proph-mohammad has no redirect, confirmed missing in lib/redirects.ts); every other open backlog item was blocked (B11 already done by inline feedback, B2 homepage just simplified in v01.65.00 and suggested 12-16, rest need an owner or were used within 7 days, no photo gaps: every page has its own cover photo); Sunday so no sweep or Lessons update; reminder D9",
-  "engagement picked 2026-12-21: backlog B12 step 1 narrowed (Jesus page closing links to the 2 Q&A answers + Contact, since every page already gets a generic next-steps strip); engagement unused for 8 days, Jesus page last suggested 12-13; homepage blocked (input request 12-16), SEO already had 3 entries this week; Monday so Lessons update; reminder D12",
-  "navigation picked 2026-12-22: new page /learn/erp/ (v01.66.00) is linked only from the Learn menu/hub; /start/ never suggested and its Why it matters section fits; navigation, photos, content, trust unused in 7 days but remaining backlog items there need an owner; SEO already had 3 ideas this week; Tuesday so no sweep or Lessons update; reminder D2",
-  "content input request 2026-12-23: backlog B25 (How to Pray has no video, 68 words); content/trust/photos were the only themes unused in 7 days and the other items there need an owner decision; last input request 12-16 was 7 days ago; Wednesday so no sweep or Lessons update; reminder D7",
-  "seo picked 2026-12-24: backlog B15 step 1 (Search for Truth has empty description, 383 s reading); only 1 SEO idea in last 7 days; Thursday sweep: site-health.json from 12-17 too old so video/external skipped, internal links ok, proofread 10 pages (cursor 9-18), no typos; reminder D6",
-  "clarity picked 2026-12-26: backlog B3 step 1 (P1, Muhammad page, last suggested 12-11, 4 long sentences); B16 skipped because the New Muslims page already looks fixed (review should drop it); clarity last used 12-19; Saturday so no sweep or Lessons update; reminder D5",
-  "accessibility picked 2026-12-27: backlog B24 (file size on download cards, small); accessibility last used 12-17, photos/trust/content need owner or have no doable item; SEO already 2 ideas this week; Sunday so no sweep or Lessons update; reminder D9",
-  "seo picked 2026-12-28: backlog B32 step 1 (Free Quran plain first paragraph; ChatGPT biggest real source); only 1 SEO idea in last 7 days; navigation/content/clarity/accessibility used within 7 days; Monday Lessons update done; reminder Q10",
-  "engagement picked 2026-12-29: B33 homepage phone hero (step 1 of 2); last engagement idea was 12-21",
-  "navigation picked 2026-12-30: new /ask page (v01.80.00) has no inbound links (confirmed in built site, only in sitemap); /qa/ never suggested; navigation last used 12-22; the backlog's open items were blocked by the 7-day theme rule or need an owner (B31, B14, B19), so this came from the inputs; all recent ideas adopted (+1 each); Wednesday so no sweep or Lessons update; reminder D3"
- ],
- "proofread_cursor": 19
+  "weights": {
+    "clarity": 3,
+    "photos": 1.3,
+    "engagement": 3,
+    "content": 2,
+    "navigation": 3,
+    "accessibility": 3,
+    "trust": 1,
+    "seo": 2
+  },
+  "updated": "2026-12-31",
+  "notes": [
+    "clarity picked 2026-12-19: backlog B28 (Purpose of Life empty Key points box, confirmed still empty); clarity last used 12-11, jesus/home items blocked by 7-day page/theme rule; Saturday so no sweep; reminder Q13",
+    "seo picked 2026-12-20: backlog B29 (old WordPress address /sample-teachings-of-proph-mohammad has no redirect, confirmed missing in lib/redirects.ts); every other open backlog item was blocked (B11 already done by inline feedback, B2 homepage just simplified in v01.65.00 and suggested 12-16, rest need an owner or were used within 7 days, no photo gaps: every page has its own cover photo); Sunday so no sweep or Lessons update; reminder D9",
+    "engagement picked 2026-12-21: backlog B12 step 1 narrowed (Jesus page closing links to the 2 Q&A answers + Contact, since every page already gets a generic next-steps strip); engagement unused for 8 days, Jesus page last suggested 12-13; homepage blocked (input request 12-16), SEO already had 3 entries this week; Monday so Lessons update; reminder D12",
+    "navigation picked 2026-12-22: new page /learn/erp/ (v01.66.00) is linked only from the Learn menu/hub; /start/ never suggested and its Why it matters section fits; navigation, photos, content, trust unused in 7 days but remaining backlog items there need an owner; SEO already had 3 ideas this week; Tuesday so no sweep or Lessons update; reminder D2",
+    "content input request 2026-12-23: backlog B25 (How to Pray has no video, 68 words); content/trust/photos were the only themes unused in 7 days and the other items there need an owner decision; last input request 12-16 was 7 days ago; Wednesday so no sweep or Lessons update; reminder D7",
+    "seo picked 2026-12-24: backlog B15 step 1 (Search for Truth has empty description, 383 s reading); only 1 SEO idea in last 7 days; Thursday sweep: site-health.json from 12-17 too old so video/external skipped, internal links ok, proofread 10 pages (cursor 9-18), no typos; reminder D6",
+    "clarity picked 2026-12-26: backlog B3 step 1 (P1, Muhammad page, last suggested 12-11, 4 long sentences); B16 skipped because the New Muslims page already looks fixed (review should drop it); clarity last used 12-19; Saturday so no sweep or Lessons update; reminder D5",
+    "accessibility picked 2026-12-27: backlog B24 (file size on download cards, small); accessibility last used 12-17, photos/trust/content need owner or have no doable item; SEO already 2 ideas this week; Sunday so no sweep or Lessons update; reminder D9",
+    "seo picked 2026-12-28: backlog B32 step 1 (Free Quran plain first paragraph; ChatGPT biggest real source); only 1 SEO idea in last 7 days; navigation/content/clarity/accessibility used within 7 days; Monday Lessons update done; reminder Q10",
+    "engagement picked 2026-12-29: B33 homepage phone hero (step 1 of 2); last engagement idea was 12-21",
+    "navigation picked 2026-12-30: new /ask page (v01.80.00) has no inbound links (confirmed in built site, only in sitemap); /qa/ never suggested; navigation last used 12-22; the backlog's open items were blocked by the 7-day theme rule or need an owner (B31, B14, B19), so this came from the inputs; all recent ideas adopted (+1 each); Wednesday so no sweep or Lessons update; reminder D3",
+    "trust picked 2026-12-31: About page links (trust unused; clarity/navigation/engagement/accessibility/seo all used in last 7 days); Thursday check: links ok, site-health.json older than 2 days so skipped, 10 pages proofread with no typos; reminder Q20"
+  ],
+  "proofread_cursor": 29
 }
