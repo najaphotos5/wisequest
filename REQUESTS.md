@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-31 21:11 UTC._
+_Updated 2026-12-31 22:02 UTC._
 
 ## Request 113
 
@@ -24,10 +24,12 @@ Status: ✅ Done
 
 Status: ✅ Done
 
+**Timeline (Pacific):** live Dec 31, 1:11 PM
+
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
 | task 1 | 2026-12-31 | [v01.81.05](https://github.com/najaphotos5/wisequest/commit/f7773cfa79bb12b069209e6d7da590ee30bf341b) → [v01.82.00](https://github.com/najaphotos5/wisequest/commit/5413b2984ef6c1911a11f90700a5503da0fceb3f) | Jesus page: added the article Discover what Islam really says about Jesus, with images and cards | [changes](https://github.com/najaphotos5/wisequest/compare/f7773cfa79bb...5413b2984ef6) · [PR #132](https://github.com/najaphotos5/wisequest/pull/132) |
-| task 2 | 2026-12-31 | [v01.82.01](https://github.com/najaphotos5/wisequest/commit/16593f0d4ba8257dda95189491e51c8d1cb2e205) → [v01.83.00](https://github.com/najaphotos5/wisequest/commit/0f5f815299e1529343b1a95a8dda3807a272a740) | Jesus page merged into one flowing article, plus the first miracle of Jesus in the Quran | [changes](https://github.com/najaphotos5/wisequest/compare/16593f0d4ba8...0f5f815299e1) · [PR #134](https://github.com/najaphotos5/wisequest/pull/134) |
+| task 2 | 2026-12-31 | [v01.82.01](https://github.com/najaphotos5/wisequest/commit/16593f0d4ba8257dda95189491e51c8d1cb2e205) → [v01.83.00](https://github.com/najaphotos5/wisequest/commit/0f5f815299e1529343b1a95a8dda3807a272a740) | Merged the old and PDF text on the Jesus page into one flowing article and added a section on the first miracle of Jesus (speaking from the cradle) in the Quran. | [changes](https://github.com/najaphotos5/wisequest/compare/16593f0d4ba8...0f5f815299e1) · [PR #134](https://github.com/najaphotos5/wisequest/pull/134) |
 
 ## Request 111
 
@@ -521,19 +523,15 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-18 | [v01.62.00](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) → [v01.62.01](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) | changed | [changes](https://github.com/najaphotos5/wisequest/compare/916a95b610d8...b75a79fcb8b2) · [PR #87](https://github.com/najaphotos5/wisequest/pull/87) |
+| task 1 | 2026-12-18 | — → [v01.62.01](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) | changed | [changes](https://github.com/najaphotos5/wisequest/commit/b75a79fcb8b2d8c0b147679f19c3017946e211de) · [PR #87](https://github.com/najaphotos5/wisequest/pull/87) |
 
 ## Request 76
 
-**Resources page: free Quran link, Quran cards and real PDF thumbnails**
+**Retitle free-Quran callout, relink PDF, card styling and PDF thumbnails on Resources**
 
 Status: ✅ Done
 
 **Asked:** Retitle the free Quran box, relink the English translation PDF, add the preferred-language card, restyle Quran links as cards and use real PDF thumbnails on Resources.
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-18 | — → [v01.62.00](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) | changed | [changes](https://github.com/najaphotos5/wisequest/commit/916a95b610d8dafa9b1f0f5e80604e4459ca5aff) · [PR #86](https://github.com/najaphotos5/wisequest/pull/86) |
 
 ## Request 75
 
