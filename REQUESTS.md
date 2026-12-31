@@ -2,7 +2,17 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-30 21:02 UTC._
+_Updated 2026-12-31 09:10 UTC._
+
+## Request 112
+
+**Jesus page: added the article Discover what Islam really says about Jesus, with images and cards**
+
+Status: ✅ Done
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2026-12-31 | [v01.81.05](https://github.com/najaphotos5/wisequest/commit/f7773cfa79bb12b069209e6d7da590ee30bf341b) → [v01.82.00](https://github.com/najaphotos5/wisequest/commit/5413b2984ef6c1911a11f90700a5503da0fceb3f) | Jesus page: added the article Discover what Islam really says about Jesus, with images and cards | [changes](https://github.com/najaphotos5/wisequest/compare/f7773cfa79bb...5413b2984ef6) · [PR #132](https://github.com/najaphotos5/wisequest/pull/132) |
 
 ## Request 111
 
