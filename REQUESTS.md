@@ -2,15 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2027-01-01 04:02 UTC._
+_Updated 2027-01-01 07:12 UTC._
 
 ## Request 114
 
-**Request**
+**Ask page now holds the four questions every human should ask, with next-step cards and a homepage card**
 
-Status: 🤔 On hold
+Status: ✅ Done
 
-- Task 1: 🤔 On hold.
+**Asked:** Replace the Ask page with the content of a supplied PDF (four questions about God, religions, the true religion and the Hereafter), add next-step cards at the bottom and a homepage card.
+
+**Timeline (Pacific):** received Dec 31, 7:23 PM → queued Dec 31, 8:02 PM → question Dec 31, 8:02 PM → answered Dec 31, 10:55 PM → started Dec 31, 11:03 PM → checked Dec 31, 11:08 PM → live Dec 31, 11:12 PM (3.8 h to live)
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2027-01-01 | [v01.83.01](https://github.com/najaphotos5/wisequest/commit/a2dab99ae66fe9399ed3d9ab23f3545dea45b142) → [v01.84.00](https://github.com/najaphotos5/wisequest/commit/9f7940a2e7e02d5f864868273e1ddcc6d2a9259e) | Replaced the Ask page with the four-question article, added next-step cards and a homepage card. | [changes](https://github.com/najaphotos5/wisequest/compare/a2dab99ae66f...9f7940a2e7e0) · [PR #136](https://github.com/najaphotos5/wisequest/pull/136) |
 
 ## Request 113
 
