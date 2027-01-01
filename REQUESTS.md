@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2027-01-01 07:12 UTC._
+_Updated 2027-01-01 08:02 UTC._
 
 ## Request 114
 
@@ -510,21 +510,17 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-19 | [v01.62.02](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) → [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) | Every PDF download card now shows a thumbnail of the PDF's own first page instead of the generic PDF badge (34 cards, 9 pages). | [changes](https://github.com/najaphotos5/wisequest/compare/6462d3b46bca...e7d9e0b2501c) · [PR #89](https://github.com/najaphotos5/wisequest/pull/89) |
+| task 1 | 2026-12-19 | — → [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) | Every PDF download card now shows a thumbnail of the PDF's own first page instead of the generic PDF badge (34 cards, 9 pages). | [changes](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) · [PR #89](https://github.com/najaphotos5/wisequest/pull/89) |
 
 ## Request 78
 
-**External links in buttons now open in a new tab**
+**Make every external link on the site open in a new window**
 
 Status: ✅ Done
 
 **Asked:** Make every external link on the site open in a new window.
 
 **Timeline (Pacific):** received Dec 18, 2:33 PM → queued Dec 18, 4:02 PM → started Dec 18, 4:12 PM → checked Dec 18, 4:20 PM → live Dec 18, 4:10 PM (1.6 h to live)
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-19 | — → [v01.62.02](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) | Made the button links open external websites in a new tab; all other external links already did. | [changes](https://github.com/najaphotos5/wisequest/commit/6462d3b46bcaa8cbc89618329a11e4fc52d3f9d0) · [PR #88](https://github.com/najaphotos5/wisequest/pull/88) |
 
 ## Request 77
 
