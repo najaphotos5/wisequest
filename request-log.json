@@ -257,7 +257,7 @@
   "56": {
    "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
    "tasks": {
-    "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+    "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
    }
   },
   "58": {
@@ -734,10 +734,12 @@
   },
   "112": {
    "tasks": {
-    "2": "Merged the old and PDF text on the Jesus page into one flowing article and added a section on the first miracle of Jesus (speaking from the cradle) in the Quran."
+    "2": "Merged the old and PDF text on the Jesus page into one flowing article and added a section on the first miracle of Jesus (speaking from the cradle) in the Quran.",
+    "3": "Shortened the early Christian history section on the Jesus page to one brief paragraph and retitled the first-miracle heading."
    },
    "steps": {
-    "live": "2026-12-31T21:11:19Z"
+    "live": "2027-01-01T00:07:49Z",
+    "queued3": "2027-01-01T00:02:00Z"
    }
   }
  }

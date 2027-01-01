@@ -3442,7 +3442,8 @@
     "received": "2026-12-31T08:57:22Z",
     "queued": "2026-12-31T09:02:40Z",
     "queued2": "2026-12-31T21:02:30Z",
-    "live": "2026-12-31T21:11:14Z"
+    "live": "2027-01-01T00:07:49Z",
+    "queued3": "2027-01-01T00:02:00Z"
    },
    "tasks": [
     {
@@ -3476,6 +3477,22 @@
      "merge_sha": "0f5f815299e1529343b1a95a8dda3807a272a740",
      "version": "v01.83.00",
      "live_url": "https://wisequest.org/learn/jesus/"
+    },
+    {
+     "n": 3,
+     "title": "Jesus page: shorten the early Christian history section and retitle the first-miracle heading",
+     "status": "done",
+     "details": "Remove the details about historical early Christian theology and what is or is not in line with Islam; keep it short and only briefly mention the early Christian views similar to Islamic views. Retitle 'The very first miracle of Jesus: a story you will find in the Quran' to 'The very first miracle of Jesus, only found in the Quran'.",
+     "pr": 135,
+     "merge_sha": "a2dab99ae66fe9399ed3d9ab23f3545dea45b142",
+     "version_before": "v01.83.00",
+     "version": "v01.83.01",
+     "live_url": "https://wisequest.org/learn/jesus/",
+     "steps": {
+      "started": "2027-01-01T00:03:00Z",
+      "checked": "2027-01-01T00:05:00Z",
+      "live": "2027-01-01T00:07:49Z"
+     }
     }
    ],
    "pr": 134,
@@ -4710,11 +4727,17 @@
    "request_id": 112,
    "sent_at": 1798751474,
    "closed": true
+  },
+  {
+   "key": "d112.3",
+   "kind": "done",
+   "ts": "1798762076.425289",
+   "request_id": 112,
+   "sent_at": 1798762081
   }
  ],
  "queue": [],
  "recent_phrases": [
-  "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
   "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
   "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a\u0643\u0645",
   "\u062a\u0645\u0651 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647\u060c \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
@@ -4743,7 +4766,8 @@
   "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
   "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627",
   "\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
-  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645"
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
+  "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645"
  ],
  "last_checkin_date": "2026-12-06",
  "checkins": [
@@ -4764,11 +4788,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798761705,
-  "run": "2027-01-01T00:01Z"
- },
- "last_run_at": 1798758138,
+ "lock": null,
+ "last_run_at": 1798762081,
  "health": {
   "failures": 0
  },
@@ -4805,7 +4826,7 @@
   }
  },
  "slack": {
-  "last_read": 1798758138,
+  "last_read": 1798762081,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -5123,7 +5144,8 @@
    "1798740115.736029",
    "1798747695.868639",
    "1798747589.877229",
-   "1798748696.835799"
+   "1798748696.835799",
+   "1798759378.793869"
   ],
   "owners": [
    "U0CRQTX6QCC"
