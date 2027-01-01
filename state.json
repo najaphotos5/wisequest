@@ -3548,25 +3548,39 @@
     "ts": "1798773820.431009"
    },
    "slack_user": "U0CSMKXHLQ0",
-   "status": "needs-info",
+   "status": "done",
    "theme": "content",
    "page": "/ask/",
    "title": "Ask page: replace content with the attached PDF, plus a homepage card",
    "steps": {
     "received": "2027-01-01T03:23:40Z",
     "queued": "2027-01-01T04:02:25Z",
-    "question": "2027-01-01T04:02:25Z"
+    "question": "2027-01-01T04:02:25Z",
+    "answered": "2027-01-01T06:55:50Z"
    },
    "tasks": [
     {
      "n": 1,
      "title": "Replace the Ask page content with the PDF text (cards, related next-step cards at the bottom) and add a homepage card for it",
-     "status": "needs-info",
-     "details": "On https://wisequest.org/ask/ (content/pages/ask.mdx): replace the page contents with the content of the attached PDF (PDF not received by the bot; asked for it). Editing, rewording and cards allowed to match the site's style. Cards at the bottom should relate to the logical next step. Also add a card about this page on the homepage."
+     "status": "done",
+     "details": "On https://wisequest.org/ask/ (content/pages/ask.mdx): replace the page contents with the content of the attached PDF (PDF not received by the bot; asked for it). Editing, rewording and cards allowed to match the site's style. Cards at the bottom should relate to the logical next step. Also add a card about this page on the homepage.",
+     "steps": {
+      "started": "2027-01-01T07:03:00Z",
+      "checked": "2027-01-01T07:08:00Z",
+      "live": "2027-01-01T07:12:18Z"
+     },
+     "version_before": "v01.83.01",
+     "version": "v01.84.00",
+     "live_url": "https://wisequest.org/ask/",
+     "merge_sha": "9f7940a2e7e02d5f864868273e1ddcc6d2a9259e"
     }
    ],
    "card_ts": "1798776150.166209",
-   "question_ts": "1798776150.612719"
+   "question_ts": "1798776150.612719",
+   "branch": "claude/todo-114-1",
+   "pr": 136,
+   "merge_sha": "9f7940a2e7e02d5f864868273e1ddcc6d2a9259e",
+   "summary": "Ask page replaced with the four-questions article, next-step cards, homepage card (v01.84.00)"
   }
  ],
  "awaiting": [
@@ -4770,12 +4784,19 @@
    "request_id": 114,
    "kind": "question",
    "sent_at": 1798776158,
-   "reminders": 0
+   "reminders": 0,
+   "closed": true
+  },
+  {
+   "key": "d114.1",
+   "kind": "done",
+   "ts": "1798787551.989629",
+   "request_id": 114,
+   "sent_at": 1798787559,
+   "closed": false
   }
  ],
- "queue": [
-  "114.1"
- ],
+ "queue": [],
  "recent_phrases": [
   "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627 \u0648\u0646\u0641\u0639 \u0628\u0643\u0645",
   "\u0648\u0641\u0642\u0643\u0645 \u0627\u0644\u0644\u0647 \u0648\u0628\u0627\u0631\u0643 \u0641\u064a\u0643\u0645",
@@ -4808,7 +4829,8 @@
   "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a \u0648\u0642\u062a\u0643\u0645",
   "\u062c\u0632\u0627\u0643\u0645 \u0627\u0644\u0644\u0647 \u062e\u064a\u0631\u064b\u0627\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
   "\u062d\u064a\u0651\u0627\u0643\u0645 \u0627\u0644\u0644\u0647\u060c \u0648\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0641\u064a\u0643\u0645",
-  "\u0646\u0639\u062a\u0630\u0631 \u0645\u0646\u0643\u0645"
+  "\u0646\u0639\u062a\u0630\u0631 \u0645\u0646\u0643\u0645",
+  "\u062a\u0645\u0651 \u0628\u0641\u0636\u0644 \u0627\u0644\u0644\u0647\u060c \u0648\u0646\u0641\u0639 \u0628\u0643\u0645"
  ],
  "last_checkin_date": "2026-12-06",
  "checkins": [
@@ -4829,11 +4851,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798786921,
-  "run": "2027-01-01T07:01Z"
- },
- "last_run_at": 1798783341,
+ "lock": null,
+ "last_run_at": 1798787559,
  "health": {
   "failures": 0
  },
@@ -4870,7 +4889,7 @@
   }
  },
  "slack": {
-  "last_read": 1798783341,
+  "last_read": 1798787559,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -5191,7 +5210,8 @@
    "1798762076.425289",
    "1798773820.431009",
    "1798776150.166209",
-   "1798776150.612719"
+   "1798776150.612719",
+   "1798786550.726409"
   ],
   "owners": [
    "U0CRQTX6QCC"
