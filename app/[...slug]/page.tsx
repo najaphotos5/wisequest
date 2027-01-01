@@ -68,6 +68,16 @@ export default async function ContentPage({ params }: Props) {
       />
       <PageFeedback placement="inline" />
       <NextSteps
+        custom={
+          page.slug === "ask"
+            ? [
+                { title: "Meet Prophet Muhammad ﷺ", body: "His honesty, his mercy and what historians say about his life.", href: "/learn/muhammad", image: imageFor("/learn/muhammad"), section: "Learn" },
+                { title: "Read the Quran", body: "Examine the final revelation for yourself with a free English translation.", href: "/resources/free-quran", image: imageFor("/resources/free-quran"), section: "Resources" },
+                { title: "Ready to take the step?", body: "One sincere sentence. Here is how to become Muslim.", href: "/become-muslim", image: "/img/become-muslim.jpg", section: "Take a step" },
+                { title: "Have a question?", body: "Ask a friendly, knowledgeable Muslim. No pressure, no judgment.", href: "/contact", image: "/img/talk.jpg", section: "Contact" },
+              ]
+            : undefined
+        }
         extra={
           page.slug === "learn/erp"
             ? { title: "The Search for Truth", body: "Two talks and a personal journey for anyone asking why Islam.", href: "/learn/search-for-truth", image: imageFor("/learn/search-for-truth"), section: "Learn" }
