@@ -3,7 +3,7 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2027-01-01 09:22 UTC._
+_Updated 2027-01-01 10:02 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
@@ -57,4 +57,3 @@ _Updated 2027-01-01 09:22 UTC._
 | [v01.64.00](https://github.com/najaphotos5/wisequest/commit/d51a0a8f62c1607f287ba6f7ca86d94f678e6408) | 2026-12-20 | Stories, Palestine and Quran pages show 3 videos at a time with a Show more button; Stories gets a Key points summary | [#80.2](REQUESTS.md#request-80) |
 | [v01.63.02](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) | 2026-12-20 | Sentence case for ALL-CAPS titles, plus alt text, link text and headings on the Women and life-is-a-dream pages | [#80.1](REQUESTS.md#request-80) |
 | [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) | 2026-12-20 | Added key points to the Purpose of Life page | [#81.1](REQUESTS.md#request-81) |
-| [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) | 2026-12-19 | Real first-page thumbnails on every PDF download card | [#79.1](REQUESTS.md#request-79) |

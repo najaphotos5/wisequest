@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2027-01-01 09:22 UTC._
+_Updated 2027-01-01 10:02 UTC._
 
 ## Request 115
 
@@ -480,7 +480,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-20 | [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) → [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) | Added four key points written from the page text to the Purpose of Life page. | [changes](https://github.com/najaphotos5/wisequest/compare/e7d9e0b2501c...2cfc0e814b4f) · [PR #90](https://github.com/najaphotos5/wisequest/pull/90) |
+| task 1 | 2026-12-20 | — → [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) | Added four key points written from the page text to the Purpose of Life page. | [changes](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) · [PR #90](https://github.com/najaphotos5/wisequest/pull/90) |
 
 ## Request 80
 
@@ -514,17 +514,13 @@ Status: ✅ Done
 
 ## Request 79
 
-**Real first-page thumbnails on every PDF download card**
+**Replace generic thumbnails with related image thumbnails**
 
 Status: ✅ Done
 
 **Asked:** Replace generic placeholder thumbnails across the site with related images.
 
 **Timeline (Pacific):** received Dec 18, 2:35 PM → queued Dec 18, 4:02 PM → started Dec 18, 5:03 PM → checked Dec 18, 5:08 PM → live Dec 18, 5:09 PM (2.6 h to live)
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-19 | — → [v01.63.00](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) | Every PDF download card now shows a thumbnail of the PDF's own first page instead of the generic PDF badge (34 cards, 9 pages). | [changes](https://github.com/najaphotos5/wisequest/commit/e7d9e0b2501c84e8e4af9b09baa870f427a481ac) · [PR #89](https://github.com/najaphotos5/wisequest/pull/89) |
 
 ## Request 78
 
