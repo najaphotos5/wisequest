@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.83.01 — 2027-01-01 (patch)
+
+- Jesus page: shortened the early Christian history section and retitled the first-miracle heading
+
 ## v01.83.00 — 2026-12-31 (minor)
 
 - Jesus page: the two texts merged into one flowing article, plus the first miracle of Jesus in the Quran
