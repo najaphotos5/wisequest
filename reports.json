@@ -426,5 +426,256 @@
       "Stories 10 views, 10s",
       "Direct visits 84, 7% engaged"
     ]
+  },
+  {
+    "week_end": "2026-12-31",
+    "slack_ts": "1798812484.673819",
+    "video_sent": true,
+    "pdf_sent": true,
+    "totals": {
+      "visitors": 100,
+      "pageViews": 162,
+      "engagedSecPerVisitor": 37
+    },
+    "pages": {
+      "/": {
+        "views": 64,
+        "engagedSec": 9
+      },
+      "/learn/muhammad/": {
+        "views": 8,
+        "engagedSec": 0
+      },
+      "/get-involved/": {
+        "views": 7,
+        "engagedSec": 9
+      },
+      "/learn/": {
+        "views": 7,
+        "engagedSec": 1
+      },
+      "/qa/": {
+        "views": 7,
+        "engagedSec": 19
+      },
+      "/learn/jesus/": {
+        "views": 6,
+        "engagedSec": 502
+      },
+      "/local/mosques/": {
+        "views": 6,
+        "engagedSec": 0
+      },
+      "/resources/free-quran/": {
+        "views": 6,
+        "engagedSec": 22
+      },
+      "/get-involved/dawah-toolkit-569cda88f9a00dea/": {
+        "views": 5,
+        "engagedSec": 124
+      },
+      "/learn/erp/": {
+        "views": 5,
+        "engagedSec": 84
+      },
+      "/contact/": {
+        "views": 4,
+        "engagedSec": 35
+      },
+      "/start/": {
+        "views": 4,
+        "engagedSec": 43
+      },
+      "/ask/": {
+        "views": 3,
+        "engagedSec": 183
+      },
+      "/learn/search-for-truth/": {
+        "views": 3,
+        "engagedSec": 18
+      },
+      "/new-muslims/": {
+        "views": 3,
+        "engagedSec": 14
+      },
+      "/resources/": {
+        "views": 3,
+        "engagedSec": 48
+      },
+      "/about/": {
+        "views": 2,
+        "engagedSec": 4
+      },
+      "/become-muslim/": {
+        "views": 2,
+        "engagedSec": 0
+      },
+      "/learn/quran/": {
+        "views": 2,
+        "engagedSec": 0
+      },
+      "/learn/women/": {
+        "views": 2,
+        "engagedSec": 0
+      },
+      "/local/quran-101/handouts/": {
+        "views": 2,
+        "engagedSec": 14
+      },
+      "/es/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/feed/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/learn/history/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/learn/muhammad/teachings/": {
+        "views": 1,
+        "engagedSec": 36
+      },
+      "/local/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/new-muslims/how-to-pray/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/privacy/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/purpose-of-life/": {
+        "views": 1,
+        "engagedSec": 55
+      },
+      "/qa/does-god-forgive-without-blood-sacrifice/": {
+        "views": 1,
+        "engagedSec": 14
+      },
+      "/start/god/": {
+        "views": 1,
+        "engagedSec": 70
+      },
+      "/stories/": {
+        "views": 1,
+        "engagedSec": 0
+      },
+      "/blank": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/glossary/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/learn/ai-insights/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/learn/why-cant-we-see-god/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/lite/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/login": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/next/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/next/aisha/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/next/life-success/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/next/prophet-muhammad/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/qa/how-to-find-inner-peace/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/qa/why-is-there-suffering/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/reg/": {
+        "views": 0,
+        "engagedSec": 0
+      },
+      "/sample-teachings-of-proph-mohammad/": {
+        "views": 0,
+        "engagedSec": 0
+      }
+    },
+    "quality": {
+      "averageText": 9.4,
+      "averagePage": 94.6,
+      "pages": {
+        "/": 96,
+        "/about/": 97,
+        "/ask/": 96,
+        "/become-muslim/": 100,
+        "/contact/": 97,
+        "/es/": 95,
+        "/get-involved/": 90,
+        "/glossary/": 97,
+        "/learn/": 93,
+        "/local/": 97,
+        "/new-muslims/": 91,
+        "/privacy/": 100,
+        "/purpose-of-life/": 96,
+        "/qa/": 96,
+        "/resources/": 94,
+        "/start/": 92,
+        "/stories/": 90,
+        "/learn/erp/": 100,
+        "/learn/history/": 90,
+        "/learn/jesus/": 94,
+        "/learn/muhammad/": 91,
+        "/learn/quran/": 85,
+        "/learn/search-for-truth/": 99,
+        "/learn/why-cant-we-see-god/": 100,
+        "/learn/women/": 90,
+        "/local/mosques/": 97,
+        "/new-muslims/how-to-pray/": 91,
+        "/qa/does-god-care-about-us/": 89,
+        "/qa/does-god-forgive-without-blood-sacrifice/": 98,
+        "/qa/how-to-find-inner-peace/": 97,
+        "/qa/is-life-a-punishment-for-original-sin/": 95,
+        "/qa/is-this-life-like-a-dream/": 94,
+        "/qa/why-is-there-suffering/": 95,
+        "/resources/free-quran/": 97,
+        "/start/god/": 96,
+        "/learn/muhammad/teachings/": 91,
+        "/local/quran-101/handouts/": 94
+      }
+    },
+    "going_well": [
+      "Visitors 97 → 100",
+      "Jesus page about 8 min per view",
+      "Page quality 94.4 → 94.6"
+    ],
+    "not_going_well": [
+      "Page views 291 → 162",
+      "Home 9s reading time",
+      "Phones 14 → 4 visitors",
+      "Search visits 22 → 6"
+    ]
   }
 ]
