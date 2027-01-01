@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2027-01-01 08:02 UTC._
+_Updated 2027-01-01 09:22 UTC._
+
+## Request 115
+
+**Ask and Search for the Truth pages now link to each other with next-step cards**
+
+Status: ✅ Done
+
+**Asked:** Asked for an analysis of merging or linking the Ask and Search for the Truth pages; then approved the suggested cross-links.
+
+**Timeline (Pacific):** received Dec 31, 10:48 PM → queued Jan 1, 1:02 AM → answered Jan 1, 1:17 AM
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2027-01-01 | [v01.84.00](https://github.com/najaphotos5/wisequest/commit/9f7940a2e7e02d5f864868273e1ddcc6d2a9259e) → [v01.84.01](https://github.com/najaphotos5/wisequest/commit/50f65b732d88eafed543924562c23b33ea29e196) | Added a next-step card on Ask, a Go-deeper card on Search for the Truth, and Ask in its Keep asking links. | [changes](https://github.com/najaphotos5/wisequest/compare/9f7940a2e7e0...50f65b732d88) · [PR #137](https://github.com/najaphotos5/wisequest/pull/137) |
 
 ## Request 114
 

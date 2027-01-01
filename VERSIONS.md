@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2027-01-01 08:02 UTC._
+_Updated 2027-01-01 09:22 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.84.01](https://github.com/najaphotos5/wisequest/commit/50f65b732d88eafed543924562c23b33ea29e196) | 2027-01-01 | Ask and Search for the Truth pages now link to each other with next-step cards | [#115.1](REQUESTS.md#request-115) |
 | [v01.84.00](https://github.com/najaphotos5/wisequest/commit/9f7940a2e7e02d5f864868273e1ddcc6d2a9259e) | 2027-01-01 | Ask page now holds the four questions every human should ask, with next-step cards and a homepage card | [#114.1](REQUESTS.md#request-114) |
 | [v01.83.01](https://github.com/najaphotos5/wisequest/commit/a2dab99ae66fe9399ed3d9ab23f3545dea45b142) | 2027-01-01 | Jesus page: shortened the early Christian history section and retitled the first-miracle heading | [#112.3](REQUESTS.md#request-112) |
 | [v01.83.00](https://github.com/najaphotos5/wisequest/commit/0f5f815299e1529343b1a95a8dda3807a272a740) | 2026-12-31 | Jesus page merged into one flowing article, plus the first miracle of Jesus in the Quran | [#112.2](REQUESTS.md#request-112) |
