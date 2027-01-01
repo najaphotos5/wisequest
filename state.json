@@ -4835,7 +4835,7 @@
       "ts": "1798787551.989629",
       "request_id": 114,
       "sent_at": 1798787559,
-      "closed": false
+      "closed": true
     },
     {
       "key": "d115.1",
@@ -4843,7 +4843,7 @@
       "request_id": 115,
       "ts": null,
       "sent_at": 1798795329,
-      "closed": false
+      "closed": true
     },
     {
       "key": "w1798812484.673819",
@@ -4907,11 +4907,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798830113,
-    "run": "2027-01-01T19:01Z"
-  },
-  "last_run_at": 1798826530,
+  "lock": null,
+  "last_run_at": 1798830135,
   "health": {
     "failures": 0
   },
@@ -4948,7 +4945,7 @@
     }
   },
   "slack": {
-    "last_read": 1798826530,
+    "last_read": 1798830135,
     "seen": [
       "1796974606.893289",
       "1796974634.643989",
