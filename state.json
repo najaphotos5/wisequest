@@ -2,7 +2,7 @@
  "offset": 109084661,
  "chat_id": -1004488348585,
  "owner_telegram_id": 5763295123,
- "next_id": 115,
+ "next_id": 116,
  "requests": [
   {
    "id": 1,
@@ -3581,6 +3581,21 @@
    "pr": 136,
    "merge_sha": "9f7940a2e7e02d5f864868273e1ddcc6d2a9259e",
    "summary": "Ask page replaced with the four-questions article, next-step cards, homepage card (v01.84.00)"
+  },
+  {
+   "id": 115,
+   "source": "slack",
+   "slack": {
+    "channel": "C0CRK8CL3QE",
+    "ts": "1798790510.238789"
+   },
+   "slack_user": "U0CSMKXHLQ0",
+   "status": "answered",
+   "theme": "navigation",
+   "page": "/ask/",
+   "title": "Analysis: merge or link Ask and Search for the Truth pages",
+   "summary": "Analysis posted: recommend keeping separate and cross-linking; awaiting yes to publish links",
+   "proposal": "Add Next-step card on /ask/ to /learn/search-for-truth/, a Go-deeper card on search-for-truth to /ask/, and Ask in its Keep asking links (one task)."
   }
  ],
  "awaiting": [
@@ -4794,6 +4809,15 @@
    "request_id": 114,
    "sent_at": 1798787559,
    "closed": false
+  },
+  {
+   "key": "r115",
+   "ts": "1798790563.735429",
+   "request_id": 115,
+   "kind": "question",
+   "sent_at": 1798790580,
+   "reminders": 0,
+   "closed": false
   }
  ],
  "queue": [],
@@ -4851,11 +4875,8 @@
   "date": "2026-12-10",
   "human_events": 11
  },
- "lock": {
-  "started_at": 1798790527,
-  "run": "2027-01-01T08:01Z"
- },
- "last_run_at": 1798787559,
+ "lock": null,
+ "last_run_at": 1798790580,
  "health": {
   "failures": 0
  },
@@ -4892,7 +4913,7 @@
   }
  },
  "slack": {
-  "last_read": 1798787559,
+  "last_read": 1798790580,
   "seen": [
    "1796974606.893289",
    "1796974634.643989",
@@ -5214,7 +5235,11 @@
    "1798773820.431009",
    "1798776150.166209",
    "1798776150.612719",
-   "1798786550.726409"
+   "1798786550.726409",
+   "1798751475.106789",
+   "1798787551.989629",
+   "1798790510.238789",
+   "1798790563.735429"
   ],
   "owners": [
    "U0CRQTX6QCC"
@@ -5444,6 +5469,10 @@
    "1798773820.431009": {
     "kind": "request",
     "id": 114
+   },
+   "1798790510.238789": {
+    "kind": "request",
+    "id": 115
    }
   },
   "contact": "U0CSMKXHLQ0"
