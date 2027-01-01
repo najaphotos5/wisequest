@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2026-12-31 22:02 UTC._
+_Updated 2027-01-01 00:08 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.83.01](https://github.com/najaphotos5/wisequest/commit/a2dab99ae66fe9399ed3d9ab23f3545dea45b142) | 2027-01-01 | Jesus page: shortened the early Christian history section and retitled the first-miracle heading | [#112.3](REQUESTS.md#request-112) |
 | [v01.83.00](https://github.com/najaphotos5/wisequest/commit/0f5f815299e1529343b1a95a8dda3807a272a740) | 2026-12-31 | Jesus page merged into one flowing article, plus the first miracle of Jesus in the Quran | [#112.2](REQUESTS.md#request-112) |
 | [v01.82.01](https://github.com/najaphotos5/wisequest/commit/16593f0d4ba8257dda95189491e51c8d1cb2e205) | 2026-12-31 | About page: the What we do promises now link to the matching pages | [#113.1](REQUESTS.md#request-113) |
 | [v01.82.00](https://github.com/najaphotos5/wisequest/commit/5413b2984ef6c1911a11f90700a5503da0fceb3f) | 2026-12-31 | Jesus page: added the article Discover what Islam really says about Jesus, with images and cards | [#112.1](REQUESTS.md#request-112) |

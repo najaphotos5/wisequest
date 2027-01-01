@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2026-12-31 22:02 UTC._
+_Updated 2027-01-01 00:08 UTC._
 
 ## Request 113
 
@@ -24,12 +24,13 @@ Status: ✅ Done
 
 Status: ✅ Done
 
-**Timeline (Pacific):** live Dec 31, 1:11 PM
+**Timeline (Pacific):** live Dec 31, 4:07 PM
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
 | task 1 | 2026-12-31 | [v01.81.05](https://github.com/najaphotos5/wisequest/commit/f7773cfa79bb12b069209e6d7da590ee30bf341b) → [v01.82.00](https://github.com/najaphotos5/wisequest/commit/5413b2984ef6c1911a11f90700a5503da0fceb3f) | Jesus page: added the article Discover what Islam really says about Jesus, with images and cards | [changes](https://github.com/najaphotos5/wisequest/compare/f7773cfa79bb...5413b2984ef6) · [PR #132](https://github.com/najaphotos5/wisequest/pull/132) |
 | task 2 | 2026-12-31 | [v01.82.01](https://github.com/najaphotos5/wisequest/commit/16593f0d4ba8257dda95189491e51c8d1cb2e205) → [v01.83.00](https://github.com/najaphotos5/wisequest/commit/0f5f815299e1529343b1a95a8dda3807a272a740) | Merged the old and PDF text on the Jesus page into one flowing article and added a section on the first miracle of Jesus (speaking from the cradle) in the Quran. | [changes](https://github.com/najaphotos5/wisequest/compare/16593f0d4ba8...0f5f815299e1) · [PR #134](https://github.com/najaphotos5/wisequest/pull/134) |
+| task 3 | 2027-01-01 | [v01.83.00](https://github.com/najaphotos5/wisequest/commit/0f5f815299e1529343b1a95a8dda3807a272a740) → [v01.83.01](https://github.com/najaphotos5/wisequest/commit/a2dab99ae66fe9399ed3d9ab23f3545dea45b142) | Shortened the early Christian history section on the Jesus page to one brief paragraph and retitled the first-miracle heading. | [changes](https://github.com/najaphotos5/wisequest/compare/0f5f815299e1...a2dab99ae66f) · [PR #135](https://github.com/najaphotos5/wisequest/pull/135) |
 
 ## Request 111
 
