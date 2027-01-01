@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.84.00 — 2027-01-01 (minor)
+
+- Ask page now holds the four questions every human should ask, with next-step cards and a homepage card
+
 ## v01.83.01 — 2027-01-01 (patch)
 
 - Jesus page: shortened the early Christian history section and retitled the first-miracle heading

@@ -28,6 +28,7 @@ const startJourney = [
 ];
 
 const learn = [
+  { title: "Four questions every human should ask", body: "Does God exist? Why so many religions? Which one is true? What happens after death?", href: "/ask" },
   { title: "Prophet Muhammad ﷺ", body: "His life, mercy, and what historians say about him.", href: "/learn/muhammad" },
   { title: "Jesus in Islam", body: "A mighty messenger of God, born of the Virgin Mary.", href: "/learn/jesus" },
   { title: "Purpose of Life", body: "Who are we, and why are we here?", href: "/purpose-of-life" },
