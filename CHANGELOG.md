@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.84.01 — 2027-01-01 (patch)
+
+- Ask and Search for the Truth pages now link to each other with next-step cards
+
 ## v01.84.00 — 2027-01-01 (minor)
 
 - Ask page now holds the four questions every human should ask, with next-step cards and a homepage card
