@@ -2,7 +2,21 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2027-01-02 05:02 UTC._
+_Updated 2027-01-02 08:10 UTC._
+
+## Request 117
+
+**ERP page promotes the Ask page, business card part removed, new top image on the Ask page**
+
+Status: ✅ Done
+
+**Asked:** New top image on the Ask page; the ERP page should promote the Ask page and drop the business card part.
+
+**Timeline (Pacific):** received Jan 1, 9:15 PM → queued Jan 2, 12:03 AM
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2027-01-02 | [v01.85.00](https://github.com/najaphotos5/wisequest/commit/9bc3fba17b26a4e2da776ba8b1816ff2bcdf1296) → [v01.85.01](https://github.com/najaphotos5/wisequest/commit/496c2ab407ff162622ddf60577907f44fd48b2e4) | Ask cover image replaced; ERP callout, next step and next-step card now point to Ask; business card section removed. | [changes](https://github.com/najaphotos5/wisequest/compare/9bc3fba17b26...496c2ab407ff) · [PR #139](https://github.com/najaphotos5/wisequest/pull/139) |
 
 ## Request 116
 

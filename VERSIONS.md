@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2027-01-02 05:02 UTC._
+_Updated 2027-01-02 08:10 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.85.01](https://github.com/najaphotos5/wisequest/commit/496c2ab407ff162622ddf60577907f44fd48b2e4) | 2027-01-02 | ERP page promotes the Ask page, business card part removed, new top image on the Ask page | [#117.1](REQUESTS.md#request-117) |
 | [v01.85.00](https://github.com/najaphotos5/wisequest/commit/9bc3fba17b26a4e2da776ba8b1816ff2bcdf1296) | 2027-01-02 | ERP page: free downloadable 7-question checklist | [#116.1](REQUESTS.md#request-116) |
 | [v01.84.01](https://github.com/najaphotos5/wisequest/commit/50f65b732d88eafed543924562c23b33ea29e196) | 2027-01-01 | Ask and Search for the Truth pages now link to each other with next-step cards | [#115.1](REQUESTS.md#request-115) |
 | [v01.84.00](https://github.com/najaphotos5/wisequest/commit/9f7940a2e7e02d5f864868273e1ddcc6d2a9259e) | 2027-01-01 | Ask page now holds the four questions every human should ask, with next-step cards and a homepage card | [#114.1](REQUESTS.md#request-114) |
