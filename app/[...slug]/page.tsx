@@ -80,7 +80,7 @@ export default async function ContentPage({ params }: Props) {
         }
         extra={
           page.slug === "learn/erp"
-            ? { title: "The Search for Truth", body: "Two talks and a personal journey for anyone asking why Islam.", href: "/learn/search-for-truth", image: imageFor("/learn/search-for-truth"), section: "Learn" }
+            ? { title: "Four questions every human being should ask", body: "Does God exist? Why so many religions? Which one is true? What happens after death?", href: "/ask", image: imageFor("/ask"), section: "Q&A" }
             : page.slug === "learn/search-for-truth"
             ? { title: "Start with the essentials", body: "New to Islam? Begin with three simple answers: what Islam is, who God is and what the Quran is.", href: "/#essentials", image: imageFor("/start"), section: "Start Here" }
             : undefined
