@@ -3632,21 +3632,33 @@
         "ts": "1798850608.880519"
       },
       "slack_user": "U0CSMKXHLQ0",
-      "status": "needs-info",
+      "status": "done",
       "theme": "engagement",
       "page": "/learn/erp/",
-      "title": "ERP page: email-gated free checklist card",
+      "title": "ERP page: free checklist download card",
       "summary": "",
       "steps": {
         "received": "2027-01-02T00:43:28Z",
-        "question": "2027-01-02T01:02:14Z"
+        "question": "2027-01-02T01:02:14Z",
+        "answered": "2027-01-02T03:05:21Z",
+        "queued": "2027-01-02T03:05:21Z"
       },
       "tasks": [
         {
           "n": 1,
-          "title": "Add a \"Get your free ERP checklist\" card on the ERP page that asks for an email address before showing the download link to the attached PDF (Checklist_Eternal_Retirement_Planning.pdf)",
-          "status": "needs-info",
-          "details": "Page /learn/erp/ (content/pages/learn/erp.mdx). Make a card titled something like \"Get your free ERP checklist\". The card requires an email address first; only then does the visitor get the link to download the PDF that was attached to the Slack message (Checklist_Eternal_Retirement_Planning.pdf, file in the request message). Waiting for owner decision on collecting emails and where they go."
+          "title": "Add a free \"Get your free ERP checklist\" download card (no email needed) on the ERP page",
+          "status": "done",
+          "details": "Page /learn/erp/ (content/pages/learn/erp.mdx). Make a card titled something like \"Get your free ERP checklist\". The card requires an email address first; only then does the visitor get the link to download the PDF that was attached to the Slack message (Checklist_Eternal_Retirement_Planning.pdf, file in the request message). Waiting for owner decision on collecting emails and where they go. UPDATE: the owner replied: no email gate; a plain free download.",
+          "pr": 138,
+          "merge_sha": "9bc3fba17b26a4e2da776ba8b1816ff2bcdf1296",
+          "version": "v01.85.00",
+          "version_before": "v01.84.01",
+          "live_url": "https://wisequest.org/learn/erp/",
+          "steps": {
+            "started": "2027-01-02T04:03:00Z",
+            "checked": "2027-01-02T04:05:00Z",
+            "live": "2027-01-02T04:08:00Z"
+          }
         }
       ],
       "card_ts": "1798851743.500229"
@@ -4944,11 +4956,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798862519,
-    "run": "2027-01-02T04:01Z"
-  },
-  "last_run_at": 1798858932,
+  "lock": null,
+  "last_run_at": 1798862901,
   "health": {
     "failures": 0
   },
@@ -4985,7 +4994,7 @@
     }
   },
   "slack": {
-    "last_read": 1798858932,
+    "last_read": 1798862901,
     "seen": [
       "1796974606.893289",
       "1796974634.643989",
@@ -5320,7 +5329,8 @@
       "1798822932.092869",
       "1798850608.880519",
       "1798851743.500229",
-      "1798851743.959549"
+      "1798851743.959549",
+      "1798859121.875269"
     ],
     "owners": [
       "U0CRQTX6QCC"

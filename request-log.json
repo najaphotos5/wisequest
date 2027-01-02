@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -767,6 +767,12 @@
         "answered": "2027-01-01T09:17:26Z",
         "queued": "2027-01-01T09:02:09Z"
       }
+    },
+    "116": {
+      "tasks": {
+        "1": "Added a free, no-email download card for the 7-question checklist PDF on the ERP page."
+      },
+      "asked": "Free checklist download card on the ERP page."
     }
   }
 }
