@@ -2,7 +2,7 @@
   "offset": 109084661,
   "chat_id": -1004488348585,
   "owner_telegram_id": 5763295123,
-  "next_id": 117,
+  "next_id": 118,
   "requests": [
     {
       "id": 1,
@@ -3662,6 +3662,45 @@
         }
       ],
       "card_ts": "1798851743.500229"
+    },
+    {
+      "id": 117,
+      "source": "slack",
+      "slack": {
+        "channel": "C0CRK8CL3QE",
+        "ts": "1798866957.614889"
+      },
+      "slack_user": "U0CSMKXHLQ0",
+      "status": "done",
+      "theme": "engagement",
+      "page": "/learn/erp/",
+      "title": "Ask page: new top image; ERP page: promote Ask, remove business card",
+      "steps": {
+        "received": "2027-01-02T05:15:57Z",
+        "queued": "2027-01-02T08:03:11Z"
+      },
+      "tasks": [
+        {
+          "n": 1,
+          "title": "Ask page top image from the PDF; ERP page promotes Ask and drops the business card part",
+          "status": "done",
+          "details": "Requested on /ask/ and /learn/erp/. 1) /ask/ (content/pages/ask.mdx, cover from lib/visuals.ts): replace the image at the top of the page with the top image from the attached PDF (My Edited-WiseQuest_Four_Questions...pdf, page 1 picture). 2) On /learn/erp/ (content/pages/learn/erp.mdx): promote the Ask page (/ask, Four questions every human being should ask) instead of the Purpose of Life page in the Start with the big question callout, and make the Ask page the Next step button. 3) On /learn/erp/: remove the Share it with a friend printable business card part.",
+          "steps": {
+            "started": "2027-01-02T08:03:15Z",
+            "checked": "2027-01-02T08:10:46Z",
+            "live": "2027-01-02T08:10:46Z"
+          },
+          "pr": 139,
+          "merge_sha": "496c2ab407ff162622ddf60577907f44fd48b2e4",
+          "version_before": "v01.85.00",
+          "version": "v01.85.01",
+          "live_url": "https://wisequest.org/learn/erp/"
+        }
+      ],
+      "card_ts": "1798876991.644599",
+      "pr": 139,
+      "merge_sha": "496c2ab407ff162622ddf60577907f44fd48b2e4",
+      "summary": "Ask top image replaced; ERP page promotes Ask, business card removed (v01.85.01)"
     }
   ],
   "awaiting": [
@@ -4935,7 +4974,8 @@
     "جزاكم الله خيرًا، بإذن الله نبدأ الآن",
     "جمعة مباركة، وأسعد الله صباحكم بكل خير",
     "حيّاكم الله، وجزاكم الله خيرًا",
-    "بارك الله فيكم على هذه الفكرة الطيبة"
+    "بارك الله فيكم على هذه الفكرة الطيبة",
+    "حيّاكم الله، وبارك الله فيكم"
   ],
   "last_checkin_date": "2026-12-06",
   "checkins": [
@@ -4956,11 +4996,8 @@
     "date": "2026-12-10",
     "human_events": 11
   },
-  "lock": {
-    "started_at": 1798876906,
-    "run": "2027-01-02T08:01Z"
-  },
-  "last_run_at": 1798873337,
+  "lock": null,
+  "last_run_at": 1798877446,
   "health": {
     "failures": 0
   },
@@ -4997,7 +5034,7 @@
     }
   },
   "slack": {
-    "last_read": 1798873337,
+    "last_read": 1798877446,
     "seen": [
       "1796974606.893289",
       "1796974634.643989",
@@ -5333,7 +5370,8 @@
       "1798850608.880519",
       "1798851743.500229",
       "1798851743.959549",
-      "1798859121.875269"
+      "1798859121.875269",
+      "1798866957.614889"
     ],
     "owners": [
       "U0CRQTX6QCC"
@@ -5571,6 +5609,10 @@
       "1798850608.880519": {
         "kind": "request",
         "id": 116
+      },
+      "1798866957.614889": {
+        "kind": "request",
+        "id": 117
       }
     },
     "contact": "U0CSMKXHLQ0"

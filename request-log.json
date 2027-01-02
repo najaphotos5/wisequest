@@ -257,7 +257,7 @@
     "56": {
       "asked": "Add an Instagram video to the Five Pillars section of the homepage and to Words of encouragement on the New Muslims page.",
       "tasks": {
-        "1": "Waiting for an owner's \ud83d\udc4d on the preview (the bot cannot watch suggested videos)."
+        "1": "Waiting for an owner's 👍 on the preview (the bot cannot watch suggested videos)."
       }
     },
     "58": {
@@ -719,6 +719,16 @@
         "2": "Added the New Muslim message image, welcome guide (PDF and Word), Salah meanings, prayer booklet and dua image to the Dawah Volunteer Toolkit page."
       }
     },
+    "112": {
+      "tasks": {
+        "2": "Merged the old and PDF text on the Jesus page into one flowing article and added a section on the first miracle of Jesus (speaking from the cradle) in the Quran.",
+        "3": "Shortened the early Christian history section on the Jesus page to one brief paragraph and retitled the first-miracle heading."
+      },
+      "steps": {
+        "live": "2027-01-01T00:07:49Z",
+        "queued3": "2027-01-01T00:02:00Z"
+      }
+    },
     "113": {
       "asked": "Accepted idea: make the four promises on the About page clickable.",
       "tasks": {
@@ -730,16 +740,6 @@
         "started": "2026-12-31T20:06:24Z",
         "checked": "2026-12-31T20:08:09Z",
         "live": "2026-12-31T20:08:09Z"
-      }
-    },
-    "112": {
-      "tasks": {
-        "2": "Merged the old and PDF text on the Jesus page into one flowing article and added a section on the first miracle of Jesus (speaking from the cradle) in the Quran.",
-        "3": "Shortened the early Christian history section on the Jesus page to one brief paragraph and retitled the first-miracle heading."
-      },
-      "steps": {
-        "live": "2027-01-01T00:07:49Z",
-        "queued3": "2027-01-01T00:02:00Z"
       }
     },
     "114": {
@@ -773,6 +773,16 @@
         "1": "Added a free, no-email download card for the 7-question checklist PDF on the ERP page."
       },
       "asked": "Free checklist download card on the ERP page."
+    },
+    "117": {
+      "asked": "New top image on the Ask page; the ERP page should promote the Ask page and drop the business card part.",
+      "tasks": {
+        "1": "Ask cover image replaced; ERP callout, next step and next-step card now point to Ask; business card section removed."
+      },
+      "steps": {
+        "received": "2027-01-02T05:15:57Z",
+        "queued": "2027-01-02T08:03:11Z"
+      }
     }
   }
 }
