@@ -268,5 +268,11 @@
     "creator": "Margo Evardson",
     "license": "Pexels License",
     "source": "https://www.pexels.com/photo/37755282/"
+  },
+  "four-questions": {
+    "title": "Sunrise over Earth, from the Four Questions document",
+    "creator": "WiseQuest",
+    "license": "Supplied by the site owners for WiseQuest",
+    "source": "https://wisequest.org/ask/"
   }
 }

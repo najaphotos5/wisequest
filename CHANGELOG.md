@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.85.01 — 2027-01-02 (patch)
+
+- ERP page promotes the Ask page, business card part removed, new top image on the Ask page
+
 ## v01.85.00 — 2027-01-02 (minor)
 
 - ERP page: free downloadable 7-question checklist
