@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2027-01-02 08:10 UTC._
+_Updated 2027-01-02 09:02 UTC._
 
 ## Request 117
 
@@ -506,7 +506,7 @@ Status: ✅ Done
 
 ## Request 80
 
-**Sentence case for ALL-CAPS titles, plus alt text, link text and headings on the Women and life-is-a-dream pages**
+**Stories, Palestine and Quran pages show 3 videos at a time with a Show more button; Stories gets a Key points summary**
 
 Status: ✅ Done
 
@@ -518,8 +518,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-20 | — → [v01.63.02](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) | Changed shouting ALL-CAPS video titles and headings to sentence case on five pages; added alt text, headings and descriptive links on the Women page and the life-is-like-a-dream page. | [changes](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) · [PR #91](https://github.com/najaphotos5/wisequest/pull/91) |
-| task 2 | 2026-12-20 | [v01.63.02](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) → [v01.64.00](https://github.com/najaphotos5/wisequest/commit/d51a0a8f62c1607f287ba6f7ca86d94f678e6408) | Stories, Palestine and Quran show 3 videos at a time with a Show more videos button (none removed); Stories got a Key points summary. | [changes](https://github.com/najaphotos5/wisequest/compare/2219ba641499...d51a0a8f62c1) · [PR #92](https://github.com/najaphotos5/wisequest/pull/92) |
+| task 2 | 2026-12-20 | — → [v01.64.00](https://github.com/najaphotos5/wisequest/commit/d51a0a8f62c1607f287ba6f7ca86d94f678e6408) | Stories, Palestine and Quran show 3 videos at a time with a Show more videos button (none removed); Stories got a Key points summary. | [changes](https://github.com/najaphotos5/wisequest/commit/d51a0a8f62c1607f287ba6f7ca86d94f678e6408) · [PR #92](https://github.com/najaphotos5/wisequest/pull/92) |
 | task 3 | 2026-12-20 | [v01.64.00](https://github.com/najaphotos5/wisequest/commit/d51a0a8f62c1607f287ba6f7ca86d94f678e6408) → [v01.65.00](https://github.com/najaphotos5/wisequest/commit/76e9182565eb9d827b8f08afcc6469454113e919) | Homepage has a single main heading, a shorter intro sentence and a clearer next step; History, How to Pray, AI Insights and Get Involved got short introductions. | [changes](https://github.com/najaphotos5/wisequest/compare/d51a0a8f62c1...76e9182565eb) · [PR #93](https://github.com/najaphotos5/wisequest/pull/93) |
 
 ## Request 80
