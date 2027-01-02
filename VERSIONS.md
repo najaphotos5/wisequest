@@ -3,10 +3,11 @@
 Every version of wisequest.org, newest first. Each version links to its commit (the exact change). When several commits share a version, the first row is the latest one, which is the one the bot links to.
 Requests (Slack, website and earlier Telegram) are listed in [REQUESTS.md](REQUESTS.md).
 
-_Updated 2027-01-02 01:02 UTC._
+_Updated 2027-01-02 04:08 UTC._
 
 | Version | Date | Change | Request |
 |---|---|---|---|
+| [v01.85.00](https://github.com/najaphotos5/wisequest/commit/9bc3fba17b26a4e2da776ba8b1816ff2bcdf1296) | 2027-01-02 | ERP page: free downloadable 7-question checklist | [#116.1](REQUESTS.md#request-116) |
 | [v01.84.01](https://github.com/najaphotos5/wisequest/commit/50f65b732d88eafed543924562c23b33ea29e196) | 2027-01-01 | Ask and Search for the Truth pages now link to each other with next-step cards | [#115.1](REQUESTS.md#request-115) |
 | [v01.84.00](https://github.com/najaphotos5/wisequest/commit/9f7940a2e7e02d5f864868273e1ddcc6d2a9259e) | 2027-01-01 | Ask page now holds the four questions every human should ask, with next-step cards and a homepage card | [#114.1](REQUESTS.md#request-114) |
 | [v01.83.01](https://github.com/najaphotos5/wisequest/commit/a2dab99ae66fe9399ed3d9ab23f3545dea45b142) | 2027-01-01 | Jesus page: shortened the early Christian history section and retitled the first-miracle heading | [#112.3](REQUESTS.md#request-112) |

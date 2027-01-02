@@ -2,15 +2,19 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2027-01-02 01:02 UTC._
+_Updated 2027-01-02 04:08 UTC._
 
 ## Request 116
 
-**Request**
+**ERP page: free downloadable 7-question checklist**
 
-Status: 🤔 On hold
+Status: ✅ Done
 
-- Task 1: 🤔 On hold.
+**Asked:** Free checklist download card on the ERP page.
+
+| Task | Date | Version (before → after) | What changed | Links |
+|---|---|---|---|---|
+| task 1 | 2027-01-02 | [v01.84.01](https://github.com/najaphotos5/wisequest/commit/50f65b732d88eafed543924562c23b33ea29e196) → [v01.85.00](https://github.com/najaphotos5/wisequest/commit/9bc3fba17b26a4e2da776ba8b1816ff2bcdf1296) | Added a free, no-email download card for the 7-question checklist PDF on the ERP page. | [changes](https://github.com/najaphotos5/wisequest/compare/50f65b732d88...9bc3fba17b26) · [PR #138](https://github.com/najaphotos5/wisequest/pull/138) |
 
 ## Request 115
 
