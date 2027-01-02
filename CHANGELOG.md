@@ -8,6 +8,10 @@ Versions use **vXX.XX.XXX** (major.minor.patch):
 
 <!-- entries -->
 
+## v01.85.00 — 2027-01-02 (minor)
+
+- ERP page: free downloadable 7-question checklist
+
 ## v01.84.01 — 2027-01-01 (patch)
 
 - Ask and Search for the Truth pages now link to each other with next-step cards
