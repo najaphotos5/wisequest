@@ -2,7 +2,7 @@
 
 Every request made to the bot (in Slack, from the website, and earlier in Telegram), newest first: what was asked, what changed, and the version before and after, each linked to its commit. "changes" shows exactly what changed. Summaries only: no names or messages are copied here. All versions: [VERSIONS.md](VERSIONS.md).
 
-_Updated 2027-01-02 04:08 UTC._
+_Updated 2027-01-02 05:02 UTC._
 
 ## Request 116
 
@@ -482,17 +482,13 @@ Status: ✅ Done
 
 ## Request 81
 
-**Added key points to the Purpose of Life page**
+**Add key points to Purpose of Life**
 
 Status: ✅ Done
 
 **Asked:** Add key points to the empty Key points box on Purpose of Life (accepted daily idea).
 
 **Timeline (Pacific):** received Dec 19, 5:06 PM → queued Dec 19, 5:06 PM → started Dec 19, 5:10 PM → checked Dec 19, 5:17 PM → live Dec 19, 5:10 PM (4 min to live)
-
-| Task | Date | Version (before → after) | What changed | Links |
-|---|---|---|---|---|
-| task 1 | 2026-12-20 | — → [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) | Added four key points written from the page text to the Purpose of Life page. | [changes](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) · [PR #90](https://github.com/najaphotos5/wisequest/pull/90) |
 
 ## Request 80
 
@@ -508,7 +504,7 @@ Status: ✅ Done
 
 | Task | Date | Version (before → after) | What changed | Links |
 |---|---|---|---|---|
-| task 1 | 2026-12-20 | [v01.63.01](https://github.com/najaphotos5/wisequest/commit/2cfc0e814b4fd3c15092ae3d043e18795839bea4) → [v01.63.02](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) | Changed shouting ALL-CAPS video titles and headings to sentence case on five pages; added alt text, headings and descriptive links on the Women page and the life-is-like-a-dream page. | [changes](https://github.com/najaphotos5/wisequest/compare/2cfc0e814b4f...2219ba641499) · [PR #91](https://github.com/najaphotos5/wisequest/pull/91) |
+| task 1 | 2026-12-20 | — → [v01.63.02](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) | Changed shouting ALL-CAPS video titles and headings to sentence case on five pages; added alt text, headings and descriptive links on the Women page and the life-is-like-a-dream page. | [changes](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) · [PR #91](https://github.com/najaphotos5/wisequest/pull/91) |
 | task 2 | 2026-12-20 | [v01.63.02](https://github.com/najaphotos5/wisequest/commit/2219ba6414990b80d95f50f29e6f057de81b11b2) → [v01.64.00](https://github.com/najaphotos5/wisequest/commit/d51a0a8f62c1607f287ba6f7ca86d94f678e6408) | Stories, Palestine and Quran show 3 videos at a time with a Show more videos button (none removed); Stories got a Key points summary. | [changes](https://github.com/najaphotos5/wisequest/compare/2219ba641499...d51a0a8f62c1) · [PR #92](https://github.com/najaphotos5/wisequest/pull/92) |
 | task 3 | 2026-12-20 | [v01.64.00](https://github.com/najaphotos5/wisequest/commit/d51a0a8f62c1607f287ba6f7ca86d94f678e6408) → [v01.65.00](https://github.com/najaphotos5/wisequest/commit/76e9182565eb9d827b8f08afcc6469454113e919) | Homepage has a single main heading, a shorter intro sentence and a clearer next step; History, How to Pray, AI Insights and Get Involved got short introductions. | [changes](https://github.com/najaphotos5/wisequest/compare/d51a0a8f62c1...76e9182565eb) · [PR #93](https://github.com/najaphotos5/wisequest/pull/93) |
 
